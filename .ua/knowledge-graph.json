@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 709 repository files.",
-    "analyzedAt": "2026-11-29T18:38:48.608Z",
-    "gitCommitHash": "db13c35d82f48f33cca5513e07ec81dff5a97f67"
+    "analyzedAt": "2026-11-29T18:58:48.391Z",
+    "gitCommitHash": "a41e08214c6f8f03b8e1f8f91613288b7f5e4438"
   },
   "nodes": [
     {
@@ -28907,21 +28907,6 @@
       "complexity": "simple"
     },
     {
-      "id": "config:apps/web/next-operator/package.json",
-      "type": "config",
-      "name": "package.json",
-      "filePath": "apps/web/next-operator/package.json",
-      "summary": "Private local-operator package manifest pinned to pnpm 11.25 and Node 20.9 or newer, with Next.js/React dependencies and dev, build, start, container-start, and typecheck scripts. The dev and regular start scripts bind to loopback.",
-      "tags": [
-        "configuration",
-        "nextjs",
-        "package-manifest",
-        "runtime-versions",
-        "scripts"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "config:apps/web/next-operator/tsconfig.json",
       "type": "config",
       "name": "tsconfig.json",
@@ -34787,21 +34772,6 @@
       "complexity": "complex"
     },
     {
-      "id": "config:apps/desktop/electron/package.json",
-      "type": "config",
-      "name": "package.json",
-      "filePath": "apps/desktop/electron/package.json",
-      "summary": "Defines the private Electron shell package, pinned pnpm/Electron tooling, runtime requirement, and development, packaging, installation, release, evidence, and test scripts.",
-      "tags": [
-        "configuration",
-        "electron",
-        "package-scripts",
-        "build-system",
-        "desktop"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "file:apps/desktop/electron/scripts/ci-release.cjs",
       "type": "file",
       "name": "ci-release.cjs",
@@ -39408,6 +39378,36 @@
       "summary": "Current repository artifact: typesafe-jev-local-runtime-vendor-response-2026-11-29.md.",
       "tags": [
         "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/web/next-operator/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "apps/web/next-operator/package.json",
+      "summary": "Private local-operator package manifest pinned to pnpm 11.25 and Node 20.9 or newer, with Next.js/React dependencies and dev, build, start, container-start, and typecheck scripts. The dev and regular start scripts bind to loopback.",
+      "tags": [
+        "configuration",
+        "nextjs",
+        "package-manifest",
+        "runtime-versions",
+        "scripts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/desktop/electron/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "apps/desktop/electron/package.json",
+      "summary": "Defines the private Electron shell package, pinned pnpm/Electron tooling, runtime requirement, and development, packaging, installation, release, evidence, and test scripts.",
+      "tags": [
+        "configuration",
+        "electron",
+        "package-scripts",
+        "build-system",
+        "desktop"
       ],
       "complexity": "simple"
     }
@@ -60192,41 +60192,6 @@
       "weight": 0.8
     },
     {
-      "source": "config:.github/dependabot.yml",
-      "target": "config:apps/desktop/electron/package.json",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/ci-release.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/render-ci-evidence-report.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/smoke-artifact.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/validate-installation-contract.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
       "source": "file:apps/desktop/electron/scripts/ci-release.cjs",
       "target": "file:apps/desktop/electron/scripts/smoke-artifact.cjs",
       "type": "depends_on",
@@ -61966,13 +61931,6 @@
       "source": "file:apps/desktop/electron/src/runtime.cjs",
       "target": "file:tests/market-os-u6-4-artifact.test.ts",
       "type": "tested_by",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "file:tests/market-os-u6-4-artifact.test.ts",
-      "target": "config:apps/desktop/electron/package.json",
-      "type": "related",
       "direction": "forward",
       "weight": 0.5
     },
