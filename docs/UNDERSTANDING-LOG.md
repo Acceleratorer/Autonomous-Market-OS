@@ -3,7 +3,61 @@
 Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
 (UTC+07:00), unless an entry explicitly says UTC.
 
-## 2026-11-29 — TypeSafe support inquiry sent
+## 2026-11-30 — Owner-requested hosted Jev API smoke
+
+- Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not
+  printed, persisted, or included in project evidence.
+- Ran one bounded synthetic `jev-1.14.0` request through the documented
+  TypeSafe endpoint with paper-only mode, zero retries, and the exact `$0.05`
+  estimate guard. The response was valid after 466 ms with 484 input tokens,
+  92 output tokens, an estimated `$0.0000089775`, and action `none`.
+- Immediate read-only replay returned `replayed=true` with zero network and
+  provider requests. Redacted evidence is
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json`.
+- This verifies hosted connectivity and replay only. It sent no BTC packet or
+  MiniRAG context and does not establish local Jev, calibration, B3.1
+  eligibility, or trading value. The local backend gate remains required before
+  deployment work.
+
+## 2026-11-29 — TypeSafe vendor response and hosted Jev probe
+
+- TypeSafe Support replied at `2026-11-28T23:07:15Z` that Jev is currently
+  available only through the hosted API and that no on-premises, VPC, or local
+  package can run without calls to TypeSafe services. No local runtime
+  manifest, weight hash, or local-use terms were supplied. The source and
+  decision are recorded in
+  `docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md`.
+- Ran one bounded synthetic `jev-1.14.0` probe with the saved environment
+  credential, paper-only mode, one request, zero retries, and the `$0.05`
+  estimate cap. The response was valid: 454 ms, 484 input tokens, 92 output
+  tokens, estimated cost `$0.00000898`, and action `none`.
+- Persisted redacted evidence at
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json`. Replay
+  completed with zero network/provider requests. No BTC packet, raw response,
+  or credential was stored.
+- The local Jev gate is closed for the current TypeSafe offering. Finish and
+  verify the local backend completely before deployment work; hosted Jev stays
+  synthetic-connectivity-only, BTC packets remain local, and Qwen remains
+  explicitly separate from Jev.
+
+## 2026-11-30 — Windows local assessor production-boundary fix
+
+- The first current-main synthetic assessment hit the bounded deadline because
+  the AppContainer adapter rehashed the staged multi-gigabyte model after
+  startup verification. The adapter now verifies once per runtime instance and
+  reuses the verified package for completions.
+- `llama-cli` echoed a truncated packet preview, so the parser now anchors on
+  the stable first instruction line and recovers the final JSON object without
+  treating packet text as a framing marker.
+- The pinned CPython 3.11.18 Windows run returned typed support and
+  contradiction labels plus packet-level abstention in 72,391 ms. It used local
+  Qwen only, with zero AppContainer network capabilities and enforced Job
+  Object limits; the child environment omitted `TYPESAFE_API_KEY`.
+- Replay verified with zero network/provider requests and zero inference calls;
+  the focused local assessor suite passed 31 tests. Linux isolation, real BTC
+  packet eligibility, calibration, and deployment remain open.
+
+## 2026-11-29 — TypeSafe support inquiry sent (historical)
 
 - Sent the corrected inquiry from `noobtan77@gmail.com` to
   `support@typesafe.ai` with subject **“Inquiry: authentic local Jev runtime
@@ -12,9 +66,6 @@ Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
   vendor-authenticated Jev/runtime/container and weight SHA-256 manifest,
   supported targets, and offline/telemetry/egress behavior. It includes no BTC
   data, credentials, API keys, or private artifacts.
-- No reply or manifest is available yet. Authentic local Jev remains
-  unverified; hosted Jev is connectivity-only, BTC packets remain local, and
-  Qwen remains explicitly separate from Jev.
 
 ## 2026-11-28 — TypeSafe mailbox recheck
 

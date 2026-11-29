@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 709 repository files.",
-    "analyzedAt": "2026-11-28T19:23:54.419Z",
-    "gitCommitHash": "072c145fe6a29c2447f22c0a52d241448633a651"
+    "analyzedAt": "2026-11-29T18:38:48.608Z",
+    "gitCommitHash": "db13c35d82f48f33cca5513e07ec81dff5a97f67"
   },
   "nodes": [
     {
@@ -30216,21 +30216,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
-      "type": "document",
-      "name": "U3-API-CONNECTIVITY-REPORT.md",
-      "filePath": "docs/U3-API-CONNECTIVITY-REPORT.md",
-      "summary": "Reports the implemented U3 bounded API-connectivity boundary, its modes and risks, and evidence from approved Jev and Binance attempts.",
-      "tags": [
-        "documentation",
-        "u3",
-        "api-connectivity",
-        "jev",
-        "market-data"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:docs/U3-B1-HISTORICAL-READINESS-REPORT.md",
       "type": "document",
       "name": "U3-B1-HISTORICAL-READINESS-REPORT.md",
@@ -38113,21 +38098,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "type": "document",
-      "name": "BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "filePath": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "summary": "Defines the BTC-only MiniRAG evidence path and separates quantitative market analysis from evidence assessment: Market OS owns features, calibration, stability, risk, and paper decisions; MiniRAG retrieves cited local context; Jev is connectivity-only; and Qwen remains a separate local assessor. It records strict availability rules, retrieval and runtime evidence, packet-egress limits, and the unverified status of authentic local Jev.",
-      "tags": [
-        "documentation",
-        "btc",
-        "mini-rag",
-        "jev",
-        "evidence-boundary"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json",
       "type": "config",
       "name": "jev-hosted-synthetic-connectivity-2026-11-27.json",
@@ -38156,22 +38126,6 @@
         "local-runtime-unverified"
       ],
       "complexity": "simple"
-    },
-    {
-      "id": "document:docs/GOAL-PROMPT.md",
-      "type": "document",
-      "name": "GOAL-PROMPT.md",
-      "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Provides the next-chat handoff for the math-first quantitative product direction, Market OS decision authority, Jev's advisory evidence role, current U6–U8 and BTC research status, and execution constraints, including the unresolved authentic-local-Jev gate.",
-      "tags": [
-        "documentation",
-        "goal",
-        "handoff",
-        "product-direction",
-        "shared-knowledge",
-        "jev"
-      ],
-      "complexity": "moderate"
     },
     {
       "id": "pipeline:.github/workflows/ci.yml",
@@ -39309,6 +39263,37 @@
       "complexity": "simple"
     },
     {
+      "id": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
+      "type": "document",
+      "name": "BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
+      "filePath": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
+      "summary": "Defines the BTC-only MiniRAG evidence path and separates quantitative market analysis from evidence assessment: Market OS owns features, calibration, stability, risk, and paper decisions; MiniRAG retrieves cited local context; Jev is connectivity-only; and Qwen remains a separate local assessor. It records strict availability rules, retrieval and runtime evidence, packet-egress limits, and the unverified status of authentic local Jev.",
+      "tags": [
+        "documentation",
+        "btc",
+        "mini-rag",
+        "jev",
+        "evidence-boundary"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/GOAL-PROMPT.md",
+      "type": "document",
+      "name": "GOAL-PROMPT.md",
+      "filePath": "docs/GOAL-PROMPT.md",
+      "summary": "Provides the next-chat handoff for the math-first quantitative product direction, Market OS decision authority, Jev's advisory evidence role, current U6–U8 and BTC research status, and execution constraints, including the unresolved authentic-local-Jev gate.",
+      "tags": [
+        "documentation",
+        "goal",
+        "handoff",
+        "product-direction",
+        "shared-knowledge",
+        "jev"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -39321,6 +39306,21 @@
         "jev",
         "collaboration",
         "knowledge-maintenance"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
+      "type": "document",
+      "name": "U3-API-CONNECTIVITY-REPORT.md",
+      "filePath": "docs/U3-API-CONNECTIVITY-REPORT.md",
+      "summary": "Reports the implemented U3 bounded API-connectivity boundary, its modes and risks, and evidence from approved Jev and Binance attempts.",
+      "tags": [
+        "documentation",
+        "u3",
+        "api-connectivity",
+        "jev",
+        "market-data"
       ],
       "complexity": "complex"
     },
@@ -39341,6 +39341,50 @@
       "complexity": "complex"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+      "type": "config",
+      "name": "btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+      "summary": "Current repository artifact: btc-local-assessor-windows-appcontainer-assess-2026-11-30.json.",
+      "tags": [
+        "evidence"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-11-29.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
+      "summary": "Current repository artifact: jev-hosted-synthetic-connectivity-2026-11-29.json.",
+      "tags": [
+        "evidence"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-11-30.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
+      "summary": "Current repository artifact: jev-hosted-synthetic-connectivity-2026-11-30.json.",
+      "tags": [
+        "evidence"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/research/btc-local-assessor-production-fix-2026-11-30.md",
+      "type": "document",
+      "name": "btc-local-assessor-production-fix-2026-11-30.md",
+      "filePath": "docs/research/btc-local-assessor-production-fix-2026-11-30.md",
+      "summary": "Current repository artifact: btc-local-assessor-production-fix-2026-11-30.md.",
+      "tags": [
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
       "type": "document",
       "name": "typesafe-jev-local-runtime-recheck-2026-11-28.md",
@@ -39355,6 +39399,17 @@
         "mailbox"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+      "type": "document",
+      "name": "typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+      "filePath": "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+      "summary": "Current repository artifact: typesafe-jev-local-runtime-vendor-response-2026-11-29.md.",
+      "tags": [
+        "documentation"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -62296,85 +62351,8 @@
       "description": "Path-based pairing (deterministic)"
     },
     {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "document:docs/decisions/ADR-0056-minirag-btc-evidence-scope.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "document:docs/decisions/ADR-0057-btc-strict-recorded-availability.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "document:docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "file:market_os/adapters/minirag.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "file:market_os/btc_evidence_packet.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "file:market_os/btc_source_corpus.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "file:market_os/btc_features.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "target": "file:market_os/btc_question_evaluation.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
       "target": "document:docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
-      "target": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
@@ -62382,27 +62360,6 @@
     {
       "source": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
       "target": "document:docs/research/typesafe-jev-local-runtime-2026-11-20.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/UNDERSTAND-GRAPH.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/UNDERSTAND-GRAPH.md",
-      "target": "document:docs/GOAL-PROMPT.md",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
@@ -67205,7 +67162,12 @@
         "document:docs/KNOWLEDGE-MAINTENANCE.md",
         "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json",
-        "document:docs/CONTRIBUTOR-START.md"
+        "document:docs/CONTRIBUTOR-START.md",
+        "config:docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
+        "document:docs/research/btc-local-assessor-production-fix-2026-11-30.md",
+        "document:docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md"
       ]
     },
     {

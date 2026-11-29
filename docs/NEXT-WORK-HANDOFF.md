@@ -1,20 +1,76 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
-## Current collaborator checkpoint — 2026-11-29 — TypeSafe support inquiry sent
+## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke
+
+The saved `TYPESAFE_API_KEY` was present in the process and was never printed,
+persisted, or included in a request artifact. The bounded synthetic
+`jev-1.14.0` probe ran once through the documented TypeSafe endpoint with
+paper-only mode, one request, zero retries, and the exact `$0.05` estimate
+guard. The response was valid after 466 ms with 484 input tokens and 92 output
+tokens; the local estimate was `$0.0000089775` and the action was `none`.
+
+The immediate read-only replay returned `replayed=true`, zero network requests,
+and zero provider requests. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30.json).
+It contains no BTC packet, MiniRAG context, project data, raw provider body, or
+credential. This confirms hosted connectivity and replay only. It does not
+change ADR-0058, establish local Jev, or authorize hosted packet assessment.
+
+The implementation order remains fixed: complete and verify the local backend
+fully before deployment work, including pinned identity and artifact checks,
+durable persistence/replay, resource limits, health and egress checks, and
+typed failure/abstention behavior. The local assessor remains separately named
+Qwen; Market OS retains ownership of math, probability, calibration, stability,
+risk, and paper decisions.
+
+## Current collaborator checkpoint — 2026-11-29 — vendor response and hosted Jev probe
 
 The corrected inquiry was sent from `noobtan77@gmail.com` to
 `support@typesafe.ai` with subject **“Inquiry: authentic local Jev runtime and
-deployment terms”**. Gmail visibly confirmed **“Đã gửi thư”**. The message
-requests written local/VPC/on-premises terms, a vendor-authenticated Jev
-runtime/container and weight SHA-256 manifest, supported targets, and
-offline/telemetry/egress behavior; it contains no BTC data, credentials, API
-keys, or private artifacts.
+deployment terms”**. TypeSafe Support replied at `2026-11-28T23:07:15Z` that
+Jev is currently available only through the hosted API and that no on-premises,
+VPC, or local package can run without calls to TypeSafe services. No local
+runtime manifest, weight hash, or local-use terms were supplied. The complete
+record is in
+[the vendor-response note](research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md).
 
-There is no vendor reply or manifest yet. Keep authentic local Jev **unverified**
-until both the written terms and the vendor-authenticated manifest arrive and
-are independently checked. Hosted Jev remains connectivity-only, BTC packets
-remain local, Qwen remains separately named, and Market OS retains authority
-over math, probability, calibration, stability, risk, and paper decisions.
+After that reply, the bounded synthetic `jev-1.14.0` probe ran once through the
+saved `TYPESAFE_API_KEY`: 1 request, 0 retries, valid response, 454 ms latency,
+484 input tokens, 92 output tokens, paper-only action `none`, and an estimated
+cost of `$0.00000898`. The redacted evidence is
+[jev-hosted-synthetic-connectivity-2026-11-29.json](evidence/jev-hosted-synthetic-connectivity-2026-11-29.json).
+It contains no BTC packet or raw credential; its replay uses zero network and
+provider requests.
+
+The next implementation order is fixed: finish and verify the local backend
+completely before any deployment work, including pinned identity and artifact
+checks, durable persistence/replay, bounded resources, health and egress
+checks, and typed failure/abstention behavior. Hosted Jev remains a synthetic
+connectivity seam only; BTC packets remain local, Qwen remains separately
+named, and Market OS retains authority over math, probability, calibration,
+stability, risk, and paper decisions.
+
+## Current collaborator checkpoint — 2026-11-30 — Windows local backend fix
+
+The pinned Windows AppContainer assessor now completes the synthetic
+contradiction packet end-to-end. A redundant full SHA-256 pass over the staged
+multi-gigabyte model was removed after startup verification, and the parser now
+anchors on the stable first prompt instruction line when `llama-cli` truncates
+the echoed packet. The run returned typed support and contradiction labels plus
+packet-level abstention in 72,391 ms, with `eligible_for_market_fusion=false`
+and `eligible_for_paper_decision=false`.
+
+The run used `local_qwen_evidence_assessor` / `Qwen/Qwen3-4B-GGUF` under
+`llama.cpp-b12478`, a zero-capability Windows AppContainer, and Job Object
+limits of 25% CPU and 6 GiB process/job commit. The child environment omitted
+`TYPESAFE_API_KEY`. Replay returned `verified` with zero network requests and
+zero inference calls; the focused local assessor suite passed 31 tests. See
+[`btc-local-assessor-windows-appcontainer-assess-2026-11-30.json`](evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json)
+and the [production-boundary fix note](research/btc-local-assessor-production-fix-2026-11-30.md).
+
+This closes the Windows synthetic backend check only. Linux target-host
+isolation, real-market prospective packets, calibration, and deployment
+readiness remain open. Do not call this Qwen runtime Jev.
 
 ## Current collaborator checkpoint — 2026-11-28 — TypeSafe mailbox recheck
 
