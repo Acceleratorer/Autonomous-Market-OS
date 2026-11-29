@@ -962,7 +962,7 @@
     {
       "path": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
       "language": "markdown",
-      "sizeLines": 527,
+      "sizeLines": 536,
       "fileCategory": "docs"
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 133,
+      "sizeLines": 148,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1031,
+      "sizeLines": 1087,
       "fileCategory": "docs"
     },
     {
@@ -1250,7 +1250,7 @@
     {
       "path": "docs/U3-API-CONNECTIVITY-REPORT.md",
       "language": "markdown",
-      "sizeLines": 284,
+      "sizeLines": 334,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2773,
+      "sizeLines": 2824,
       "fileCategory": "docs"
     },
     {
@@ -2088,6 +2088,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+      "language": "json",
+      "sizeLines": 77,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json",
       "language": "json",
       "sizeLines": 64,
@@ -2263,6 +2269,18 @@
     },
     {
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json",
+      "language": "json",
+      "sizeLines": 77,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
+      "language": "json",
+      "sizeLines": 77,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
       "language": "json",
       "sizeLines": 77,
       "fileCategory": "config"
@@ -2874,6 +2892,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "docs/research/btc-local-assessor-production-fix-2026-11-30.md",
+      "language": "markdown",
+      "sizeLines": 46,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/research/btc-local-assessor-secondary-checkout-50m-observation-2026-11-25.md",
       "language": "markdown",
       "sizeLines": 66,
@@ -2936,7 +2960,13 @@
     {
       "path": "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
       "language": "markdown",
-      "sizeLines": 133,
+      "sizeLines": 134,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+      "language": "markdown",
+      "sizeLines": 42,
       "fileCategory": "docs"
     },
     {
@@ -3116,7 +3146,7 @@
     {
       "path": "market_os/btc_assessor_windows_appcontainer.py",
       "language": "python",
-      "sizeLines": 782,
+      "sizeLines": 779,
       "fileCategory": "code"
     },
     {
@@ -4308,7 +4338,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 713,
+  "totalFiles": 718,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4795,6 +4825,7 @@
     "docs/evidence/btc-local-assessor-resource-guard-2026-11-20.json": [],
     "docs/evidence/btc-local-assessor-secondary-checkout-50m-2026-11-25.json": [],
     "docs/evidence/btc-local-assessor-smoke-2026-11-19.json": [],
+    "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json": [],
     "docs/evidence/btc-local-assessor-windows-egress-2026-11-21.json": [],
     "docs/evidence/btc-local-assessor-windows-egress-2026-11-27.json": [],
@@ -4825,6 +4856,8 @@
     "docs/evidence/jev-connectivity-reauthorized-2026-11-19.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": [],
     "docs/evidence/local-exit-gate.json": [],
     "docs/evidence/m1.10-openharness-blockers.json": [],
     "docs/evidence/m1.11-openharness-blockers.json": [],
@@ -4926,6 +4959,7 @@
     "docs/research/btc-local-assessor-os-isolation-2026-11-20.md": [],
     "docs/research/btc-local-assessor-os-isolation-2026-11-21.md": [],
     "docs/research/btc-local-assessor-primary-checkout-50m-observation-2026-11-25.md": [],
+    "docs/research/btc-local-assessor-production-fix-2026-11-30.md": [],
     "docs/research/btc-local-assessor-secondary-checkout-50m-observation-2026-11-25.md": [],
     "docs/research/btc-local-assessor-windows-egress-2026-11-27.md": [],
     "docs/research/btc-utc-clock-error-bound.md": [],
@@ -4937,6 +4971,7 @@
     "docs/research/typesafe-jev-local-runtime-recheck-2026-11-25.md": [],
     "docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md": [],
     "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md": [],
+    "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md": [],
     "docs/research/typesafe-jev-u3-b3.md": [],
     "docs/research/u5-5-connected-web-options-2026-10-29.md": [],
     "docs/runtime-benchmark.md": [],
@@ -5663,5 +5698,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "861a8f2275a301072d4714fe59019871858ecd1eb259d165adce42009bd5b16b"
+  "contentDigest": "2536060b4f6a471e0d087b73cc1b22a96a9f958e1b7e250f1b7bc622e919937e"
 }

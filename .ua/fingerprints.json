@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "072c145fe6a29c2447f22c0a52d241448633a651",
-  "generatedAt": "2026-11-28T19:23:54.541Z",
+  "gitCommitHash": "db13c35d82f48f33cca5513e07ec81dff5a97f67",
+  "generatedAt": "2026-11-29T18:38:48.743Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5420,12 +5420,12 @@
     },
     "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md": {
       "filePath": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "contentHash": "8d3768a2b26e875bf6e91864625d09d37164cd04ff9c596a2e2a26e27bbea747",
+      "contentHash": "97f82c8f7698e8c7f8dd81ce5ef2a8988b27eeccae9934b0a45276ab404688ad",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 528,
+      "totalLines": 537,
       "hasStructuralAnalysis": false
     },
     "docs/BTC-PAPER-EXPERIMENT-ROADMAP.md": {
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "5012ee4060646c441c6876eecb1f9bc0cdab597d33131667c054efcd0b73a82b",
+      "contentHash": "5470cf8c9d66944ccd7e4698e1d23da8e7e9dd69962475d799e914312d5a2a10",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 134,
+      "totalLines": 149,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "1a946d5a5881fcea84d0b3773f6469d210d5c6ff018e29c94f7bb8a85ab9e469",
+      "contentHash": "e36934be67dac7bf3ff146fd4d30959431d07ff096360440456930d7ea1ef155",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1032,
+      "totalLines": 1088,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -5870,12 +5870,12 @@
     },
     "docs/U3-API-CONNECTIVITY-REPORT.md": {
       "filePath": "docs/U3-API-CONNECTIVITY-REPORT.md",
-      "contentHash": "e742c7feb2a689d3a81262d286f46e560e1f5433dd3d9a7f2f2c4150ad378953",
+      "contentHash": "6af76cc679c1d87a1531fe5746945a475573279eae1de410ceb54641baa7549b",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 285,
+      "totalLines": 335,
       "hasStructuralAnalysis": false
     },
     "docs/U3-B1-HISTORICAL-READINESS-REPORT.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "12f7e9294d68d7298b063d091ab1cea93bc0f2a99a0e3b2b43905c09e9bfc395",
+      "contentHash": "4a8d4c67a6db3be900795202ff4bb04e96427c5afe9d70d35a7184c9a3c8c0c9",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2774,
+      "totalLines": 2825,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -10872,7 +10872,7 @@
     },
     "market_os/btc_assessor_windows_appcontainer.py": {
       "filePath": "market_os/btc_assessor_windows_appcontainer.py",
-      "contentHash": "a7be220b9bfcf7872c0bcb07af35aac3726ceb9276c3c4f91bbdbbd1a5558650",
+      "contentHash": "ef87450ff415c5c941508428432858183baae2d7bdb399204a4f1c75a5244170",
       "functions": [
         {
           "name": "_sha256_file",
@@ -10964,7 +10964,7 @@
           ],
           "properties": [],
           "exported": true,
-          "lineCount": 688
+          "lineCount": 685
         }
       ],
       "imports": [
@@ -11054,7 +11054,7 @@
         "_safe_rmtree",
         "WindowsAppContainerCliRuntime"
       ],
-      "totalLines": 783,
+      "totalLines": 780,
       "hasStructuralAnalysis": true
     },
     "market_os/btc_b2.py": {
@@ -41778,12 +41778,12 @@
     },
     "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md": {
       "filePath": "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
-      "contentHash": "ddffd81d8a277a9b2558819fc006a148ef126090ceeea80ce076fcefcfbdef87",
+      "contentHash": "d7f05509c51b619bb3993d1737c1548ed277e94264f547e544a3a8837990e688",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 134,
+      "totalLines": 135,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": {
@@ -41887,6 +41887,56 @@
       "imports": [],
       "exports": [],
       "totalLines": 71,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+      "contentHash": "ed535a253d819ddc8f04b75ca2173bfc19bda05057c2ed2cf9ef5d07516bd1b2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
+      "contentHash": "b127ed39dee9c2cff3f8d03aab0f87408b8c4831350a64708915782987973769",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
+      "contentHash": "7beb1b0883cc307d45911e12f6e657fbaa1f560f67faa54cbbb2a9380dac6cdc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/research/btc-local-assessor-production-fix-2026-11-30.md": {
+      "filePath": "docs/research/btc-local-assessor-production-fix-2026-11-30.md",
+      "contentHash": "8c5e4c24a9a1583d4639d0dc9a9e12f1aa5ea1b772e4fff9f42af6b9f65b9982",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": false
+    },
+    "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md": {
+      "filePath": "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+      "contentHash": "7063c24b6035b38cc51526094ccefa6bddc132dd0e79df514428962105be3af6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 43,
       "hasStructuralAnalysis": false
     }
   }
