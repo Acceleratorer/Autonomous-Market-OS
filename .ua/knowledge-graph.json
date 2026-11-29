@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-29T22:29:23.889Z",
-    "gitCommitHash": "f27f0cb8cc64bb9ac3444708ae6119e0f0981237"
+    "analyzedAt": "2026-11-29T22:36:51.797Z",
+    "gitCommitHash": "bde765631461b11bf98838894ed77d634c937645"
   },
   "nodes": [
     {
@@ -39469,25 +39469,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Current handoff for the BTC MiniRAG and recorded Jev evidence path, covering the 2026-11-30 hosted Jev API smoke #6, hosted Linux assessor capability check, prior hosted smoke and local-Qwen/backend gates, hosted-only Jev connectivity and replay evidence, the hard local-backend-before-deployment gate, and remaining Linux, calibration, packet-eligibility, and deployment gates.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-minirag",
-        "jev",
-        "hosted-connectivity",
-        "local-qwen",
-        "linux-isolation",
-        "deployment-gate",
-        "collaboration"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:docs/UNDERSTANDING-LOG.md",
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
@@ -39566,6 +39547,22 @@
         "replay"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Living handoff for the BTC MiniRAG evidence path and local Qwen assessor. It records the 2026-11-30 hosted Jev connectivity smoke, Windows and Linux assessor checks, replay and persistence evidence, hard local-backend-before-deployment gate, and remaining eligibility, calibration, isolation, and deployment work.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-minirag",
+        "jev",
+        "deployment-gate"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Markdown handoff organized into current checkpoints, historical evidence, project status, accepted contracts, design direction, next steps, and reference artifacts."
     }
   ],
   "edges": [
@@ -63014,13 +63011,6 @@
     {
       "source": "document:docs/GOAL-PROMPT.md",
       "target": "document:docs/PROJECT-CONTEXT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
