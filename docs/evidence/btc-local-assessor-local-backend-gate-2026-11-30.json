@@ -1,0 +1,141 @@
+{
+  "schema": "market-os.btc-local-assessor-local-backend-gate.v1",
+  "recorded_at": "2026-11-29T22:16:54.707Z",
+  "scope": {
+    "product": "BTC MiniRAG evidence flow",
+    "market_authority": "Market OS owns math, probability, calibration, stability, risk, and paper decisions",
+    "evidence_assessor_identity": "local_qwen_evidence_assessor",
+    "typesafe_jev_identity": false,
+    "paper_only": true,
+    "btc_packet_egress": false
+  },
+  "checks": {
+    "runtime_identity": {
+      "status": "pass_windows",
+      "provider": "local_qwen_evidence_assessor",
+      "model": "Qwen/Qwen3-4B-GGUF",
+      "runtime": "llama.cpp-b12478",
+      "python": "CPython 3.11.18 pinned target runtime",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+      ]
+    },
+    "artifact_integrity": {
+      "status": "pass_windows",
+      "basis": "startup verifies the install manifest, pinned model/runtime lock, model SHA-256, and local inference executable SHA-256 before the run",
+      "runtime_lock": "market_os/models/btc_local_assessor_runtime.lock.json",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+      ]
+    },
+    "durable_persistence_and_replay": {
+      "status": "pass_windows",
+      "persistence_test_passed": 10,
+      "persistence_test_failed": 0,
+      "replay": {
+        "status": "verified",
+        "network_requests": 0,
+        "inference_calls": 0
+      },
+      "evidence": [
+        "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+      ]
+    },
+    "bounded_resources": {
+      "status": "pass_windows",
+      "cpu_hard_cap_percent": 25,
+      "process_commit_limit_bytes": 6442450944,
+      "job_commit_limit_bytes": 6442450944,
+      "evidence": [
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+      ]
+    },
+    "health_and_egress": {
+      "windows": {
+        "status": "pass_windows_appcontainer",
+        "network_capability_count": 0,
+        "outbound_probe_performed": false,
+        "evidence": [
+          "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+        ]
+      },
+      "linux_target": {
+        "status": "unverified",
+        "reason": "WSL is not installed on the owner workstation; hosted CI capability does not prove the owner target host",
+        "evidence": [
+          "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json"
+        ]
+      }
+    },
+    "typed_failure_and_abstention": {
+      "status": "pass_windows",
+      "focused_suite": {
+        "passed": 36,
+        "failed": 0,
+        "skipped": 1
+      },
+      "assessment_outcome": "abstained",
+      "support_labels": [
+        "unsupported"
+      ],
+      "agreement_labels": [
+        "contradiction"
+      ],
+      "eligible_for_market_fusion": false,
+      "eligible_for_paper_decision": false,
+      "evidence": [
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+      ]
+    },
+    "provider_dependency_boundary": {
+      "status": "pass_for_current_windows_run",
+      "market_data_requests": 0,
+      "typesafe_jev_requests": 0,
+      "other_provider_requests": 0,
+      "child_typesafe_api_key": "not_present",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
+      ]
+    }
+  },
+  "decision": {
+    "windows_synthetic_backend": "verified",
+    "overall_local_backend_gate": "open",
+    "deployment_ready": false,
+    "reason_codes": [
+      "linux_target_isolation_unverified",
+      "authentic_local_jev_unavailable_hosted_only",
+      "real_market_prospective_packet_and_calibration_not_run"
+    ]
+  },
+  "source_artifacts": [
+    {
+      "path": "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "sha256": "001f2f02e92aa5406103217c17579d6dead9f346e2adb7d24aeff3532850ebcb"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+      "sha256": "0229215922635adbd7b327d5d1e0dcf77601de5d5ffb81c6170c9de60a2ce81c"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+      "sha256": "7b2608d443674b97ec46a032d366b7469bb0a1bc09b3c513c67c866ab0a563f3"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
+      "sha256": "d7800ec9539a5cfd7552fbc9519ab5d76cfcb7b392acff0fc367ae0ab82c3d3d"
+    },
+    {
+      "path": "market_os/models/btc_local_assessor_runtime.lock.json",
+      "sha256": "b8bdc9c2812d3403ed05f7fb96f9a5e0ed883771758250bf6d1c3814c4f4ffff"
+    }
+  ],
+  "limitations": [
+    "Qwen is explicitly not TypeSafe Jev and no substitute identity is claimed.",
+    "The packet and MiniRAG context used by the current assessment were synthetic and local.",
+    "Windows AppContainer zero-capability evidence does not perform an unsafe non-loopback denial probe.",
+    "Linux target-host isolation, GPU/device behavior, and kernel policy remain unverified on the owner workstation.",
+    "This report does not authorize deployment, hosted BTC-packet egress, live market data, or trading."
+  ]
+}

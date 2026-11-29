@@ -94,11 +94,11 @@ never grant execution or risk authority.
   `docs/research/btc-local-assessor-production-fix-2026-11-30.md`. This closes
   the Windows synthetic backend check, but Linux isolation, real-market
   evidence, calibration, and deployment readiness remain open.
-- On 2026-11-30, hosted Jev smoke #6 was run through the bounded synthetic
+- On 2026-11-30, hosted Jev smoke #7 was run through the bounded synthetic
   connectivity seam using the saved `TYPESAFE_API_KEY`. The request was valid,
   paper-only, one request with zero retries, and replayed locally with zero
   network/provider requests. Evidence is in
-  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json`.
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json`.
   This is hosted connectivity evidence only; it does not qualify a BTC packet,
   establish local Jev, or relax the local-backend-before-deployment gate.
 - A fresh pinned CPython 3.11.18 Windows rerun of the synthetic local assessor
