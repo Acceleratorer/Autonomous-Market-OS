@@ -94,6 +94,13 @@ never grant execution or risk authority.
   `docs/research/btc-local-assessor-production-fix-2026-11-30.md`. This closes
   the Windows synthetic backend check, but Linux isolation, real-market
   evidence, calibration, and deployment readiness remain open.
+- On 2026-11-30, hosted Jev smoke #6 was run through the bounded synthetic
+  connectivity seam using the saved `TYPESAFE_API_KEY`. The request was valid,
+  paper-only, one request with zero retries, and replayed locally with zero
+  network/provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json`.
+  This is hosted connectivity evidence only; it does not qualify a BTC packet,
+  establish local Jev, or relax the local-backend-before-deployment gate.
 
 ## Objective
 
@@ -117,9 +124,12 @@ a new written local-use offer and a vendor-authenticated runtime/weight
 manifest.
 
 The current owner sequencing is a hard gate: hosted synthetic Jev API smoke may
-be called now for connectivity and replay evidence, while deployment work stays
-closed until the local backend is complete and verified end to end. This order
-does not promote hosted Jev to a BTC assessor or change the local Qwen identity.
+be called now for connectivity and replay evidence, while every deployment
+step stays closed until the local backend is complete and verified end to end.
+The local gate must cover pinned runtime/model identity, artifact integrity,
+durable persistence and replay, bounded resources, health and egress checks,
+and typed failure/abstention behavior. This order does not promote hosted Jev
+to a BTC assessor or change the local Qwen identity.
 
 ## Execution rules
 
@@ -134,8 +144,9 @@ does not promote hosted Jev to a BTC assessor or change the local Qwen identity.
    date-bound approval; do not repeat or extend it without new approval. The
    prospective Binance stream remains unapproved and requires a qualified
    continuous UTC error bound, a current source/region review, and separate
-   date-bound approval. Jev stays at connectivity-only; no packet egress,
-   credentials, connected runtime, mutation routes, or live trades.
+   date-bound approval. Hosted Jev stays at synthetic connectivity-only until
+   the local backend gate closes; no BTC packet egress, connected provider
+   runtime, mutation routes, or live trades.
 4. Do not fabricate labels or infer predictive value from synthetic rows.
    Keep synthetic-fixture metrics unavailable; treat the real archive B2 run
    as retrospective only. Leave B3.1/Jev comparison unrun until exact

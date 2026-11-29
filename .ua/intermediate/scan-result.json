@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 155,
+      "sizeLines": 166,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1166,
+      "sizeLines": 1191,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2906,
+      "sizeLines": 2922,
       "fileCategory": "docs"
     },
     {
@@ -2289,6 +2289,12 @@
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json",
       "language": "json",
       "sizeLines": 77,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+      "language": "json",
+      "sizeLines": 86,
       "fileCategory": "config"
     },
     {
@@ -4374,7 +4380,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 724,
+  "totalFiles": 725,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4895,6 +4901,7 @@
     "docs/evidence/jev-connectivity-reauthorized-2026-11-19.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
@@ -5740,5 +5747,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "e73bfeb83262b5671aa1842ca472bbad06914b8e4c48e08e4c79b8d85ad75c00"
+  "contentDigest": "10b597304558c4858c0a9c18f2cb0b5aa8de39e73f45513d92acb82cf868db86"
 }
