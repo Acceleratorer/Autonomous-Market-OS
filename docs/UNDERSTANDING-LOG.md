@@ -3,6 +3,22 @@
 Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
 (UTC+07:00), unless an entry explicitly says UTC.
 
+## 2026-11-30 — Owner-requested hosted Jev API smoke #6
+
+- Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not
+  printed, persisted, or included in project evidence.
+- Ran one bounded synthetic `jev-1.14.0` request through the documented
+  TypeSafe endpoint with paper-only mode, zero retries, and the exact `$0.05`
+  estimate guard. The response was valid after 531 ms with 484 input tokens,
+  92 output tokens, an estimated `$0.0000089775`, and action `none`.
+- Immediate read-only replay returned `replayed=true` with zero network and
+  provider requests. Redacted evidence is
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json`.
+- This verifies hosted connectivity and replay only. It sent no BTC packet or
+  MiniRAG context and does not establish local Jev, calibration, B3.1
+  eligibility, or trading value. Deployment remains gated until the local
+  backend is complete and verified end to end.
+
 ## 2026-11-30 — Hosted Linux assessor capability check
 
 - Reviewed the merged PR #123 CI run `46306337139`: the live Linux BTC
