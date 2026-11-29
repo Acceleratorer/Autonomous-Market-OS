@@ -24,6 +24,23 @@ Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
   synthetic-connectivity-only, BTC packets remain local, and Qwen remains
   explicitly separate from Jev.
 
+## 2026-11-30 — Windows local assessor production-boundary fix
+
+- The first current-main synthetic assessment hit the bounded deadline because
+  the AppContainer adapter rehashed the staged multi-gigabyte model after
+  startup verification. The adapter now verifies once per runtime instance and
+  reuses the verified package for completions.
+- `llama-cli` echoed a truncated packet preview, so the parser now anchors on
+  the stable first instruction line and recovers the final JSON object without
+  treating packet text as a framing marker.
+- The pinned CPython 3.11.18 Windows run returned typed support and
+  contradiction labels plus packet-level abstention in 72,391 ms. It used local
+  Qwen only, with zero AppContainer network capabilities and enforced Job
+  Object limits; the child environment omitted `TYPESAFE_API_KEY`.
+- Replay verified with zero network/provider requests and zero inference calls;
+  the focused local assessor suite passed 31 tests. Linux isolation, real BTC
+  packet eligibility, calibration, and deployment remain open.
+
 ## 2026-11-29 — TypeSafe support inquiry sent (historical)
 
 - Sent the corrected inquiry from `noobtan77@gmail.com` to

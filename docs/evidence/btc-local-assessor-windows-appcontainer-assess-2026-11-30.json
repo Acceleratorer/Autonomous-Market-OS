@@ -1,0 +1,77 @@
+{
+  "schema": "market-os.btc-local-assessor-windows-appcontainer-assess.v1",
+  "recorded_on": "2026-11-30",
+  "scope": {
+    "synthetic_packet_only": true,
+    "packet": ".market_os/btc-local-assessor-verification/packet-clear-contradiction.json",
+    "market_data_request_count": 0,
+    "typesafe_jev_request_count": 0,
+    "other_provider_request_count": 0,
+    "credentials_in_child_environment": false,
+    "paper_only": true
+  },
+  "runtime": {
+    "provider_identity": "local_qwen_evidence_assessor",
+    "identity_note": "Qwen is not Jev; hosted Jev was not called.",
+    "model": "Qwen/Qwen3-4B-GGUF",
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "model_file": "Qwen3-4B-Q4_K_M.gguf",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "llama_cpp_release": "b12478",
+    "execution_device": "CPU",
+    "execution_mode": "pinned llama-cli process per completion; zero-capability Windows AppContainer"
+  },
+  "health": {
+    "status": "healthy",
+    "network_isolation": {
+      "status": "enforced",
+      "supervisor": "Windows AppContainer",
+      "network_capability_count": 0
+    },
+    "resource_limits": {
+      "status": "enforced",
+      "supervisor": "Windows Job Object",
+      "cpu_hard_cap_percent": 25,
+      "process_commit_limit_bytes": 6442450944,
+      "job_commit_limit_bytes": 6442450944
+    }
+  },
+  "assessment": {
+    "run_id": "ddb5debb2c384e7f4f8e61dcf43a618e",
+    "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+    "outcome": "abstained",
+    "failure": null,
+    "latency_ms": 72391,
+    "eligible_for_market_fusion": false,
+    "eligible_for_paper_decision": false,
+    "support_labels": {
+      "h-up": "unsupported",
+      "h-nonpositive": "unsupported"
+    },
+    "agreement_labels": {
+      "h-up": "contradiction",
+      "h-nonpositive": "contradiction"
+    },
+    "packet_abstention": "abstain",
+    "abstention_reason": "model_recommended_abstention"
+  },
+  "replay": {
+    "status": "verified",
+    "network_requests": 0,
+    "inference_calls": 0,
+    "verification": "offline-packet-gates-and-response-normalization",
+    "bundle_fingerprint": "ee1665a2c6b768ed48fe290014b668c4e2af81f6a983adc9a7b272060ff4f0a4"
+  },
+  "changes_verified": [
+    "Startup performs the full AppContainer package manifest and SHA-256 verification once per runtime instance; completion no longer rehashes the multi-gigabyte model before every request.",
+    "Completion framing anchors on the stable first prompt instruction line so llama-cli prompt truncation cannot prevent extraction of the final JSON object.",
+    "The focused local assessor suite passed 31 tests."
+  ],
+  "limitations": [
+    "The packet is synthetic and contains no real market evidence.",
+    "The local Qwen output is uncalibrated, advisory-only, and cannot enter Market OS fusion or paper decisions.",
+    "The 72.4-second latency includes this workstation's pinned CPU and resource cap; it is not a production throughput claim.",
+    "Linux target-host isolation remains unverified.",
+    "This does not establish authentic local Jev."
+  ]
+}

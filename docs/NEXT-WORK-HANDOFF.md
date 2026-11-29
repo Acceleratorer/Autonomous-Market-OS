@@ -27,6 +27,28 @@ connectivity seam only; BTC packets remain local, Qwen remains separately
 named, and Market OS retains authority over math, probability, calibration,
 stability, risk, and paper decisions.
 
+## Current collaborator checkpoint — 2026-11-30 — Windows local backend fix
+
+The pinned Windows AppContainer assessor now completes the synthetic
+contradiction packet end-to-end. A redundant full SHA-256 pass over the staged
+multi-gigabyte model was removed after startup verification, and the parser now
+anchors on the stable first prompt instruction line when `llama-cli` truncates
+the echoed packet. The run returned typed support and contradiction labels plus
+packet-level abstention in 72,391 ms, with `eligible_for_market_fusion=false`
+and `eligible_for_paper_decision=false`.
+
+The run used `local_qwen_evidence_assessor` / `Qwen/Qwen3-4B-GGUF` under
+`llama.cpp-b12478`, a zero-capability Windows AppContainer, and Job Object
+limits of 25% CPU and 6 GiB process/job commit. The child environment omitted
+`TYPESAFE_API_KEY`. Replay returned `verified` with zero network requests and
+zero inference calls; the focused local assessor suite passed 31 tests. See
+[`btc-local-assessor-windows-appcontainer-assess-2026-11-30.json`](evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json)
+and the [production-boundary fix note](research/btc-local-assessor-production-fix-2026-11-30.md).
+
+This closes the Windows synthetic backend check only. Linux target-host
+isolation, real-market prospective packets, calibration, and deployment
+readiness remain open. Do not call this Qwen runtime Jev.
+
 ## Current collaborator checkpoint — 2026-11-28 — TypeSafe mailbox recheck
 
 The existing Sales thread was checked read-only in the owner mailbox. It still

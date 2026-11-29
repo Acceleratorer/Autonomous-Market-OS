@@ -87,6 +87,13 @@ never grant execution or risk authority.
   prompt. `llama-server` behavior is not independently verified, and Linux
   target-host isolation remains unverified; WSL is not installed on the
   workstation.
+- On 2026-11-30, the Windows AppContainer local assessor completed a synthetic
+  end-to-end run after removing a redundant per-completion model rehash and
+  fixing truncated `llama-cli` prompt framing. The typed Qwen result persisted
+  and replayed with zero network/provider requests; details are in
+  `docs/research/btc-local-assessor-production-fix-2026-11-30.md`. This closes
+  the Windows synthetic backend check, but Linux isolation, real-market
+  evidence, calibration, and deployment readiness remain open.
 
 ## Objective
 
