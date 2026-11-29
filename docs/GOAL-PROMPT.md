@@ -63,16 +63,18 @@ never grant execution or risk authority.
   Do not extend acquisition without new date-bound approval. Its retrospective
   receipt still cannot qualify evidence for the earlier B2 decisions.
 - Jev is hosted-only in the public TypeSafe release; no official local Jev
-  weights or runtime were found. ADR-0058 keeps BTC packet content local with
-  separately identified Qwen. The current public Master Customer Agreement
-  raises a restriction on developing similar products using TypeSafe Services
-  or outputs; check any account-specific agreement or obtain written clearance
-  before expanding the local assessor. The 2026-11-27 primary-source recheck
-  also found that TypeSafeAI/Qyvos describes a separate Julia-1-based model
+  weights or runtime were found. TypeSafe Support confirmed on 2026-11-29 that
+  Jev is currently available only through the hosted API and that no
+  on-premises, VPC, or local package can run without calls to TypeSafe
+  services. ADR-0058 keeps BTC packet content local with separately identified
+  Qwen. The current public Master Customer Agreement raises a restriction on
+  developing similar products using TypeSafe Services or outputs; check any
+  account-specific agreement or obtain written clearance before expanding the
+  local assessor. TypeSafeAI/Qyvos describes a separate Julia-1-based model
   trained on Open-Jev data; it is not Jev and does not establish Jev weights or
-  local rights. The already-approved Sales inquiry still has no reply. The next
-  Jev gate is written local-use terms plus a verifiable vendor runtime/weight
-  manifest. Do not use Jev outputs to train, tune, or evaluate a substitute.
+  local rights. Keep the vendor response in
+  `docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md`.
+  Do not use hosted Jev outputs to train, tune, or evaluate a substitute.
 - The Windows CPython 3.11.18 runtime is installed locally. Historical health
   and denial probes from 2026-11-25 do not prove the current boundary: on
   2026-11-27, a direct TCP connection from the pinned Python to `1.1.1.1:443`
@@ -95,10 +97,15 @@ archive run is retrospective. The next meaningful evaluation requires
 prospective, time-aligned history with recorded receipt and a qualified UTC
 error bound, plus eligible packets for B3.1. Until those gates are met, retain
 the B2 results as retrospective diagnostics and leave the B3.1/Jev comparison
-unrun. First resolve whether TypeSafe offers an authentic Jev runtime with
-  written local-use rights and a vendor-verifiable manifest. If that remains
-  unverified, keep the project goal open and continue only work that does not
-  misidentify or train a substitute as Jev.
+unrun. TypeSafe Support has now confirmed that the current offering is hosted
+only, so the next implementation order is to finish and verify the local
+backend completely before any deployment work. That local gate includes the
+pinned model/runtime identity, artifact checks, durable persistence and replay,
+resource limits, health and egress checks, and typed failure/abstention
+behavior. The hosted Jev API may be called only through the bounded synthetic
+paper-only connectivity seam; it does not receive BTC packets and does not
+replace the local backend. Reopen local Jev only if TypeSafe later supplies a
+new written local-use offer and a vendor-authenticated runtime/weight manifest.
 
 ## Execution rules
 
@@ -123,8 +130,9 @@ unrun. First resolve whether TypeSafe offers an authentic Jev runtime with
    rules.
 5. Keep Python as the sole domain/accounting authority; web and Electron remain
    thin adapters. Preserve unrelated worktree files. Do not reset, clean,
-   commit, push, deploy, install software on the host, or expose secrets unless
-   separately requested.
+   deploy, install software on the host, or expose secrets. Commit and push
+   canonical documentation and graph updates when the active work requires
+   them.
 
 ## Final report
 

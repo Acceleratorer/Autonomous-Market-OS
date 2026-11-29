@@ -16,6 +16,9 @@ normalization and alignment, validating that contract seam only.
 The current owner choice is Jev connectivity-only; BTC B3.1 packet assessment
 stays in the local Qwen path under
 [ADR-0058](decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md).
+TypeSafe Support confirmed on 2026-11-29 that no on-premises, VPC, or local
+Jev package is currently available, so the local backend gate must be completed
+before any deployment work.
 **Scope:** BTCUSDT Spot, five-minute B2 research target, local historical data,
 and paper research only.
 
@@ -42,6 +45,9 @@ On 2026-11-27, one user-authorized synthetic connectivity request resolved
 `jev-latest` to `jev-1.14.0`; the toy Noul answer was `0.99`. It used no BTC or
 project data and does not change the local-runtime finding. See the
 [2026-11-27 probe record](evidence/jev-hosted-synthetic-connectivity-2026-11-27.json).
+On 2026-11-29, a second bounded synthetic request using the saved environment
+credential returned a valid `jev-1.14.0` response in 454 ms with one request
+and zero retries. See the [2026-11-29 probe record](evidence/jev-hosted-synthetic-connectivity-2026-11-29.json).
 Under ADR-0058, Jev remains at connectivity for this BTC work. Packet text,
 citations, and assessments stay local; local Qwen is the selected packet path.
 The synthetic probe did not assess a packet. Future Jev connectivity calls
@@ -82,11 +88,14 @@ vendor confirmation; local/VPC availability remains unconfirmed. See the
 [2026-11-26 primary-source check](research/typesafe-jev-local-deployment-primary-source-check-2026-11-26.md).
 Public Cloudflare, Vercel, Netlify, and OpenRouter routes are hosted gateways; the
 public TypeSafe registries reviewed expose no verifiable Jev weights or local
-runtime. TypeSafe Sales was asked whether a separately licensed or private
-deployment exists and for a runtime manifest and written local-use terms; no
-reply has arrived as of this check. This does not rule out a private option.
-The dated source, terms, and inquiry record is in
-[the local-runtime research note](research/typesafe-jev-local-runtime-2026-11-20.md).
+runtime. TypeSafe Support was asked whether a separately licensed or private
+deployment exists and for a runtime manifest and written local-use terms. On
+2026-11-29, Support replied that Jev is currently available only through the
+hosted API and that no on-premises, VPC, or local package can run without calls
+to TypeSafe services. The dated source, terms, inquiry, and response record is
+in [the vendor response note](research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md).
+The earlier [local-runtime research note](research/typesafe-jev-local-runtime-2026-11-20.md)
+remains the historical public-source record.
 The current [model reference](https://docs.typesafe.ai/models) says the same
 weights serve every account and describes domain customization through request
 state and questions.

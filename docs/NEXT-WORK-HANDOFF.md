@@ -1,20 +1,31 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
-## Current collaborator checkpoint — 2026-11-29 — TypeSafe support inquiry sent
+## Current collaborator checkpoint — 2026-11-29 — vendor response and hosted Jev probe
 
 The corrected inquiry was sent from `noobtan77@gmail.com` to
 `support@typesafe.ai` with subject **“Inquiry: authentic local Jev runtime and
-deployment terms”**. Gmail visibly confirmed **“Đã gửi thư”**. The message
-requests written local/VPC/on-premises terms, a vendor-authenticated Jev
-runtime/container and weight SHA-256 manifest, supported targets, and
-offline/telemetry/egress behavior; it contains no BTC data, credentials, API
-keys, or private artifacts.
+deployment terms”**. TypeSafe Support replied at `2026-11-28T23:07:15Z` that
+Jev is currently available only through the hosted API and that no on-premises,
+VPC, or local package can run without calls to TypeSafe services. No local
+runtime manifest, weight hash, or local-use terms were supplied. The complete
+record is in
+[the vendor-response note](research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md).
 
-There is no vendor reply or manifest yet. Keep authentic local Jev **unverified**
-until both the written terms and the vendor-authenticated manifest arrive and
-are independently checked. Hosted Jev remains connectivity-only, BTC packets
-remain local, Qwen remains separately named, and Market OS retains authority
-over math, probability, calibration, stability, risk, and paper decisions.
+After that reply, the bounded synthetic `jev-1.14.0` probe ran once through the
+saved `TYPESAFE_API_KEY`: 1 request, 0 retries, valid response, 454 ms latency,
+484 input tokens, 92 output tokens, paper-only action `none`, and an estimated
+cost of `$0.00000898`. The redacted evidence is
+[jev-hosted-synthetic-connectivity-2026-11-29.json](evidence/jev-hosted-synthetic-connectivity-2026-11-29.json).
+It contains no BTC packet or raw credential; its replay uses zero network and
+provider requests.
+
+The next implementation order is fixed: finish and verify the local backend
+completely before any deployment work, including pinned identity and artifact
+checks, durable persistence/replay, bounded resources, health and egress
+checks, and typed failure/abstention behavior. Hosted Jev remains a synthetic
+connectivity seam only; BTC packets remain local, Qwen remains separately
+named, and Market OS retains authority over math, probability, calibration,
+stability, risk, and paper decisions.
 
 ## Current collaborator checkpoint — 2026-11-28 — TypeSafe mailbox recheck
 

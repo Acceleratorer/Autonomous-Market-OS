@@ -3,7 +3,28 @@
 Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
 (UTC+07:00), unless an entry explicitly says UTC.
 
-## 2026-11-29 — TypeSafe support inquiry sent
+## 2026-11-29 — TypeSafe vendor response and hosted Jev probe
+
+- TypeSafe Support replied at `2026-11-28T23:07:15Z` that Jev is currently
+  available only through the hosted API and that no on-premises, VPC, or local
+  package can run without calls to TypeSafe services. No local runtime
+  manifest, weight hash, or local-use terms were supplied. The source and
+  decision are recorded in
+  `docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md`.
+- Ran one bounded synthetic `jev-1.14.0` probe with the saved environment
+  credential, paper-only mode, one request, zero retries, and the `$0.05`
+  estimate cap. The response was valid: 454 ms, 484 input tokens, 92 output
+  tokens, estimated cost `$0.00000898`, and action `none`.
+- Persisted redacted evidence at
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json`. Replay
+  completed with zero network/provider requests. No BTC packet, raw response,
+  or credential was stored.
+- The local Jev gate is closed for the current TypeSafe offering. Finish and
+  verify the local backend completely before deployment work; hosted Jev stays
+  synthetic-connectivity-only, BTC packets remain local, and Qwen remains
+  explicitly separate from Jev.
+
+## 2026-11-29 — TypeSafe support inquiry sent (historical)
 
 - Sent the corrected inquiry from `noobtan77@gmail.com` to
   `support@typesafe.ai` with subject **“Inquiry: authentic local Jev runtime
@@ -12,9 +33,6 @@ Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
   vendor-authenticated Jev/runtime/container and weight SHA-256 manifest,
   supported targets, and offline/telemetry/egress behavior. It includes no BTC
   data, credentials, API keys, or private artifacts.
-- No reply or manifest is available yet. Authentic local Jev remains
-  unverified; hosted Jev is connectivity-only, BTC packets remain local, and
-  Qwen remains explicitly separate from Jev.
 
 ## 2026-11-28 — TypeSafe mailbox recheck
 

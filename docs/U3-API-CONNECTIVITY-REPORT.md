@@ -282,3 +282,30 @@ The existing two-poll local run supplies the chart with seven candles. The
 clock error bound remains unknown, so the capture is explicitly excluded from
 B3.1 and paper decisions. No new market-data requests or Jev calls were needed
 to wire the local chart.
+
+## Hosted Jev validation after TypeSafe support response — 2026-11-29
+
+TypeSafe Support confirmed that Jev is currently hosted-only and that no
+on-premises, VPC, or local package can run without calls to TypeSafe services.
+After recording that response, the owner-authorized bounded CLI ran one fresh
+synthetic Jev probe using the saved `TYPESAFE_API_KEY`. It used pinned
+`jev-1.14.0`, the `btc.connectivity.synthetic-descriptive.v1` contract,
+paper-only mode, one request, zero retries, and the `$0.05` estimate cap.
+
+Observed result:
+
+- Status: valid; requested and resolved model: `jev-1.14.0`.
+- Request count: `1`; retry count: `0`; latency: `454 ms`.
+- Provider usage: `484` input tokens and `92` output tokens.
+- Local preflight estimate: `$0.0000089775`; this is not a provider invoice or
+  hard billing ceiling.
+- Action: `none`; no BTC packet, MiniRAG citation, credential, or project data
+  was sent.
+- Probe ID: `connectivity-ff090f36f3f734431879`.
+
+The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-29.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-29.json).
+Its local replay completed with zero network and provider requests. This
+confirms hosted API connectivity and replay only. The local backend gate still
+comes first for deployment, and this probe does not establish local Jev,
+calibration, B3.1 eligibility, or trading value.

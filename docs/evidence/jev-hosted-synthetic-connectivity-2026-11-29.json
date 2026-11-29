@@ -1,0 +1,77 @@
+{
+  "schema": "market-os.jev-hosted-synthetic-connectivity-evidence.v1",
+  "recorded_at": "2026-11-29T07:56:19.350Z",
+  "purpose": "One bounded hosted Jev connectivity probe using the committed synthetic descriptive contract after the TypeSafe support response.",
+  "provider": "TypeSafe",
+  "deployment": "hosted_api",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "request_count": 1,
+  "retry_count": 0,
+  "request": {
+    "model": "jev-1.14.0",
+    "question_version": "btc.connectivity.synthetic-descriptive.v1",
+    "request_fingerprint": "7bc4b7cc84e948de5f266ff35091f6d4249df087a9b37affaa2d770eaaf11cef"
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "validation_status": "valid",
+    "response_fingerprint": "82ef654d618f5e45f85d0b0d7a95891b2701d4b701bd7e8d3f50fcefd86e3a3f",
+    "latency_ms": 454,
+    "usage": {
+      "input_tokens": 484,
+      "output_tokens": 92
+    },
+    "answers": {
+      "descriptive_regime": {
+        "choice": "positive_momentum",
+        "confidence": 0.92,
+        "probabilities": {
+          "mixed_or_uncertain": 0.05,
+          "negative_momentum": 0.0,
+          "positive_momentum": 0.95
+        }
+      },
+      "context_score": {
+        "score": 0.98,
+        "confidence": 0.66,
+        "probabilities": {
+          "0": 0.13,
+          "1": 0.77,
+          "2": 0.1
+        }
+      },
+      "evidence_is_limited": {
+        "noul": 0.96
+      }
+    }
+  },
+  "replay": {
+    "replayed": true,
+    "network_requests": 0,
+    "provider_requests": 0,
+    "replay_fingerprint": "c8bd42dca88ea8bd9fcc87e98766b7b9e3dc489e70e2c09ab6d9db5294c4ff94",
+    "local_run": ".market_os/btc-connectivity-live-2026-11-29-support-reply/"
+  },
+  "boundary": {
+    "synthetic_only": true,
+    "btc_packet_transmitted": false,
+    "project_data_transmitted": false,
+    "api_key_recorded": false,
+    "local_runtime_verified": false,
+    "production_readiness_established": false,
+    "output_used_for_local_model_training_or_tuning": false,
+    "paper_only": true,
+    "action": "none"
+  },
+  "estimated_cost": {
+    "amount_usd": 0.000008977500000000002,
+    "status": "estimated-from-provider-input-tokens-not-billing",
+    "approved_estimate_cap_usd": 0.05
+  },
+  "limitations": [
+    "This verifies one authenticated hosted Jev request and its local replay only; it does not establish that Jev weights or a runtime can be installed locally.",
+    "The synthetic answer is not a BTC B3.1 evidence assessment, a return probability, a calibration result, or a trading signal.",
+    "The estimate is not an observed provider charge or a hard billing ceiling.",
+    "No raw credential, raw provider response body, or BTC packet is stored in this evidence artifact."
+  ]
+}
