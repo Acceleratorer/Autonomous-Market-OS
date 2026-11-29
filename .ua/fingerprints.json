@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "32f63a298a4375932b5f5c464d39f6ad2da95aa0",
-  "generatedAt": "2026-11-29T19:45:28.355Z",
+  "gitCommitHash": "31409676ff8c4f37d6e0fa99ddc8ff452f62aca1",
+  "generatedAt": "2026-11-29T20:22:30.417Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "e2ce4832fb8f21530eca110068d6a81716a1c8edfea3e7bf1ca669a7009cc80e",
+      "contentHash": "401c3743b2b67c2b59de21a834abaf51497631f87b9448e81c19e7c590d812f8",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1108,
+      "totalLines": 1131,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "002e295befffb207d00f617941eecd7e30b3a77487ff5e7f6890fbaa257e2ecd",
+      "contentHash": "08c5bff9552e2bcc01fa807a7f5907bfc22533808db767434f0073cb79110ecf",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2844,
+      "totalLines": 2874,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -41952,6 +41952,26 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": {
       "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
       "contentHash": "04d82763cb4e12bbf0c30d4a5009dfb1e5283dc931b4ecba9f69a3602c52bcd6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+      "contentHash": "44bc8480873639e8f59ae33025f5a253a984b6dfd6c35ea7b41e343ebbd9716f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json",
+      "contentHash": "656df85e772c8e79365f2979ef9f170256d5345e984d8ea92845f96d9bdbc405",
       "functions": [],
       "classes": [],
       "imports": [],

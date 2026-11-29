@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1107,
+      "sizeLines": 1130,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2843,
+      "sizeLines": 2873,
       "fileCategory": "docs"
     },
     {
@@ -2064,6 +2064,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+      "language": "json",
+      "sizeLines": 45,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-local-assessor-primary-checkout-50m-2026-11-25.json",
       "language": "json",
       "sizeLines": 164,
@@ -2287,6 +2293,12 @@
     },
     {
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
+      "language": "json",
+      "sizeLines": 78,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json",
       "language": "json",
       "sizeLines": 78,
       "fileCategory": "config"
@@ -4350,7 +4362,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 720,
+  "totalFiles": 722,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4833,6 +4845,7 @@
     "docs/evidence/btc-local-assessor-gpu-resource-observation-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-os-isolation-2026-11-20.json": [],
+    "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-primary-checkout-50m-2026-11-25.json": [],
     "docs/evidence/btc-local-assessor-process-network-observation-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-resource-guard-2026-11-20.json": [],
@@ -4871,6 +4884,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": [],
     "docs/evidence/local-exit-gate.json": [],
     "docs/evidence/m1.10-openharness-blockers.json": [],
@@ -5712,5 +5726,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "13b62755560cff3e6f75331ce1e47841285baf26d89c0da9dfa68b60ce08a7da"
+  "contentDigest": "ae2b388e611fdf9433dce3511e4268d6cb8863aa41aecef471ee9d2c6d439993"
 }
