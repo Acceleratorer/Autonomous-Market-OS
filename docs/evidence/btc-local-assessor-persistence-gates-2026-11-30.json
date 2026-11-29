@@ -1,0 +1,45 @@
+{
+  "schema": "market-os.btc-local-assessor-persistence-gates.v1",
+  "recorded_on": "2026-11-30",
+  "scope": {
+    "synthetic_packet_only": true,
+    "provider": "local_qwen_evidence_assessor",
+    "is_typesafe_jev": false,
+    "market_data_requests": 0,
+    "typesafe_jev_requests": 0,
+    "other_provider_requests": 0,
+    "paper_only": true
+  },
+  "verification": {
+    "command": "python -m pytest -q market_os/tests/test_btc_local_assessor.py -k \"local_assessment_store or local_runtime_start_fails_closed_when_egress_isolation_is_unverified or local_runtime_health_uses_the_fail_closed_startup_preflight or linux_runtime_cannot_bypass_unverified_isolation_for_health or windows_runtime_cannot_disable_egress_preflight\"",
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "tests": [
+      "test_local_assessment_store_replays_without_calling_an_inference_runtime",
+      "test_local_assessment_store_rejects_new_run_when_total_store_limit_is_full",
+      "test_local_assessment_store_serializes_concurrent_writes_at_total_limit",
+      "test_local_assessment_store_does_not_accept_a_jev_identity",
+      "test_local_assessment_store_replays_typed_runtime_start_failure",
+      "test_local_assessment_store_rejects_modified_run_bundles",
+      "test_local_runtime_start_fails_closed_when_egress_isolation_is_unverified",
+      "test_local_runtime_health_uses_the_fail_closed_startup_preflight",
+      "test_linux_runtime_cannot_bypass_unverified_isolation_for_health",
+      "test_windows_runtime_cannot_disable_egress_preflight"
+    ]
+  },
+  "properties_proven": [
+    "Identical run retries are idempotent and do not invoke inference during replay.",
+    "A full store rejects a new run with typed store_capacity_exceeded while preserving existing evidence.",
+    "Concurrent writers serialize at the aggregate store limit; at most one candidate commits.",
+    "A persisted bundle cannot claim the hosted Jev identity.",
+    "Typed runtime-start failures replay without a model call.",
+    "Tampered bundles fail fingerprint validation.",
+    "Windows and Linux runtime startup fail closed when isolation is unverified or explicitly disabled."
+  ],
+  "remaining_limits": [
+    "The runtime used by these tests is a fake/recorded runtime for persistence and typed-boundary checks; this is not a new model inference run.",
+    "Live Linux target-host isolation remains unverified because this workstation has no Linux/WSL target.",
+    "Authentic local Jev remains unavailable under the current TypeSafe hosted-only offering; Qwen remains separately named."
+  ]
+}

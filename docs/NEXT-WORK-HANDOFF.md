@@ -17,8 +17,9 @@ credential. This confirms hosted connectivity and replay only. It does not
 change ADR-0058, establish local Jev, or authorize hosted packet assessment.
 
 The local backend gate remains the next implementation gate before deployment:
-Windows health and synthetic persistence/replay are verified in
-[`btc-local-assessor-health-and-gates-2026-11-30.json`](evidence/btc-local-assessor-health-and-gates-2026-11-30.json), while Linux target-host isolation is still unverified because this workstation has no Linux/WSL target. Continue with the remaining local checks for durable corruption/idempotency behavior, bounded resources, health/egress, and typed failure/abstention semantics. Keep Qwen separately named and Market OS authoritative for math, probability, calibration, stability, risk, and paper decisions.
+Windows health is verified in
+[`btc-local-assessor-health-and-gates-2026-11-30.json`](evidence/btc-local-assessor-health-and-gates-2026-11-30.json), and the targeted persistence, corruption, idempotency, quota, and typed-isolation suite passed 10/10 in
+[`btc-local-assessor-persistence-gates-2026-11-30.json`](evidence/btc-local-assessor-persistence-gates-2026-11-30.json). Linux target-host isolation is still unverified because this workstation has no Linux/WSL target. Continue with the supported Linux check and any remaining end-to-end resource, health/egress, and typed abstention verification. Keep Qwen separately named and Market OS authoritative for math, probability, calibration, stability, risk, and paper decisions.
 
 ## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke
 

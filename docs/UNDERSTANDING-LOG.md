@@ -22,6 +22,20 @@ Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
   Linux target-host isolation remains unverified, so the local backend gate
   still precedes deployment work.
 
+## 2026-11-30 — Local assessor persistence and typed-boundary gate
+
+- Ran the focused local suite for write-once persistence, offline replay,
+  aggregate quota, concurrent writers, Jev identity rejection, tamper
+  detection, typed startup failure replay, and fail-closed Windows/Linux
+  isolation startup. **10 passed, 0 failed, 0 skipped.**
+- Sanitized evidence is
+  `docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json`.
+  The checks used synthetic packets and fake/recorded runtimes; they performed
+  zero market-data, hosted Jev, or other provider requests.
+- This closes the persistence/idempotency/corruption gate for the current local
+  Qwen path. Live Linux target-host isolation remains unverified on this
+  Windows workstation, and authentic local Jev remains unavailable.
+
 ## 2026-11-30 — Owner-requested hosted Jev API smoke
 
 - Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not
