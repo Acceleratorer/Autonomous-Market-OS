@@ -29,9 +29,9 @@
       "GitHub Actions",
       "Terraform"
     ],
-    "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 709 repository files.",
-    "analyzedAt": "2026-11-29T18:58:48.391Z",
-    "gitCommitHash": "a41e08214c6f8f03b8e1f8f91613288b7f5e4438"
+    "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
+    "analyzedAt": "2026-11-29T19:45:28.224Z",
+    "gitCommitHash": "32f63a298a4375932b5f5c464d39f6ad2da95aa0"
   },
   "nodes": [
     {
@@ -39248,69 +39248,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/GOAL-PROMPT.md",
-      "type": "document",
-      "name": "GOAL-PROMPT.md",
-      "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Provides the next-chat handoff for the math-first quantitative product direction, Market OS decision authority, Jev's advisory evidence role, current U6–U8 and BTC research status, and execution constraints, including the unresolved authentic-local-Jev gate.",
-      "tags": [
-        "documentation",
-        "goal",
-        "handoff",
-        "product-direction",
-        "shared-knowledge",
-        "jev"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Live handoff for the BTC MiniRAG and Jev evidence path, including the 2026-11-29 TypeSafe support inquiry sent to support@typesafe.ai, its no-reply/no-manifest status, contributor knowledge maintenance, hosted connectivity probe, local assessor status, and unresolved local Jev gate.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-evidence",
-        "jev",
-        "collaboration",
-        "knowledge-maintenance"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
-      "type": "document",
-      "name": "U3-API-CONNECTIVITY-REPORT.md",
-      "filePath": "docs/U3-API-CONNECTIVITY-REPORT.md",
-      "summary": "Reports the implemented U3 bounded API-connectivity boundary, its modes and risks, and evidence from approved Jev and Binance attempts.",
-      "tags": [
-        "documentation",
-        "u3",
-        "api-connectivity",
-        "jev",
-        "market-data"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Append-only project history recording the 2026-11-29 TypeSafe support inquiry, its no-reply/no-manifest status, contributor knowledge maintenance, hosted Jev probes, replay evidence, parser fixes, and unresolved quantitative and deployment gates.",
-      "tags": [
-        "documentation",
-        "history",
-        "evidence",
-        "jev",
-        "knowledge-maintenance",
-        "collaboration"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
       "type": "config",
       "name": "btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
@@ -39408,6 +39345,99 @@
         "package-scripts",
         "build-system",
         "desktop"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/GOAL-PROMPT.md",
+      "type": "document",
+      "name": "GOAL-PROMPT.md",
+      "filePath": "docs/GOAL-PROMPT.md",
+      "summary": "Defines the math-first quantitative product direction, Market OS decision authority, Jev's advisory evidence role, the hosted synthetic connectivity seam, the complete local-backend-before-deployment gate, and execution constraints.",
+      "tags": [
+        "documentation",
+        "goal",
+        "handoff",
+        "product-direction",
+        "shared-knowledge",
+        "jev"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Live handoff for the BTC MiniRAG and Jev evidence path, including the owner-requested hosted smoke, sanitized replay and Windows local health evidence, and the unresolved Linux/local-backend gates.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-evidence",
+        "jev",
+        "collaboration",
+        "knowledge-maintenance"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
+      "type": "document",
+      "name": "U3-API-CONNECTIVITY-REPORT.md",
+      "filePath": "docs/U3-API-CONNECTIVITY-REPORT.md",
+      "summary": "Reports the bounded Binance and hosted Jev connectivity boundary, the owner-approved synthetic Jev smoke runs, replay evidence, and the local-backend-before-deployment rule.",
+      "tags": [
+        "documentation",
+        "u3",
+        "api-connectivity",
+        "jev",
+        "market-data"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Append-only project history recording hosted Jev probes, local Qwen backend health and test evidence, knowledge maintenance, and unresolved Linux and quantitative gates.",
+      "tags": [
+        "documentation",
+        "history",
+        "evidence",
+        "jev",
+        "knowledge-maintenance",
+        "collaboration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+      "type": "config",
+      "name": "btc-local-assessor-health-and-gates-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+      "summary": "Sanitized evidence for Windows local Qwen health, focused gate tests, and fail-closed Linux isolation status.",
+      "tags": [
+        "evidence",
+        "btc",
+        "local-assessor",
+        "health",
+        "isolation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
+      "summary": "Sanitized evidence for one owner-approved synthetic hosted Jev request and its zero-network replay.",
+      "tags": [
+        "evidence",
+        "jev",
+        "connectivity",
+        "synthetic",
+        "replay"
       ],
       "complexity": "simple"
     }
@@ -67125,7 +67155,9 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
         "document:docs/research/btc-local-assessor-production-fix-2026-11-30.md",
-        "document:docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md"
+        "document:docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+        "config:docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json"
       ]
     },
     {

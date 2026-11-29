@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "a41e08214c6f8f03b8e1f8f91613288b7f5e4438",
-  "generatedAt": "2026-11-29T18:58:48.507Z",
+  "gitCommitHash": "32f63a298a4375932b5f5c464d39f6ad2da95aa0",
+  "generatedAt": "2026-11-29T19:45:28.355Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "5470cf8c9d66944ccd7e4698e1d23da8e7e9dd69962475d799e914312d5a2a10",
+      "contentHash": "e62ee3188cbff895ee7987972313cb71f29bfe7d9c33eef68a3153e165877f49",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 149,
+      "totalLines": 151,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "e36934be67dac7bf3ff146fd4d30959431d07ff096360440456930d7ea1ef155",
+      "contentHash": "e2ce4832fb8f21530eca110068d6a81716a1c8edfea3e7bf1ca669a7009cc80e",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1088,
+      "totalLines": 1108,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -5870,12 +5870,12 @@
     },
     "docs/U3-API-CONNECTIVITY-REPORT.md": {
       "filePath": "docs/U3-API-CONNECTIVITY-REPORT.md",
-      "contentHash": "6af76cc679c1d87a1531fe5746945a475573279eae1de410ceb54641baa7549b",
+      "contentHash": "2d2c081343f669126002fa0e4c71082ccaf3a31910e42ae510b975c9bc5e6ffb",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 335,
+      "totalLines": 358,
       "hasStructuralAnalysis": false
     },
     "docs/U3-B1-HISTORICAL-READINESS-REPORT.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "4a8d4c67a6db3be900795202ff4bb04e96427c5afe9d70d35a7184c9a3c8c0c9",
+      "contentHash": "002e295befffb207d00f617941eecd7e30b3a77487ff5e7f6890fbaa257e2ecd",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2825,
+      "totalLines": 2844,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -41937,6 +41937,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 43,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+      "contentHash": "d38bd6fbcdcdeac44ae9c2f02a3980539386fa20e0addce053a1cf94408aa14b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 64,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
+      "contentHash": "04d82763cb4e12bbf0c30d4a5009dfb1e5283dc931b4ecba9f69a3602c52bcd6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
       "hasStructuralAnalysis": false
     }
   }

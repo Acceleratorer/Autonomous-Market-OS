@@ -106,13 +106,15 @@ error bound, plus eligible packets for B3.1. Until those gates are met, retain
 the B2 results as retrospective diagnostics and leave the B3.1/Jev comparison
 unrun. TypeSafe Support has now confirmed that the current offering is hosted
 only, so the next implementation order is to finish and verify the local
-backend completely before any deployment work. That local gate includes the
-pinned model/runtime identity, artifact checks, durable persistence and replay,
-resource limits, health and egress checks, and typed failure/abstention
-behavior. The hosted Jev API may be called only through the bounded synthetic
-paper-only connectivity seam; it does not receive BTC packets and does not
-replace the local backend. Reopen local Jev only if TypeSafe later supplies a
-new written local-use offer and a vendor-authenticated runtime/weight manifest.
+backend completely before any deployment work. Owner-approved hosted API smoke
+tests may run before that gate through the bounded synthetic paper-only
+connectivity seam, but they are connectivity evidence only. The local gate
+includes the pinned model/runtime identity, artifact checks, durable persistence
+and replay, resource limits, health and egress checks, and typed
+failure/abstention behavior. Hosted Jev does not receive BTC packets and does
+not replace the local backend. Reopen local Jev only if TypeSafe later supplies
+a new written local-use offer and a vendor-authenticated runtime/weight
+manifest.
 
 ## Execution rules
 

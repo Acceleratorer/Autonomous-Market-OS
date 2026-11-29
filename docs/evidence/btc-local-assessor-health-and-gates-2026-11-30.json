@@ -1,0 +1,63 @@
+{
+  "schema": "market-os.btc-local-assessor-health-and-gates.v1",
+  "recorded_on": "2026-11-30",
+  "checkout": {
+    "branch": "main",
+    "commit_before_documentation": "12deb7a4931b1ef63ab1280156e30f31e74ba3f",
+    "working_tree_clean_before_checks": true
+  },
+  "health": {
+    "command": "pinned CPython 3.11.18: market_os.cli btc-paper local-assessor health --install-root .market_os/local-evidence-runtime/windows-x64-cuda-13.5",
+    "exit_code": 0,
+    "status": "healthy",
+    "provider": "local_qwen_evidence_assessor",
+    "is_typesafe_jev": false,
+    "runtime": "llama.cpp-b12478",
+    "model": "Qwen/Qwen3-4B-GGUF",
+    "model_version": "bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "execution_device": "CPU",
+    "network_isolation": {
+      "status": "enforced",
+      "supervisor": "Windows AppContainer",
+      "network_capability_count": 0,
+      "outbound_probe_performed": false
+    },
+    "resource_limits": {
+      "status": "enforced",
+      "supervisor": "Windows Job Object",
+      "cpu_hard_cap_percent": 25,
+      "process_commit_limit_bytes": 6442450944,
+      "job_commit_limit_bytes": 6442450944,
+      "working_set_limit_bytes": null,
+      "cuda_limit_kind": "not_applicable"
+    },
+    "typesafe_api_key_in_child_environment": "not_present"
+  },
+  "focused_tests": {
+    "command": "pytest -q market_os/tests/test_btc_local_assessor.py market_os/tests/test_btc_assessor_linux_isolation.py",
+    "passed": 36,
+    "failed": 0,
+    "skipped": 1
+  },
+  "linux_target_check": {
+    "command": "python -m market_os.cli btc-paper local-assessor isolation",
+    "status": "unverified",
+    "exit_code": 2,
+    "reason": "Linux isolation was requested on a non-Linux host",
+    "network_probe_performed": false
+  },
+  "boundary": {
+    "btc_market_data_requests": 0,
+    "typesafe_jev_requests": 0,
+    "other_provider_requests": 0,
+    "paper_only": true,
+    "deployment_ready": false
+  },
+  "limitations": [
+    "This verifies the current Windows local Qwen health and the focused test suite; Qwen is not Jev.",
+    "The live Linux target-host isolation check cannot pass on this workstation because no Linux/WSL target is installed.",
+    "The health command does not perform a non-loopback network denial probe; it verifies the zero-capability AppContainer boundary without opening a socket.",
+    "Local backend completion still requires durable corruption/idempotency evidence and a supported Linux target check before deployment work."
+  ]
+}
