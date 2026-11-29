@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-29T22:36:51.797Z",
-    "gitCommitHash": "bde765631461b11bf98838894ed77d634c937645"
+    "analyzedAt": "2026-11-29T22:53:02.982Z",
+    "gitCommitHash": "d735dfaa17111682547a50e16b384f70fa33026e"
   },
   "nodes": [
     {
@@ -39504,36 +39504,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/GOAL-PROMPT.md",
-      "type": "document",
-      "name": "GOAL-PROMPT.md",
-      "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Implementation brief for continuing Autonomous-Market-OS from live main, prioritizing quantitative B2 math while keeping Market OS ownership of stability, calibration, risk, and paper execution and Jev advisory-only. Records the local private paper-only/offline baseline, U6.4-F/U7/U8 decisions, hosted Jev smoke #7 and Windows synthetic local-assessor evidence, the hard local-backend-before-deployment gate, execution rules, and final-report requirements.",
-      "tags": [
-        "documentation",
-        "project-guidance",
-        "btc-quantitative-line",
-        "paper-only",
-        "execution-rules"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "type": "config",
-      "name": "btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "summary": "Records the local BTC evidence assessor backend gate: Windows synthetic Qwen execution, artifact integrity, persistence and replay, bounded resources, health and egress, typed abstention, and provider-boundary checks pass while Linux target-host isolation and authentic local Jev remain unverified, so deployment stays closed.",
-      "tags": [
-        "evidence",
-        "local-assessor",
-        "backend-gate",
-        "verification",
-        "deployment-gate"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
       "type": "config",
       "name": "jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
@@ -39545,6 +39515,21 @@
         "hosted-connectivity",
         "synthetic-probe",
         "replay"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/GOAL-PROMPT.md",
+      "type": "document",
+      "name": "GOAL-PROMPT.md",
+      "filePath": "docs/GOAL-PROMPT.md",
+      "summary": "Implementation brief for continuing Autonomous-Market-OS from live main, prioritizing quantitative B2 math while keeping Market OS ownership of stability, calibration, risk, and paper execution and Jev advisory-only. Records the local private paper-only/offline baseline, U6.4-F/U7/U8 decisions, hosted Jev smoke #7 and Windows synthetic local-assessor evidence, the hard local-backend-before-deployment gate, execution rules, and final-report requirements.",
+      "tags": [
+        "documentation",
+        "project-guidance",
+        "btc-quantitative-line",
+        "paper-only",
+        "execution-rules"
       ],
       "complexity": "moderate"
     },
@@ -39563,6 +39548,36 @@
       ],
       "complexity": "complex",
       "languageNotes": "Markdown handoff organized into current checkpoints, historical evidence, project status, accepted contracts, design direction, next steps, and reference artifacts."
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "type": "config",
+      "name": "btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "summary": "Records a follow-up synthetic assessment from the local Qwen evidence assessor: the pinned llama.cpp runtime is healthy under Windows AppContainer and Job Object limits, replay is verified offline with no network or inference calls, and typed abstention and contradiction results remain advisory-only and excluded from market fusion and paper decisions. Linux target-host isolation and authentic local Jev remain unverified.",
+      "tags": [
+        "evidence",
+        "local-qwen",
+        "synthetic-followup",
+        "abstention",
+        "offline-replay"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "type": "config",
+      "name": "btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "summary": "Records the local BTC evidence assessor backend gate: Windows synthetic Qwen execution, artifact integrity, persistence and replay, bounded resources, health and egress, typed abstention, and provider-boundary checks pass while Linux target-host isolation and authentic local Jev remain unverified, so deployment stays closed.",
+      "tags": [
+        "evidence",
+        "local-assessor",
+        "backend-gate",
+        "verification",
+        "deployment-gate"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -63073,15 +63088,15 @@
     },
     {
       "source": "document:docs/GOAL-PROMPT.md",
-      "target": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "target": "document:JEV_PROCESSING.md",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
     },
     {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:JEV_PROCESSING.md",
-      "type": "documents",
+      "source": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "target": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "type": "related",
       "direction": "forward",
       "weight": 0.5
     },
@@ -67365,7 +67380,8 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
         "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
         "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json"
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
+        "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json"
       ]
     },
     {

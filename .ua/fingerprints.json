@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "bde765631461b11bf98838894ed77d634c937645",
-  "generatedAt": "2026-11-29T22:36:51.917Z",
+  "gitCommitHash": "d735dfaa17111682547a50e16b384f70fa33026e",
+  "generatedAt": "2026-11-29T22:53:03.103Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,7 +5520,7 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "08513ed8f810b15269e3be82c2d9883870420189ee32aabd11a9c06b8a7c1c19",
+      "contentHash": "fcd9b6c236fa92507b027679e4674bf2746137000bc5e1dfb08f144afe8b826d",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -5780,7 +5780,7 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "075b2c26703348bd37cd8612c931a76c4892aeb81c213ec313a58ed0f2b26003",
+      "contentHash": "8a9d965fb2ce849d133fde466e9202d44ca711dbe97b6cdea59d973c5da01ff1",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -42021,12 +42021,12 @@
     },
     "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": {
       "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "contentHash": "149b0bf39e332d4b96596a295a0f1533af70948ed7d540465f5e618132c36727",
+      "contentHash": "d2d4e414c41bfb1660617cfdedf39a60966689a3491d9ef3019ab1f70e3ae4dc",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 142,
+      "totalLines": 153,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": {
@@ -42037,6 +42037,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "contentHash": "d56c8493cb1f6fde1a369735fe2f7522a1e08ff7fd75433c319b86fb326b035e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 100,
       "hasStructuralAnalysis": false
     }
   }
