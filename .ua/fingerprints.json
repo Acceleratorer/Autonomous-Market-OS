@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "d57138e2467762be1babbdc786412324c6605479",
-  "generatedAt": "2026-11-29T21:58:18.221Z",
+  "gitCommitHash": "f27f0cb8cc64bb9ac3444708ae6119e0f0981237",
+  "generatedAt": "2026-11-29T22:29:24.010Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,7 +5520,7 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "cbd58a53e344b2e4698e30cb4ce86be9d0f693b283b671b8eca61d810c8a277f",
+      "contentHash": "08513ed8f810b15269e3be82c2d9883870420189ee32aabd11a9c06b8a7c1c19",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -42017,6 +42017,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 289,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "contentHash": "149b0bf39e332d4b96596a295a0f1533af70948ed7d540465f5e618132c36727",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 142,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
+      "contentHash": "9b419c984504054b4912eb26c89d6e83a8a494fbcccf35a69d132ae1f0095d9e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 85,
       "hasStructuralAnalysis": false
     }
   }
