@@ -101,6 +101,15 @@ never grant execution or risk authority.
   `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json`.
   This is hosted connectivity evidence only; it does not qualify a BTC packet,
   establish local Jev, or relax the local-backend-before-deployment gate.
+- On 2026-11-30, hosted Jev smoke #8 was run through the same bounded
+  connectivity seam using the saved `TYPESAFE_API_KEY`. It was one valid
+  `jev-1.14.0` request with zero retries, 544 ms latency, and the exact
+  `$0.05` estimate guard; its immediate replay returned zero network and
+  provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json`.
+  This is hosted connectivity evidence only and does not establish local Jev,
+  qualify a BTC packet, or relax the requirement to complete and verify the
+  local backend before deployment.
 - A fresh pinned CPython 3.11.18 Windows rerun of the synthetic local assessor
   completed in 75.7 seconds. Health reported the local Qwen identity, zero
   AppContainer network capabilities, and enforced 25% CPU/6 GiB Job Object

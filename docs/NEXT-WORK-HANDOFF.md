@@ -1,5 +1,30 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #8
+
+The saved `TYPESAFE_API_KEY` was present and used only for the bounded
+synthetic connectivity request; its value was never printed, persisted, or
+included in an evidence artifact. The CLI ran one `jev-1.14.0` request through
+the documented TypeSafe endpoint with the fixed
+`btc.connectivity.synthetic-descriptive.v1` contract, paper-only mode, zero
+retries, and the exact `$0.05` estimate guard. The response was valid after
+544 ms with 484 input tokens and 92 output tokens; the local estimate was
+`$0.0000089775` and the action was `none`.
+
+The immediate read-only replay returned `replayed=true`, zero network
+requests, and zero provider requests. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json).
+It contains no BTC packet, MiniRAG context, project data, raw provider body,
+or credential. This proves hosted connectivity and durable replay only; it
+does not establish local Jev or authorize hosted BTC-packet assessment.
+
+Owner sequencing remains a hard gate: finish and verify the local backend
+completely before any deployment work. The gate includes pinned runtime/model
+identity, artifact integrity, durable persistence/replay, bounded resources,
+health and egress checks, and typed failure/abstention behavior. Keep Qwen
+separately named and Market OS authoritative for math, probability,
+calibration, stability, risk, and paper decisions.
+
 ## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #7
 
 The saved `TYPESAFE_API_KEY` was present and used only for the bounded
