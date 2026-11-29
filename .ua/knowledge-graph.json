@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-29T22:53:02.982Z",
-    "gitCommitHash": "d735dfaa17111682547a50e16b384f70fa33026e"
+    "analyzedAt": "2026-11-29T23:06:14.151Z",
+    "gitCommitHash": "a45a6d7913aefc10d12877806e791d73730b797c"
   },
   "nodes": [
     {
@@ -39519,37 +39519,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/GOAL-PROMPT.md",
-      "type": "document",
-      "name": "GOAL-PROMPT.md",
-      "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Implementation brief for continuing Autonomous-Market-OS from live main, prioritizing quantitative B2 math while keeping Market OS ownership of stability, calibration, risk, and paper execution and Jev advisory-only. Records the local private paper-only/offline baseline, U6.4-F/U7/U8 decisions, hosted Jev smoke #7 and Windows synthetic local-assessor evidence, the hard local-backend-before-deployment gate, execution rules, and final-report requirements.",
-      "tags": [
-        "documentation",
-        "project-guidance",
-        "btc-quantitative-line",
-        "paper-only",
-        "execution-rules"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Living handoff for the BTC MiniRAG evidence path and local Qwen assessor. It records the 2026-11-30 hosted Jev connectivity smoke, Windows and Linux assessor checks, replay and persistence evidence, hard local-backend-before-deployment gate, and remaining eligibility, calibration, isolation, and deployment work.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-minirag",
-        "jev",
-        "deployment-gate"
-      ],
-      "complexity": "complex",
-      "languageNotes": "Markdown handoff organized into current checkpoints, historical evidence, project status, accepted contracts, design direction, next steps, and reference artifacts."
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
       "type": "config",
       "name": "btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
@@ -39576,6 +39545,53 @@
         "backend-gate",
         "verification",
         "deployment-gate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/GOAL-PROMPT.md",
+      "type": "document",
+      "name": "GOAL-PROMPT.md",
+      "filePath": "docs/GOAL-PROMPT.md",
+      "summary": "Implementation brief for continuing Autonomous-Market-OS from live main, prioritizing quantitative B2 math while keeping Market OS ownership of stability, calibration, risk, and paper execution and Jev advisory-only. Records the local private paper-only/offline baseline, U6.4-F/U7/U8 decisions, hosted Jev smoke #8 and Windows synthetic local-assessor evidence, the hard local-backend-before-deployment gate, execution rules, and final-report requirements.",
+      "tags": [
+        "documentation",
+        "project-guidance",
+        "btc-quantitative-line",
+        "paper-only",
+        "execution-rules"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Living handoff for the BTC MiniRAG evidence path and local Qwen assessor. It records the 2026-11-30 hosted Jev connectivity smoke #8, Windows and Linux assessor checks, replay and persistence evidence, hard local-backend-before-deployment gate, and remaining eligibility, calibration, isolation, and deployment work.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-minirag",
+        "jev",
+        "deployment-gate"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Markdown handoff organized into current checkpoints, historical evidence, project status, accepted contracts, design direction, next steps, and reference artifacts."
+    },
+    {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
+      "summary": "Redacted evidence record for one bounded hosted Jev synthetic connectivity request with local replay verification; it contains no BTC packet, MiniRAG context, credential, or deployment authorization.",
+      "tags": [
+        "evidence",
+        "jev",
+        "hosted-connectivity",
+        "synthetic",
+        "replay",
+        "paper-only"
       ],
       "complexity": "moderate"
     }
@@ -63024,6 +63040,13 @@
       "weight": 0.8
     },
     {
+      "source": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "target": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
       "source": "document:docs/GOAL-PROMPT.md",
       "target": "document:docs/PROJECT-CONTEXT.md",
       "type": "documents",
@@ -63094,9 +63117,9 @@
       "weight": 0.5
     },
     {
-      "source": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "target": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
-      "type": "related",
+      "source": "document:docs/GOAL-PROMPT.md",
+      "target": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
+      "type": "documents",
       "direction": "forward",
       "weight": 0.5
     },
@@ -67381,7 +67404,8 @@
         "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
         "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
-        "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json"
+        "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json"
       ]
     },
     {

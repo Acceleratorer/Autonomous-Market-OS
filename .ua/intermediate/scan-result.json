@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 176,
+      "sizeLines": 185,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1240,
+      "sizeLines": 1265,
       "fileCategory": "docs"
     },
     {
@@ -2341,6 +2341,12 @@
     },
     {
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
+      "language": "json",
+      "sizeLines": 84,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
       "language": "json",
       "sizeLines": 84,
       "fileCategory": "config"
@@ -4404,7 +4410,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 729,
+  "totalFiles": 730,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4934,6 +4940,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": [],
     "docs/evidence/local-exit-gate.json": [],
     "docs/evidence/m1.10-openharness-blockers.json": [],
@@ -5775,5 +5782,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "b1aa0efccf8ac7db7b86e5d3d2d8b7f0c514bbd1dfde2694e33b7c2aa1a4a5b5"
+  "contentDigest": "efe99d4ff3ac0fd3fbd7d45781be4c392521df714d279108722631f420df2bc1"
 }
