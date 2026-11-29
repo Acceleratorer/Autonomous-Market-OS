@@ -309,3 +309,26 @@ Its local replay completed with zero network and provider requests. This
 confirms hosted API connectivity and replay only. The local backend gate still
 comes first for deployment, and this probe does not establish local Jev,
 calibration, B3.1 eligibility, or trading value.
+
+## Owner-requested hosted Jev API smoke — 2026-11-30
+
+The owner requested another API connectivity test before continuing the local
+backend gate. The saved `TYPESAFE_API_KEY` was present but was not printed or
+persisted. The bounded CLI ran one synthetic `jev-1.14.0` request with the
+fixed `btc.connectivity.synthetic-descriptive.v1` contract, paper-only mode,
+zero retries, and the `$0.05` estimate guard.
+
+Observed result:
+
+- Status: valid; requested and resolved model: `jev-1.14.0`.
+- Request count: `1`; retry count: `0`; latency: `466 ms`.
+- Provider usage: `484` input tokens and `92` output tokens.
+- Local preflight estimate: `$0.0000089775`; it is not a provider invoice or hard billing ceiling.
+- Action: `none`; no BTC packet, MiniRAG context, or project data was sent.
+- Immediate replay: `replayed=true`, `network_requests=0`, `provider_requests=0`.
+
+The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30.json).
+This confirms the hosted API seam and durable replay for the synthetic request
+only. Local backend completion remains the prerequisite for deployment; Jev
+still does not receive BTC packets and the local Qwen assessor is not Jev.

@@ -1,5 +1,28 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke
+
+The saved `TYPESAFE_API_KEY` was present in the process and was never printed,
+persisted, or included in a request artifact. The bounded synthetic
+`jev-1.14.0` probe ran once through the documented TypeSafe endpoint with
+paper-only mode, one request, zero retries, and the exact `$0.05` estimate
+guard. The response was valid after 466 ms with 484 input tokens and 92 output
+tokens; the local estimate was `$0.0000089775` and the action was `none`.
+
+The immediate read-only replay returned `replayed=true`, zero network requests,
+and zero provider requests. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30.json).
+It contains no BTC packet, MiniRAG context, project data, raw provider body, or
+credential. This confirms hosted connectivity and replay only. It does not
+change ADR-0058, establish local Jev, or authorize hosted packet assessment.
+
+The implementation order remains fixed: complete and verify the local backend
+fully before deployment work, including pinned identity and artifact checks,
+durable persistence/replay, resource limits, health and egress checks, and
+typed failure/abstention behavior. The local assessor remains separately named
+Qwen; Market OS retains ownership of math, probability, calibration, stability,
+risk, and paper decisions.
+
 ## Current collaborator checkpoint — 2026-11-29 — vendor response and hosted Jev probe
 
 The corrected inquiry was sent from `noobtan77@gmail.com` to
