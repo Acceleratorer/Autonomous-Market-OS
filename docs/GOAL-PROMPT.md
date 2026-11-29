@@ -101,6 +101,16 @@ never grant execution or risk authority.
   `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json`.
   This is hosted connectivity evidence only; it does not qualify a BTC packet,
   establish local Jev, or relax the local-backend-before-deployment gate.
+- A fresh pinned CPython 3.11.18 Windows rerun of the synthetic local assessor
+  completed in 72.1 seconds. Health reported the local Qwen identity, zero
+  AppContainer network capabilities, and enforced 25% CPU/6 GiB Job Object
+  limits; the typed assessment abstained and remained ineligible for Market OS
+  fusion and paper decisions. Replay verified zero network and inference calls.
+  Evidence is in
+  `docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json`.
+  This closes a current Windows synthetic rerun check only; Linux target
+  isolation, real-market packets, calibration, authentic local Jev, and
+  deployment readiness remain open.
 
 ## Objective
 

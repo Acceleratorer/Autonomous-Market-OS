@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-29T21:28:14.798Z",
-    "gitCommitHash": "e66649df352b973060cb08cb0a28f9457032d14d"
+    "analyzedAt": "2026-11-29T21:58:18.091Z",
+    "gitCommitHash": "d57138e2467762be1babbdc786412324c6605479"
   },
   "nodes": [
     {
@@ -39454,11 +39454,26 @@
       "complexity": "moderate"
     },
     {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+      "summary": "Records owner-requested bounded hosted TypeSafe Jev API smoke probe 6 with a valid jev-1.14.0 response, zero-network local replay, estimated cost, and synthetic-only boundaries excluding BTC, MiniRAG, project data, local runtime, and deployment readiness.",
+      "tags": [
+        "evidence",
+        "jev",
+        "api-smoke",
+        "synthetic",
+        "replay"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/GOAL-PROMPT.md",
       "type": "document",
       "name": "GOAL-PROMPT.md",
       "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Defines the implementation brief for continuing Autonomous-Market-OS from live main: quantitative B2 math and Market OS-owned stability, calibration, risk, and paper execution remain authoritative while Jev stays an advisory hosted-connectivity evaluator. It records the local, private, paper-only, offline baseline, current synthetic backend and hosted smoke evidence, the hard local-backend-before-deployment gate, execution rules, and final-report requirements.",
+      "summary": "Defines the implementation brief for continuing Autonomous-Market-OS from live main: quantitative B2 math and Market OS-owned stability, calibration, risk, and paper execution remain authoritative while Jev stays an advisory hosted-connectivity evaluator. It records the local, private, paper-only, offline baseline, hosted smoke evidence, fresh Windows synthetic local-assessor verification with bounded resources and replay, the hard local-backend-before-deployment gate, execution rules, and final-report requirements.",
       "tags": [
         "documentation",
         "project-guidance",
@@ -39508,19 +39523,19 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+      "id": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
       "type": "config",
-      "name": "jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
-      "summary": "Records owner-requested bounded hosted TypeSafe Jev API smoke probe 6 with a valid jev-1.14.0 response, zero-network local replay, estimated cost, and synthetic-only boundaries excluding BTC, MiniRAG, project data, local runtime, and deployment readiness.",
+      "name": "btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "summary": "Records a synthetic current-main local Qwen evidence assessment with pinned llama.cpp runtime and Windows AppContainer and Job Object health, typed abstention, contradiction, and support results, verified offline replay, and explicit exclusion from fusion and paper decisions; Linux target-host isolation and authentic local Jev remain unverified.",
       "tags": [
         "evidence",
-        "jev",
-        "api-smoke",
-        "synthetic",
-        "replay"
+        "local-qwen",
+        "synthetic-assessment",
+        "abstention",
+        "offline-replay"
       ],
-      "complexity": "moderate"
+      "complexity": "complex"
     }
   ],
   "edges": [
@@ -67243,7 +67258,8 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json",
-        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json"
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+        "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json"
       ]
     },
     {

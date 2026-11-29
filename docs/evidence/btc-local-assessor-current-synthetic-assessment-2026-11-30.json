@@ -1,0 +1,288 @@
+{
+  "schema": "market-os.btc-local-assessor-current-synthetic-assessment.v1",
+  "recorded_at": "2026-11-29T21:53:28.991Z",
+  "scope": {
+    "synthetic_packet_only": true,
+    "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+    "market_data_request_count": 0,
+    "typesafe_jev_request_count": 0,
+    "other_provider_request_count": 0,
+    "credentials_in_child_environment": false,
+    "paper_only": true
+  },
+  "runtime": {
+    "provider_identity": "local_qwen_evidence_assessor",
+    "model": "Qwen/Qwen3-4B-GGUF",
+    "model_version": "bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+    "runtime_version": "llama.cpp-b12478",
+    "runtime_manifest_fingerprint": "790f547e3d70f8a22028aa213fbac4a314d8bdfbccea57ae331a92c207fd21f6",
+    "execution_device": "CPU",
+    "is_typesafe_jev": false
+  },
+  "health": {
+    "execution_device": "CPU",
+    "model": "bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "network_isolation": {
+      "checked_executables": [
+        "llama-cli"
+      ],
+      "network_capability_count": 0,
+      "outbound_probe_performed": false,
+      "status": "enforced",
+      "supervisor": "Windows AppContainer",
+      "verification": "TokenIsAppContainer and zero token capabilities; no network probe"
+    },
+    "provider": "local_qwen_evidence_assessor",
+    "resource_limits": {
+      "cpu_hard_cap_percent": 25,
+      "cuda_limit_kind": "not_applicable",
+      "job_commit_limit_bytes": 6442450944,
+      "process_commit_limit_bytes": 6442450944,
+      "status": "enforced",
+      "supervisor": "Windows Job Object",
+      "working_set_limit_bytes": null
+    },
+    "runtime": "llama.cpp-b12478",
+    "status": "healthy"
+  },
+  "assessment": {
+    "run_id": "ed027b72c4d06ac249416a3ada76b115",
+    "outcome": "abstained",
+    "latency_ms": 72110,
+    "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+    "prompt_fingerprint": "bb29d06e1ddc8644e98bd6d181d480d0a6175166ccea7c2f9ff1418872dcf2e1",
+    "response_fingerprint": "7848c1ad14d57d228acaf86b5e95c12ba39a4bfe61bd02177cf285c3b4add41c",
+    "assessment": {
+      "abstaining_hypothesis_ids": [],
+      "abstention_result": {
+        "assessment_configuration_id": "market-os.b3-1.normalized-assessment@v1",
+        "available_at_ms": 1795989105174,
+        "basis_hypothesis_ids": [
+          "h-up",
+          "h-nonpositive"
+        ],
+        "decision_eligible_at_ms": 1795693823936,
+        "declared_assessment_use_time_ms": 1795989105174,
+        "evidence_refs": [
+          "fixture:citation-a",
+          "fixture:citation-b"
+        ],
+        "expires_at_ms": null,
+        "fresh_until_ms": null,
+        "observation_id": "btc:btc-local-assessor-synthetic-v1:1795693823886:3a3a36f6d9857980",
+        "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+        "packet_ready_at_ms": 1795693823956,
+        "probabilities": {
+          "abstain": 1.0,
+          "answerable": 0.0
+        },
+        "reason": "model_recommended_abstention",
+        "request_started_at_ms": 1795989033067,
+        "response_deadline_at_ms": 1795989123067,
+        "response_fingerprint": "7848c1ad14d57d228acaf86b5e95c12ba39a4bfe61bd02177cf285c3b4add41c",
+        "response_received_at_ms": 1795989105174,
+        "schema_id": "market-os.b3-1.question.abstention",
+        "selected_label": "abstain",
+        "status": "abstained",
+        "version": "v1"
+      },
+      "agreement_results": [
+        {
+          "assessment_configuration_id": "market-os.b3-1.normalized-assessment@v1",
+          "available_at_ms": 1795989105174,
+          "comparison_evidence_group_ids": [
+            "group-b"
+          ],
+          "comparison_hypothesis_ids": [
+            "h-nonpositive"
+          ],
+          "decision_eligible_at_ms": 1795693823936,
+          "declared_assessment_use_time_ms": 1795989105174,
+          "evidence_refs": [
+            "fixture:citation-a",
+            "fixture:citation-b"
+          ],
+          "expires_at_ms": null,
+          "fresh_until_ms": null,
+          "hypothesis_id": "h-up",
+          "observation_id": "btc:btc-local-assessor-synthetic-v1:1795693823886:3a3a36f6d9857980",
+          "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+          "packet_ready_at_ms": 1795693823956,
+          "probabilities": {
+            "agreement": 0.0,
+            "contradiction": 1.0,
+            "mixed": 0.0,
+            "unknown": 0.0
+          },
+          "reason": null,
+          "request_started_at_ms": 1795989033067,
+          "response_deadline_at_ms": 1795989123067,
+          "response_fingerprint": "7848c1ad14d57d228acaf86b5e95c12ba39a4bfe61bd02177cf285c3b4add41c",
+          "response_received_at_ms": 1795989105174,
+          "schema_id": "market-os.b3-1.question.agreement-contradiction",
+          "selected_label": "contradiction",
+          "status": "usable",
+          "version": "v1"
+        },
+        {
+          "assessment_configuration_id": "market-os.b3-1.normalized-assessment@v1",
+          "available_at_ms": 1795989105174,
+          "comparison_evidence_group_ids": [
+            "group-a"
+          ],
+          "comparison_hypothesis_ids": [
+            "h-up"
+          ],
+          "decision_eligible_at_ms": 1795693823936,
+          "declared_assessment_use_time_ms": 1795989105174,
+          "evidence_refs": [
+            "fixture:citation-a",
+            "fixture:citation-b"
+          ],
+          "expires_at_ms": null,
+          "fresh_until_ms": null,
+          "hypothesis_id": "h-nonpositive",
+          "observation_id": "btc:btc-local-assessor-synthetic-v1:1795693823886:3a3a36f6d9857980",
+          "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+          "packet_ready_at_ms": 1795693823956,
+          "probabilities": {
+            "agreement": 0.0,
+            "contradiction": 1.0,
+            "mixed": 0.0,
+            "unknown": 0.0
+          },
+          "reason": null,
+          "request_started_at_ms": 1795989033067,
+          "response_deadline_at_ms": 1795989123067,
+          "response_fingerprint": "7848c1ad14d57d228acaf86b5e95c12ba39a4bfe61bd02177cf285c3b4add41c",
+          "response_received_at_ms": 1795989105174,
+          "schema_id": "market-os.b3-1.question.agreement-contradiction",
+          "selected_label": "contradiction",
+          "status": "usable",
+          "version": "v1"
+        }
+      ],
+      "assessment_configuration_id": "market-os.b3-1.normalized-assessment@v1",
+      "concentration": {
+        "h-nonpositive": 1.0,
+        "h-up": 1.0
+      },
+      "evidence_disagreement": true,
+      "missing_hypothesis_ids": [],
+      "observation_id": "btc:btc-local-assessor-synthetic-v1:1795693823886:3a3a36f6d9857980",
+      "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+      "ranked_hypothesis_ids": [],
+      "reasons": [
+        "model_recommended_abstention"
+      ],
+      "schema_id": "market-os.b3-1.normalized-assessment",
+      "status": "abstained",
+      "support_results": [
+        {
+          "assessment_configuration_id": "market-os.b3-1.normalized-assessment@v1",
+          "available_at_ms": 1795989105174,
+          "decision_eligible_at_ms": 1795693823936,
+          "declared_assessment_use_time_ms": 1795989105174,
+          "evidence_refs": [
+            "fixture:citation-a"
+          ],
+          "expires_at_ms": null,
+          "fresh_until_ms": null,
+          "hypothesis_id": "h-up",
+          "observation_id": "btc:btc-local-assessor-synthetic-v1:1795693823886:3a3a36f6d9857980",
+          "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+          "packet_ready_at_ms": 1795693823956,
+          "probabilities": {
+            "mixed": 0.0,
+            "supported": 0.0,
+            "unknown": 0.0,
+            "unsupported": 1.0
+          },
+          "reason": null,
+          "request_started_at_ms": 1795989033067,
+          "response_deadline_at_ms": 1795989123067,
+          "response_fingerprint": "7848c1ad14d57d228acaf86b5e95c12ba39a4bfe61bd02177cf285c3b4add41c",
+          "response_received_at_ms": 1795989105174,
+          "schema_id": "market-os.b3-1.question.evidence-support",
+          "selected_label": "unsupported",
+          "status": "usable",
+          "version": "v1"
+        },
+        {
+          "assessment_configuration_id": "market-os.b3-1.normalized-assessment@v1",
+          "available_at_ms": 1795989105174,
+          "decision_eligible_at_ms": 1795693823936,
+          "declared_assessment_use_time_ms": 1795989105174,
+          "evidence_refs": [
+            "fixture:citation-b"
+          ],
+          "expires_at_ms": null,
+          "fresh_until_ms": null,
+          "hypothesis_id": "h-nonpositive",
+          "observation_id": "btc:btc-local-assessor-synthetic-v1:1795693823886:3a3a36f6d9857980",
+          "packet_fingerprint": "53e73d6c2110fedead0b210c3c541746423cdac7a8087b79ec01b3ca40f9142f",
+          "packet_ready_at_ms": 1795693823956,
+          "probabilities": {
+            "mixed": 0.0,
+            "supported": 0.0,
+            "unknown": 0.0,
+            "unsupported": 1.0
+          },
+          "reason": null,
+          "request_started_at_ms": 1795989033067,
+          "response_deadline_at_ms": 1795989123067,
+          "response_fingerprint": "7848c1ad14d57d228acaf86b5e95c12ba39a4bfe61bd02177cf285c3b4add41c",
+          "response_received_at_ms": 1795989105174,
+          "schema_id": "market-os.b3-1.question.evidence-support",
+          "selected_label": "unsupported",
+          "status": "usable",
+          "version": "v1"
+        }
+      ],
+      "timestamps": {
+        "available_at_ms": null,
+        "decision_eligible_at_ms": 1795693823936,
+        "declared_assessment_use_time_ms": 1795693823956,
+        "expires_at_ms": null,
+        "fresh_until_ms": null,
+        "max_response_latency_ms": 0,
+        "packet_available_at_ms": 1795693823936,
+        "packet_ready_at_ms": 1795693823956,
+        "request_started_at_ms": null,
+        "response_deadline_at_ms": null,
+        "response_received_at_ms": null
+      },
+      "version": "v1"
+    },
+    "eligible_for_market_fusion": false,
+    "eligible_for_paper_decision": false,
+    "calibration_status": "uncalibrated_hard_labels_one_hot_serialization",
+    "decision_authority": "advisory_only",
+    "failure": null
+  },
+  "replay": {
+    "status": "verified",
+    "run_id": "ed027b72c4d06ac249416a3ada76b115",
+    "bundle_fingerprint": "b48d42e0ac32ceccc9f7eacbee9fa9c16295a5b7b4ee21b6b26f74ac5babe9e2",
+    "network_requests": 0,
+    "inference_calls": 0,
+    "verification": "offline-packet-gates-and-response-normalization"
+  },
+  "boundary": {
+    "btc_packet_transmitted": false,
+    "minirag_context_transmitted": false,
+    "typesafe_jev_called": false,
+    "inference_calls_on_replay": 0,
+    "paper_only": true,
+    "deployment_ready": false
+  },
+  "limitations": [
+    "The packet is synthetic and contains no real market evidence.",
+    "The assessor is local Qwen and is not TypeSafe Jev.",
+    "The output is uncalibrated advisory evidence and cannot enter Market OS fusion or paper decisions.",
+    "The 72.1-second latency is a workstation observation under the pinned CPU and resource limits, not a throughput guarantee.",
+    "Linux target-host isolation remains unverified because WSL is not installed on this workstation.",
+    "Authentic local Jev remains unavailable under the current TypeSafe hosted-only offering."
+  ]
+}

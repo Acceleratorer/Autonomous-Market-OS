@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "e66649df352b973060cb08cb0a28f9457032d14d",
-  "generatedAt": "2026-11-29T21:28:14.919Z",
+  "gitCommitHash": "d57138e2467762be1babbdc786412324c6605479",
+  "generatedAt": "2026-11-29T21:58:18.221Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "7362353e7191ac3422824eb20cd390c2176b5ba033e3d61b081d3a1ca7f56cda",
+      "contentHash": "cbd58a53e344b2e4698e30cb4ce86be9d0f693b283b671b8eca61d810c8a277f",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 167,
+      "totalLines": 177,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "aa065d89b0a280f02e99d0367ed37ec1f20a48ade800e8a0e7e50618e1686527",
+      "contentHash": "949b718873f6bedcdd826030cd44163d51f3594e1df5fd815cef2a63f76ca493",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1192,
+      "totalLines": 1216,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "9d758b65176de94879098d3410c601a4560d4c620d9da8659a71e62cd99eb220",
+      "contentHash": "28ba213b2856a7f76d5e8abdedcdcff6ecc91386a4dfc0aa37ae5decb84f9d5c",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2923,
+      "totalLines": 2938,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42007,6 +42007,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "contentHash": "001f2f02e92aa5406103217c17579d6dead9f346e2adb7d24aeff3532850ebcb",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 289,
       "hasStructuralAnalysis": false
     }
   }
