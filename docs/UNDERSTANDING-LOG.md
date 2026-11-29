@@ -3,6 +3,18 @@
 Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
 (UTC+07:00), unless an entry explicitly says UTC.
 
+## 2026-11-30 — Hosted Linux assessor capability check
+
+- Reviewed the merged PR #123 CI run `46306337139`: the live Linux BTC
+  assessor isolation smoke completed successfully inside the `offline-tests`
+  job, and the `market-os-btc-assessor-linux-isolation` artifact was published.
+- Recorded the run, job, artifact ID/digest, and scope in
+  `docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json`.
+- This closes the hosted-runner capability check only. It does not prove the
+  owner's Linux target host, GPU/device access, kernel policy, or GPU MPS
+  limits; the local workstation still has no Linux/WSL target. Deployment and
+  authentic local Jev remain open gates.
+
 ## 2026-11-30 — Owner-requested hosted Jev API smoke #4
 
 - Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not
@@ -2871,3 +2883,24 @@ does not authorize a connection; it requires separate date-bound approval.
 - The graph includes the B3.1 eligibility validator, receipt-bound availability
   contract, local Qwen boundary, and this implementation log. No Jev packet
   request or market-data request occurred during the refresh.
+# 2026-11-30 — Owner-requested hosted Jev API smoke #5
+
+- Ran the bounded TypeSafe hosted Jev connectivity CLI using the saved
+  `TYPESAFE_API_KEY`; the value was never printed, persisted, or included in
+  evidence. The request used only the fixed synthetic
+  `btc.connectivity.synthetic-descriptive.v1` payload, model `jev-1.14.0`,
+  paper-only mode, one request, zero retries, and the exact `$0.05` estimate
+  guard.
+- The response was valid after 497 ms with 484 input tokens and 92 output
+  tokens. The local preflight estimate was `$0.0000089775`, and the action was
+  `none`. The redacted evidence is
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json`.
+- Immediate local replay returned `replayed=true`, zero network requests, and
+  zero provider requests. No BTC packet, MiniRAG context, project data, raw
+  provider body, or credential was sent or stored.
+- This is hosted connectivity and replay evidence only. It does not establish
+  local Jev, a BTC B3.1 assessment, calibration, or deployment readiness.
+  Owner sequencing remains a hard gate: complete and verify the local backend
+  end to end before deployment. Keep Qwen separately named and Market OS
+  authoritative for math, probability, calibration, stability, risk, and paper
+  decisions.

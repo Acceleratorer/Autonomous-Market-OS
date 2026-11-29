@@ -1,0 +1,40 @@
+{
+  "schema": "market-os.btc-local-assessor-linux-ci-evidence.v1",
+  "recorded_on": "2026-11-30",
+  "source": {
+    "provider": "GitHub Actions",
+    "repository": "Acceleratorer/Autonomous-Market-OS",
+    "workflow_run_id": 46306337139,
+    "head_sha": "ae37b64b093fd88e95260908d73ffff6ee743137",
+    "pr": 123,
+    "job_id": 141482414644,
+    "job": "offline-tests",
+    "step": "Live Linux BTC assessor isolation smoke",
+    "artifact_id": 15327808596,
+    "artifact_name": "market-os-btc-assessor-linux-isolation",
+    "artifact_size_bytes": 430,
+    "artifact_digest": "sha256:8568b2a64e41cddce51b239eb8551c2d4d50464223bccd90a474d5535d399044"
+  },
+  "verification": {
+    "workflow_status": "completed",
+    "workflow_conclusion": "success",
+    "step_status": "completed",
+    "step_conclusion": "success",
+    "artifact_published": true,
+    "runner_capability_check": "passed"
+  },
+  "scope": {
+    "target": "hosted Linux CI runner",
+    "owner_linux_target_host_verified": false,
+    "owner_gpu_device_verified": false,
+    "authentic_local_jev_verified": false,
+    "provider_packet_egress": false,
+    "paper_only": true,
+    "deployment_ready": false
+  },
+  "limitations": [
+    "This records the hosted runner capability check and its uploaded artifact metadata; it does not prove isolation on the owner's Linux hardware.",
+    "The hosted runner result does not verify GPU device access, GPU MPS limits, driver behavior, or target-host kernel policy.",
+    "The assessor remains the separately named local Qwen runtime, not TypeSafe Jev."
+  ]
+}
