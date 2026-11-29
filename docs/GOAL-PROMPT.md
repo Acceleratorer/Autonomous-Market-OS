@@ -116,6 +116,11 @@ not replace the local backend. Reopen local Jev only if TypeSafe later supplies
 a new written local-use offer and a vendor-authenticated runtime/weight
 manifest.
 
+The current owner sequencing is a hard gate: hosted synthetic Jev API smoke may
+be called now for connectivity and replay evidence, while deployment work stays
+closed until the local backend is complete and verified end to end. This order
+does not promote hosted Jev to a BTC assessor or change the local Qwen identity.
+
 ## Execution rules
 
 1. Inspect live Git state and the B1/B2/B3/B3.1 modules, contracts, evidence,

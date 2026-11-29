@@ -1,5 +1,41 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #5
+
+The saved `TYPESAFE_API_KEY` was present and was used only for the bounded
+synthetic connectivity request; its value was never printed, persisted, or
+included in an evidence artifact. The CLI ran one `jev-1.14.0` request through
+the documented TypeSafe endpoint with the fixed
+`btc.connectivity.synthetic-descriptive.v1` contract, paper-only mode, zero
+retries, and the exact `$0.05` estimate guard. The response was valid after
+497 ms with 484 input tokens and 92 output tokens; the local estimate was
+`$0.0000089775` and the action was `none`.
+
+The immediate read-only replay returned `replayed=true`, zero network
+requests, and zero provider requests. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json).
+It contains no BTC packet, MiniRAG context, project data, raw provider body,
+or credential. This proves hosted connectivity and durable replay only; it
+does not establish local Jev or authorize hosted BTC-packet assessment.
+
+Owner direction remains explicit: finish and verify the local backend
+completely before any deployment work. The hard gate includes pinned runtime
+and model identity, artifact integrity, durable persistence/replay, bounded
+resources, health and egress checks, and typed failure/abstention behavior.
+Keep Qwen separately named and Market OS authoritative for math, probability,
+calibration, stability, risk, and paper decisions.
+
+## Current collaborator checkpoint — 2026-11-30 — hosted Linux assessor capability check
+
+The merged PR #123 CI run `46306337139` passed the live Linux BTC assessor
+isolation smoke and published the small
+`market-os-btc-assessor-linux-isolation` artifact. The durable CI metadata is
+[`btc-local-assessor-linux-ci-2026-11-30.json`](evidence/btc-local-assessor-linux-ci-2026-11-30.json).
+This closes the hosted-runner capability check only. It does not verify the
+owner's Linux target host, GPU/device access, kernel policy, or GPU MPS limits;
+the workstation still has no Linux/WSL target. Keep deployment readiness open
+until the intended target is observed, and keep Qwen separately named from Jev.
+
 ## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #4
 
 The saved `TYPESAFE_API_KEY` was present in the process and was never printed,
