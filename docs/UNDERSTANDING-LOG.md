@@ -3,6 +3,21 @@
 Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
 (UTC+07:00), unless an entry explicitly says UTC.
 
+## 2026-11-30 — Pinned Windows local-assessor rerun
+
+- Ran the synthetic contradiction packet with the pinned CPython 3.11.18
+  runtime and current Windows AppContainer local Qwen assessor. Health showed
+  zero network capabilities and enforced 25% CPU/6 GiB Job Object limits.
+- The 72.1-second assessment returned typed unsupported support labels,
+  contradiction agreement labels, and packet-level abstention. Both Market OS
+  eligibility flags remained false; the result is advisory and uncalibrated.
+- Persisted replay returned `verified` with zero network requests and zero
+  inference calls. Redacted evidence is
+  `docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json`.
+- The packet was synthetic and local, no hosted Jev request occurred, and Qwen
+  remains explicitly separate from Jev. Linux target isolation, authentic
+  local Jev, real-market packets, calibration, and deployment remain open.
+
 ## 2026-11-30 — Owner-requested hosted Jev API smoke #6
 
 - Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not

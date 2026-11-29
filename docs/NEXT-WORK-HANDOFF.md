@@ -1,5 +1,29 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — pinned Windows local-assessor rerun
+
+The pinned CPython 3.11.18 runtime reran the synthetic contradiction packet
+through the Windows AppContainer local assessor. Health reported
+`local_qwen_evidence_assessor`, `Qwen/Qwen3-4B-GGUF`, `llama.cpp-b12478`, zero
+network capabilities, and enforced 25% CPU/6 GiB Job Object limits. The
+assessment completed in 72.1 seconds with typed `unsupported` support labels,
+typed `contradiction` agreement labels, and packet-level `abstain`; its
+`eligible_for_market_fusion` and `eligible_for_paper_decision` flags were both
+false.
+
+The persisted run replayed as `verified` with zero network requests and zero
+inference calls. Redacted evidence is
+[`btc-local-assessor-current-synthetic-assessment-2026-11-30.json`](evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json).
+The packet and MiniRAG context were synthetic and local; no hosted Jev request
+was made. Qwen remains separately named and is not Jev.
+
+This closes a current Windows synthetic rerun check only. Linux target-host
+isolation remains unverified because WSL is not installed on the workstation;
+authentic local Jev, real-market prospective packets, calibration, and
+deployment readiness remain open. Continue with a supported Linux target check
+when one is available, while preserving the local-backend-before-deployment
+gate.
+
 ## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #6
 
 The saved `TYPESAFE_API_KEY` was present and was used only for the bounded
