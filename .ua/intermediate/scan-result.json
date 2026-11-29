@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 166,
+      "sizeLines": 176,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1191,
+      "sizeLines": 1215,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2922,
+      "sizeLines": 2937,
       "fileCategory": "docs"
     },
     {
@@ -2043,6 +2043,12 @@
       "path": "docs/evidence/btc-local-assessor-current-main-verification-2026-11-27.json",
       "language": "json",
       "sizeLines": 68,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "language": "json",
+      "sizeLines": 288,
       "fileCategory": "config"
     },
     {
@@ -4380,7 +4386,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 725,
+  "totalFiles": 726,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4860,6 +4866,7 @@
     "docs/evidence/btc-local-artifact-integrity-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json": [],
     "docs/evidence/btc-local-assessor-current-main-verification-2026-11-27.json": [],
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-gpu-resource-observation-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json": [],
@@ -5747,5 +5754,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "10b597304558c4858c0a9c18f2cb0b5aa8de39e73f45513d92acb82cf868db86"
+  "contentDigest": "2548ae31493a385055da6e860fdf5a2ae5baaefb5f5cc1e454fcb149690d54e1"
 }
