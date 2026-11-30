@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 210,
+      "sizeLines": 220,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1303,
+      "sizeLines": 1325,
       "fileCategory": "docs"
     },
     {
@@ -2334,6 +2334,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json",
+      "language": "json",
+      "sizeLines": 52,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
       "language": "json",
       "sizeLines": 78,
@@ -3266,7 +3272,7 @@
     {
       "path": "market_os/btc_connectivity.py",
       "language": "python",
-      "sizeLines": 1110,
+      "sizeLines": 1111,
       "fileCategory": "code"
     },
     {
@@ -4428,7 +4434,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 733,
+  "totalFiles": 734,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4956,6 +4962,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": [],
@@ -5805,5 +5812,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "ffcefe06fd597aac3d69f170df5a274bf205d1fc005ca5b733210ae5947a8b9e"
+  "contentDigest": "b3116a63ca5ce2cb3f9c4fdb0cc973437464e3235fb6c1bd1828b1ccf04df68b"
 }
