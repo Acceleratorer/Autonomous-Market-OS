@@ -1,5 +1,20 @@
 # Understanding log
 
+## 2026-12-01 — Owner-requested hosted Jev API smoke #16
+
+- Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not
+  printed, persisted, or included in project evidence.
+- Ran one bounded synthetic `jev-1.14.0` request through the documented
+  TypeSafe endpoint with paper-only mode, zero retries, and the exact `$0.05`
+  estimate guard. The response was valid after 448 ms; the local estimate was
+  `$0.0000089775`.
+- Immediate immutable replay returned zero network requests and zero provider
+  requests. No BTC packet, MiniRAG context, project data, raw provider body,
+  or credential was stored or transmitted. Redacted evidence is
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json`.
+- This is hosted connectivity evidence only. It does not establish local Jev,
+  qualify B3.1, or relax the mandatory local-backend-before-deployment gate.
+
 ## 2026-11-30 — Owner-requested hosted Jev API smoke #15
 
 - Ran one bounded synthetic `jev-1.14.0` request through the system Python

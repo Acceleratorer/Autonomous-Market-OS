@@ -148,6 +148,15 @@ not replace the local backend. Reopen local Jev only if TypeSafe later supplies
 a new written local-use offer and a vendor-authenticated runtime/weight
 manifest.
 
+The current owner instruction adds an explicit sequencing gate: hosted Jev API
+calls may be used now only for bounded synthetic connectivity tests through the
+existing paper-only seam. The production path must still finish the local
+backend completely before deployment. That local gate includes pinned
+runtime/model identity, artifact integrity, durable persistence and replay,
+bounded resources, health and egress checks, and typed failure/abstention
+behavior. A hosted Jev response never qualifies a BTC packet and never
+substitutes for the local backend.
+
 - On 2026-11-30, hosted Jev smoke #9 was run through the same bounded
   synthetic connectivity seam using the saved `TYPESAFE_API_KEY`. It was one
   valid `jev-1.14.0` request with zero retries, 845 ms latency, and the exact
