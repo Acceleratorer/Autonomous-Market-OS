@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "4e4c4004c4d1c52452cfdaf2e4aac7bd93d97009",
-  "generatedAt": "2026-11-30T08:44:44.267Z",
+  "gitCommitHash": "37e2a0b797724a0173a4dbb463ce567ebeb8c39d",
+  "generatedAt": "2026-11-30T14:43:31.972Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -2398,12 +2398,12 @@
     },
     "apps/gateway/README.md": {
       "filePath": "apps/gateway/README.md",
-      "contentHash": "998338f6080ff50631d8b11d123f86767b938503bac4c22edab41d56a7d2be58",
+      "contentHash": "c77384785670fec6641a36eb97d326a6e4f434aa8a933e487bf7c9859d788417",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 8,
+      "totalLines": 12,
       "hasStructuralAnalysis": false
     },
     "apps/gateway/__init__.py": {
@@ -2466,12 +2466,12 @@
     },
     "apps/web/README.md": {
       "filePath": "apps/web/README.md",
-      "contentHash": "201c21956277490a35edf04902deaacfddede12aa9b18354621acda5959aa1bd",
+      "contentHash": "87c7dcbfa43eb2d2573f1d8e288d0a8ccd3b11229c99f07f0d34fdd2704e7297",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 45,
+      "totalLines": 50,
       "hasStructuralAnalysis": false
     },
     "apps/web/next-operator/AGENTS.md": {
@@ -4740,7 +4740,7 @@
     },
     "deploy/docker/python.Dockerfile": {
       "filePath": "deploy/docker/python.Dockerfile",
-      "contentHash": "80ae419298dba42f2baf37f1a7b74847f6dbebffb8c267cc08dc44d75229dac3",
+      "contentHash": "c9064759dced0db79bbc34b9878f82d4c0b99e322ea79c468c02b51058b3b904",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -4870,7 +4870,7 @@
     },
     "deploy/u5-5/market-os-python.service": {
       "filePath": "deploy/u5-5/market-os-python.service",
-      "contentHash": "39a1aaa26493fd2c23e0335fc2e57865edc12e7a47e45725805611a22b9bae8a",
+      "contentHash": "d9c7d90fb4f8d673883651f2cc69eaa27ad9e14b61fd587c695544d8a3df3dde",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -5120,12 +5120,12 @@
     },
     "docker-compose.yml": {
       "filePath": "docker-compose.yml",
-      "contentHash": "a23a59058669a40be6c3e0d7a46bf85df817d2463036c2e6941ba6c9a667b226",
+      "contentHash": "ec37a0c3eb3cae19a45f146fd91fb7c43822afe734e4e27523f7f0205c1e06cf",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 183,
+      "totalLines": 184,
       "hasStructuralAnalysis": false
     },
     "docs/APP-SURFACES-CONTRACT.md": {
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "7676e271478208b4b77a7f49a7f5de4bb75755a766a6d55357f7308aa784a11a",
+      "contentHash": "6216c7424cdee19d3a8ebc1c4cbb156a650e37515ceef182a844a65780b0e534",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 192,
+      "totalLines": 204,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "49523fec4efda170eac62816db5ed51cc3bface78dc54459966f9d7c51ecb3ee",
+      "contentHash": "031c919c9a05234a99e50f2cab0ef34a20f41286bbcfa0defc39d25851584ea5",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1273,
+      "totalLines": 1290,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "28ba213b2856a7f76d5e8abdedcdcff6ecc91386a4dfc0aa37ae5decb84f9d5c",
+      "contentHash": "7664b429cab19fb483b51ee07ea8754ccc1a1b645d8b386c62586303ef80efe4",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2938,
+      "totalLines": 2951,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -9634,7 +9634,7 @@
     },
     "market_os/api.py": {
       "filePath": "market_os/api.py",
-      "contentHash": "6f433e36045e1c4e6e6626784a5d18267547153357cd1ec248004d88438813e2",
+      "contentHash": "d69e366075e04a17cd51912b026748644ff3227ff568cbf04dbc07c1211b042c",
       "functions": [
         {
           "name": "_parse_page_limit",
@@ -9779,11 +9779,12 @@
             "request_timeout",
             "service_log_path",
             "connected_access",
-            "metrics"
+            "metrics",
+            "deployment_mode"
           ],
           "returnType": "None",
           "exported": true,
-          "lineCount": 42
+          "lineCount": 61
         }
       ],
       "classes": [
@@ -9990,7 +9991,7 @@
         "make_handler",
         "serve"
       ],
-      "totalLines": 1790,
+      "totalLines": 1809,
       "hasStructuralAnalysis": true
     },
     "market_os/b310_synthetic_server.py": {
@@ -15596,14 +15597,14 @@
     },
     "market_os/cli.py": {
       "filePath": "market_os/cli.py",
-      "contentHash": "d09703a48a5c44dce0c1937540e4c8312b70e177c3b7abf9d6ef4d12b7beaad7",
+      "contentHash": "ece45b75fe2a629fc0f91e2bb11f09610db123b0f7b1b05404dcca534126f944",
       "functions": [
         {
           "name": "build_parser",
           "params": [],
           "returnType": "argparse.ArgumentParser",
           "exported": true,
-          "lineCount": 255
+          "lineCount": 261
         },
         {
           "name": "main",
@@ -15612,7 +15613,7 @@
           ],
           "returnType": "int",
           "exported": true,
-          "lineCount": 542
+          "lineCount": 543
         }
       ],
       "classes": [],
@@ -15682,7 +15683,7 @@
         "build_parser",
         "main"
       ],
-      "totalLines": 820,
+      "totalLines": 827,
       "hasStructuralAnalysis": true
     },
     "market_os/contracts.py": {
@@ -16363,7 +16364,7 @@
     },
     "market_os/deployment/wrapper.py": {
       "filePath": "market_os/deployment/wrapper.py",
-      "contentHash": "69fd30dfd10f9e056d9a869b966b7f5ce2da79ab30225298cb4831d87469952c",
+      "contentHash": "6353700dc2a2edddba93f117bce55807e0bfe394b222df792f69315218475c26",
       "functions": [
         {
           "name": "_within",
@@ -16457,7 +16458,7 @@
           ],
           "properties": [],
           "exported": true,
-          "lineCount": 84
+          "lineCount": 85
         }
       ],
       "imports": [
@@ -16551,12 +16552,12 @@
         "BoundedService",
         "config_from_environment"
       ],
-      "totalLines": 222,
+      "totalLines": 223,
       "hasStructuralAnalysis": true
     },
     "market_os/deployment_probe.py": {
       "filePath": "market_os/deployment_probe.py",
-      "contentHash": "219e93c1e86d3cf344c6f0e84c3b996a044a73f75e0bdf73f9824c6340456a83",
+      "contentHash": "98e030e28c53d2ec2b3a44298ed3019f9079512a4ad65fbacca47b1cc32bac5f",
       "functions": [
         {
           "name": "_request",
@@ -16586,7 +16587,7 @@
           ],
           "returnType": "subprocess.Popen[str]",
           "exported": true,
-          "lineCount": 14
+          "lineCount": 15
         },
         {
           "name": "_wait_ready",
@@ -16811,7 +16812,7 @@
         "run_probe",
         "main"
       ],
-      "totalLines": 258,
+      "totalLines": 259,
       "hasStructuralAnalysis": true
     },
     "market_os/evaluation_protocol.py": {
@@ -26492,7 +26493,7 @@
     },
     "market_os/tests/test_app_surfaces.py": {
       "filePath": "market_os/tests/test_app_surfaces.py",
-      "contentHash": "ed9400cccb7e1ecc0080d27020896bd289088599b478f099a26014085b83e34c",
+      "contentHash": "f0c4a2348fd579bb152f79f590433ffe1e3cb55382ad45b53cfb6a051358e41c",
       "functions": [
         {
           "name": "test_cli_surface_delegates_to_canonical_parser",
@@ -26507,6 +26508,22 @@
           "returnType": "None",
           "exported": true,
           "lineCount": 6
+        },
+        {
+          "name": "test_direct_gateway_requires_local_backend_gate",
+          "params": [
+            "monkeypatch"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "test_gateway_entrypoint_fails_closed_before_listener",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 11
         },
         {
           "name": "test_web_artifact_source_matches_legacy_preview",
@@ -26544,15 +26561,29 @@
           "specifiers": [
             "sys"
           ]
+        },
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "market_os.deployment.wrapper",
+          "specifiers": [
+            "DeploymentConfigError"
+          ]
         }
       ],
       "exports": [
         "test_cli_surface_delegates_to_canonical_parser",
         "test_gateway_surface_delegates_without_renaming_canonical_module",
+        "test_direct_gateway_requires_local_backend_gate",
+        "test_gateway_entrypoint_fails_closed_before_listener",
         "test_web_artifact_source_matches_legacy_preview",
         "test_web_artifact_packaging_is_exact_and_deterministic"
       ],
-      "totalLines": 69,
+      "totalLines": 94,
       "hasStructuralAnalysis": true
     },
     "market_os/tests/test_btc_assessor_linux_isolation.py": {
@@ -38286,7 +38317,7 @@
     },
     "market_os/tests/test_workflow.py": {
       "filePath": "market_os/tests/test_workflow.py",
-      "contentHash": "c05eab9ddf601549b4483b8c1d21d040a7c482241a0c39de6b5ef3167789bc45",
+      "contentHash": "de4bc9251897934e9e85e62c1721eb672380cda86e4040d9bd6a131725ad5b52",
       "functions": [
         {
           "name": "test_vertical_slice_persists_citations_backtest_paper_plan_and_events",
@@ -38519,6 +38550,16 @@
           "lineCount": 12
         },
         {
+          "name": "test_production_service_fails_before_opening_listener",
+          "params": [
+            "monkeypatch",
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
           "name": "test_service_startup_recovers_abandoned_run",
           "params": [
             "tmp_path"
@@ -38644,9 +38685,10 @@
         "test_service_rejects_deeply_nested_json_with_a_client_error",
         "test_service_rejects_non_loopback_bind",
         "test_service_recovers_before_opening_listener",
+        "test_production_service_fails_before_opening_listener",
         "test_service_startup_recovers_abandoned_run"
       ],
-      "totalLines": 531,
+      "totalLines": 542,
       "hasStructuralAnalysis": true
     },
     "market_os/tool_registry_report.py": {
@@ -42089,6 +42131,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 41,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json",
+      "contentHash": "6d67a39a54a3afea2f476de465af78bda6f762ac11b0c1f5c925c84a0fe54276",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 38,
       "hasStructuralAnalysis": false
     }
   }

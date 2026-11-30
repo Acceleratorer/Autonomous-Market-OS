@@ -374,7 +374,7 @@
     {
       "path": "apps/gateway/README.md",
       "language": "markdown",
-      "sizeLines": 7,
+      "sizeLines": 11,
       "fileCategory": "docs"
     },
     {
@@ -392,7 +392,7 @@
     {
       "path": "apps/web/README.md",
       "language": "markdown",
-      "sizeLines": 44,
+      "sizeLines": 49,
       "fileCategory": "docs"
     },
     {
@@ -782,7 +782,7 @@
     {
       "path": "docker-compose.yml",
       "language": "yaml",
-      "sizeLines": 182,
+      "sizeLines": 183,
       "fileCategory": "infra"
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 191,
+      "sizeLines": 203,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1272,
+      "sizeLines": 1289,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2937,
+      "sizeLines": 2950,
       "fileCategory": "docs"
     },
     {
@@ -2358,6 +2358,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json",
+      "language": "json",
+      "sizeLines": 37,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
       "language": "json",
       "sizeLines": 77,
@@ -3110,7 +3116,7 @@
     {
       "path": "market_os/api.py",
       "language": "python",
-      "sizeLines": 1789,
+      "sizeLines": 1808,
       "fileCategory": "code"
     },
     {
@@ -3326,7 +3332,7 @@
     {
       "path": "market_os/cli.py",
       "language": "python",
-      "sizeLines": 819,
+      "sizeLines": 826,
       "fileCategory": "code"
     },
     {
@@ -3344,13 +3350,13 @@
     {
       "path": "market_os/deployment/wrapper.py",
       "language": "python",
-      "sizeLines": 221,
+      "sizeLines": 222,
       "fileCategory": "code"
     },
     {
       "path": "market_os/deployment_probe.py",
       "language": "python",
-      "sizeLines": 257,
+      "sizeLines": 258,
       "fileCategory": "code"
     },
     {
@@ -3824,7 +3830,7 @@
     {
       "path": "market_os/tests/test_app_surfaces.py",
       "language": "python",
-      "sizeLines": 68,
+      "sizeLines": 93,
       "fileCategory": "code"
     },
     {
@@ -4232,7 +4238,7 @@
     {
       "path": "market_os/tests/test_workflow.py",
       "language": "python",
-      "sizeLines": 530,
+      "sizeLines": 541,
       "fileCategory": "code"
     },
     {
@@ -4416,7 +4422,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 731,
+  "totalFiles": 732,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4948,6 +4954,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": [],
     "docs/evidence/local-exit-gate.json": [],
     "docs/evidence/m1.10-openharness-blockers.json": [],
@@ -5362,7 +5369,9 @@
       "market_os/strategy.py",
       "market_os/strategy_replay.py"
     ],
-    "market_os/tests/test_app_surfaces.py": [],
+    "market_os/tests/test_app_surfaces.py": [
+      "market_os/deployment/wrapper.py"
+    ],
     "market_os/tests/test_btc_assessor_linux_isolation.py": [
       "market_os/btc_assessor_linux_isolation.py"
     ],
@@ -5789,5 +5798,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "683ab27a9006ec3a79e5201f38b5f435197519fafec2d192212be5dc51f23afa"
+  "contentDigest": "529003fc3cbf064a8bdead7f6673a2c2c53f4a0db762ffdfb7d51eced7d0b5ff"
 }
