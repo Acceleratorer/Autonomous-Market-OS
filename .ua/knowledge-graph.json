@@ -31,7 +31,7 @@
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
     "analyzedAt": "2026-11-30T18:00:24.487Z",
-    "gitCommitHash": "c437b7e1e975beb1939154a2f45e1842669c742d"
+    "gitCommitHash": "5c70535532faaddd829b59367a57dbff2c4802f5"
   },
   "nodes": [
     {

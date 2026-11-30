@@ -127,6 +127,18 @@ never grant execution or risk authority.
   isolation, real-market packets, calibration, authentic local Jev, and
   deployment readiness remain open.
 
+- On 2026-11-30, the pinned CPython 3.11.18 Windows runtime was invoked
+  correctly for a fresh synthetic local-assessor rerun. Health was `healthy`
+  with zero AppContainer network capabilities and enforced 25% CPU/6 GiB Job
+  Object limits. Run `e672c063c2409dedbf771310295b451c` completed in 69.2 s,
+  returned typed support `unsupported`/`supported`, agreement
+  `contradiction`/`agreement`, and packet-level `abstained`; replay verified
+  zero network requests and zero inference calls. Evidence is in
+  `docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json`.
+  This is Windows synthetic evidence only; Qwen is not Jev and Linux target
+  isolation, prospective packets, calibration, authentic local Jev, and
+  deployment readiness remain open.
+
 ## Objective
 
 Continue from the live `main` state; U6.4-F and U7-P are closed. Prioritize the
