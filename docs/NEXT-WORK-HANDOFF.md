@@ -1,5 +1,27 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #12 transport failure
+
+The saved `TYPESAFE_API_KEY` was present and used only for one bounded,
+synthetic `jev-1.14.0` connectivity request. The request used the exact
+`$0.05` estimate guard, paper-only mode, one request, and zero retries, but no
+provider response was received; the adapter recorded a typed `transport`
+failure. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json).
+
+The immutable local replay returned `replayed=true`, zero network requests,
+and zero provider requests. No BTC packet, MiniRAG context, project data, raw
+provider body, or credential was stored or transmitted. Hosted Jev remains an
+optional connectivity test seam; this transient transport result does not
+establish local Jev or change the production gate.
+
+The owner goal keeps the order explicit: complete and verify the local backend
+fully before deployment or any hosted packet assessment. That gate includes
+pinned runtime/model identity, artifact integrity, durable persistence and
+replay, bounded resources, health and egress checks, and typed
+failure/abstention behavior. Qwen remains separately named and Market OS owns
+math, probability, calibration, stability, risk, and paper decisions.
+
 ## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #10
 
 The saved `TYPESAFE_API_KEY` was used only for one bounded synthetic

@@ -1018,7 +1018,8 @@ class ConnectivityStore:
 
 
 def _probe_id(mode: str, operation: str, request_fingerprint: str | None) -> str:
-    return f"connectivity-{_sha({"mode": mode, "operation": operation, "request": request_fingerprint})[:20]}"
+    identity = {"mode": mode, "operation": operation, "request": request_fingerprint}
+    return f"connectivity-{_sha(identity)[:20]}"
 
 
 def offline_probe(adapter: FixtureConnectivityAdapter) -> ProbeRecord:

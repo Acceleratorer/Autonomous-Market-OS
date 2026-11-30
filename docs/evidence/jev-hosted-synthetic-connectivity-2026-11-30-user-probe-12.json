@@ -1,0 +1,52 @@
+{
+  "schema": "market-os.jev-hosted-synthetic-connectivity-evidence.v1",
+  "recorded_at": "2026-11-30T15:57:53.564Z",
+  "purpose": "Owner-requested bounded hosted Jev API smoke while the local-backend-before-deployment gate remains open.",
+  "provider": "TypeSafe",
+  "deployment": "hosted_api",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "request_count": 1,
+  "retry_count": 0,
+  "request": {
+    "model": "jev-1.14.0",
+    "question_version": "btc.connectivity.synthetic-descriptive.v1",
+    "request_fingerprint": "7bc4b7cc84e948de5f266ff35091f6d4249df087a9b37affaa2d770eaaf11cef"
+  },
+  "response": {
+    "validation_status": "not_received",
+    "response_fingerprint": null,
+    "latency_ms": 211,
+    "usage": null,
+    "answers": null
+  },
+  "error": {
+    "code": "transport",
+    "message": "provider connection failed",
+    "status": null,
+    "retryable": true
+  },
+  "replay": {
+    "replayed": true,
+    "network_requests": 0,
+    "provider_requests": 0,
+    "replay_fingerprint": "fc0788f24d131ebb933a3ad869bdc3efe11127c930e27a6f7dc63da8e6603d14"
+  },
+  "boundary": {
+    "synthetic_only": true,
+    "btc_packet_transmitted": false,
+    "minirag_context_transmitted": false,
+    "project_data_transmitted": false,
+    "api_key_recorded": false,
+    "local_runtime_verified": false,
+    "production_readiness_established": false,
+    "output_used_for_local_model_training_or_tuning": false,
+    "paper_only": true,
+    "action": "none"
+  },
+  "limitations": [
+    "This records one authenticated hosted Jev transport attempt and its local replay only; no provider response was received.",
+    "The failed synthetic request is not a BTC B3.1 evidence assessment, a return probability, a calibration result, or a trading signal.",
+    "No raw credential, raw provider response body, or BTC packet is stored in this evidence artifact.",
+    "Production remains gated until the local backend is complete and verified end to end."
+  ]
+}

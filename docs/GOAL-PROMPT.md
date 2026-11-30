@@ -163,13 +163,23 @@ manifest.
   `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json`.
   This remains hosted connectivity evidence only and does not establish local
   Jev, qualify a BTC packet, or relax the local-backend-before-deployment gate.
+- On 2026-11-30, hosted Jev smoke #12 was attempted through the same bounded
+  synthetic connectivity seam using the saved `TYPESAFE_API_KEY`. It used one
+  request, zero retries, paper-only mode, and the exact `$0.05` estimate guard,
+  but no provider response was received and the adapter recorded a typed
+  `transport` failure. Its immutable local replay returned zero network and
+  provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json`.
+  This is a connectivity failure record only; it does not establish local Jev,
+  qualify a BTC packet, or relax the local-backend-before-deployment gate.
 - The shared service startup seam now carries the local-backend gate through
   `market_os.cli`, `apps.gateway`, and `market_os.api.serve`. Production is the
   default and fails before listener/process startup while the gate is open;
   deployment probes pass explicit `preflight` mode.
 The current owner sequencing is a hard gate: hosted synthetic Jev API smoke may
-be called now for connectivity and replay evidence, while every deployment
-step stays closed until the local backend is complete and verified end to end.
+be called now for bounded connectivity and replay evidence, while every
+deployment step and hosted packet-assessment path stays closed until the local
+backend is complete and verified end to end.
 The local gate must cover pinned runtime/model identity, artifact integrity,
 durable persistence and replay, bounded resources, health and egress checks,
 and typed failure/abstention behavior. This order does not promote hosted Jev
