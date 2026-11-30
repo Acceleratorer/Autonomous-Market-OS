@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "872281245b4e5237ba2aa1226f5fe387d5a3a814",
-  "generatedAt": "2026-11-30T16:28:08.338Z",
+  "gitCommitHash": "7ce8558a6a11c836ac05ba592fdb366f201d4880",
+  "generatedAt": "2026-11-30T16:40:44.094Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "be540a31887bff228ffe38d81d8f3aa27d826f2498103b8136b6c860f4714634",
+      "contentHash": "458f12d2054a50df2614094279178ddd3ec7684f8e39c69be1d96ddbd20594f4",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 231,
+      "totalLines": 240,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "c43baf7501a03df364dd309053a8d948a52cca3b8780fa639264b698b50e0393",
+      "contentHash": "e7e63f63479ff5e3260e2efd808b9f2836bfbfbe3aa6492db0b0b35ee0d77e79",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1341,
+      "totalLines": 1358,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -42171,6 +42171,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json",
+      "contentHash": "f908c7e7371c964b9684b5964fd4ab4bf6b0d4261f2a53f73dc396b1b025664a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 18,
       "hasStructuralAnalysis": false
     }
   }
