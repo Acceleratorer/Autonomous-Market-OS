@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-30T18:00:24.487Z",
-    "gitCommitHash": "5c70535532faaddd829b59367a57dbff2c4802f5"
+    "analyzedAt": "2026-11-30T18:10:28.951Z",
+    "gitCommitHash": "edf0f797682227f1c825984e15ce53db633b92ed"
   },
   "nodes": [
     {
@@ -28994,7 +28994,8 @@
       "filePath": "market_os/deployment/wrapper.py",
       "summary": "Analyzed wrapper.py.",
       "tags": [
-        "code"
+        "code",
+        "tested"
       ],
       "complexity": "moderate"
     },
@@ -39709,21 +39710,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/GOAL-PROMPT.md",
-      "type": "document",
-      "name": "GOAL-PROMPT.md",
-      "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Continuation prompt defining the quantitative BTC research north star, hosted-only Jev boundary, local assessor deployment gate, execution rules, and reporting requirements.",
-      "tags": [
-        "documentation",
-        "project-governance",
-        "btc-research",
-        "jev",
-        "deployment-gate"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -39800,6 +39786,20 @@
         "config"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/GOAL-PROMPT.md",
+      "type": "document",
+      "name": "GOAL-PROMPT.md",
+      "filePath": "docs/GOAL-PROMPT.md",
+      "summary": "Continuation prompt defining the quantitative BTC research goal and local-backend sequencing gate.",
+      "tags": [
+        "documentation",
+        "project-governance",
+        "btc-research",
+        "jev"
+      ],
+      "complexity": "complex"
     }
   ],
   "edges": [

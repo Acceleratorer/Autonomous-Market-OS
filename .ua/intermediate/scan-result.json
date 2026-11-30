@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 266,
+      "sizeLines": 278,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1408,
+      "sizeLines": 1426,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2992,
+      "sizeLines": 3011,
       "fileCategory": "docs"
     },
     {
@@ -2072,7 +2072,7 @@
     {
       "path": "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
       "language": "json",
-      "sizeLines": 99,
+      "sizeLines": 98,
       "fileCategory": "config"
     },
     {
@@ -2096,7 +2096,7 @@
     {
       "path": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
       "language": "json",
-      "sizeLines": 152,
+      "sizeLines": 176,
       "fileCategory": "config"
     },
     {
@@ -3398,7 +3398,7 @@
     {
       "path": "market_os/deployment/wrapper.py",
       "language": "python",
-      "sizeLines": 222,
+      "sizeLines": 254,
       "fileCategory": "code"
     },
     {
@@ -3980,7 +3980,7 @@
     {
       "path": "market_os/tests/test_deployment_wrapper.py",
       "language": "python",
-      "sizeLines": 68,
+      "sizeLines": 84,
       "fileCategory": "code"
     },
     {
@@ -4470,7 +4470,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 739,
+  "totalFiles": 740,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4954,6 +4954,7 @@
     "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json": [],
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-gpu-resource-observation-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json": [],
@@ -5853,6 +5854,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "101d16e4d5d73ea08381d2110cbb31462ce9dcd51770ef2bbc28256153fbc358",
+  "contentDigest": "3f7f6b3b51338b0eba0d242620a94ca7f77d6042ebceb2364ce74acaabdec10c",
   "filesScanned": 740
 }
