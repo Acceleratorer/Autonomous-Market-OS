@@ -191,6 +191,24 @@ manifest.
   `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json`.
   This confirms hosted connectivity only; it does not establish local Jev,
   qualify a BTC packet, or relax the local-backend-before-deployment gate.
+- On 2026-11-30, the owner-requested hosted Jev smoke #15 succeeded through
+  the system Python 3.12 connectivity runtime. It used one synthetic
+  `jev-1.14.0` request, zero retries, paper-only mode, and the exact `$0.05`
+  estimate guard; TypeSafe returned a valid response after 465 ms. Local
+  replay returned zero network and provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json`.
+  This is hosted connectivity evidence only. It does not send BTC or MiniRAG
+  context, establish local Jev, or relax the requirement to finish and verify
+  the local backend completely before production deployment.
+- On 2026-11-30, the pinned Windows local Qwen assessor completed a fresh
+  synthetic B3.1 packet run. It returned typed support and contradiction labels
+  plus packet abstention, remained advisory-only and ineligible for Market OS
+  fusion or paper decisions, and replayed with zero network requests and zero
+  inference calls. Evidence is in
+  `docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json`.
+  This verifies another Windows synthetic local-assessor run only; Qwen is not
+  Jev, and Linux isolation, authentic local Jev, prospective market packets,
+  calibration, and deployment readiness remain open.
 - The shared service startup seam now carries the local-backend gate through
   `market_os.cli`, `apps.gateway`, and `market_os.api.serve`. Production is the
   default and fails before listener/process startup while the gate is open;

@@ -1,5 +1,39 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #15 valid
+
+The owner-requested bounded hosted Jev smoke ran through the system Python
+3.12 connectivity runtime using the saved `TYPESAFE_API_KEY`. It sent one
+synthetic `jev-1.14.0` request, used paper-only mode, zero retries, and the
+exact `$0.05` estimate guard. TypeSafe returned a valid response after 465 ms;
+the local estimate was `$0.0000089775`. Evidence is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json).
+
+The immutable local replay returned `replayed=true` with zero network and
+provider requests. No BTC packet, MiniRAG context, project data, raw provider
+body, or credential was stored or transmitted. This confirms the hosted API
+connectivity seam only. It does not establish local Jev, qualify B3.1, or
+relax the hard requirement to complete and verify the local backend before
+production deployment. The pinned local-assessor egress rule remains
+unchanged.
+
+## Current collaborator checkpoint — 2026-11-30 — pinned local Qwen continuation run
+
+The pinned CPython 3.11.18 Windows local assessor completed a fresh synthetic
+B3.1 packet run. The assessor identity remained
+`local_qwen_evidence_assessor` with Qwen/Qwen3-4B-GGUF and llama.cpp-b12478;
+the typed result was packet-level `abstained`, with support labels
+`unsupported`/`supported` and agreement labels `contradiction`/`agreement`.
+The result remained advisory-only and ineligible for Market OS fusion or paper
+decisions. Evidence is
+[`btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json`](evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json).
+
+The persisted run replayed as `verified` with zero network requests and zero
+inference calls. Current health reported Windows AppContainer zero network
+capabilities plus Windows Job Object limits of 25% CPU and 6 GiB commit. The
+packet and citations were synthetic and local; no hosted Jev call occurred.
+Qwen remains explicitly not Jev.
+
 ## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #14 valid from connectivity runtime
 
 The bounded hosted Jev smoke was retried with the system Python connectivity
