@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "37e2a0b797724a0173a4dbb463ce567ebeb8c39d",
-  "generatedAt": "2026-11-30T14:43:31.972Z",
+  "gitCommitHash": "e0b955697117a2cb4743a4ea08755190890cbf7d",
+  "generatedAt": "2026-11-30T15:20:15.818Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -1556,7 +1556,7 @@
     },
     "apps/desktop/electron/scripts/smoke-artifact.cjs": {
       "filePath": "apps/desktop/electron/scripts/smoke-artifact.cjs",
-      "contentHash": "4f6d05f768104267610d650e6013f14dc2760b039010165fab3a589e5204a6e2",
+      "contentHash": "51175406b60cc303de3e7e53f13b9c363076cd9fe16c91e20d899007ee344814",
       "functions": [
         {
           "name": "fail",
@@ -1635,13 +1635,13 @@
           "name": "main",
           "params": [],
           "exported": false,
-          "lineCount": 109
+          "lineCount": 112
         }
       ],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 222,
+      "totalLines": 225,
       "hasStructuralAnalysis": true
     },
     "apps/desktop/electron/scripts/uninstall-portable.cjs": {
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "6216c7424cdee19d3a8ebc1c4cbb156a650e37515ceef182a844a65780b0e534",
+      "contentHash": "3f558da3959a6c79452c1f94ef99f4a09d7246912112f20d8af662331bac0464",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 204,
+      "totalLines": 211,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "031c919c9a05234a99e50f2cab0ef34a20f41286bbcfa0defc39d25851584ea5",
+      "contentHash": "cbc7c931601455884b300de5697e3eb6804e070c4da8e5d4caefe3f8e0d981b0",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1290,
+      "totalLines": 1304,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "7664b429cab19fb483b51ee07ea8754ccc1a1b645d8b386c62586303ef80efe4",
+      "contentHash": "2c6e3953ec13c18eeccedea831099ffaa47d099f488d65bb6cc4624d0450817e",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2951,
+      "totalLines": 2964,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42141,6 +42141,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 38,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
+      "contentHash": "12614c475ecc54dd52e89edff211849fc417ddb461da65b0c3444f725b85ce52",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 17,
       "hasStructuralAnalysis": false
     }
   }

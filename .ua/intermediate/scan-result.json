@@ -266,7 +266,7 @@
     {
       "path": "apps/desktop/electron/scripts/smoke-artifact.cjs",
       "language": "javascript",
-      "sizeLines": 221,
+      "sizeLines": 224,
       "fileCategory": "code"
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 203,
+      "sizeLines": 210,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1289,
+      "sizeLines": 1303,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2950,
+      "sizeLines": 2963,
       "fileCategory": "docs"
     },
     {
@@ -2325,6 +2325,12 @@
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
       "language": "json",
       "sizeLines": 77,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
+      "language": "json",
+      "sizeLines": 16,
       "fileCategory": "config"
     },
     {
@@ -4422,7 +4428,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 732,
+  "totalFiles": 733,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4949,6 +4955,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": [],
@@ -5798,5 +5805,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "529003fc3cbf064a8bdead7f6673a2c2c53f4a0db762ffdfb7d51eced7d0b5ff"
+  "contentDigest": "ffcefe06fd597aac3d69f170df5a274bf205d1fc005ca5b733210ae5947a8b9e"
 }

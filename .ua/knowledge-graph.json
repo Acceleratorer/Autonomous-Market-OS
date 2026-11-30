@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-30T14:43:31.234Z",
-    "gitCommitHash": "37e2a0b797724a0173a4dbb463ce567ebeb8c39d"
+    "analyzedAt": "2026-11-30T15:20:15.700Z",
+    "gitCommitHash": "e0b955697117a2cb4743a4ea08755190890cbf7d"
   },
   "nodes": [
     {
@@ -6265,7 +6265,8 @@
       "summary": "Updated structure for market_os/api.py.",
       "tags": [
         "python",
-        "code"
+        "code",
+        "tested"
       ],
       "complexity": "moderate"
     },
@@ -30383,18 +30384,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/GOAL-PROMPT.md",
-      "type": "document",
-      "name": "GOAL-PROMPT.md",
-      "filePath": "docs/GOAL-PROMPT.md",
-      "summary": "Updated structure for docs/GOAL-PROMPT.md.",
-      "tags": [
-        "markdown",
-        "docs"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "document:docs/INTEGRATION-GUIDE.md",
       "type": "document",
       "name": "INTEGRATION-GUIDE.md",
@@ -30765,18 +30754,6 @@
         "deployment",
         "stack-plan",
         "security"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Updated structure for docs/NEXT-WORK-HANDOFF.md.",
-      "tags": [
-        "markdown",
-        "docs"
       ],
       "complexity": "moderate"
     },
@@ -31587,18 +31564,6 @@
         "u8-c"
       ],
       "complexity": "simple"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Updated structure for docs/UNDERSTANDING-LOG.md.",
-      "tags": [
-        "markdown",
-        "docs"
-      ],
-      "complexity": "moderate"
     },
     {
       "id": "document:docs/WEB-STACK-OPTIONS.md",
@@ -39707,6 +39672,66 @@
         "config"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/GOAL-PROMPT.md",
+      "type": "document",
+      "name": "GOAL-PROMPT.md",
+      "filePath": "docs/GOAL-PROMPT.md",
+      "summary": "Continuation prompt that defines the Market OS quantitative north star, current BTC and Jev baseline, local-backend deployment gate, execution rules, and reporting requirements for the next implementation chat.",
+      "tags": [
+        "documentation",
+        "project-governance",
+        "btc-research",
+        "jev",
+        "deployment-gate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Living handoff for the BTC MiniRAG and Jev evidence path, recording hosted smoke results, local-assessor status, deployment gates, and the next implementation sequence.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-research",
+        "jev",
+        "local-runtime"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological engineering log of repository understanding, Jev connectivity probes, local assessor checks, deployment gates, and verification evidence.",
+      "tags": [
+        "documentation",
+        "engineering-log",
+        "jev",
+        "evidence",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
+      "summary": "Redacted evidence record for one bounded hosted TypeSafe Jev synthetic connectivity request, its local replay, cost estimate, and explicit no-BTC-packet and no-local-runtime boundary.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "jev",
+        "connectivity",
+        "paper-only"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -59257,20 +59282,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/CODEBASE-AND-STACK-UNDERSTANDING-REPORT.md",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/BTC-PAPER-EXPERIMENT-ROADMAP.md",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:docs/M1.12-FINAL-ORCHESTRATION-DECISION.md",
       "target": "document:docs/M2-RESEARCH-ADAPTER-PLAN.md",
       "type": "documents",
@@ -59315,20 +59326,6 @@
     {
       "source": "document:docs/M2.7-RECORDED-MODEL-ADAPTER.md",
       "target": "document:docs/M2.8-LIVE-SMOKE.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/PHASES.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/ROADMAP.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
@@ -59469,34 +59466,6 @@
     {
       "source": "document:docs/U8-B-LOCAL-OPERATIONAL-READINESS.md",
       "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/UNDERSTANDING-LOG.md",
-      "target": "document:docs/WEB-STACK-OPTIONS.md",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/UNDERSTANDING-LOG.md",
-      "target": "config:docs/WORKTREE-BASELINE-MANIFEST.json",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/UNDERSTANDING-LOG.md",
-      "target": "document:docs/WORKTREE-BASELINE-REPORT.md",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/UNDERSTANDING-LOG.md",
-      "target": "document:docs/runtime-benchmark.md",
       "type": "related",
       "direction": "forward",
       "weight": 0.5
@@ -67059,83 +67028,6 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/PROJECT-CONTEXT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:STRUCTURE.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/ROADMAP.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/PHASES.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "config:docs/evidence/u6-4-f-hosted-installation.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/research/btc-local-assessor-production-fix-2026-11-30.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:JEV_PROCESSING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
     }
   ],
   "layers": [
@@ -67717,7 +67609,8 @@
         "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
         "config:docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
-        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json"
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json",
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json"
       ]
     },
     {
