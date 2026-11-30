@@ -1,5 +1,20 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #13 transport retry
+
+The saved `TYPESAFE_API_KEY` was present and used only for one bounded,
+synthetic `jev-1.14.0` connectivity retry. It used paper-only mode, one
+request, zero retries, and the exact `$0.05` estimate guard, but no provider
+response was received; the adapter recorded a typed `transport` failure after
+about 105 ms. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json).
+
+The immutable local replay returned `replayed=true`, zero network requests,
+and zero provider requests. No BTC packet, MiniRAG context, project data, raw
+provider body, or credential was stored or transmitted. This confirms the
+bounded failure and replay path; it does not establish local Jev or alter the
+local-backend-before-deployment gate.
+
 ## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #12 transport failure
 
 The saved `TYPESAFE_API_KEY` was present and used only for one bounded,

@@ -172,6 +172,16 @@ manifest.
   `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json`.
   This is a connectivity failure record only; it does not establish local Jev,
   qualify a BTC packet, or relax the local-backend-before-deployment gate.
+- On 2026-11-30, hosted Jev smoke #13 retried the same bounded synthetic
+  connectivity seam with the saved `TYPESAFE_API_KEY`. It used one request,
+  zero retries, paper-only mode, and the exact `$0.05` estimate guard, but no
+  provider response was received and the adapter again recorded a typed
+  `transport` failure. Its immutable local replay returned zero network and
+  provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json`.
+  This is bounded connectivity-failure evidence only; it does not establish
+  local Jev, qualify a BTC packet, or relax the local-backend-before-deployment
+  gate.
 - The shared service startup seam now carries the local-backend gate through
   `market_os.cli`, `apps.gateway`, and `market_os.api.serve`. Production is the
   default and fails before listener/process startup while the gate is open;
