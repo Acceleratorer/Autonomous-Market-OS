@@ -25,6 +25,13 @@ health and egress checks, and typed failure/abstention behavior. Keep Qwen
 separately named and Market OS authoritative for math, probability,
 calibration, stability, risk, and paper decisions.
 
+The deployment wrapper now enforces that sequencing at runtime. Its default
+`production` mode reads the local-backend evidence and fails before child
+process creation while `deployment_ready` is false, the gate is open, or
+authentic local Jev is unavailable. The bounded deployment probe uses explicit
+`preflight` mode and must not be interpreted as production readiness. The
+guard evidence is [`btc-deployment-local-backend-gate-guard-2026-11-30.json`](evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json).
+
 ## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #7
 
 The saved `TYPESAFE_API_KEY` was present and used only for the bounded

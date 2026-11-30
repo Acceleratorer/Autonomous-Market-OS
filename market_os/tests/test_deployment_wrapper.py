@@ -14,7 +14,7 @@ def _config(tmp_path: Path) -> DeploymentConfig:
         sock.bind(("127.0.0.1", 0))
         port = int(sock.getsockname()[1])
     repo_root = Path(__file__).resolve().parents[2]
-    return DeploymentConfig(repo_root, tmp_path / "runtime", tmp_path / "runtime" / "state", tmp_path / "runtime" / "logs", port=port)
+    return DeploymentConfig(repo_root, tmp_path / "runtime", tmp_path / "runtime" / "state", tmp_path / "runtime" / "logs", port=port, deployment_mode="preflight")
 
 
 def test_wrapper_rejects_non_loopback_and_outside_paths(tmp_path: Path) -> None:
@@ -39,6 +39,13 @@ def test_wrapper_rejects_nonpositive_request_timeout(tmp_path: Path) -> None:
     config = _config(tmp_path)
     with pytest.raises(DeploymentConfigError):
         DeploymentConfig(**{**config.__dict__, "request_timeout": 0}).validate()
+
+
+def test_production_wrapper_fails_closed_on_local_backend_gate(tmp_path: Path) -> None:
+    config = _config(tmp_path)
+    production = DeploymentConfig(**{**config.__dict__, "deployment_mode": "production"})
+    with pytest.raises(DeploymentConfigError, match="local backend gate"):
+        production.validate()
 
 
 def test_wrapper_requires_explicit_runtime_paths(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:

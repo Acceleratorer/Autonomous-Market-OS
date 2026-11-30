@@ -110,6 +110,12 @@ never grant execution or risk authority.
   This is hosted connectivity evidence only and does not establish local Jev,
   qualify a BTC packet, or relax the requirement to complete and verify the
   local backend before deployment.
+- The deployment wrapper now makes the local-backend-before-deployment rule a
+  runtime guard. Default `production` mode fails before child-process creation
+  unless the committed gate reports authentic local Jev, a closed gate, and
+  `deployment_ready: true`; bounded lifecycle probes use explicit `preflight`
+  mode and remain non-production. Evidence is in
+  `docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json`.
 - A fresh pinned CPython 3.11.18 Windows rerun of the synthetic local assessor
   completed in 75.7 seconds. Health reported the local Qwen identity, zero
   AppContainer network capabilities, and enforced 25% CPU/6 GiB Job Object

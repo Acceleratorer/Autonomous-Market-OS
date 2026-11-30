@@ -35,6 +35,8 @@ class DeploymentConfig:
     paper_only: bool = True
     cpu_limit_seconds: int | None = None
     memory_limit_bytes: int | None = None
+    deployment_mode: str = "production"
+    local_backend_gate_path: Path | None = None
 
     def validate(self) -> None:
         if not self.repo_root.is_absolute() or not self.runtime_root.is_absolute() or not self.state_root.is_absolute() or not self.log_root.is_absolute():
@@ -54,10 +56,17 @@ class DeploymentConfig:
                 raise DeploymentConfigError(f"{name} must be positive")
         if not self.paper_only:
             raise DeploymentConfigError("live execution is disabled in the deployment wrapper")
+        if self.deployment_mode not in {"production", "preflight"}:
+            raise DeploymentConfigError("deployment_mode must be production or preflight")
         if self.cpu_limit_seconds is not None or self.memory_limit_bytes is not None:
             raise DeploymentConfigError("host CPU/memory limits require an external supervisor")
         if not _within(runtime, state) or not _within(runtime, logs):
             raise DeploymentConfigError("state_root and log_root must stay under runtime_root")
+        if self.deployment_mode == "production":
+            gate_path = (self.local_backend_gate_path or repo / "docs" / "evidence" / "btc-local-assessor-local-backend-gate-2026-11-30.json").resolve()
+            if not _within(repo, gate_path):
+                raise DeploymentConfigError("local backend gate must stay under repo_root")
+            _require_deployment_ready_local_backend(gate_path)
 
 
 @dataclass(frozen=True)
@@ -74,6 +83,28 @@ def _within(root: Path, child: Path) -> bool:
     except ValueError:
         return False
     return True
+
+
+def _require_deployment_ready_local_backend(path: Path) -> None:
+    """Require an explicit, current local-backend decision before production start."""
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise DeploymentConfigError(f"local backend gate cannot be read: {path}") from exc
+    if payload.get("schema") != "market-os.btc-local-assessor-local-backend-gate.v1":
+        raise DeploymentConfigError("local backend gate schema is unsupported")
+    scope = payload.get("scope")
+    decision = payload.get("decision")
+    if not isinstance(scope, dict) or not isinstance(decision, dict):
+        raise DeploymentConfigError("local backend gate is missing scope or decision")
+    if scope.get("typesafe_jev_identity") is not True:
+        raise DeploymentConfigError("local backend gate requires an authentic local Jev identity")
+    if scope.get("paper_only") is not True or scope.get("btc_packet_egress") is not False:
+        raise DeploymentConfigError("local backend gate has an unsafe execution boundary")
+    if decision.get("deployment_ready") is not True or decision.get("overall_local_backend_gate") != "closed":
+        reasons = decision.get("reason_codes")
+        suffix = f": {', '.join(reasons)}" if isinstance(reasons, list) and reasons else ""
+        raise DeploymentConfigError(f"local backend gate is not deployment-ready{suffix}")
 
 
 def _free_port() -> int:

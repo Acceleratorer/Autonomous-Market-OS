@@ -211,6 +211,7 @@ def run_probe(output_path: str | Path | None = None, *, openharness_python: str 
             request_timeout=2,
             shutdown_timeout=3,
             force_timeout=2,
+            deployment_mode="preflight",
         )
         wrapper = BoundedService(wrapper_config)
         try:
