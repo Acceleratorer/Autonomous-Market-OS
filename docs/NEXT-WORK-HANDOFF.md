@@ -1,5 +1,22 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-12-01 — hosted Jev smoke #17 valid
+
+The owner-requested bounded hosted Jev smoke ran through the system Python
+3.12 connectivity runtime using the saved `TYPESAFE_API_KEY`. It sent one
+synthetic `jev-1.14.0` request, used paper-only mode, zero retries, and the
+exact `$0.05` estimate guard. TypeSafe returned a valid response after 641 ms;
+the local estimate was `$0.0000089775`. Evidence is
+[`jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json`](evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json).
+
+The immutable local replay returned `replayed=true` with zero network and
+provider requests. No BTC packet, MiniRAG context, project data, raw provider
+body, or credential was stored or transmitted. This confirms the hosted API
+connectivity seam only. It does not establish local Jev, qualify B3.1, or
+relax the hard requirement to complete and verify the local backend completely
+before any production deployment or hosted packet assessment. The pinned
+local-assessor egress rule remains unchanged.
+
 ## Current collaborator checkpoint — 2026-11-30 — pinned local Qwen rerun with corrected runtime invocation
 
 Using the exact pinned CPython 3.11.18 executable and the existing Windows

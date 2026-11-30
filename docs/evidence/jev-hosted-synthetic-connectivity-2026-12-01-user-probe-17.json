@@ -1,0 +1,59 @@
+{
+  "schema": "market-os.jev-hosted-synthetic-connectivity-evidence.v1",
+  "recorded_at": "2026-11-30T18:18:31.003Z",
+  "purpose": "Owner-requested bounded hosted Jev API smoke before continuing the mandatory local-backend gate.",
+  "provider": "TypeSafe",
+  "deployment": "hosted_api",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "probe_runtime": "system Python 3.12 CLI runtime",
+  "probe_id": "connectivity-ff090f36f3f734431879",
+  "request_count": 1,
+  "retry_count": 0,
+  "request": {
+    "model": "jev-1.14.0",
+    "question_version": "btc.connectivity.synthetic-descriptive.v1",
+    "request_fingerprint": "7bc4b7cc84e948de5f266ff35091f6d4249df087a9b37affaa2d770eaaf11cef"
+  },
+  "response": {
+    "validation_status": "valid",
+    "resolved_model": "jev-1.14.0",
+    "response_fingerprint": "6e9f165bba3117943be36ddd4c5e81cdea3f961834e2a3766d4b926c49fa2cd9",
+    "latency_ms": 641,
+    "usage": {
+      "input_tokens": 484,
+      "output_tokens": 92
+    },
+    "semantic_boundary": "descriptive_experimental_assessment"
+  },
+  "estimated_cost": {
+    "amount_usd": 0.000008977500000000002,
+    "status": "estimated-from-provider-input-tokens-not-billing",
+    "approved_estimate_cap_usd": 0.05
+  },
+  "replay": {
+    "replayed": true,
+    "network_requests": 0,
+    "provider_requests": 0,
+    "replay_fingerprint": "b0b2bbe02b5c4bec892edd46c63729792df11bc5808747802a2245473aca235d"
+  },
+  "boundary": {
+    "synthetic_only": true,
+    "btc_packet_transmitted": false,
+    "minirag_context_transmitted": false,
+    "project_data_transmitted": false,
+    "api_key_recorded": false,
+    "local_runtime_verified": false,
+    "production_readiness_established": false,
+    "output_used_for_local_model_training_or_tuning": false,
+    "paper_only": true,
+    "action": "none",
+    "pinned_local_assessor_egress_rule_changed": false
+  },
+  "limitations": [
+    "This verifies one authenticated hosted Jev request and local replay only; it does not establish that Jev weights or a runtime can be installed locally.",
+    "The synthetic answer is not a BTC B3.1 evidence assessment, a return probability, a calibration result, or a trading signal.",
+    "No raw credential, raw provider response body, BTC packet, MiniRAG context, or project data is stored in this evidence artifact.",
+    "The pinned CPython runtime used by the local assessor remains outbound-blocked by its Windows firewall rule and was not modified.",
+    "Production remains gated until the local backend is complete and verified end to end."
+  ]
+}
