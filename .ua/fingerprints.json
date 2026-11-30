@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "a45a6d7913aefc10d12877806e791d73730b797c",
-  "generatedAt": "2026-11-29T23:06:14.277Z",
+  "gitCommitHash": "4e4c4004c4d1c52452cfdaf2e4aac7bd93d97009",
+  "generatedAt": "2026-11-30T08:44:44.267Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "bcca07d3d53883ee7e9519c03c69570da14d4304cc46677c5b7dc89f47ff6eb0",
+      "contentHash": "7676e271478208b4b77a7f49a7f5de4bb75755a766a6d55357f7308aa784a11a",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 186,
+      "totalLines": 192,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5570,12 +5570,12 @@
     },
     "docs/M1.10-DEPLOYMENT-WRAPPER.md": {
       "filePath": "docs/M1.10-DEPLOYMENT-WRAPPER.md",
-      "contentHash": "49e069511fb51d191144057c4c9f20aacacfe4cf326870ff25848409d6d075fc",
+      "contentHash": "59087d483601ff1fbecb236e49871d010c1b32be35960d7749ab738dd65ddadc",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 71,
+      "totalLines": 82,
       "hasStructuralAnalysis": false
     },
     "docs/M1.11-BLOCKER-REVIEW.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "623d5b8acd6c72390736a3d8a7936f297e97af8098d0981d50aac366e1594cca",
+      "contentHash": "49523fec4efda170eac62816db5ed51cc3bface78dc54459966f9d7c51ecb3ee",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1266,
+      "totalLines": 1273,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -16363,7 +16363,7 @@
     },
     "market_os/deployment/wrapper.py": {
       "filePath": "market_os/deployment/wrapper.py",
-      "contentHash": "b15fa3632645d83df51deecb91ce388cd91bd7e2ae6b0fe60c7d9b8a62a1354a",
+      "contentHash": "69fd30dfd10f9e056d9a869b966b7f5ce2da79ab30225298cb4831d87469952c",
       "functions": [
         {
           "name": "_within",
@@ -16374,6 +16374,15 @@
           "returnType": "bool",
           "exported": true,
           "lineCount": 6
+        },
+        {
+          "name": "_require_deployment_ready_local_backend",
+          "params": [
+            "path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 20
         },
         {
           "name": "_free_port",
@@ -16418,10 +16427,12 @@
             "force_timeout",
             "paper_only",
             "cpu_limit_seconds",
-            "memory_limit_bytes"
+            "memory_limit_bytes",
+            "deployment_mode",
+            "local_backend_gate_path"
           ],
           "exported": true,
-          "lineCount": 37
+          "lineCount": 46
         },
         {
           "name": "ShutdownResult",
@@ -16535,16 +16546,17 @@
         "DeploymentConfig",
         "ShutdownResult",
         "_within",
+        "_require_deployment_ready_local_backend",
         "_free_port",
         "BoundedService",
         "config_from_environment"
       ],
-      "totalLines": 191,
+      "totalLines": 222,
       "hasStructuralAnalysis": true
     },
     "market_os/deployment_probe.py": {
       "filePath": "market_os/deployment_probe.py",
-      "contentHash": "04e0e381d3becacc55130e5332a1371bc16561e271cb99737eab1c5bea324b12",
+      "contentHash": "219e93c1e86d3cf344c6f0e84c3b996a044a73f75e0bdf73f9824c6340456a83",
       "functions": [
         {
           "name": "_request",
@@ -16622,7 +16634,7 @@
           ],
           "returnType": "dict[str, Any]",
           "exported": true,
-          "lineCount": 94
+          "lineCount": 95
         },
         {
           "name": "main",
@@ -16799,7 +16811,7 @@
         "run_probe",
         "main"
       ],
-      "totalLines": 257,
+      "totalLines": 258,
       "hasStructuralAnalysis": true
     },
     "market_os/evaluation_protocol.py": {
@@ -30198,7 +30210,7 @@
     },
     "market_os/tests/test_deployment_wrapper.py": {
       "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "contentHash": "18bfef08cd5e2c72699a488e4080b9a63ec9990eed7c89c132511f9d069aeed7",
+      "contentHash": "42a8d72564be8de3afb6a7cd5644d5bb8c9e9b1fee100989ef172722571a90da",
       "functions": [
         {
           "name": "_config",
@@ -30235,6 +30247,15 @@
           "returnType": "None",
           "exported": true,
           "lineCount": 4
+        },
+        {
+          "name": "test_production_wrapper_fails_closed_on_local_backend_gate",
+          "params": [
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 5
         },
         {
           "name": "test_wrapper_requires_explicit_runtime_paths",
@@ -30297,10 +30318,11 @@
         "test_wrapper_rejects_non_loopback_and_outside_paths",
         "test_wrapper_rejects_unbounded_host_limits_and_live_mode",
         "test_wrapper_rejects_nonpositive_request_timeout",
+        "test_production_wrapper_fails_closed_on_local_backend_gate",
         "test_wrapper_requires_explicit_runtime_paths",
         "test_wrapper_starts_and_logs_bounded_service"
       ],
-      "totalLines": 62,
+      "totalLines": 69,
       "hasStructuralAnalysis": true
     },
     "market_os/tests/test_evaluation_protocol.py": {
@@ -42057,6 +42079,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
+      "contentHash": "215f19492592388824cc4239adb628ff496f8c0992e34e44d0a01c84679dbddc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 41,
       "hasStructuralAnalysis": false
     }
   }
