@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "7ce8558a6a11c836ac05ba592fdb366f201d4880",
-  "generatedAt": "2026-11-30T16:40:44.094Z",
+  "gitCommitHash": "fd73242ded6dabab61d70cbab37cc632d1fe05e8",
+  "generatedAt": "2026-11-30T17:11:07.266Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "458f12d2054a50df2614094279178ddd3ec7684f8e39c69be1d96ddbd20594f4",
+      "contentHash": "1fc58a925ad6f9adc096c1b832d2ff00f3010d1759f6582699b5b674707d913b",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 240,
+      "totalLines": 258,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "e7e63f63479ff5e3260e2efd808b9f2836bfbfbe3aa6492db0b0b35ee0d77e79",
+      "contentHash": "723e90248211cd3fc75ba0f6116ef0b9082af14e7deeecce30bf25a3852d3edb",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1358,
+      "totalLines": 1392,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "2c6e3953ec13c18eeccedea831099ffaa47d099f488d65bb6cc4624d0450817e",
+      "contentHash": "0c1713e6a3868a4a30faf5eeb7a5968bd98d27230c878f9ad54390649702a7e1",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2964,
+      "totalLines": 2978,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42181,6 +42181,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 18,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json",
+      "contentHash": "c2849375dabd2bf485bfd58cfcb7c449fdc2208d093e4389a6da79e12337f65c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
+      "contentHash": "4b176d4b5a56d4f5672e3020d407df0762fd1cb6b3455e0dbb4fd05b3d8eb241",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 59,
       "hasStructuralAnalysis": false
     }
   }

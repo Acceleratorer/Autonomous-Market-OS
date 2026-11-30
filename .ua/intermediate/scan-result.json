@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 239,
+      "sizeLines": 257,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1357,
+      "sizeLines": 1391,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 2963,
+      "sizeLines": 2977,
       "fileCategory": "docs"
     },
     {
@@ -2058,6 +2058,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json",
+      "language": "json",
+      "sizeLines": 45,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
       "language": "json",
       "sizeLines": 99,
@@ -2349,6 +2355,12 @@
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json",
       "language": "json",
       "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
+      "language": "json",
+      "sizeLines": 58,
       "fileCategory": "config"
     },
     {
@@ -4446,7 +4458,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 736,
+  "totalFiles": 738,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4928,6 +4940,7 @@
     "docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json": [],
     "docs/evidence/btc-local-assessor-current-main-verification-2026-11-27.json": [],
     "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json": [],
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-gpu-resource-observation-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": [],
@@ -4977,6 +4990,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": [],
@@ -5826,5 +5840,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "abc1e3ea1f06172c66a2a1a52ecdaed5b092801b8090c6450aeb7b5930c9d778"
+  "contentDigest": "78f10c476e672f68ae68b7025fe584382c20ecf8e4b1455e48ce5a725fcbfd36"
 }
