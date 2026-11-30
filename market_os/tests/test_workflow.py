@@ -515,7 +515,18 @@ def test_service_recovers_before_opening_listener(monkeypatch: pytest.MonkeyPatc
     monkeypatch.setattr(api, "ThreadingHTTPServer", lambda *args, **kwargs: opened.append((args, kwargs)))
 
     with pytest.raises(RuntimeError, match="recovery failed"):
-        api.serve(BrokenRecovery(), host="127.0.0.1", port=0)
+        api.serve(BrokenRecovery(), host="127.0.0.1", port=0, deployment_mode="preflight")
+
+    assert opened == []
+
+
+def test_production_service_fails_before_opening_listener(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    workflow = MarketWorkflow(RunStore(tmp_path))
+    opened = []
+    monkeypatch.setattr(api, "ThreadingHTTPServer", lambda *args, **kwargs: opened.append((args, kwargs)))
+
+    with pytest.raises(ValueError, match="authentic local Jev identity"):
+        api.serve(workflow, host="127.0.0.1", port=0, deployment_mode="production")
 
     assert opened == []
 

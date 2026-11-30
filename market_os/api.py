@@ -1754,11 +1754,30 @@ def serve(
     service_log_path: str | Path | None = None,
     connected_access: U55AccessConfig | None = None,
     metrics: MetricsRegistry | None = None,
+    deployment_mode: str | None = None,
 ) -> None:
     if request_timeout <= 0:
         raise ValueError("request_timeout must be positive")
     if host not in {"127.0.0.1", "localhost", "::1"}:
         raise ValueError("market-os service is loopback-only")
+    mode = deployment_mode or os.environ.get("MARKET_OS_DEPLOYMENT_MODE", "production")
+    if mode not in {"production", "preflight"}:
+        raise ValueError("deployment_mode must be production or preflight")
+    if mode == "production":
+        from .deployment.wrapper import _require_deployment_ready_local_backend
+
+        repo_root = Path(__file__).resolve().parents[1]
+        gate_path = Path(
+            os.environ.get(
+                "MARKET_OS_LOCAL_BACKEND_GATE",
+                str(repo_root / "docs" / "evidence" / "btc-local-assessor-local-backend-gate-2026-11-30.json"),
+            )
+        ).resolve()
+        try:
+            gate_path.relative_to(repo_root)
+        except ValueError as exc:
+            raise ValueError("local backend gate must stay under repo_root") from exc
+        _require_deployment_ready_local_backend(gate_path)
     workflow.recover_inflight_runs()
     server = ThreadingHTTPServer(
         (host, port),

@@ -1,5 +1,18 @@
 # Understanding log
 
+## 2026-11-30 — Hosted Jev smoke #9 and direct service startup gate
+
+- Ran one bounded synthetic `jev-1.14.0` request with the saved
+  `TYPESAFE_API_KEY`; validation passed after 845 ms with zero retries and the
+  exact `$0.05` estimate guard.
+- Local replay verified zero network requests and zero provider requests. The
+  redacted evidence is
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json`.
+- Added the local-backend gate to the shared direct startup seam. Production
+  CLI, gateway, and `api.serve()` startup now fail closed before listener or
+  child-process creation; only explicit deployment-probe `preflight` mode may
+  start the bounded lifecycle fixture.
+
 Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
 (UTC+07:00), unless an entry explicitly says UTC.
 

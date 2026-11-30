@@ -14,12 +14,17 @@ application using TypeScript, React, Node.js, and Tailwind CSS. It is a separate
 read-only surface; it does not replace the disconnected static preview or the
 compatibility HTML shell.
 
-To use the local Next.js operator, start the existing gateway from the
-repository root in one terminal:
+To use the local Next.js operator after the local-backend gate is closed, start
+the existing gateway from the repository root in one terminal:
 
 ```powershell
 python -m apps.gateway --host 127.0.0.1 --port 8787
 ```
+
+The gateway defaults to production mode and fails closed before creating a
+listener until authentic local Jev and the rest of the local assessor gate are
+verified. `--deployment-mode preflight` is reserved for bounded tests and
+deployment probes.
 
 Then install and run the web app from `apps/web/next-operator` in another:
 

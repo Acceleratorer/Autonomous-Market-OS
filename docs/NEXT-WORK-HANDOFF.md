@@ -1,5 +1,22 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #9 and direct-startup gate
+
+The saved `TYPESAFE_API_KEY` was present and used only for one bounded,
+synthetic `jev-1.14.0` connectivity request. The response was valid after
+845 ms with 484 input tokens and 92 output tokens; the local estimate was
+`$0.0000089775` and the action was `none`. Immediate replay returned
+`replayed=true` with zero network and provider requests. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json).
+No BTC packet, MiniRAG context, project data, raw provider body, or credential
+was stored or transmitted.
+
+The production gate is now enforced at every direct service startup seam:
+`market_os.cli serve`, `apps.gateway`, and `market_os.api.serve`. Production
+is the default and fails before creating a listener or child process while the
+local backend gate is open. The deployment probe and bounded lifecycle tests
+use explicit `preflight` mode; this is not production readiness.
+
 ## Current collaborator checkpoint — 2026-11-30 — owner-requested hosted Jev API smoke #8
 
 The saved `TYPESAFE_API_KEY` was present and used only for the bounded

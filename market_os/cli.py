@@ -31,6 +31,12 @@ def build_parser() -> argparse.ArgumentParser:
     server.add_argument("--store-root", default=os.environ.get("MARKET_OS_STORE_ROOT", ".market_os"))
     server.add_argument("--request-timeout", type=float, default=float(os.environ.get("MARKET_OS_REQUEST_TIMEOUT", "5")))
     server.add_argument("--service-log", default=os.environ.get("MARKET_OS_SERVICE_LOG"))
+    server.add_argument(
+        "--deployment-mode",
+        choices=("production", "preflight"),
+        default=os.environ.get("MARKET_OS_DEPLOYMENT_MODE", "production"),
+        help="production enforces the local-backend gate; preflight is for bounded lifecycle probes",
+    )
     inspect = commands.add_parser("inspect")
     inspect.add_argument("run_id")
     inspect.add_argument("--store-root", default=os.environ.get("MARKET_OS_STORE_ROOT", ".market_os"))
@@ -294,6 +300,7 @@ def main(argv: list[str] | None = None) -> int:
             service_log_path=args.service_log,
             connected_access=U55AccessConfig.from_environment(),
             metrics=MetricsRegistry(),
+            deployment_mode=args.deployment_mode,
         )
         return 0
     if args.command == "inspect":

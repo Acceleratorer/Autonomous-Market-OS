@@ -55,6 +55,7 @@ def _start(repo_root: Path, store_root: Path, log_root: Path, port: int) -> subp
     env["MARKET_OS_HOST"] = "127.0.0.1"
     env["MARKET_OS_PORT"] = str(port)
     env["MARKET_OS_SERVICE_LOG"] = str(log_root / "service.jsonl")
+    env["MARKET_OS_DEPLOYMENT_MODE"] = "preflight"
     return subprocess.Popen(
         [sys.executable, "-m", "market_os.cli", "serve", "--request-timeout", "2"],
         cwd=repo_root,

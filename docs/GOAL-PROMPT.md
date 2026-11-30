@@ -148,6 +148,18 @@ not replace the local backend. Reopen local Jev only if TypeSafe later supplies
 a new written local-use offer and a vendor-authenticated runtime/weight
 manifest.
 
+- On 2026-11-30, hosted Jev smoke #9 was run through the same bounded
+  synthetic connectivity seam using the saved `TYPESAFE_API_KEY`. It was one
+  valid `jev-1.14.0` request with zero retries, 845 ms latency, and the exact
+  `$0.05` estimate guard; its immediate replay returned zero network and
+  provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json`.
+  This remains hosted connectivity evidence only and does not establish local
+  Jev, qualify a BTC packet, or relax the local-backend-before-deployment gate.
+- The shared service startup seam now carries the local-backend gate through
+  `market_os.cli`, `apps.gateway`, and `market_os.api.serve`. Production is the
+  default and fails before listener/process startup while the gate is open;
+  deployment probes pass explicit `preflight` mode.
 The current owner sequencing is a hard gate: hosted synthetic Jev API smoke may
 be called now for connectivity and replay evidence, while every deployment
 step stays closed until the local backend is complete and verified end to end.

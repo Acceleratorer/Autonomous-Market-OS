@@ -138,6 +138,7 @@ class BoundedService:
             "MARKET_OS_REQUEST_TIMEOUT": str(self.config.request_timeout),
             "MARKET_OS_SERVICE_LOG": str(self.config.log_root.resolve() / "service.jsonl"),
             "MARKET_OS_PAPER_ONLY": "1",
+            "MARKET_OS_DEPLOYMENT_MODE": self.config.deployment_mode,
         })
         command = [self.python_executable, "-m", "market_os.cli", "serve", "--host", self.config.host, "--port", str(self.config.port), "--store-root", str(self.config.state_root.resolve()), "--request-timeout", str(self.config.request_timeout), "--service-log", str(self.config.log_root.resolve() / "service.jsonl")]
         flags = subprocess.CREATE_NEW_PROCESS_GROUP if os.name == "nt" else 0
