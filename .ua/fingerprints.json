@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "fd73242ded6dabab61d70cbab37cc632d1fe05e8",
-  "generatedAt": "2026-11-30T17:11:07.266Z",
+  "gitCommitHash": "d09c3358ea42c0a15b1f1ff5599dc95fc83d893c",
+  "generatedAt": "2026-11-30T17:39:42.967Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "1fc58a925ad6f9adc096c1b832d2ff00f3010d1759f6582699b5b674707d913b",
+      "contentHash": "2b53bf271e3acb3bad42dd66f40b0545e8a2d5cb46e2155f027de9a6acc22ec8",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 258,
+      "totalLines": 267,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "723e90248211cd3fc75ba0f6116ef0b9082af14e7deeecce30bf25a3852d3edb",
+      "contentHash": "7181810c65929d8abc9953bd77cca6ef25f0edb94796759d884c325a0f87ef39",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1392,
+      "totalLines": 1409,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "0c1713e6a3868a4a30faf5eeb7a5968bd98d27230c878f9ad54390649702a7e1",
+      "contentHash": "cf8f0ab977fed511baedd617b86fd6957f97d7d25ae2f62882d454de256f19f7",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2978,
+      "totalLines": 2993,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42196,6 +42196,16 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json": {
       "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
       "contentHash": "4b176d4b5a56d4f5672e3020d407df0762fd1cb6b3455e0dbb4fd05b3d8eb241",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 59,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
+      "contentHash": "96b50846be87160f2f66dce22852d4877157194876dec0bf26f80baa481e50fd",
       "functions": [],
       "classes": [],
       "imports": [],
