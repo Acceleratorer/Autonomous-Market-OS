@@ -134,6 +134,9 @@ async function main() {
     MARKET_OS_ARTIFACT_ROOT: options.artifact,
     MARKET_OS_API_PORT: String(apiPort),
     MARKET_OS_NEXT_PORT: String(nextPort),
+    // Artifact smoke is a bounded lifecycle probe; production startup must
+    // keep enforcing the local-backend gate.
+    MARKET_OS_DEPLOYMENT_MODE: "preflight",
   };
   if (manifest.sidecar?.distribution === "target-native-embedded-cpython") delete childEnv.MARKET_OS_PYTHON;
   const child = spawn(electronBinary, [path.join(options.artifact, "shell"), "--disable-gpu", "--no-sandbox"], {

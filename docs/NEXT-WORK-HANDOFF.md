@@ -1,5 +1,19 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #10
+
+The saved `TYPESAFE_API_KEY` was used only for one bounded synthetic
+`jev-1.14.0` connectivity request. The response was valid after 415 ms with
+484 input tokens and 92 output tokens; the local estimate was `$0.0000089775`
+and the action was `none`. Immediate replay returned zero network and provider
+requests. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json).
+
+No BTC packet, MiniRAG context, project data, raw provider body, or credential
+was stored or transmitted. Hosted Jev remains a connectivity test seam only;
+local backend completion and verification are still required before any
+production deployment or packet assessment.
+
 ## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #9 and direct-startup gate
 
 The saved `TYPESAFE_API_KEY` was present and used only for one bounded,

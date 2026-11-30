@@ -156,6 +156,13 @@ manifest.
   `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json`.
   This remains hosted connectivity evidence only and does not establish local
   Jev, qualify a BTC packet, or relax the local-backend-before-deployment gate.
+- On 2026-11-30, hosted Jev smoke #10 was run through the same bounded
+  synthetic connectivity seam using the saved `TYPESAFE_API_KEY`. It was one
+  valid `jev-1.14.0` request with zero retries and a valid response; its local
+  replay returned zero network and provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json`.
+  This remains hosted connectivity evidence only and does not establish local
+  Jev, qualify a BTC packet, or relax the local-backend-before-deployment gate.
 - The shared service startup seam now carries the local-backend gate through
   `market_os.cli`, `apps.gateway`, and `market_os.api.serve`. Production is the
   default and fails before listener/process startup while the gate is open;

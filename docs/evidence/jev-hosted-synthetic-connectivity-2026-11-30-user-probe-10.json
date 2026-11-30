@@ -1,0 +1,16 @@
+{
+  "schema": "market-os.jev-hosted-synthetic-connectivity-evidence.v1",
+  "recorded_at": "2026-11-30T15:02:33.405Z",
+  "purpose": "Owner-requested bounded hosted Jev API smoke while the local-backend-before-deployment gate remains open.",
+  "provider": "TypeSafe",
+  "deployment": "hosted_api",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "request_count": 1,
+  "retry_count": 0,
+  "request": {"model": "jev-1.14.0", "question_version": "btc.connectivity.synthetic-descriptive.v1", "request_fingerprint": "7bc4b7cc84e948de5f266ff35091f6d4249df087a9b37affaa2d770eaaf11cef"},
+  "response": {"model": "jev-1.14.0", "validation_status": "valid", "response_fingerprint": "f49c93e9b3b9f2ac9c4cfa2068abc5b917d667788e82b9c14aa0e403e61e80be", "latency_ms": 415, "usage": {"input_tokens": 484, "output_tokens": 92}, "answers": {"context_score": {"score": 0.98, "confidence": 0.67}, "descriptive_regime": {"choice": "positive_momentum", "confidence": 0.92}, "evidence_is_limited": {"noul": 0.95}}},
+  "replay": {"replayed": true, "network_requests": 0, "provider_requests": 0, "replay_fingerprint": "f1dfcaf2a43d11a8d53f1f2c8c0321c79eb5bf7d4736fc86f737b2761dd622db"},
+  "boundary": {"synthetic_only": true, "btc_packet_transmitted": false, "minirag_context_transmitted": false, "project_data_transmitted": false, "api_key_recorded": false, "local_runtime_verified": false, "production_readiness_established": false, "output_used_for_local_model_training_or_tuning": false, "paper_only": true, "action": "none"},
+  "estimated_cost": {"amount_usd": 0.000008977500000000002, "status": "estimated-from-provider-input-tokens-not-billing", "approved_estimate_cap_usd": 0.05},
+  "limitations": ["This verifies one authenticated hosted Jev request and its local replay only; it does not establish that Jev weights or a runtime can be installed locally.", "The synthetic answer is not a BTC B3.1 evidence assessment, a return probability, a calibration result, or a trading signal.", "No raw credential, raw provider response body, or BTC packet is stored in this evidence artifact.", "Production remains gated until the local backend is complete and verified end to end."]
+}

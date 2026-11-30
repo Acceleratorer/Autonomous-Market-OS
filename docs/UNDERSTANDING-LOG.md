@@ -1,5 +1,18 @@
 # Understanding log
 
+## 2026-11-30 — Hosted Jev smoke #10 and packaged smoke boundary fix
+
+- Ran one bounded synthetic `jev-1.14.0` request with the saved
+  `TYPESAFE_API_KEY`; validation passed after 415 ms with zero retries and the
+  exact `$0.05` estimate guard.
+- Local replay verified zero network requests and zero provider requests. The
+  redacted evidence is
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json`.
+- Found the packaged Electron CI smoke was starting the gateway without the
+  explicit `preflight` mode required for a bounded lifecycle probe. Added that
+  environment value to `apps/desktop/electron/scripts/smoke-artifact.cjs`; the
+  production default and local-backend gate remain unchanged.
+
 ## 2026-11-30 — Hosted Jev smoke #9 and direct service startup gate
 
 - Ran one bounded synthetic `jev-1.14.0` request with the saved
