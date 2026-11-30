@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "6cd59959d71d7660ca2e1080281f6207e110b27d",
-  "generatedAt": "2026-11-30T16:17:16.016Z",
+  "gitCommitHash": "872281245b4e5237ba2aa1226f5fe387d5a3a814",
+  "generatedAt": "2026-11-30T16:28:08.338Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5520,12 +5520,12 @@
     },
     "docs/GOAL-PROMPT.md": {
       "filePath": "docs/GOAL-PROMPT.md",
-      "contentHash": "4380f177d2a51f2845718ac2d9cc663e52bb213afae9d435e75ef11df128cd3e",
+      "contentHash": "be540a31887bff228ffe38d81d8f3aa27d826f2498103b8136b6c860f4714634",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 221,
+      "totalLines": 231,
       "hasStructuralAnalysis": false
     },
     "docs/INTEGRATION-GUIDE.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "7e8aa3883b4a15af48d0c7a41d2a9763d7318fab0c34d2d9fc2c0f8557f3eef9",
+      "contentHash": "c43baf7501a03df364dd309053a8d948a52cca3b8780fa639264b698b50e0393",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1326,
+      "totalLines": 1341,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -42156,6 +42156,16 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json": {
       "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json",
       "contentHash": "31a89bb110d0d2dc76fc78a974c1667264c424bcdc6f0c3af20597b9713477c7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json",
+      "contentHash": "d1687f0094cca41d618459e535c77796a52b737554ac5401a4005c2a88864f03",
       "functions": [],
       "classes": [],
       "imports": [],

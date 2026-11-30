@@ -1034,7 +1034,7 @@
     {
       "path": "docs/GOAL-PROMPT.md",
       "language": "markdown",
-      "sizeLines": 220,
+      "sizeLines": 230,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1325,
+      "sizeLines": 1340,
       "fileCategory": "docs"
     },
     {
@@ -2335,6 +2335,12 @@
     },
     {
       "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json",
+      "language": "json",
+      "sizeLines": 52,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json",
       "language": "json",
       "sizeLines": 52,
       "fileCategory": "config"
@@ -4434,7 +4440,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 734,
+  "totalFiles": 735,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4963,6 +4969,7 @@
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json": [],
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": [],
@@ -5812,5 +5819,5 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "b3116a63ca5ce2cb3f9c4fdb0cc973437464e3235fb6c1bd1828b1ccf04df68b"
+  "contentDigest": "662f99ee2ec1b7ff3f67d5d4ed6967acec1392d0f99ef4cffab074478ebf8717"
 }
