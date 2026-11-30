@@ -1,5 +1,24 @@
 # Understanding log
 
+## 2026-11-30 — Pinned Windows local Qwen assessor rerun
+
+- Ran the health and synthetic assessment commands with the exact pinned
+  `.market_os/runtimes/btc-assessor-py311/python.exe`; using system Python is
+  rejected by the runtime identity guard.
+- Health returned `healthy` for `local_qwen_evidence_assessor`, Qwen/Qwen3-4B,
+  llama.cpp-b12478, Windows AppContainer zero network capabilities, and
+  Windows Job Object limits of 25% CPU and 6 GiB commit.
+- Synthetic assessment run `e672c063c2409dedbf771310295b451c` completed in
+  69.2 seconds. It returned support `unsupported`/`supported`, agreement
+  `contradiction`/`agreement`, and packet-level `abstained`; it remained
+  advisory-only and ineligible for Market OS fusion or paper decisions.
+- Pinned-runtime replay returned `status=verified`, `network_requests=0`, and
+  `inference_calls=0`. Redacted evidence is
+  `docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json`.
+- This closes a current Windows synthetic rerun check only. Qwen is not Jev;
+  Linux target isolation, prospective market packets, calibration, and
+  deployment readiness remain open.
+
 ## 2026-12-01 — Owner-requested hosted Jev API smoke #16
 
 - Checked only for presence of the saved `TYPESAFE_API_KEY`; its value was not

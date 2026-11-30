@@ -1,5 +1,23 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — pinned local Qwen rerun with corrected runtime invocation
+
+Using the exact pinned CPython 3.11.18 executable and the existing Windows
+CUDA runtime bundle, local assessor health returned `healthy`: Qwen remained
+`local_qwen_evidence_assessor`, llama.cpp `b12478`, Windows AppContainer had
+zero network capabilities, and the Windows Job Object enforced 25% CPU and
+6 GiB commit limits. A fresh synthetic packet assessment completed in 69.2 s
+with typed support labels `unsupported`/`supported`, agreement labels
+`contradiction`/`agreement`, and packet-level `abstained` because the model
+recommended abstention. The result remained advisory-only and ineligible for
+Market OS fusion or paper decisions. Redacted evidence is
+[`btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json`](evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json).
+
+The same pinned runtime replayed run `e672c063c2409dedbf771310295b451c` with
+`status=verified`, zero network requests, and zero inference calls. This is a
+current Windows synthetic backend rerun only; Qwen is not Jev, Linux target
+isolation remains unverified, and deployment stays gated.
+
 ## Current collaborator checkpoint — 2026-12-01 — hosted Jev smoke #16 valid
 
 The owner-requested bounded hosted Jev smoke ran through the system Python
