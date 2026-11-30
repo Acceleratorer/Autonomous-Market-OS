@@ -182,6 +182,15 @@ manifest.
   This is bounded connectivity-failure evidence only; it does not establish
   local Jev, qualify a BTC packet, or relax the local-backend-before-deployment
   gate.
+- On 2026-11-30, hosted Jev smoke #14 succeeded when run through the system
+  Python connectivity runtime. The pinned local-assessor CPython remains
+  outbound-blocked by its Windows firewall rule and was not modified. The
+  request used one call, zero retries, paper-only mode, and the exact `$0.05`
+  estimate guard; TypeSafe returned a valid `jev-1.14.0` response after 433 ms.
+  Local replay returned zero network and provider requests. Evidence is in
+  `docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json`.
+  This confirms hosted connectivity only; it does not establish local Jev,
+  qualify a BTC packet, or relax the local-backend-before-deployment gate.
 - The shared service startup seam now carries the local-backend gate through
   `market_os.cli`, `apps.gateway`, and `market_os.api.serve`. Production is the
   default and fails before listener/process startup while the gate is open;

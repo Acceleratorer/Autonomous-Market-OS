@@ -1,5 +1,22 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #14 valid from connectivity runtime
+
+The bounded hosted Jev smoke was retried with the system Python connectivity
+runtime because the pinned local-assessor CPython is intentionally covered by
+the outbound-block firewall rule. The request used the saved `TYPESAFE_API_KEY`,
+`jev-1.14.0`, the fixed synthetic question, paper-only mode, one request, zero
+retries, and the exact `$0.05` estimate guard. TypeSafe returned a valid response
+after 433 ms; the estimated cost was `$0.0000089775`. The redacted record is
+[`jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json`](evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json).
+
+The immutable local replay returned `replayed=true`, zero network requests, and
+zero provider requests. No BTC packet, MiniRAG context, project data, raw
+provider body, or credential was stored or transmitted. This confirms the
+hosted Jev API seam when called from the connectivity runtime. It does not
+establish local Jev, change the local Qwen identity, or relax the production
+gate. The pinned local-assessor egress rule remains unchanged.
+
 ## Current collaborator checkpoint — 2026-11-30 — hosted Jev smoke #13 transport retry
 
 The saved `TYPESAFE_API_KEY` was present and used only for one bounded,
