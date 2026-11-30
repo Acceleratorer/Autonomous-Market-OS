@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-30T17:39:42.844Z",
-    "gitCommitHash": "d09c3358ea42c0a15b1f1ff5599dc95fc83d893c"
+    "analyzedAt": "2026-11-30T18:00:24.487Z",
+    "gitCommitHash": "c437b7e1e975beb1939154a2f45e1842669c742d"
   },
   "nodes": [
     {
@@ -28988,270 +28988,6 @@
       "complexity": "simple"
     },
     {
-      "id": "file:market_os/deployment/wrapper.py",
-      "type": "file",
-      "name": "wrapper.py",
-      "filePath": "market_os/deployment/wrapper.py",
-      "summary": "Provides standard-library helpers for a paper-only local service: validated runtime paths, loopback-only configuration, bounded process startup and shutdown, readiness checks, and JSONL event logs.",
-      "tags": [
-        "deployment",
-        "local-service",
-        "paper-only",
-        "validation",
-        "lifecycle",
-        "tested"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:market_os/deployment/wrapper.py:_within",
-      "type": "function",
-      "name": "_within",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        80,
-        85
-      ],
-      "summary": "Returns whether a resolved child path stays beneath a given root, using Path.relative_to to detect escapes.",
-      "tags": [
-        "utility",
-        "path-validation",
-        "deployment"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/deployment/wrapper.py:_free_port",
-      "type": "function",
-      "name": "_free_port",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        110,
-        113
-      ],
-      "summary": "Finds an available loopback TCP port by briefly binding a socket to port zero.",
-      "tags": [
-        "utility",
-        "network",
-        "port-allocation"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/deployment/wrapper.py:config_from_environment",
-      "type": "function",
-      "name": "config_from_environment",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        202,
-        221
-      ],
-      "summary": "Builds a deployment configuration from explicit runtime, state, and log paths plus optional host, port, timeout, and paper-only settings.",
-      "tags": [
-        "deployment",
-        "configuration",
-        "environment",
-        "validation"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
-      "type": "class",
-      "name": "DeploymentConfigError",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        19,
-        20
-      ],
-      "summary": "Represents configuration that violates the paper-only local deployment contract.",
-      "tags": [
-        "deployment",
-        "configuration",
-        "validation",
-        "error"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "class",
-      "name": "DeploymentConfig",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        24,
-        69
-      ],
-      "summary": "Stores repository and runtime paths, loopback endpoint settings, and lifecycle timeouts; validation requires absolute paths, state and logs under the runtime root, a valid loopback port, positive timeouts, and paper-only operation.",
-      "tags": [
-        "deployment",
-        "configuration",
-        "validation",
-        "paper-only"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "class:market_os/deployment/wrapper.py:ShutdownResult",
-      "type": "class",
-      "name": "ShutdownResult",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        73,
-        77
-      ],
-      "summary": "Reports whether shutdown was forced and preserves both the raw and normalized process exit codes.",
-      "tags": [
-        "deployment",
-        "shutdown",
-        "lifecycle",
-        "result"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "class:market_os/deployment/wrapper.py:BoundedService",
-      "type": "class",
-      "name": "BoundedService",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        116,
-        199
-      ],
-      "summary": "Owns a local service subprocess, sets its paper-only environment and explicit storage paths, waits for loopback readiness, records lifecycle events, and performs timed graceful or forced shutdown.",
-      "tags": [
-        "deployment",
-        "process-lifecycle",
-        "readiness",
-        "logging",
-        "paper-only"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "file:market_os/tests/test_deployment_wrapper.py",
-      "type": "file",
-      "name": "test_deployment_wrapper.py",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "summary": "Checks deployment path and loopback guards, paper-only and timeout settings, required runtime environment paths, and the bounded service lifecycle with its logs.",
-      "tags": [
-        "test",
-        "deployment",
-        "validation",
-        "lifecycle",
-        "safety"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "function",
-      "name": "_config",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        12,
-        17
-      ],
-      "summary": "Creates a temporary deployment configuration with a free loopback port for wrapper tests.",
-      "tags": [
-        "test",
-        "fixture",
-        "configuration"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
-      "type": "function",
-      "name": "test_wrapper_rejects_non_loopback_and_outside_paths",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        20,
-        27
-      ],
-      "summary": "Verifies configuration rejects a non-loopback host, state or log paths outside the runtime root, and relative runtime paths.",
-      "tags": [
-        "test",
-        "deployment",
-        "network",
-        "path-validation"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
-      "type": "function",
-      "name": "test_wrapper_rejects_unbounded_host_limits_and_live_mode",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        30,
-        35
-      ],
-      "summary": "Verifies configuration rejects a requested host memory limit and any setting that disables paper-only mode.",
-      "tags": [
-        "test",
-        "deployment",
-        "resource-limits",
-        "paper-only"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
-      "type": "function",
-      "name": "test_wrapper_rejects_nonpositive_request_timeout",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        38,
-        41
-      ],
-      "summary": "Verifies configuration rejects a request timeout of zero.",
-      "tags": [
-        "test",
-        "deployment",
-        "timeouts",
-        "validation"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_requires_explicit_runtime_paths",
-      "type": "function",
-      "name": "test_wrapper_requires_explicit_runtime_paths",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        51,
-        55
-      ],
-      "summary": "Verifies environment-based configuration fails when runtime, store, or log paths are not explicitly provided.",
-      "tags": [
-        "test",
-        "deployment",
-        "environment",
-        "configuration"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
-      "type": "function",
-      "name": "test_wrapper_starts_and_logs_bounded_service",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        58,
-        68
-      ],
-      "summary": "Starts the local service, checks readiness, stops it, and verifies the lifecycle and readiness JSONL records.",
-      "tags": [
-        "test",
-        "deployment",
-        "lifecycle",
-        "logging",
-        "readiness"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "pipeline:.github/workflows/ci.yml",
       "type": "pipeline",
       "name": "ci.yml",
@@ -39385,21 +39121,6 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "type": "config",
-      "name": "btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "summary": "Records the local BTC evidence assessor backend gate: Windows synthetic Qwen execution, artifact integrity, persistence and replay, bounded resources, health and egress, typed abstention, and provider-boundary checks pass while Linux target-host isolation and authentic local Jev remain unverified, so deployment stays closed.",
-      "tags": [
-        "evidence",
-        "local-assessor",
-        "backend-gate",
-        "verification",
-        "deployment-gate"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
       "type": "config",
       "name": "jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
@@ -39414,42 +39135,6 @@
         "paper-only"
       ],
       "complexity": "moderate"
-    },
-    {
-      "id": "function:market_os/deployment/wrapper.py:_require_deployment_ready_local_backend",
-      "type": "function",
-      "name": "_require_deployment_ready_local_backend",
-      "filePath": "market_os/deployment/wrapper.py",
-      "lineRange": [
-        88,
-        107
-      ],
-      "summary": "Reads and validates the committed BTC local-backend decision before production startup, failing closed when local Jev identity or deployment readiness is absent.",
-      "tags": [
-        "deployment",
-        "local-backend-gate",
-        "validation",
-        "fail-closed"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:market_os/tests/test_deployment_wrapper.py:test_production_wrapper_fails_closed_on_local_backend_gate",
-      "type": "function",
-      "name": "test_production_wrapper_fails_closed_on_local_backend_gate",
-      "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "lineRange": [
-        44,
-        48
-      ],
-      "summary": "Verifies production wrapper validation rejects the current open local-backend gate before starting a child process.",
-      "tags": [
-        "test",
-        "deployment",
-        "local-backend-gate",
-        "fail-closed"
-      ],
-      "complexity": "simple"
     },
     {
       "id": "config:docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
@@ -39781,36 +39466,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Handoff for the BTC MiniRAG and Jev evidence path, including hosted connectivity probes, local assessor gates, quantitative ownership, and next steps.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-research",
-        "jev",
-        "local-backend"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological engineering log of repository understanding, Jev connectivity probes, local assessor checks, deployment gates, and verification evidence.",
-      "tags": [
-        "documentation",
-        "engineering-log",
-        "jev",
-        "evidence",
-        "verification"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
       "type": "config",
       "name": "jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
@@ -39824,6 +39479,327 @@
         "paper-only"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "file:market_os/deployment/wrapper.py",
+      "type": "file",
+      "name": "wrapper.py",
+      "filePath": "market_os/deployment/wrapper.py",
+      "summary": "Analyzed wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/deployment/wrapper.py:_within",
+      "type": "function",
+      "name": "_within",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        81,
+        86
+      ],
+      "summary": "Function _within in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/deployment/wrapper.py:_sha256_file",
+      "type": "function",
+      "name": "_sha256_file",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        89,
+        94
+      ],
+      "summary": "Function _sha256_file in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/deployment/wrapper.py:_require_deployment_ready_local_backend",
+      "type": "function",
+      "name": "_require_deployment_ready_local_backend",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        97,
+        139
+      ],
+      "summary": "Function _require_deployment_ready_local_backend in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/deployment/wrapper.py:_free_port",
+      "type": "function",
+      "name": "_free_port",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        142,
+        145
+      ],
+      "summary": "Function _free_port in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/deployment/wrapper.py:config_from_environment",
+      "type": "function",
+      "name": "config_from_environment",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        235,
+        254
+      ],
+      "summary": "Function config_from_environment in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
+      "type": "class",
+      "name": "DeploymentConfigError",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        20,
+        21
+      ],
+      "summary": "Class DeploymentConfigError in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/deployment/wrapper.py:DeploymentConfig",
+      "type": "class",
+      "name": "DeploymentConfig",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        25,
+        70
+      ],
+      "summary": "Class DeploymentConfig in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/deployment/wrapper.py:ShutdownResult",
+      "type": "class",
+      "name": "ShutdownResult",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        74,
+        78
+      ],
+      "summary": "Class ShutdownResult in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/deployment/wrapper.py:BoundedService",
+      "type": "class",
+      "name": "BoundedService",
+      "filePath": "market_os/deployment/wrapper.py",
+      "lineRange": [
+        148,
+        232
+      ],
+      "summary": "Class BoundedService in wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:market_os/tests/test_deployment_wrapper.py",
+      "type": "file",
+      "name": "test_deployment_wrapper.py",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "summary": "Analyzed test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:_config",
+      "type": "function",
+      "name": "_config",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        13,
+        18
+      ],
+      "summary": "Function _config in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
+      "type": "function",
+      "name": "test_wrapper_rejects_non_loopback_and_outside_paths",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        21,
+        28
+      ],
+      "summary": "Function test_wrapper_rejects_non_loopback_and_outside_paths in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
+      "type": "function",
+      "name": "test_wrapper_rejects_unbounded_host_limits_and_live_mode",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        31,
+        36
+      ],
+      "summary": "Function test_wrapper_rejects_unbounded_host_limits_and_live_mode in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
+      "type": "function",
+      "name": "test_wrapper_rejects_nonpositive_request_timeout",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        39,
+        42
+      ],
+      "summary": "Function test_wrapper_rejects_nonpositive_request_timeout in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_production_wrapper_fails_closed_on_local_backend_gate",
+      "type": "function",
+      "name": "test_production_wrapper_fails_closed_on_local_backend_gate",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        45,
+        49
+      ],
+      "summary": "Function test_production_wrapper_fails_closed_on_local_backend_gate in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_gate_rejects_tampered_source_artifact_manifest",
+      "type": "function",
+      "name": "test_gate_rejects_tampered_source_artifact_manifest",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        52,
+        64
+      ],
+      "summary": "Function test_gate_rejects_tampered_source_artifact_manifest in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_requires_explicit_runtime_paths",
+      "type": "function",
+      "name": "test_wrapper_requires_explicit_runtime_paths",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        67,
+        71
+      ],
+      "summary": "Function test_wrapper_requires_explicit_runtime_paths in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
+      "type": "function",
+      "name": "test_wrapper_starts_and_logs_bounded_service",
+      "filePath": "market_os/tests/test_deployment_wrapper.py",
+      "lineRange": [
+        74,
+        84
+      ],
+      "summary": "Function test_wrapper_starts_and_logs_bounded_service in test_deployment_wrapper.py.",
+      "tags": [
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Analyzed NEXT-WORK-HANDOFF.md.",
+      "tags": [
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Analyzed UNDERSTANDING-LOG.md.",
+      "tags": [
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
+      "type": "config",
+      "name": "btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
+      "summary": "Analyzed btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json.",
+      "tags": [
+        "config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "type": "config",
+      "name": "btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "summary": "Analyzed btc-local-assessor-local-backend-gate-2026-11-30.json.",
+      "tags": [
+        "config"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -58590,307 +58566,6 @@
       "weight": 0.5
     },
     {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:_within",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:_within",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:_free_port",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:_free_port",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:config_from_environment",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:config_from_environment",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:ShutdownResult",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:ShutdownResult",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:BoundedService",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "class:market_os/deployment/wrapper.py:BoundedService",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_requires_explicit_runtime_paths",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_requires_explicit_runtime_paths",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:market_os/tests/test_deployment_wrapper.py",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/wrapper.py",
-      "target": "file:market_os/tests/test_deployment_wrapper.py",
-      "type": "tested_by",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "function:market_os/deployment/wrapper.py:config_from_environment",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/deployment/wrapper.py:config_from_environment",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_requires_explicit_runtime_paths",
-      "target": "function:market_os/deployment/wrapper.py:config_from_environment",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
-      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
-      "target": "class:market_os/deployment/wrapper.py:BoundedService",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/__init__.py",
-      "target": "class:market_os/deployment/wrapper.py:BoundedService",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/__init__.py",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/__init__.py",
-      "target": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "file:market_os/deployment/__init__.py",
-      "target": "class:market_os/deployment/wrapper.py:ShutdownResult",
-      "type": "exports",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
       "source": "service:docker-compose.yml",
       "target": "service:docker-compose.yml:gateway",
       "type": "contains",
@@ -63375,11 +63050,18 @@
       "weight": 0.8
     },
     {
-      "source": "config:docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "target": "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
-      "type": "related",
+      "source": "file:market_os/deployment/wrapper.py",
+      "target": "function:market_os/deployment/wrapper.py:_within",
+      "type": "contains",
       "direction": "forward",
-      "weight": 0.5
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/deployment/wrapper.py",
+      "target": "function:market_os/deployment/wrapper.py:_sha256_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
     },
     {
       "source": "file:market_os/deployment/wrapper.py",
@@ -63390,24 +63072,101 @@
     },
     {
       "source": "file:market_os/deployment/wrapper.py",
-      "target": "function:market_os/deployment/wrapper.py:_require_deployment_ready_local_backend",
-      "type": "exports",
+      "target": "function:market_os/deployment/wrapper.py:_free_port",
+      "type": "contains",
       "direction": "forward",
-      "weight": 0.8
+      "weight": 1
     },
     {
-      "source": "function:market_os/deployment/wrapper.py:_require_deployment_ready_local_backend",
+      "source": "file:market_os/deployment/wrapper.py",
+      "target": "function:market_os/deployment/wrapper.py:config_from_environment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/deployment/wrapper.py",
       "target": "class:market_os/deployment/wrapper.py:DeploymentConfigError",
-      "type": "calls",
+      "type": "contains",
       "direction": "forward",
-      "weight": 0.8
+      "weight": 1
     },
     {
-      "source": "function:market_os/tests/test_deployment_wrapper.py:test_production_wrapper_fails_closed_on_local_backend_gate",
+      "source": "file:market_os/deployment/wrapper.py",
       "target": "class:market_os/deployment/wrapper.py:DeploymentConfig",
-      "type": "calls",
+      "type": "contains",
       "direction": "forward",
-      "weight": 0.8
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/deployment/wrapper.py",
+      "target": "class:market_os/deployment/wrapper.py:ShutdownResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/deployment/wrapper.py",
+      "target": "class:market_os/deployment/wrapper.py:BoundedService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:_config",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_non_loopback_and_outside_paths",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_unbounded_host_limits_and_live_mode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_rejects_nonpositive_request_timeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_production_wrapper_fails_closed_on_local_backend_gate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_gate_rejects_tampered_source_artifact_manifest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_requires_explicit_runtime_paths",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_deployment_wrapper.py",
+      "target": "function:market_os/tests/test_deployment_wrapper.py:test_wrapper_starts_and_logs_bounded_service",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
     },
     {
       "source": "file:apps/cli/__init__.py",
@@ -67708,7 +67467,8 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json",
         "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
-        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json"
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
+        "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json"
       ]
     },
     {

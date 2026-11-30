@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "d09c3358ea42c0a15b1f1ff5599dc95fc83d893c",
-  "generatedAt": "2026-11-30T17:39:42.967Z",
+  "gitCommitHash": "c437b7e1e975beb1939154a2f45e1842669c742d",
+  "generatedAt": "2026-11-30T18:00:24.849Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "7181810c65929d8abc9953bd77cca6ef25f0edb94796759d884c325a0f87ef39",
+      "contentHash": "0f40b6deafcee514ab92c48265de362f4bad28f61992e79771c843793c554fff",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1409,
+      "totalLines": 1427,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "cf8f0ab977fed511baedd617b86fd6957f97d7d25ae2f62882d454de256f19f7",
+      "contentHash": "dcc8af4cafcfcf1ee51fe3b07baf312423dce8a29f662cbe1b9754f15d0bcc92",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2993,
+      "totalLines": 3012,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -16364,7 +16364,7 @@
     },
     "market_os/deployment/wrapper.py": {
       "filePath": "market_os/deployment/wrapper.py",
-      "contentHash": "6353700dc2a2edddba93f117bce55807e0bfe394b222df792f69315218475c26",
+      "contentHash": "b9f421b7692b17384c288028250e2d9752886fe7dedcf96d78a4a599405eb488",
       "functions": [
         {
           "name": "_within",
@@ -16377,13 +16377,23 @@
           "lineCount": 6
         },
         {
-          "name": "_require_deployment_ready_local_backend",
+          "name": "_sha256_file",
           "params": [
             "path"
           ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "_require_deployment_ready_local_backend",
+          "params": [
+            "path",
+            "repo_root"
+          ],
           "returnType": "None",
           "exported": true,
-          "lineCount": 20
+          "lineCount": 43
         },
         {
           "name": "_free_port",
@@ -16462,6 +16472,12 @@
         }
       ],
       "imports": [
+        {
+          "source": "hashlib",
+          "specifiers": [
+            "hashlib"
+          ]
+        },
         {
           "source": "json",
           "specifiers": [
@@ -16547,12 +16563,13 @@
         "DeploymentConfig",
         "ShutdownResult",
         "_within",
+        "_sha256_file",
         "_require_deployment_ready_local_backend",
         "_free_port",
         "BoundedService",
         "config_from_environment"
       ],
-      "totalLines": 223,
+      "totalLines": 255,
       "hasStructuralAnalysis": true
     },
     "market_os/deployment_probe.py": {
@@ -30241,7 +30258,7 @@
     },
     "market_os/tests/test_deployment_wrapper.py": {
       "filePath": "market_os/tests/test_deployment_wrapper.py",
-      "contentHash": "42a8d72564be8de3afb6a7cd5644d5bb8c9e9b1fee100989ef172722571a90da",
+      "contentHash": "552ddd1a3915fcf8b7b9cee0b58704f7e1319b158630310f8934bf65f078b225",
       "functions": [
         {
           "name": "_config",
@@ -30287,6 +30304,15 @@
           "returnType": "None",
           "exported": true,
           "lineCount": 5
+        },
+        {
+          "name": "test_gate_rejects_tampered_source_artifact_manifest",
+          "params": [
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 13
         },
         {
           "name": "test_wrapper_requires_explicit_runtime_paths",
@@ -30342,6 +30368,12 @@
             "DeploymentConfigError",
             "config_from_environment"
           ]
+        },
+        {
+          "source": "market_os.deployment.wrapper",
+          "specifiers": [
+            "_require_deployment_ready_local_backend"
+          ]
         }
       ],
       "exports": [
@@ -30350,10 +30382,11 @@
         "test_wrapper_rejects_unbounded_host_limits_and_live_mode",
         "test_wrapper_rejects_nonpositive_request_timeout",
         "test_production_wrapper_fails_closed_on_local_backend_gate",
+        "test_gate_rejects_tampered_source_artifact_manifest",
         "test_wrapper_requires_explicit_runtime_paths",
         "test_wrapper_starts_and_logs_bounded_service"
       ],
-      "totalLines": 69,
+      "totalLines": 85,
       "hasStructuralAnalysis": true
     },
     "market_os/tests/test_evaluation_protocol.py": {
@@ -42085,12 +42118,12 @@
     },
     "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": {
       "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "contentHash": "d2d4e414c41bfb1660617cfdedf39a60966689a3491d9ef3019ab1f70e3ae4dc",
+      "contentHash": "57dd9296b4e098fa8d2cb0fe040be30537bd47825486b629f19eb2b26b2fd310",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 153,
+      "totalLines": 177,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": {
@@ -42211,6 +42244,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 59,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
+      "contentHash": "889e07cbfc537b2c3489c5bad3fa551c3c4e517d1bd783a70ef703a3374146e5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 99,
       "hasStructuralAnalysis": false
     }
   }
