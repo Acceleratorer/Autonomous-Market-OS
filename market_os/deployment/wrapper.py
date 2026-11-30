@@ -1,6 +1,7 @@
 """Stdlib-only process wrapper for a bounded local Market OS service."""
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import signal
@@ -66,7 +67,7 @@ class DeploymentConfig:
             gate_path = (self.local_backend_gate_path or repo / "docs" / "evidence" / "btc-local-assessor-local-backend-gate-2026-11-30.json").resolve()
             if not _within(repo, gate_path):
                 raise DeploymentConfigError("local backend gate must stay under repo_root")
-            _require_deployment_ready_local_backend(gate_path)
+            _require_deployment_ready_local_backend(gate_path, repo)
 
 
 @dataclass(frozen=True)
@@ -85,7 +86,15 @@ def _within(root: Path, child: Path) -> bool:
     return True
 
 
-def _require_deployment_ready_local_backend(path: Path) -> None:
+def _sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        while block := stream.read(1024 * 1024):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def _require_deployment_ready_local_backend(path: Path, repo_root: Path | None = None) -> None:
     """Require an explicit, current local-backend decision before production start."""
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
@@ -105,6 +114,29 @@ def _require_deployment_ready_local_backend(path: Path) -> None:
         reasons = decision.get("reason_codes")
         suffix = f": {', '.join(reasons)}" if isinstance(reasons, list) and reasons else ""
         raise DeploymentConfigError(f"local backend gate is not deployment-ready{suffix}")
+    repo = (repo_root or path.parent.parent.parent).resolve()
+    source_artifacts = payload.get("source_artifacts")
+    if not isinstance(source_artifacts, list) or not source_artifacts:
+        raise DeploymentConfigError("local backend gate has no source artifact integrity manifest")
+    for artifact in source_artifacts:
+        if not isinstance(artifact, dict):
+            raise DeploymentConfigError("local backend gate source artifact entry is invalid")
+        relative = artifact.get("path")
+        expected = artifact.get("sha256")
+        if (
+            not isinstance(relative, str)
+            or Path(relative).is_absolute()
+            or ".." in Path(relative).parts
+            or not isinstance(expected, str)
+            or len(expected) != 64
+            or any(char not in "0123456789abcdef" for char in expected)
+        ):
+            raise DeploymentConfigError("local backend gate source artifact manifest is invalid")
+        artifact_path = (repo / relative).resolve()
+        if not _within(repo, artifact_path) or not artifact_path.is_file():
+            raise DeploymentConfigError(f"local backend gate source artifact is missing: {relative}")
+        if _sha256_file(artifact_path) != expected:
+            raise DeploymentConfigError(f"local backend gate source artifact hash mismatch: {relative}")
 
 
 def _free_port() -> int:

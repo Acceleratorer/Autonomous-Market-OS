@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 from market_os.deployment.wrapper import BoundedService, DeploymentConfig, DeploymentConfigError, config_from_environment
+from market_os.deployment.wrapper import _require_deployment_ready_local_backend
 
 
 def _config(tmp_path: Path) -> DeploymentConfig:
@@ -46,6 +47,21 @@ def test_production_wrapper_fails_closed_on_local_backend_gate(tmp_path: Path) -
     production = DeploymentConfig(**{**config.__dict__, "deployment_mode": "production"})
     with pytest.raises(DeploymentConfigError, match="local backend gate"):
         production.validate()
+
+
+def test_gate_rejects_tampered_source_artifact_manifest(tmp_path: Path) -> None:
+    gate = tmp_path / "gate.json"
+    source = tmp_path / "source.json"
+    source.write_text("original\n", encoding="utf-8")
+    payload = {
+        "schema": "market-os.btc-local-assessor-local-backend-gate.v1",
+        "scope": {"typesafe_jev_identity": True, "paper_only": True, "btc_packet_egress": False},
+        "decision": {"deployment_ready": True, "overall_local_backend_gate": "closed", "reason_codes": []},
+        "source_artifacts": [{"path": "source.json", "sha256": "0" * 64}],
+    }
+    gate.write_text(json.dumps(payload), encoding="utf-8")
+    with pytest.raises(DeploymentConfigError, match="source artifact hash mismatch"):
+        _require_deployment_ready_local_backend(gate, tmp_path)
 
 
 def test_wrapper_requires_explicit_runtime_paths(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
