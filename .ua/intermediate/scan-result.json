@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1649,
+      "sizeLines": 1655,
       "fileCategory": "docs"
     },
     {
@@ -2028,6 +2028,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
+      "language": "json",
+      "sizeLines": 45,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
       "language": "json",
       "sizeLines": 40,
@@ -2049,6 +2055,12 @@
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
       "language": "json",
       "sizeLines": 150,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "language": "json",
+      "sizeLines": 151,
       "fileCategory": "config"
     },
     {
@@ -4566,7 +4578,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 756,
+  "totalFiles": 758,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5043,10 +5055,12 @@
     "docs/evidence/btc-b2-daily-stability-diagnostic-2026-11-20.json": [],
     "docs/evidence/btc-b2-temporal-dependence-audit-2026-11-19.json": [],
     "docs/evidence/btc-b31-synthetic-alignment-2026-11-19.json": [],
+    "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json": [],
     "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01-latest.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-01.json": [],
+    "docs/evidence/btc-goal-completion-audit-2026-12-02.json": [],
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": [],
     "docs/evidence/btc-local-artifact-integrity-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json": [],
@@ -5966,6 +5980,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "741cd8a1ab192a3ca678adb41b885007a67178b25f762a8c893ec778e967cc3a",
+  "contentDigest": "29bf6c5bc65e6154052686920880d2616d8bd0731ae734813d6cd284c7461f51",
   "filesScanned": 740
 }

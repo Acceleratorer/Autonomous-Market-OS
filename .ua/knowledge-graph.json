@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T20:57:21.007Z",
-    "gitCommitHash": "620519a3c3483ebc69c9a67b243e655208541e1a"
+    "analyzedAt": "2026-12-01T21:39:22.310Z",
+    "gitCommitHash": "0719cf5e85ff2e98ed198fbefa0fc2ec3e77e7c2"
   },
   "nodes": [
     {
@@ -40004,21 +40004,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including CI run 46722839331, repeated hosted Linux isolation limitations, hosted-only Jev connectivity, open owner-target isolation, and fail-closed paper-only boundaries.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "gates"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:docs/UNDERSTANDING-LOG.md",
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
@@ -40045,6 +40030,51 @@
         "gates",
         "jev",
         "paper-only"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the latest clock and CI rechecks, repeated hosted Linux isolation limitations, hosted-only Jev connectivity, open owner-target isolation and calibration gates, and fail-closed paper-only boundaries.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
+      "type": "config",
+      "name": "btc-clock-recheck-2026-12-01-running-unsynced.json",
+      "filePath": "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
+      "summary": "Read-only Windows clock recheck showing W32Time running but unsynchronized against the local CMOS clock, with no defensible UTC error bound and prospective BTC capture still ineligible.",
+      "tags": [
+        "evidence",
+        "clock-bound",
+        "windows-time",
+        "synchronization",
+        "readiness-gate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-02.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "summary": "Requirement-level audit for the BTC math-first Market OS goal, recording hosted-only Jev, local Qwen separation, fail-closed production, synchronized repository state, and the two remaining open gates.",
+      "tags": [
+        "evidence",
+        "btc",
+        "goal-audit",
+        "jev-boundary",
+        "production-gate"
       ],
       "complexity": "complex"
     }
@@ -67966,7 +67996,9 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
-        "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json"
+        "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+        "config:docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
+        "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json"
       ]
     },
     {
