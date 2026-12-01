@@ -1528,6 +1528,22 @@ offline packaging work and does not reopen connected or live execution.
 
 ## Next steps
 
+### Current gate recheck — 2026-12-01
+
+The latest read-only workstation recheck confirms that Windows `w32time` is
+`Stopped` with `Manual` start type; both status and peer queries return
+`0x80070426`. Therefore `clock_error_bound_ms` remains `null`, no prospective
+BTC packet is eligible, and no calibration run is authorized by the current
+evidence. The recheck made zero BTC, Jev, or time-source requests and did not
+start, resynchronize, or configure the service. See
+[`btc-gate-recheck-2026-12-01.json`](evidence/btc-gate-recheck-2026-12-01.json).
+
+The same recheck confirms that the owner workstation has no WSL distribution,
+Docker, Podman, or QEMU Linux target. Hosted Linux CI remains limited source
+and packaging evidence only; it does not prove owner-target isolation or GPU
+access. Keep the Linux isolation gate open and production fail-closed. Do not
+provision a target in this work unless the owner changes the decision.
+
 1. Keep the authentic local Jev gate closed-as-unavailable unless TypeSafe later
    supplies a new written local/VPC/on-premises offer, local-use terms, and a
    vendor-authenticated Jev version/runtime/weight manifest.
