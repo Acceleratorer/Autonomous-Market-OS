@@ -3122,6 +3122,18 @@ does not authorize a connection; it requires separate date-bound approval.
   contacted TypeSafe offering, Linux target isolation is unverified on this
   workstation, and no UTC-bounded prospective packet has reached B3.1 or
   calibration. Production remains fail-closed and paper-only.
+## 2026-12-02 — Final graph checkpoint CI completion
+
+- CI run `46731870091` completed successfully for graph commit `555332b`,
+  including offline tests, target-native Windows/Linux hardening, container
+  build, dashboard packaging, release contract, and U7 release catalog.
+- The new redacted Linux artifact is recorded in
+  `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json`. The
+  hosted smoke remains unavailable because unprivileged user-namespace UID
+  mapping was denied; it does not close owner-target isolation.
+- The prospective UTC-bounded packet/calibration gate remains open, and the
+  system stays hosted-only for Jev connectivity, paper-only, and fail-closed.
+
 ## 2026-12-02 — Understand graph checkpoint and CI completion
 
 - Refreshed the English Understand graph after the latest evidence/handoff

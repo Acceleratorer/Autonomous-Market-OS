@@ -1,3 +1,14 @@
+## Current collaborator checkpoint — 2026-12-02 — final graph CI run complete
+
+CI run `46731870091` for graph commit `555332b` completed successfully across
+offline tests, Windows/Linux U6.4 hardening, container build, dashboard
+packaging, release contract, and U7 release catalog. Its Linux smoke artifact
+is recorded in [`btc-local-assessor-linux-ci-2026-12-02-555332b.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json) and remains
+`status=unavailable` because the hosted `ubuntu26` runner denied unprivileged
+user-namespace UID mapping. This is limited hosted capability evidence, not
+owner-target isolation. Keep both open gates, production fail-closed,
+paper-only, and BTC packet egress disabled.
+
 ## Current collaborator checkpoint — 2026-12-02 — graph refresh commit CI complete
 
 Understand graph refresh commit `c2aea1b` is synchronized with `origin/main`.

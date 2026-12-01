@@ -53,7 +53,8 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json"
       ],
       "reason": "current owner workstation still has no Linux target; CI run 46722839331 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
@@ -127,8 +128,8 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46727545319",
-        "latest_ci_head_sha": "c2aea1bad966e6b8898864a865c3a9d87176e7b4",
+        "latest_ci_run": "46731870091",
+        "latest_ci_head_sha": "555332b3702305ff9c9cfe4d4a78ccb853409d21",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: host runner denied unprivileged user-namespace UID mapping"
       }
@@ -144,5 +145,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode. CI run 46727545319 passed all jobs but its Linux smoke remains unavailable and cannot close owner-target isolation."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode. CI run 46731870091 passed all jobs but its Linux smoke remains unavailable and cannot close owner-target isolation."
 }
