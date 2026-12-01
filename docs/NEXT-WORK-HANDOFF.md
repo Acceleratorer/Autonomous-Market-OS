@@ -1,3 +1,7 @@
+## Current collaborator checkpoint — 2026-12-02 — graph synchronized at 8224087
+
+The clock and goal-audit evidence are now included in the Understand graph at commit `8224087`: 758 analyzed files, 2,414 nodes, and 3,818 edges. Local shared-knowledge, evidence, secret-scan, and diff checks pass. Push-triggered CI run `46751370405` and DevSecOps run `46751370437` are still in progress; the prior full CI run `46743601120` passed. The fresh clock record shows W32Time running but unsynchronized (`Local CMOS Clock`, stratum 0, no successful sync), so `clock_error_bound_ms` remains null. Keep Linux owner-target isolation and prospective calibration open, production fail-closed, paper-only, and BTC packet egress disabled.
+
 ## Current collaborator checkpoint — 2026-12-02 — clock service running but not synchronized
 
 A fresh read-only clock recheck found Windows `w32time` **Running** with startup type `Manual`, but `w32tm` reports `Local CMOS Clock`, leap indicator `3 (not synchronized)`, stratum `0`, no successful sync, and a pending `time.windows.com` peer. Market OS returned `status=observed` but intentionally kept `clock_error_bound_ms: null`; no defensible UTC bound exists, so no prospective BTC packet is eligible for B3.1 or calibration. Evidence is [`btc-clock-recheck-2026-12-01-running-unsynced.json`](evidence/btc-clock-recheck-2026-12-01-running-unsynced.json). No service, clock, registry, BTC, Jev, package, or target mutation was performed.
