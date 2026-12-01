@@ -1,3 +1,7 @@
+## Current collaborator checkpoint — 2026-12-02 — current-main CI recheck
+
+CI run `46696039037` for commit `b093298d217363e35a44d2087f93408e56758801` completed successfully. Its Linux isolation artifact is recorded in [`btc-local-assessor-linux-ci-2026-12-02-main.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-main.json): the hosted `ubuntu26` runner again returned `status=unavailable` because unprivileged user-namespace UID mapping was denied. This remains limited hosted capability evidence, not owner-target isolation. Keep the Linux gate open, production fail-closed, paper-only, and BTC packet egress disabled.
+
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
 ## Current collaborator checkpoint — 2026-12-01 — current-main Linux smoke unavailable

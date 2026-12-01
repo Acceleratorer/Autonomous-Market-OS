@@ -49,10 +49,11 @@
         "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
-        "docs/evidence/btc-gate-recheck-2026-12-01.json"
+        "docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json"
       ],
-      "reason": "current recheck confirms no Linux target is installed/configured on the owner workstation; the current main-branch hosted runner also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof"
-      ,"owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
+      "reason": "current owner workstation still has no Linux target; current main-branch hosted runner also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
+      "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
       "id": "persistence-replay-resource-bounds",
@@ -104,10 +105,29 @@
         "graph_files": 749,
         "graph_nodes": 2405,
         "graph_edges": 3818,
-        "full_suite": {"passed": 756, "failed": 0, "skipped": 8},
-        "focused_btc_runtime_suite": {"passed": 104, "failed": 0, "skipped": 1},
-        "latest_gate_runtime_suite": {"passed": 48, "failed": 0, "skipped": 0},
-        "latest_linux_isolation_command": {"status": "unverified", "exit_code": 2}
+        "full_suite": {
+          "passed": 756,
+          "failed": 0,
+          "skipped": 8
+        },
+        "focused_btc_runtime_suite": {
+          "passed": 104,
+          "failed": 0,
+          "skipped": 1
+        },
+        "latest_gate_runtime_suite": {
+          "passed": 48,
+          "failed": 0,
+          "skipped": 0
+        },
+        "latest_linux_isolation_command": {
+          "status": "unverified",
+          "exit_code": 2
+        },
+        "latest_ci_run": "46696039037",
+        "latest_ci_head_sha": "b093298d217363e35a44d2087f93408e56758801",
+        "latest_ci_conclusion": "success",
+        "latest_linux_smoke": "unavailable: host runner denied unprivileged user-namespace UID mapping"
       }
     }
   ],

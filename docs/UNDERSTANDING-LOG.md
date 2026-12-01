@@ -1,3 +1,9 @@
+# 2026-12-02 — Current-main hosted Linux isolation smoke recheck
+
+- Polled CI run `46696039037` at commit `b093298d217363e35a44d2087f93408e56758801`; all jobs completed successfully.
+- The `market-os-btc-assessor-linux-isolation` artifact again reported `status=unavailable` because the `ubuntu26` host denied unprivileged user-namespace UID mapping.
+- Added the redacted record `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json`. Hosted CI remains limited evidence and does not close owner-target Linux isolation.
+
 # Understanding log
 
 ## 2026-12-01 — Current-main hosted Linux isolation smoke
