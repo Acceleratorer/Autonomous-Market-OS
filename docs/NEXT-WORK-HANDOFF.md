@@ -16,6 +16,14 @@ connectivity seam only. It does not establish local Jev, qualify B3.1, or
 relax the local-backend, Linux-target, or prospective-packet gates. Production
 remains fail-closed and paper-only.
 
+## Current collaborator checkpoint — 2026-12-01 — owner keeps Linux target gate open
+
+The owner chose to keep the Linux isolation gate open and use the hosted Linux
+CI report only as limited capability evidence. This work does not provision
+WSL, Docker, Podman, QEMU, or an external Linux host. The owner-target check
+therefore remains unverified, production remains fail-closed, and the next
+Linux step requires an explicitly approved supported target.
+
 ## Current collaborator checkpoint — 2026-12-01 — local Jev gate closed as unavailable
 
 TypeSafe Support's authenticated response, recorded in

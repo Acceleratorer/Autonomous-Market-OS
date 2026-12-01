@@ -3020,6 +3020,15 @@ does not authorize a connection; it requires separate date-bound approval.
   calibration, stability, risk, and paper decisions, and production
   fail-closed.
 
+## 2026-12-01 — Owner decision: keep Linux target gate open
+
+- The owner chose to keep the Linux isolation gate open and use hosted Linux
+  CI only as limited capability evidence.
+- This work did not provision WSL, Docker, Podman, QEMU, or an external Linux
+  host. The owner-target check remains unverified, production remains
+  fail-closed, and a future Linux verification requires an explicitly approved
+  supported target.
+
 # 2026-11-30 — Owner-requested hosted Jev API smoke #5
 
 - Ran the bounded TypeSafe hosted Jev connectivity CLI using the saved
