@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-12-01T13:52:42.621Z",
-    "gitCommitHash": "5e22b601fcdcccc5cf3aec7a016f0e16f6ab241c"
+    "analyzedAt": "2026-12-01T14:11:52.335Z",
+    "gitCommitHash": "016420ee27f518c99847b3cec62ba00bedde57e6"
   },
   "nodes": [
     {
@@ -39825,38 +39825,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Provides the detailed current-state handoff for the BTC MiniRAG and recorded Jev evidence path, including merged PR status, runtime and isolation status, unresolved local-Jev terms, constraints, and next steps.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-evidence",
-        "jev",
-        "runtime-status",
-        "collaboration"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project record covering B4 and U6–U8 work, BTC MiniRAG/Jev decisions, release and deployment milestones, graph refreshes, and current local Jev closure and BTC diagnostic evidence.",
-      "tags": [
-        "documentation",
-        "project-history",
-        "chronology",
-        "worktree",
-        "evidence",
-        "collaboration"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
       "type": "config",
       "name": "btc-local-jev-hosted-only-closure-2026-12-01.json",
@@ -39870,6 +39838,51 @@
         "production-gate"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "summary": "Provides the current BTC MiniRAG and recorded Jev evidence handoff, including the closed hosted-only Jev finding, local Qwen boundaries, Linux target availability recheck, and remaining production gates.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-evidence",
+        "jev",
+        "runtime-status"
+      ],
+      "complexity": "complex",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "summary": "Chronological project record covering BTC MiniRAG/Jev decisions, runtime and isolation checks, evidence updates, and the current Linux target availability blocker.",
+      "tags": [
+        "documentation",
+        "project-history",
+        "chronology",
+        "evidence",
+        "collaboration"
+      ],
+      "complexity": "complex",
+      "filePath": "docs/UNDERSTANDING-LOG.md"
+    },
+    {
+      "id": "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
+      "type": "config",
+      "name": "btc-linux-target-availability-check-2026-12-01.json",
+      "summary": "Evidence record of the Windows workstation Linux-target inventory and fail-closed isolation result: WSL, Docker, Podman, and QEMU unavailable; Market OS isolation status unverified.",
+      "tags": [
+        "evidence",
+        "btc",
+        "linux",
+        "isolation",
+        "production-gate"
+      ],
+      "complexity": "moderate",
+      "filePath": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json"
     }
   ],
   "edges": [
@@ -63477,475 +63490,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:CONTRIBUTING.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/COLLABORATION-WORKFLOW.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/GOAL-PROMPT.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-assessor-cpython-3.11-runtime-2026-11-20.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-assessor-cpython-3.11.18-local-health-2026-11-20.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-assessor-runtime-isolation-implementation-2026-11-20.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-b31-synthetic-alignment-2026-11-19.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-artifact-integrity-2026-11-19.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-current-main-verification-2026-11-27.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-primary-checkout-50m-2026-11-25.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-resource-guard-2026-11-20.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-secondary-checkout-50m-2026-11-25.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-windows-egress-2026-11-21.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-windows-egress-2026-11-27.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-minirag-retrieval-2026-11-19.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-2026-11-25.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-045839.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-062923.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-085131.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-101323.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-143611.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-202154.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-status-only-50m-2026-11-27-093621.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-status-only-50m-2026-11-27-114326.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-uac-cancelled-2026-11-27-085131.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-observation-uac-cancelled-2026-11-27-093233.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-post-resync-observation-2026-11-25.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-w32time-post-resync-retry-2026-11-25.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/u6-4-f-hosted-installation.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/u6-4-f-installation-contract.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/COLLABORATION-WORKFLOW.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/GOAL-PROMPT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PHASES.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PROJECT-CONTEXT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/ROADMAP.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0060-btc-local-assessment-store-quota.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/evidence/btc-minirag-runtime-freeze-2026-11-19.txt",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-local-assessor-50m-observation-2026-11-25.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-local-assessor-os-isolation-2026-11-20.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-local-assessor-os-isolation-2026-11-21.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-local-assessor-primary-checkout-50m-observation-2026-11-25.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-local-assessor-secondary-checkout-50m-observation-2026-11-25.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-local-assessor-windows-egress-2026-11-27.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/btc-utc-clock-error-bound.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/jev-local-runtime-availability-2026-11-25.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/typesafe-jev-local-deployment-primary-source-check-2026-11-26.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-23.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-25.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/PHASES.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/ROADMAP.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/UNDERSTAND-GRAPH.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68249,7 +67793,8 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
         "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
         "config:docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
-        "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json"
+        "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+        "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "5e22b601fcdcccc5cf3aec7a016f0e16f6ab241c",
-  "generatedAt": "2026-12-01T13:52:42.736Z",
+  "gitCommitHash": "016420ee27f518c99847b3cec62ba00bedde57e6",
+  "generatedAt": "2026-12-01T14:11:52.466Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "8437a2a28bc27676d5680a149cb1950444aeb5ffaf3d02aa7243f8e8f046c911",
+      "contentHash": "d4462f58656940f546d639c7c8dd9d7ab71b317d5eca2dc454cd8b28f4db06fe",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1494,
+      "totalLines": 1508,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "952ac4f8752113f40dec09e45e940bf8e1ffccc1a82f5008d7878a0c9278b7de",
+      "contentHash": "c76526c15a2d8e5244c6aecf4bf85eb0392484309e02c906c7a3eb7939163eda",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3023,
+      "totalLines": 3037,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42294,6 +42294,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 50,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
+      "contentHash": "da221b99143ac65080092ca3cdfd825ed2a52c5abe40c18ad0b7a6b039f3581f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 37,
       "hasStructuralAnalysis": false
     }
   }
