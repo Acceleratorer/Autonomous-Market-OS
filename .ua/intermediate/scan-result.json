@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1588,
+      "sizeLines": 1592,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3107,
+      "sizeLines": 3112,
       "fileCategory": "docs"
     },
     {
@@ -2042,7 +2042,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
       "language": "json",
-      "sizeLines": 145,
+      "sizeLines": 146,
       "fileCategory": "config"
     },
     {
@@ -2113,6 +2113,12 @@
     },
     {
       "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "language": "json",
+      "sizeLines": 50,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
       "language": "json",
       "sizeLines": 50,
       "fileCategory": "config"
@@ -4536,7 +4542,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 751,
+  "totalFiles": 752,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5028,6 +5034,7 @@
     "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json": [],
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json": [],
     "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-os-isolation-2026-11-20.json": [],
@@ -5931,6 +5938,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "4a8c9653d7e3041240ec4853544dcf3cfd7102983258dc9b9f9b0d6245b0e62c",
+  "contentDigest": "ed3a8ca4443850c9e4bac5fbe666122044eab8f2a5be0dc510e6f2f92004d54d",
   "filesScanned": 740
 }
