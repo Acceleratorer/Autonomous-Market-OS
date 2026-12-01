@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-01T21:25:08.3885354Z",
+  "recorded_at": "2026-12-01T22:04:23Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -80,7 +80,8 @@
       "status": "pass",
       "evidence": [
         "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
-        "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json"
+        "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
       ]
     },
     {
@@ -130,10 +131,11 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46743601120",
-        "latest_ci_head_sha": "95ee480017304db76fec37270c7daf568b9d3b86",
+        "latest_ci_run": "46752031923",
+        "latest_ci_head_sha": "e97f2fed9186e4691032510b33c78bb37bbf4a5b",
         "latest_ci_conclusion": "success",
-        "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping"
+        "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
+        "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
       }
     }
   ],
@@ -147,5 +149,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; W32Time is running but unsynchronized, so preserve hosted-only Jev and paper-only mode."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. The latest production probe confirms fail-closed startup before listener creation."
 }

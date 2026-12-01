@@ -1,3 +1,7 @@
+## Current collaborator checkpoint — 2026-12-02 — production fail-closed probe on current main
+
+A bounded production startup probe on current `main` (`e97f2fe`) exited with code `1` before opening a listener because the authentic local Jev gate is unavailable; the target port remained closed. Evidence is [`btc-production-fail-closed-probe-2026-12-01.json`](evidence/btc-production-fail-closed-probe-2026-12-01.json). This reconfirms production fail-closed, paper-only operation, hosted Jev synthetic-connectivity-only, and BTC packet egress disabled. Linux owner-target isolation and prospective packet calibration remain open.
+
 ## Current collaborator checkpoint — 2026-12-02 — graph synchronized at 8224087
 
 The clock and goal-audit evidence are now included in the Understand graph at commit `8224087`: 758 analyzed files, 2,414 nodes, and 3,818 edges. Local shared-knowledge, evidence, secret-scan, and diff checks pass. Push-triggered CI run `46751370405` and DevSecOps run `46751370437` are still in progress; the prior full CI run `46743601120` passed. The fresh clock record shows W32Time running but unsynchronized (`Local CMOS Clock`, stratum 0, no successful sync), so `clock_error_bound_ms` remains null. Keep Linux owner-target isolation and prospective calibration open, production fail-closed, paper-only, and BTC packet egress disabled.
