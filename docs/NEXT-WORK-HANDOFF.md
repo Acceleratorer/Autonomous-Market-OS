@@ -19,6 +19,20 @@ the local backend gate still requires an authentic local Jev identity, verified
 target isolation, and prospective packet/calibration evidence. The full Python
 suite passed 756 tests with 8 skips.
 
+## Current collaborator checkpoint — 2026-12-01 — Linux target availability rechecked
+
+A direct workstation inventory found Windows only: `wsl.exe --status` reports
+WSL is not installed, and no Docker, Podman, or QEMU executable is available.
+The Market OS isolation command
+`python -m market_os.cli btc-paper local-assessor isolation` returned exit code
+2 with `status=unverified` because Linux isolation was requested on a
+non-Linux host. The sanitized record is
+[`btc-linux-target-availability-check-2026-12-01.json`](evidence/btc-linux-target-availability-check-2026-12-01.json).
+
+This is a stronger local-host check, but it does not turn hosted Linux CI into
+owner-target evidence. No package was installed and no external target was
+contacted. Keep the Linux isolation gate open, production fail-closed, and the
+hosted Jev/Qwen boundaries unchanged.
 ## Current collaborator checkpoint — 2026-12-01 — bounded BTC diagnostic capture replayed
 
 With owner approval for a 60-minute diagnostic window, the local Binance public

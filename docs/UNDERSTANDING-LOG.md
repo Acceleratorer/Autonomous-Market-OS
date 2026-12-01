@@ -3020,3 +3020,17 @@ does not authorize a connection; it requires separate date-bound approval.
   end to end before deployment. Keep Qwen separately named and Market OS
   authoritative for math, probability, calibration, stability, risk, and paper
   decisions.
+## 2026-12-01 — Linux target availability rechecked
+
+- Direct workstation inventory found Windows only: WSL is not installed, and
+  Docker, Podman, and QEMU are unavailable. No external Linux target was
+  configured for SSH.
+- `python -m market_os.cli btc-paper local-assessor isolation` returned exit
+  code 2 with `status=unverified` because Linux isolation was requested on a
+  non-Linux host.
+- The sanitized evidence is
+  `docs/evidence/btc-linux-target-availability-check-2026-12-01.json`.
+  Hosted Linux CI remains separate and does not prove owner-target isolation.
+  No package was installed and no external target was contacted. Production
+  remains fail-closed; Qwen is not Jev and hosted Jev remains synthetic
+  connectivity only.

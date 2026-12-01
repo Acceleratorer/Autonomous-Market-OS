@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "qemu": "missing",
+    "market_os_linux_isolation_reason": "Linux isolation was requested on a non-Linux host",
+    "podman": "missing",
+    "docker": "missing",
+    "market_os_linux_isolation_status": "unverified",
+    "market_os_linux_isolation_exit_code": 2,
+    "market_os_linux_isolation_command": "python -m market_os.cli btc-paper local-assessor isolation",
+    "ssh": "present_but_no_target_configured",
+    "host_os": "Microsoft Windows NT 10.0.26300.0",
+    "wsl_status": "not_installed"
+  },
+  "schema": "market-os.btc-linux-target-availability-check.v1",
+  "limitations": [
+    "No Linux target is installed or configured on this workstation.",
+    "Hosted Linux CI evidence remains separate and does not prove owner target-host isolation.",
+    "No package installation or external target connection was attempted.",
+    "Qwen is not Jev; hosted Jev remains synthetic connectivity only."
+  ],
+  "scope": {
+    "paper_only": true,
+    "product": "BTC MiniRAG evidence flow",
+    "typesafe_jev_identity": false,
+    "btc_packet_egress": false,
+    "local_assessor_identity": "local_qwen_evidence_assessor",
+    "market_authority": "Market OS owns math, probability, calibration, stability, risk, fusion, and paper decisions"
+  },
+  "recorded_at": "2026-12-01T14:06:43Z",
+  "decision": {
+    "production_fail_closed_required": true,
+    "linux_target_isolation_verified": false,
+    "linux_target_available": false,
+    "production_ready": false
+  }
+}
