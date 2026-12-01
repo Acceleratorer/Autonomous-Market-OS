@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T19:07:37.518Z",
-    "gitCommitHash": "748c3b6752be91a093906aa25e1e3725e35d8274"
+    "analyzedAt": "2026-12-01T19:31:31.962Z",
+    "gitCommitHash": "981e766926fedfbb71f7fbbf50a4e81cae861f2f"
   },
   "nodes": [
     {
@@ -39945,11 +39945,27 @@
       "complexity": "moderate"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+      "summary": "Records the successful hosted CI Linux assessor smoke for commit a4dc2d9, which remains unavailable because the ubuntu26 runner denied unprivileged user-namespace UID mapping; it does not prove owner-target isolation.",
+      "tags": [
+        "evidence",
+        "btc",
+        "linux",
+        "isolation",
+        "ci",
+        "paper-only"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including CI run 46716706236, repeated hosted Linux isolation limitations, hosted-only Jev connectivity, open owner-target isolation, and fail-closed paper-only boundaries.",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including CI run 46722839331, repeated hosted Linux isolation limitations, hosted-only Jev connectivity, open owner-target isolation, and fail-closed paper-only boundaries.",
       "tags": [
         "documentation",
         "handoff",
@@ -39964,7 +39980,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions, including CI run 46716706236.",
+      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions, including CI run 46722839331.",
       "tags": [
         "documentation",
         "understand",
@@ -39990,11 +40006,11 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
       "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
-      "summary": "Records the successful hosted CI Linux assessor smoke for commit a4dc2d9, which remains unavailable because the ubuntu26 runner denied unprivileged user-namespace UID mapping; it does not prove owner-target isolation.",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
+      "summary": "Records the successful hosted CI Linux assessor smoke for commit ae1e5c3, which remains unavailable because the ubuntu26 runner denied unprivileged user-namespace UID mapping; it does not prove owner-target isolation.",
       "tags": [
         "evidence",
         "btc",
@@ -67920,7 +67936,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json"
       ]
     },
     {
