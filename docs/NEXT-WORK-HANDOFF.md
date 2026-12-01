@@ -1,3 +1,7 @@
+## Current collaborator checkpoint — 2026-12-02 — CI run 46716706236 complete
+
+CI run `46716706236` for commit `a4dc2d9274d970db9a78b1712a16379ce1de19cd` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog. Its Linux isolation smoke again reported `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. Keep the Linux gate open, production fail-closed, paper-only, and BTC packet egress disabled.
+
 ## Current collaborator checkpoint — 2026-12-02 — CI run 46709408623 complete
 
 CI run `46709408623` for commit `2d1b3b699621cca2da01c539bb22ff3bf274f3c2` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog. The Linux isolation smoke artifact again reported `status=unavailable` because the `ubuntu26` hosted runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. Keep the Linux gate open, production fail-closed, paper-only, and BTC packet egress disabled.

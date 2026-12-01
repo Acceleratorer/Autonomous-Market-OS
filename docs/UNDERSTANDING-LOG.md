@@ -1,3 +1,9 @@
+# 2026-12-02 — Current CI run completion
+
+- CI run `46716706236` for commit `a4dc2d9274d970db9a78b1712a16379ce1de19cd` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog.
+- Its Linux isolation artifact again returned `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited evidence and does not close owner-target Linux isolation.
+- The completion audit now records this run and the new redacted Linux evidence; production remains fail-closed and paper-only.
+
 # 2026-12-02 — Current graph commit CI completion
 
 - CI run `46709408623` for commit `2d1b3b699621cca2da01c539bb22ff3bf274f3c2` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog.

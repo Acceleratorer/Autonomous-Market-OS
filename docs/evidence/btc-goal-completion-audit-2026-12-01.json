@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-01T15:49:16Z",
+  "recorded_at": "2026-12-02T00:00:00Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -51,9 +51,10 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
         "docs/evidence/btc-gate-recheck-2026-12-01.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json"
       ],
-      "reason": "current owner workstation still has no Linux target; current main-branch hosted runner also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
+      "reason": "current owner workstation still has no Linux target; CI run 46716706236 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
@@ -102,9 +103,9 @@
         "synchronization_check": "At the final audit check, local main and origin/main were equal; the live SHA must be read from Git rather than copied into this durable snapshot.",
         "open_pull_requests": 0,
         "working_tree": "clean before this audit snapshot was published",
-        "graph_checkpoint": "matches the gitCommitHash recorded by .ua/meta.json and .ua/knowledge-graph.json at graph-generation time",
-        "graph_files": 749,
-        "graph_nodes": 2405,
+        "graph_checkpoint": "d7895ba7e74eb7d7009294aaeaadbbc477d4056b (Understand graph generated before graph commit a4dc2d9)",
+        "graph_files": 752,
+        "graph_nodes": 2408,
         "graph_edges": 3818,
         "full_suite": {
           "passed": 756,
@@ -125,8 +126,8 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46705306712",
-        "latest_ci_head_sha": "5b0290d04355e7bde0188e886765c78b9e2f6704",
+        "latest_ci_run": "46716706236",
+        "latest_ci_head_sha": "a4dc2d9274d970db9a78b1712a16379ce1de19cd",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: host runner denied unprivileged user-namespace UID mapping"
       }
@@ -142,5 +143,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode. The current main-branch hosted runner cannot close Linux isolation because its user namespace is unavailable."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode. CI run 46716706236 passed all jobs but its Linux smoke remains unavailable and cannot close owner-target isolation."
 }
