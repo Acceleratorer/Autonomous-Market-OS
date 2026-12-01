@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "8e0cab5184db550cff97f50fdd12ce616ab300c4",
-  "generatedAt": "2026-12-01T17:57:45.332Z",
+  "gitCommitHash": "d7895ba7e74eb7d7009294aaeaadbbc477d4056b",
+  "generatedAt": "2026-12-01T18:35:21.182Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "9311988fa0024cbbf50884b392dc0dd200b196239fd254c32f8e178ce67dda80",
+      "contentHash": "80e3582ea10ed5201a466e6d74ec03847efaa8c88225609f0a7063ef17b99517",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1593,
+      "totalLines": 1597,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "927904fa8f7c6ec1bda27cd9ef85e90cf1dd95b2d5c3cee8fd672256f3068d33",
+      "contentHash": "3603b12d24d9e04f8b42c868dc46a432b42a6cb090cc634e9674f935213a686a",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3113,
+      "totalLines": 3119,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {

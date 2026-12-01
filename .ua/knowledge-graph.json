@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T17:57:45.202Z",
-    "gitCommitHash": "8e0cab5184db550cff97f50fdd12ce616ab300c4"
+    "analyzedAt": "2026-12-01T18:35:21.049Z",
+    "gitCommitHash": "d7895ba7e74eb7d7009294aaeaadbbc477d4056b"
   },
   "nodes": [
     {
@@ -39930,36 +39930,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the final hosted Linux CI run, hosted-only Jev connectivity, open owner-target isolation, and fail-closed paper-only boundaries.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "gates"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions.",
-      "tags": [
-        "documentation",
-        "understand",
-        "btc",
-        "jev",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-01.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-01.json",
@@ -39988,6 +39958,36 @@
         "btc"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including CI run 46709408623, repeated hosted Linux isolation limitations, hosted-only Jev connectivity, open owner-target isolation, and fail-closed paper-only boundaries.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions, including the final CI run 46709408623.",
+      "tags": [
+        "documentation",
+        "understand",
+        "btc",
+        "jev",
+        "evidence"
+      ],
+      "complexity": "complex"
     }
   ],
   "edges": [
