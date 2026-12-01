@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1507,
+      "sizeLines": 1520,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3036,
+      "sizeLines": 3047,
       "fileCategory": "docs"
     },
     {
@@ -2206,6 +2206,12 @@
       "language": "txt",
       "sizeLines": 94,
       "fileCategory": "docs"
+    },
+    {
+      "path": "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
+      "language": "json",
+      "sizeLines": 39,
+      "fileCategory": "config"
     },
     {
       "path": "docs/evidence/btc-prospective-capture-preflight-2026-11-20.json",
@@ -4500,7 +4506,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 745,
+  "totalFiles": 746,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5007,6 +5013,7 @@
     "docs/evidence/btc-minirag-post-guard-retrieval-2026-11-19.json": [],
     "docs/evidence/btc-minirag-retrieval-2026-11-19.json": [],
     "docs/evidence/btc-minirag-runtime-freeze-2026-11-19.txt": [],
+    "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json": [],
     "docs/evidence/btc-prospective-capture-preflight-2026-11-20.json": [],
     "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json": [],
     "docs/evidence/btc-w32time-config-retry-2026-11-26.json": [],
@@ -5889,6 +5896,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "77771b78abf5d8f167a5eb5cca95cfb0e5dae97b3f1c39460e142acffae78ea0",
+  "contentDigest": "30549db3a834fdae861611ce00e7841719b06b1dbd45d1ebdc48868204f951bd",
   "filesScanned": 740
 }

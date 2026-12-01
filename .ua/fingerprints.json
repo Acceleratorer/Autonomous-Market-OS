@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "016420ee27f518c99847b3cec62ba00bedde57e6",
-  "generatedAt": "2026-12-01T14:11:52.466Z",
+  "gitCommitHash": "2a163a8763d7579bd75f350b7144530fd7ba412e",
+  "generatedAt": "2026-12-01T14:27:12.122Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -21,6 +21,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 24,
+      "hasStructuralAnalysis": false
+    },
+    ".github/pull_request_template.md": {
+      "filePath": ".github/pull_request_template.md",
+      "contentHash": "86951c5f15405abefeb05c553c62e6c4847617eefb1e8b3c1db8e9a2ad89f4f0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 30,
       "hasStructuralAnalysis": false
     },
     ".github/workflows/ci.yml": {
@@ -5458,6 +5468,26 @@
       "totalLines": 191,
       "hasStructuralAnalysis": false
     },
+    "docs/COLLABORATION-WORKFLOW.md": {
+      "filePath": "docs/COLLABORATION-WORKFLOW.md",
+      "contentHash": "116f2262591cc6df0effa0ba239130f6b6810173304c1a6a9eb8408c309a2bd9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 94,
+      "hasStructuralAnalysis": false
+    },
+    "docs/CONTRIBUTOR-START.md": {
+      "filePath": "docs/CONTRIBUTOR-START.md",
+      "contentHash": "f4dd407a4a0a8b3ba77a2b10371a71b22659e16a72342771e16b6ce676478912",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 71,
+      "hasStructuralAnalysis": false
+    },
     "docs/DEPLOYMENT-OPTIONS-REPORT.md": {
       "filePath": "docs/DEPLOYMENT-OPTIONS-REPORT.md",
       "contentHash": "c1037f12f3ca5c849f904af3fbf8adfec7112d528cbaa3306e1b243be8226007",
@@ -5546,6 +5576,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 89,
+      "hasStructuralAnalysis": false
+    },
+    "docs/KNOWLEDGE-MAINTENANCE.md": {
+      "filePath": "docs/KNOWLEDGE-MAINTENANCE.md",
+      "contentHash": "45eca6f86770063905cfe941941db6067d7497a85b8efc517a07ecdd1c603601",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 103,
       "hasStructuralAnalysis": false
     },
     "docs/LOCAL-EXIT-GATE-REPORT.md": {
@@ -5780,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "d4462f58656940f546d639c7c8dd9d7ab71b317d5eca2dc454cd8b28f4db06fe",
+      "contentHash": "8426d74e7f534c77fd5a0a2db9ba2f7bfb2d1a76c04823e7011416ed98842f7e",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1508,
+      "totalLines": 1521,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6328,14 +6368,24 @@
       "totalLines": 42,
       "hasStructuralAnalysis": false
     },
-    "docs/UNDERSTANDING-LOG.md": {
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "c76526c15a2d8e5244c6aecf4bf85eb0392484309e02c906c7a3eb7939163eda",
+    "docs/UNDERSTAND-GRAPH.md": {
+      "filePath": "docs/UNDERSTAND-GRAPH.md",
+      "contentHash": "867a7b33f8851a9f92e3061b33fcbd0882f18ae4e429e50e265631b5b12059e8",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3037,
+      "totalLines": 80,
+      "hasStructuralAnalysis": false
+    },
+    "docs/UNDERSTANDING-LOG.md": {
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "contentHash": "417826538be9ff82df71bba0dbbd2f255240316abe7ffd0270543745135f5532",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3048,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -7158,6 +7208,26 @@
       "totalLines": 229,
       "hasStructuralAnalysis": false
     },
+    "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
+      "contentHash": "215f19492592388824cc4239adb628ff496f8c0992e34e44d0a01c84679dbddc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 41,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
+      "contentHash": "da221b99143ac65080092ca3cdfd825ed2a52c5abe40c18ad0b7a6b039f3581f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 37,
+      "hasStructuralAnalysis": false
+    },
     "docs/evidence/btc-local-artifact-integrity-2026-11-19.json": {
       "filePath": "docs/evidence/btc-local-artifact-integrity-2026-11-19.json",
       "contentHash": "f25ef9e77ee8bd3e4466ba2b6b1446b8ea555466bfc61d798bddd06817fbdbfa",
@@ -7188,6 +7258,46 @@
       "totalLines": 69,
       "hasStructuralAnalysis": false
     },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
+      "contentHash": "001f2f02e92aa5406103217c17579d6dead9f346e2adb7d24aeff3532850ebcb",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 289,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json",
+      "contentHash": "c2849375dabd2bf485bfd58cfcb7c449fdc2208d093e4389a6da79e12337f65c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
+      "contentHash": "d56c8493cb1f6fde1a369735fe2f7522a1e08ff7fd75433c319b86fb326b035e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 100,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
+      "contentHash": "889e07cbfc537b2c3489c5bad3fa551c3c4e517d1bd783a70ef703a3374146e5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 99,
+      "hasStructuralAnalysis": false
+    },
     "docs/evidence/btc-local-assessor-gpu-resource-observation-2026-11-19.json": {
       "filePath": "docs/evidence/btc-local-assessor-gpu-resource-observation-2026-11-19.json",
       "contentHash": "fdba48f1f148c1451c6ce542f1cf001ad2f1dfecd34235bc4a570e3e156b04fd",
@@ -7198,9 +7308,49 @@
       "totalLines": 52,
       "hasStructuralAnalysis": false
     },
+    "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+      "contentHash": "0229215922635adbd7b327d5d1e0dcf77601de5d5ffb81c6170c9de60a2ce81c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 64,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
+      "contentHash": "d7800ec9539a5cfd7552fbc9519ab5d76cfcb7b392acff0fc367ae0ab82c3d3d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 41,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
+      "contentHash": "57dd9296b4e098fa8d2cb0fe040be30537bd47825486b629f19eb2b26b2fd310",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 177,
+      "hasStructuralAnalysis": false
+    },
     "docs/evidence/btc-local-assessor-os-isolation-2026-11-20.json": {
       "filePath": "docs/evidence/btc-local-assessor-os-isolation-2026-11-20.json",
       "contentHash": "5453ee4f7499a22236aae9cce9b1b395bee4f7c549a3462eb3fadf82378fc51f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+      "contentHash": "7b2608d443674b97ec46a032d366b7469bb0a1bc09b3c513c67c866ab0a563f3",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -7258,6 +7408,16 @@
       "totalLines": 52,
       "hasStructuralAnalysis": false
     },
+    "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json": {
+      "filePath": "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
+      "contentHash": "ed535a253d819ddc8f04b75ca2173bfc19bda05057c2ed2cf9ef5d07516bd1b2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
     "docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json": {
       "filePath": "docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json",
       "contentHash": "065a2a40dfdbfdfe0428a4eb2ed59ec30f6633dc632757b7636c1ba3f10e6d6e",
@@ -7286,6 +7446,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 96,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+      "contentHash": "e388b4aa2a71fa63c537f4162b5f66ad2095d5a62272d558780f48ba2cfffc29",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 65,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+      "contentHash": "499c8635119e41b6ca55bc197c587e9ba0e49b0bf5e7bb1ffde77fee5bfb8d7d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 50,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-minirag-corpus-build-2026-11-18.json": {
@@ -7328,6 +7508,16 @@
       "totalLines": 95,
       "hasStructuralAnalysis": false
     },
+    "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
+      "contentHash": "f34858eee8e95bf58142ebd5197efd1dfc62152525f291b4179e67a5b00f4a94",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 40,
+      "hasStructuralAnalysis": false
+    },
     "docs/evidence/btc-prospective-capture-preflight-2026-11-20.json": {
       "filePath": "docs/evidence/btc-prospective-capture-preflight-2026-11-20.json",
       "contentHash": "1a48a76826c8206b45ce653c440a65244733a267154ebb22d8b0b587f4ab69f0",
@@ -7336,6 +7526,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 43,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
+      "contentHash": "3d6877ee0df8fea16e0d9711712006536de3373046ca944c5256b0e977687999",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 95,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-w32time-config-retry-2026-11-26.json": {
@@ -7536,6 +7736,186 @@
       "imports": [],
       "exports": [],
       "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json",
+      "contentHash": "a2227cedf680f2506b44330c2317f3f53ed9e059d788c2907526ff03dcb9b52d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json",
+      "contentHash": "36463348e7db3e7d505b62fffc039d0a28c7cde8af0692ef25ffbe6a0cf5fb62",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
+      "contentHash": "24130ddbd183f7ad6e4949ae1bba4549c496eb67242620e1cecab07aba05e9c1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
+      "contentHash": "b127ed39dee9c2cff3f8d03aab0f87408b8c4831350a64708915782987973769",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
+      "contentHash": "12614c475ecc54dd52e89edff211849fc417ddb461da65b0c3444f725b85ce52",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 17,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json",
+      "contentHash": "31a89bb110d0d2dc76fc78a974c1667264c424bcdc6f0c3af20597b9713477c7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json",
+      "contentHash": "d1687f0094cca41d618459e535c77796a52b737554ac5401a4005c2a88864f03",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json",
+      "contentHash": "f908c7e7371c964b9684b5964fd4ab4bf6b0d4261f2a53f73dc396b1b025664a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 18,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
+      "contentHash": "4b176d4b5a56d4f5672e3020d407df0762fd1cb6b3455e0dbb4fd05b3d8eb241",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 59,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
+      "contentHash": "21dcfe575348834ae2a6b2de991eb80a2c6687c14f77b9601d13a1bac45e51c1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json",
+      "contentHash": "9fb0b8e9b71f6cc8edee96fc28e279e35f550725d3bbfbfaabf5689928b03ed5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json",
+      "contentHash": "c14e1f8761e2b708c2cc67366b0c3ab9a7751fc6cda185e9d7c19418196a2eaf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
+      "contentHash": "9b419c984504054b4912eb26c89d6e83a8a494fbcccf35a69d132ae1f0095d9e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
+      "contentHash": "df6a490ab2b8fc2d3a85e5069d01362384f585b9c7f0f1a56fb03e14ba7c2593",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 85,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json",
+      "contentHash": "6d67a39a54a3afea2f476de465af78bda6f762ac11b0c1f5c925c84a0fe54276",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 38,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
+      "contentHash": "7beb1b0883cc307d45911e12f6e657fbaa1f560f67faa54cbbb2a9380dac6cdc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
+      "contentHash": "96b50846be87160f2f66dce22852d4877157194876dec0bf26f80baa481e50fd",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 59,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
+      "contentHash": "e0e79516be5c108ed6d47a0350a592b3e6a89c52701468b4b5decf4d7250da8b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 60,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/local-exit-gate.json": {
@@ -8548,6 +8928,16 @@
       "totalLines": 93,
       "hasStructuralAnalysis": false
     },
+    "docs/research/btc-local-assessor-production-fix-2026-11-30.md": {
+      "filePath": "docs/research/btc-local-assessor-production-fix-2026-11-30.md",
+      "contentHash": "8c5e4c24a9a1583d4639d0dc9a9e12f1aa5ea1b772e4fff9f42af6b9f65b9982",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": false
+    },
     "docs/research/btc-local-assessor-secondary-checkout-50m-observation-2026-11-25.md": {
       "filePath": "docs/research/btc-local-assessor-secondary-checkout-50m-observation-2026-11-25.md",
       "contentHash": "37ef33a2eb07c4ee986ac0423c20f4ed40804e74d3f9448de78c2cce22599b5c",
@@ -8646,6 +9036,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 68,
+      "hasStructuralAnalysis": false
+    },
+    "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md": {
+      "filePath": "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
+      "contentHash": "d7f05509c51b619bb3993d1737c1548ed277e94264f547e544a3a8837990e688",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 135,
+      "hasStructuralAnalysis": false
+    },
+    "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md": {
+      "filePath": "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+      "contentHash": "7063c24b6035b38cc51526094ccefa6bddc132dd0e79df514428962105be3af6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 43,
       "hasStructuralAnalysis": false
     },
     "docs/research/typesafe-jev-u3-b3.md": {
@@ -41618,6 +42028,79 @@
       "totalLines": 302,
       "hasStructuralAnalysis": true
     },
+    "scripts/shared_knowledge_status.py": {
+      "filePath": "scripts/shared_knowledge_status.py",
+      "contentHash": "f30b33c957984fd3350fd3fd7246eed4f8b800858d9883119ccf91a9e1c6dcbe",
+      "functions": [
+        {
+          "name": "git",
+          "params": [],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "read_json",
+          "params": [
+            "path"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "project_changes",
+          "params": [
+            "checkpoint"
+          ],
+          "returnType": "list[str]",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "main",
+          "params": [],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 55
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "subprocess",
+          "specifiers": [
+            "subprocess"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        }
+      ],
+      "exports": [
+        "git",
+        "read_json",
+        "project_changes",
+        "main"
+      ],
+      "totalLines": 100,
+      "hasStructuralAnalysis": true
+    },
     "tests/market-os-readonly-dashboard.test.ts": {
       "filePath": "tests/market-os-readonly-dashboard.test.ts",
       "contentHash": "cc2e8069c858b49b6b930572deae04d3219e79ade73f4b29e1a2259197980de7",
@@ -41832,479 +42315,6 @@
       "exports": [],
       "totalLines": 74,
       "hasStructuralAnalysis": true
-    },
-    "docs/UNDERSTAND-GRAPH.md": {
-      "filePath": "docs/UNDERSTAND-GRAPH.md",
-      "contentHash": "867a7b33f8851a9f92e3061b33fcbd0882f18ae4e429e50e265631b5b12059e8",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 80,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json",
-      "contentHash": "010591cf314b4ac3baa928ed97244e50fea0222484c2482b1c1bae54ef6a8940",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 53,
-      "hasStructuralAnalysis": false
-    },
-    "docs/COLLABORATION-WORKFLOW.md": {
-      "filePath": "docs/COLLABORATION-WORKFLOW.md",
-      "contentHash": "116f2262591cc6df0effa0ba239130f6b6810173304c1a6a9eb8408c309a2bd9",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 94,
-      "hasStructuralAnalysis": false
-    },
-    "docs/KNOWLEDGE-MAINTENANCE.md": {
-      "filePath": "docs/KNOWLEDGE-MAINTENANCE.md",
-      "contentHash": "45eca6f86770063905cfe941941db6067d7497a85b8efc517a07ecdd1c603601",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 103,
-      "hasStructuralAnalysis": false
-    },
-    "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md": {
-      "filePath": "docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
-      "contentHash": "d7f05509c51b619bb3993d1737c1548ed277e94264f547e544a3a8837990e688",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 135,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json",
-      "contentHash": "36463348e7db3e7d505b62fffc039d0a28c7cde8af0692ef25ffbe6a0cf5fb62",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 78,
-      "hasStructuralAnalysis": false
-    },
-    "scripts/shared_knowledge_status.py": {
-      "filePath": "scripts/shared_knowledge_status.py",
-      "contentHash": "f30b33c957984fd3350fd3fd7246eed4f8b800858d9883119ccf91a9e1c6dcbe",
-      "functions": [
-        {
-          "name": "git",
-          "params": [],
-          "returnType": "str",
-          "exported": true,
-          "lineCount": 11
-        },
-        {
-          "name": "read_json",
-          "params": [
-            "path"
-          ],
-          "returnType": "dict",
-          "exported": true,
-          "lineCount": 5
-        },
-        {
-          "name": "project_changes",
-          "params": [
-            "checkpoint"
-          ],
-          "returnType": "list[str]",
-          "exported": true,
-          "lineCount": 5
-        },
-        {
-          "name": "main",
-          "params": [],
-          "returnType": "int",
-          "exported": true,
-          "lineCount": 55
-        }
-      ],
-      "classes": [],
-      "imports": [
-        {
-          "source": "json",
-          "specifiers": [
-            "json"
-          ]
-        },
-        {
-          "source": "subprocess",
-          "specifiers": [
-            "subprocess"
-          ]
-        },
-        {
-          "source": "sys",
-          "specifiers": [
-            "sys"
-          ]
-        },
-        {
-          "source": "pathlib",
-          "specifiers": [
-            "Path"
-          ]
-        }
-      ],
-      "exports": [
-        "git",
-        "read_json",
-        "project_changes",
-        "main"
-      ],
-      "totalLines": 100,
-      "hasStructuralAnalysis": true
-    },
-    ".github/pull_request_template.md": {
-      "filePath": ".github/pull_request_template.md",
-      "contentHash": "86951c5f15405abefeb05c553c62e6c4847617eefb1e8b3c1db8e9a2ad89f4f0",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 30,
-      "hasStructuralAnalysis": false
-    },
-    "docs/CONTRIBUTOR-START.md": {
-      "filePath": "docs/CONTRIBUTOR-START.md",
-      "contentHash": "f4dd407a4a0a8b3ba77a2b10371a71b22659e16a72342771e16b6ce676478912",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 71,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-windows-appcontainer-assess-2026-11-30.json",
-      "contentHash": "ed535a253d819ddc8f04b75ca2173bfc19bda05057c2ed2cf9ef5d07516bd1b2",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 78,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29.json",
-      "contentHash": "b127ed39dee9c2cff3f8d03aab0f87408b8c4831350a64708915782987973769",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 78,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30.json",
-      "contentHash": "7beb1b0883cc307d45911e12f6e657fbaa1f560f67faa54cbbb2a9380dac6cdc",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 78,
-      "hasStructuralAnalysis": false
-    },
-    "docs/research/btc-local-assessor-production-fix-2026-11-30.md": {
-      "filePath": "docs/research/btc-local-assessor-production-fix-2026-11-30.md",
-      "contentHash": "8c5e4c24a9a1583d4639d0dc9a9e12f1aa5ea1b772e4fff9f42af6b9f65b9982",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 47,
-      "hasStructuralAnalysis": false
-    },
-    "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md": {
-      "filePath": "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
-      "contentHash": "7063c24b6035b38cc51526094ccefa6bddc132dd0e79df514428962105be3af6",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 43,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
-      "contentHash": "d38bd6fbcdcdeac44ae9c2f02a3980539386fa20e0addce053a1cf94408aa14b",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 64,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-3.json",
-      "contentHash": "04d82763cb4e12bbf0c30d4a5009dfb1e5283dc931b4ecba9f69a3602c52bcd6",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 79,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
-      "contentHash": "44bc8480873639e8f59ae33025f5a253a984b6dfd6c35ea7b41e343ebbd9716f",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 46,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-4.json",
-      "contentHash": "656df85e772c8e79365f2979ef9f170256d5345e984d8ea92845f96d9bdbc405",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 79,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
-      "contentHash": "80c111ed6b2efa0162e8445550c10028332cf779b503f20de8154018cefca76f",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 41,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-5.json",
-      "contentHash": "d4e0e7aaeda28cf52aa51df1dcc7c0feb1331c6679facda781707a2be3074e02",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 79,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-29-user-probe-6.json",
-      "contentHash": "24130ddbd183f7ad6e4949ae1bba4549c496eb67242620e1cecab07aba05e9c1",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 87,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-2026-11-30.json",
-      "contentHash": "001f2f02e92aa5406103217c17579d6dead9f346e2adb7d24aeff3532850ebcb",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 289,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json",
-      "contentHash": "57dd9296b4e098fa8d2cb0fe040be30537bd47825486b629f19eb2b26b2fd310",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 177,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-7.json",
-      "contentHash": "9b419c984504054b4912eb26c89d6e83a8a494fbcccf35a69d132ae1f0095d9e",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 85,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-followup-2026-11-30.json",
-      "contentHash": "d56c8493cb1f6fde1a369735fe2f7522a1e08ff7fd75433c319b86fb326b035e",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 100,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-8.json",
-      "contentHash": "df6a490ab2b8fc2d3a85e5069d01362384f585b9c7f0f1a56fb03e14ba7c2593",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 85,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
-      "contentHash": "215f19492592388824cc4239adb628ff496f8c0992e34e44d0a01c84679dbddc",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 41,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-9.json",
-      "contentHash": "6d67a39a54a3afea2f476de465af78bda6f762ac11b0c1f5c925c84a0fe54276",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 38,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-10.json",
-      "contentHash": "12614c475ecc54dd52e89edff211849fc417ddb461da65b0c3444f725b85ce52",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 17,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-12.json",
-      "contentHash": "31a89bb110d0d2dc76fc78a974c1667264c424bcdc6f0c3af20597b9713477c7",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 53,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-13.json",
-      "contentHash": "d1687f0094cca41d618459e535c77796a52b737554ac5401a4005c2a88864f03",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 53,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-14.json",
-      "contentHash": "f908c7e7371c964b9684b5964fd4ab4bf6b0d4261f2a53f73dc396b1b025664a",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 18,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-continuation-2026-11-30.json",
-      "contentHash": "c2849375dabd2bf485bfd58cfcb7c449fdc2208d093e4389a6da79e12337f65c",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 46,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
-      "contentHash": "4b176d4b5a56d4f5672e3020d407df0762fd1cb6b3455e0dbb4fd05b3d8eb241",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 59,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
-      "contentHash": "96b50846be87160f2f66dce22852d4877157194876dec0bf26f80baa481e50fd",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 59,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json": {
-      "filePath": "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
-      "contentHash": "889e07cbfc537b2c3489c5bad3fa551c3c4e517d1bd783a70ef703a3374146e5",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 99,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json": {
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
-      "contentHash": "e0e79516be5c108ed6d47a0350a592b3e6a89c52701468b4b5decf4d7250da8b",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 60,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json": {
-      "filePath": "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
-      "contentHash": "e388b4aa2a71fa63c537f4162b5f66ad2095d5a62272d558780f48ba2cfffc29",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 65,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json": {
-      "filePath": "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
-      "contentHash": "3d6877ee0df8fea16e0d9711712006536de3373046ca944c5256b0e977687999",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 95,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json": {
-      "filePath": "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
-      "contentHash": "499c8635119e41b6ca55bc197c587e9ba0e49b0bf5e7bb1ffde77fee5bfb8d7d",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 50,
-      "hasStructuralAnalysis": false
-    },
-    "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
-      "filePath": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
-      "contentHash": "da221b99143ac65080092ca3cdfd825ed2a52c5abe40c18ad0b7a6b039f3581f",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 37,
-      "hasStructuralAnalysis": false
     }
   }
 }

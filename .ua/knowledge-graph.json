@@ -31,7 +31,7 @@
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 745 repository files.",
     "analyzedAt": "2026-12-01T14:16:23.650949Z",
-    "gitCommitHash": "016420ee27f518c99847b3cec62ba00bedde57e6"
+    "gitCommitHash": "2a163a8763d7579bd75f350b7144530fd7ba412e"
   },
   "nodes": [
     {
@@ -39829,7 +39829,7 @@
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Provides the current BTC MiniRAG and recorded Jev evidence handoff, including the closed hosted-only Jev finding, local Qwen boundaries, Linux target availability recheck, and remaining production gates.",
+      "summary": "Provides the current BTC MiniRAG and recorded Jev evidence handoff, including production fail-closed verification, the hosted-only Jev boundary, local Qwen boundaries, Linux target availability, and remaining gates.",
       "tags": [
         "documentation",
         "handoff",
@@ -39845,7 +39845,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project record covering BTC MiniRAG/Jev decisions, runtime and isolation checks, evidence updates, and the current Linux target availability blocker.",
+      "summary": "Chronological project record covering BTC MiniRAG/Jev decisions, production fail-closed runtime checks, Linux target availability, and current evidence gates.",
       "tags": [
         "documentation",
         "project-history",
@@ -39883,6 +39883,21 @@
         "linux",
         "isolation",
         "production-gate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
+      "type": "config",
+      "name": "btc-production-preflight-runtime-check-2026-12-01.json",
+      "filePath": "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
+      "summary": "Evidence record showing production startup fails before listener creation when authentic local Jev is unavailable, while explicit preflight reaches readiness and stops cleanly under the paper-only loopback boundary.",
+      "tags": [
+        "evidence",
+        "btc",
+        "production-gate",
+        "preflight",
+        "fail-closed"
       ],
       "complexity": "moderate"
     }
@@ -68413,7 +68428,8 @@
         "file:docs/hosting/market-os/index.html",
         "config:market_os/models/btc_assessor_python_runtime.lock.json",
         "config:market_os/models/btc_local_assessor_runtime.lock.json",
-        "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json"
+        "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
+        "config:docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json"
       ]
     },
     {
