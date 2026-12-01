@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "5bca82f29a2d26fcc0ec8b1fc4121d3957359124",
-  "generatedAt": "2026-12-01T13:22:48.795Z",
+  "gitCommitHash": "5e22b601fcdcccc5cf3aec7a016f0e16f6ab241c",
+  "generatedAt": "2026-12-01T13:52:42.736Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5420,12 +5420,12 @@
     },
     "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md": {
       "filePath": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
-      "contentHash": "97f82c8f7698e8c7f8dd81ce5ef2a8988b27eeccae9934b0a45276ab404688ad",
+      "contentHash": "6b729d6c05f16d584bbe9159a79514aefdbd3201d2faacff74f856b7d6296bb2",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 537,
+      "totalLines": 542,
       "hasStructuralAnalysis": false
     },
     "docs/BTC-PAPER-EXPERIMENT-ROADMAP.md": {
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "098754aaa5914216e95703f3c772997af17e581b208cd19cc3086fdd2c75945f",
+      "contentHash": "8437a2a28bc27676d5680a149cb1950444aeb5ffaf3d02aa7243f8e8f046c911",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1476,
+      "totalLines": 1494,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6330,12 +6330,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "dcc8af4cafcfcf1ee51fe3b07baf312423dce8a29f662cbe1b9754f15d0bcc92",
+      "contentHash": "952ac4f8752113f40dec09e45e940bf8e1ffccc1a82f5008d7878a0c9278b7de",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3012,
+      "totalLines": 3023,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42284,6 +42284,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 95,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+      "contentHash": "499c8635119e41b6ca55bc197c587e9ba0e49b0bf5e7bb1ffde77fee5bfb8d7d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 50,
       "hasStructuralAnalysis": false
     }
   }

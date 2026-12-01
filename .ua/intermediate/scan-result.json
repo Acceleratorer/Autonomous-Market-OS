@@ -962,7 +962,7 @@
     {
       "path": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
       "language": "markdown",
-      "sizeLines": 536,
+      "sizeLines": 541,
       "fileCategory": "docs"
     },
     {
@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1475,
+      "sizeLines": 1493,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3011,
+      "sizeLines": 3022,
       "fileCategory": "docs"
     },
     {
@@ -2169,6 +2169,12 @@
       "path": "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
       "language": "json",
       "sizeLines": 64,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+      "language": "json",
+      "sizeLines": 49,
       "fileCategory": "config"
     },
     {
@@ -4488,7 +4494,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 743,
+  "totalFiles": 744,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4989,6 +4995,7 @@
     "docs/evidence/btc-local-assessor-windows-egress-2026-11-21.json": [],
     "docs/evidence/btc-local-assessor-windows-egress-2026-11-27.json": [],
     "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json": [],
+    "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json": [],
     "docs/evidence/btc-minirag-corpus-build-2026-11-18.json": [],
     "docs/evidence/btc-minirag-post-guard-retrieval-2026-11-19.json": [],
     "docs/evidence/btc-minirag-retrieval-2026-11-19.json": [],
@@ -5875,6 +5882,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "d778e7575b0d619205c5bcc4eecf3f6a2a58a67e3efe3b34ba924d9514af45c9",
+  "contentDigest": "689d647dd18229c633a53e0795a65b225d309683abe67f63585e70024a2cc7ef",
   "filesScanned": 740
 }
