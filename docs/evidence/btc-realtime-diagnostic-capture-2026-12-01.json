@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-realtime-diagnostic-capture-evidence.v1",
-  "recorded_at": "2026-12-01T16:05:00+07:00",
+  "recorded_at": "2026-12-01T20:20:16+07:00",
   "scope": {
     "product": "BTC MiniRAG evidence flow",
     "purpose": "bounded diagnostic capture and offline replay verification",
