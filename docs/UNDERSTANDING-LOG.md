@@ -3122,6 +3122,19 @@ does not authorize a connection; it requires separate date-bound approval.
   contacted TypeSafe offering, Linux target isolation is unverified on this
   workstation, and no UTC-bounded prospective packet has reached B3.1 or
   calibration. Production remains fail-closed and paper-only.
+## 2026-12-02 — Understand graph checkpoint and CI completion
+
+- Refreshed the English Understand graph after the latest evidence/handoff
+  updates. The committed graph contains 754 analyzed files, 2,410 nodes, and
+  3,818 edges; symbol validation and shared-knowledge validation passed.
+- CI run `46727545319` completed successfully for the graph checkpoint commit
+  `c2aea1b`, including offline tests, U6.4 Windows/Linux hardening, container
+  build, dashboard packaging, release contract, and U7 release catalog.
+- The hosted Linux isolation smoke remains unavailable because unprivileged
+  user-namespace UID mapping was denied. This does not close owner-target Linux
+  isolation. The prospective UTC-bounded packet/calibration gate remains open;
+  production stays fail-closed and paper-only.
+
 # 2026-12-02 — Latest CI run completion
 
 - CI run `46722839331` for commit `ae1e5c326b36a8010b61318f556767b02a1bda43` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog.

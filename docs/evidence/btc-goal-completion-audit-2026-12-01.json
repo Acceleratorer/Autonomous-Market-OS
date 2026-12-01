@@ -104,9 +104,9 @@
         "synchronization_check": "At the final audit check, local main and origin/main were equal; the live SHA must be read from Git rather than copied into this durable snapshot.",
         "open_pull_requests": 0,
         "working_tree": "clean before this audit snapshot was published",
-        "graph_checkpoint": "748c3b6752be91a093906aa25e1e3725e35d8274 (Understand graph generated before graph commit ae1e5c3)",
-        "graph_files": 753,
-        "graph_nodes": 2409,
+        "graph_checkpoint": "see .ua/meta.json; refreshed after this audit checkpoint",
+        "graph_files": 754,
+        "graph_nodes": 2410,
         "graph_edges": 3818,
         "full_suite": {
           "passed": 756,
@@ -127,8 +127,8 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46722839331",
-        "latest_ci_head_sha": "ae1e5c326b36a8010b61318f556767b02a1bda43",
+        "latest_ci_run": "46727545319",
+        "latest_ci_head_sha": "c2aea1bad966e6b8898864a865c3a9d87176e7b4",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: host runner denied unprivileged user-namespace UID mapping"
       }
@@ -144,5 +144,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode. CI run 46722839331 passed all jobs but its Linux smoke remains unavailable and cannot close owner-target isolation."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode. CI run 46727545319 passed all jobs but its Linux smoke remains unavailable and cannot close owner-target isolation."
 }

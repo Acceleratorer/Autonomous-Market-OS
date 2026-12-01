@@ -1,3 +1,15 @@
+## Current collaborator checkpoint — 2026-12-02 — graph refresh commit CI complete
+
+Understand graph refresh commit `c2aea1b` is synchronized with `origin/main`.
+The graph covers 754 files, 2,410 nodes, and 3,818 edges; local shared-knowledge,
+evidence, secret-scan, and diff checks passed. CI run `46727545319` completed
+successfully across offline tests, target-native Windows/Linux U6.4 hardening,
+container build, dashboard packaging, release contract, and U7 release catalog.
+Its hosted Linux isolation smoke remains `status=unavailable` because the runner
+denied unprivileged user-namespace UID mapping; this is limited hosted evidence,
+not owner-target isolation. Keep the Linux gate and prospective calibration gate
+open, production fail-closed, paper-only, and BTC packet egress disabled.
+
 ## Current collaborator checkpoint — 2026-12-02 — CI run 46716706236 complete
 
 CI run `46716706236` for commit `a4dc2d9274d970db9a78b1712a16379ce1de19cd` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog. Its Linux isolation smoke again reported `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. Keep the Linux gate open, production fail-closed, paper-only, and BTC packet egress disabled.
