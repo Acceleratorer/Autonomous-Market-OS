@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T16:12:51.359Z",
-    "gitCommitHash": "2519d822589cbc3dbd4a6c390bee464c6fcaddeb"
+    "analyzedAt": "2026-12-01T16:49:46.323Z",
+    "gitCommitHash": "d902dce4181b3b92a5081edfccc760af671a400c"
   },
   "nodes": [
     {
@@ -39885,19 +39885,19 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log for BTC evidence work, Jev connectivity checks, runtime gates, verification results, and architecture decisions.",
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-01.json",
+      "type": "config",
+      "name": "btc-gate-recheck-2026-12-01.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-01.json",
+      "summary": "Read-only gate recheck recording unavailable Windows time synchronization, absent owner Linux target isolation, zero network/provider requests, and continued fail-closed production status.",
       "tags": [
-        "documentation",
-        "understanding",
         "evidence",
         "btc",
-        "jev"
+        "clock-bound",
+        "linux-isolation",
+        "fail-closed"
       ],
-      "complexity": "complex"
+      "complexity": "simple"
     },
     {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
@@ -39915,19 +39915,19 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-gate-recheck-2026-12-01.json",
-      "type": "config",
-      "name": "btc-gate-recheck-2026-12-01.json",
-      "filePath": "docs/evidence/btc-gate-recheck-2026-12-01.json",
-      "summary": "Read-only gate recheck recording unavailable Windows time synchronization, absent owner Linux target isolation, zero network/provider requests, and continued fail-closed production status.",
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological project understanding log for BTC evidence work, Jev connectivity checks, runtime gates, verification results, and architecture decisions.",
       "tags": [
+        "documentation",
+        "understanding",
         "evidence",
         "btc",
-        "clock-bound",
-        "linux-isolation",
-        "fail-closed"
+        "jev"
       ],
-      "complexity": "simple"
+      "complexity": "complex"
     },
     {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-01.json",
@@ -39941,6 +39941,21 @@
         "btc",
         "jev",
         "gates"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "summary": "Hosted Linux CI evidence showing the isolation smoke was unavailable because user-namespace mapping was denied; resource and network isolation remain unverified and owner-target readiness is false.",
+      "tags": [
+        "evidence",
+        "linux-ci",
+        "isolation",
+        "local-assessor",
+        "not-ready"
       ],
       "complexity": "moderate"
     }
@@ -67855,7 +67870,8 @@
         "config:docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
         "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
-        "config:docs/evidence/btc-gate-recheck-2026-12-01.json"
+        "config:docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json"
       ]
     },
     {
