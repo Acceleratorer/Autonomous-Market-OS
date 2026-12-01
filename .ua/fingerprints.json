@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "be53e2514d5c69b4b81435ef167dd8a2b64d094c",
-  "generatedAt": "2026-12-01T13:13:57.909Z",
+  "gitCommitHash": "5bca82f29a2d26fcc0ec8b1fc4121d3957359124",
+  "generatedAt": "2026-12-01T13:22:48.795Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -42278,7 +42278,7 @@
     },
     "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json": {
       "filePath": "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
-      "contentHash": "b53d3c7b453b64d9aa9cb21abc04fe748cf1e083fa82094533dcdc49948a0578",
+      "contentHash": "3d6877ee0df8fea16e0d9711712006536de3373046ca944c5256b0e977687999",
       "functions": [],
       "classes": [],
       "imports": [],

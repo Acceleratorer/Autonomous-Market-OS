@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-12-01T13:13:57.795Z",
-    "gitCommitHash": "be53e2514d5c69b4b81435ef167dd8a2b64d094c"
+    "analyzedAt": "2026-12-01T13:22:48.630Z",
+    "gitCommitHash": "5bca82f29a2d26fcc0ec8b1fc4121d3957359124"
   },
   "nodes": [
     {
