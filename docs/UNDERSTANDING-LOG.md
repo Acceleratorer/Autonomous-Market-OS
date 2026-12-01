@@ -1,5 +1,17 @@
 # Understanding log
 
+## 2026-12-01 — Current-main hosted Linux isolation smoke
+
+- Read the current `main` CI run `46688450372` and downloaded its
+  `market-os-btc-assessor-linux-isolation` artifact.
+- The runner was `ubuntu26` (`20261122.9.1`, x64); the smoke step and artifact
+  upload completed, but the artifact reports `status=unavailable` because the
+  host denied unprivileged user-namespace UID mapping.
+- Recorded the redacted result in
+  `docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json` and added it
+  to the completion audit. Hosted CI remains limited evidence; the owner Linux
+  target isolation gate stays open and production remains fail-closed.
+
 ## 2026-11-30 — Pinned Windows local Qwen assessor rerun
 
 - Ran the health and synthetic assessment commands with the exact pinned

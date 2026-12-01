@@ -1,5 +1,16 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-12-01 — current-main Linux smoke unavailable
+
+The current `main` CI run `46688450372` completed successfully and published
+the Linux isolation artifact, but the live smoke recorded `status=unavailable`:
+the `ubuntu26` runner denied unprivileged user-namespace UID mapping. This is
+stronger current evidence that hosted CI cannot close the Linux isolation gate.
+The sanitized record is
+[`btc-local-assessor-linux-ci-2026-12-01-main.json`](evidence/btc-local-assessor-linux-ci-2026-12-01-main.json).
+Keep the owner-target gate open, do not treat this as an isolation pass, and do
+not provision a target without a new owner decision.
+
 ## Current collaborator checkpoint — 2026-12-01 — hosted Jev smoke #18 valid
 
 The owner-requested bounded hosted Jev smoke ran through the system Python
