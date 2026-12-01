@@ -94,13 +94,15 @@
         ".ua/fingerprints.json"
       ],
       "observed": {
-        "head": "0f2f772a93b3406d8e059ddbd22003bda97962bc",
-        "origin_main": "0f2f772a93b3406d8e059ddbd22003bda97962bc",
+        "head": "bddc6ccb5f13297b3a600ba9ff5491c31c532e4e",
+        "origin_main": "bddc6ccb5f13297b3a600ba9ff5491c31c532e4e",
         "open_pull_requests": 0,
         "working_tree": "clean",
         "graph_files": 748,
         "graph_nodes": 2404,
-        "graph_edges": 3818
+        "graph_edges": 3818,
+        "full_suite": {"passed": 756, "failed": 0, "skipped": 8},
+        "focused_btc_runtime_suite": {"passed": 104, "failed": 0, "skipped": 1}
       }
     }
   ],
