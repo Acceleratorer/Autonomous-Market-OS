@@ -34,7 +34,6 @@ returned `status=unverified` because the owner host is Windows, with WSL,
 Docker, Podman, and QEMU unavailable. No service, clock, registry, package,
 target, BTC, or Jev mutation occurred. Keep both gates open and production
 fail-closed.
-
 ## Current collaborator checkpoint — 2026-12-02 — final graph CI run complete
 
 CI run `46731870091` for graph commit `555332b` completed successfully across
@@ -1666,3 +1665,21 @@ CI run `46722839331` for commit `ae1e5c326b36a8010b61318f556767b02a1bda43` compl
 CI run `46756394530` for commit `fe76b434d11c9a3201e8dbb459bfcc092c9157c1` completed successfully across offline tests, target-native U6.4 Windows/Linux hardening, container build, read-only dashboard packaging, release contract, and U7 release catalog. The hosted Linux isolation smoke artifact reports `status=unavailable` because the `ubuntu26` runner denied unprivileged user-namespace UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`). This remains limited hosted capability evidence and does not prove isolation on the owner Linux target. Keep the Linux target and prospective UTC-bounded packet/calibration gates open; preserve hosted-only Jev connectivity, Qwen as a separate assessor, paper-only mode, BTC packet egress disabled, and production fail-closed.
 
 Evidence: [`btc-local-assessor-linux-ci-2026-12-02-46756394530.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json).
+## Current collaborator checkpoint — 2026-12-02 — latest graph CI, security, and package gates passed
+
+The Understand graph commit `54e0b4414c1606b2828fca64213a39e0876e72e8` is
+synchronized with `origin/main`. CI run `46763904132`, DevSecOps run
+`46763904082`, and Security/package run `46763904067` all completed successfully.
+The main CI covered offline tests, target-native Windows/Linux U6.4 hardening,
+container build, dashboard packaging, release contract, and U7 release catalog.
+The hosted Linux isolation artifact is recorded in
+[`btc-local-assessor-linux-ci-2026-12-02-46763904132.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json);
+it remains `unavailable` because `unshare` could not write `/proc/self/uid_map`.
+
+This closes the CI freshness and security verification checkpoint, but not the
+goal: owner-target Linux isolation is still unverified, prospective BTC packet
+calibration still lacks a defensible UTC error bound, and authentic local Jev is
+closed-as-unavailable under the contacted TypeSafe offering. Keep hosted Jev
+synthetic-connectivity-only, keep Qwen explicitly separate from Jev, keep BTC
+packets and MiniRAG context local, and keep production paper-only and
+fail-closed.

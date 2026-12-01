@@ -3181,3 +3181,20 @@ does not authorize a connection; it requires separate date-bound approval.
 - Polled the current `main` CI run `46756394530` for commit `fe76b434d11c9a3201e8dbb459bfcc092c9157c1`; all seven jobs completed successfully, including offline tests, target-native U6.4 Windows/Linux hardening, container build, dashboard packaging, release contract, and U7 release catalog.
 - Downloaded the hosted Linux isolation artifact. The smoke remains `status=unavailable` because `unshare` could not write `/proc/self/uid_map` (`Operation not permitted`) on `ubuntu26`. Recorded the redacted result in `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json`.
 - Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. The prospective UTC-bounded packet/calibration gate remains open; production stays fail-closed, paper-only, and BTC packet egress remains disabled.
+# 2026-12-02 — Latest graph CI, DevSecOps, and security checks complete
+
+- The graph checkpoint at commit `54e0b4414c1606b2828fca64213a39e0876e72e8`
+  remains synchronized with `origin/main`.
+- CI run `46763904132`, DevSecOps run `46763904082`, and Security/package run
+  `46763904067` all completed successfully. CI covered offline tests,
+  target-native Windows/Linux U6.4 hardening, container build, dashboard
+  packaging, release contract, and U7 release catalog.
+- The hosted Linux isolation artifact is
+  `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json` and
+  remains `status=unavailable` because the runner denied unprivileged user
+  namespace UID mapping. Hosted CI is limited capability evidence, not
+  owner-target proof.
+- The goal remains active: Linux owner-target isolation and prospective
+  UTC-bounded packet/calibration are open; authentic local Jev is
+  closed-as-unavailable. Production stays fail-closed and paper-only, with
+  hosted Jev synthetic-connectivity-only and BTC packet egress disabled.
