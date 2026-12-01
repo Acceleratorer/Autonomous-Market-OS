@@ -1,3 +1,9 @@
+## Current collaborator checkpoint — 2026-12-02 — clock service running but not synchronized
+
+A fresh read-only clock recheck found Windows `w32time` **Running** with startup type `Manual`, but `w32tm` reports `Local CMOS Clock`, leap indicator `3 (not synchronized)`, stratum `0`, no successful sync, and a pending `time.windows.com` peer. Market OS returned `status=observed` but intentionally kept `clock_error_bound_ms: null`; no defensible UTC bound exists, so no prospective BTC packet is eligible for B3.1 or calibration. Evidence is [`btc-clock-recheck-2026-12-01-running-unsynced.json`](evidence/btc-clock-recheck-2026-12-01-running-unsynced.json). No service, clock, registry, BTC, Jev, package, or target mutation was performed.
+
+The latest CI run `46743601120` for `95ee480` passed all jobs, including Windows/Linux hardening and U7 release catalog. Linux owner-target isolation remains open because this Windows workstation still has no usable Linux target; hosted CI remains limited evidence. Production stays fail-closed, paper-only, and BTC packet egress remains disabled.
+
 ## Current collaborator checkpoint — 2026-12-02 — latest CI pass after graph checkpoint repair
 
 CI run `46740078983` for commit `04c9f23` passed all jobs, including offline

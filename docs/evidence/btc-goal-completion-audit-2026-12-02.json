@@ -1,0 +1,151 @@
+{
+  "schema": "market-os.btc-goal-completion-audit.v1",
+  "recorded_at": "2026-12-01T21:25:08.3885354Z",
+  "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "market_authority": "Market OS owns math, probability, calibration, stability, risk, fusion, and paper decisions",
+    "qwen_is_jev": false
+  },
+  "requirements": [
+    {
+      "id": "market-authority",
+      "status": "pass",
+      "evidence": [
+        "docs/decisions/ADR-0015-btc-math-first-jev-experiment.md",
+        "docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md"
+      ]
+    },
+    {
+      "id": "hosted-jev-boundary",
+      "status": "pass",
+      "evidence": [
+        "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+        "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json"
+      ]
+    },
+    {
+      "id": "authentic-local-jev",
+      "status": "closed-as-unavailable",
+      "evidence": [
+        "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+        "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md"
+      ],
+      "reopen_condition": "new written TypeSafe local/VPC/on-prem offer plus vendor-authenticated runtime/weight manifest and local-use terms"
+    },
+    {
+      "id": "windows-isolation-health-egress",
+      "status": "pass_windows",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json"
+      ]
+    },
+    {
+      "id": "linux-target-isolation",
+      "status": "open",
+      "evidence": [
+        "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json"
+      ],
+      "reason": "current owner workstation still has no Linux target; CI run 46722839331 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
+      "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
+    },
+    {
+      "id": "persistence-replay-resource-bounds",
+      "status": "pass_windows",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json"
+      ]
+    },
+    {
+      "id": "typed-failure-abstention",
+      "status": "pass_windows",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json"
+      ]
+    },
+    {
+      "id": "production-fail-closed",
+      "status": "pass",
+      "evidence": [
+        "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
+        "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json"
+      ]
+    },
+    {
+      "id": "prospective-packet-calibration",
+      "status": "open",
+      "evidence": [
+        "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
+        "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+        "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json"
+      ],
+      "reason": "latest read-only recheck finds W32Time running but unsynchronized against Local CMOS Clock (leap indicator 3, stratum 0, no successful sync); clock_error_bound_ms remains null and capture is ineligible"
+    },
+    {
+      "id": "repository-synchronization",
+      "status": "pass",
+      "evidence": [
+        ".ua/knowledge-graph.json",
+        ".ua/meta.json",
+        ".ua/fingerprints.json"
+      ],
+      "observed": {
+        "synchronization_check": "At the final audit check, local main and origin/main were equal; the live SHA must be read from Git rather than copied into this durable snapshot.",
+        "open_pull_requests": 0,
+        "working_tree": "clean before this audit snapshot was published",
+        "graph_checkpoint": "see .ua/meta.json; refreshed after this audit checkpoint",
+        "graph_files": 754,
+        "graph_nodes": 2410,
+        "graph_edges": 3818,
+        "full_suite": {
+          "passed": 756,
+          "failed": 0,
+          "skipped": 8
+        },
+        "focused_btc_runtime_suite": {
+          "passed": 104,
+          "failed": 0,
+          "skipped": 1
+        },
+        "latest_gate_runtime_suite": {
+          "passed": 48,
+          "failed": 0,
+          "skipped": 0
+        },
+        "latest_linux_isolation_command": {
+          "status": "unverified",
+          "exit_code": 2
+        },
+        "latest_ci_run": "46743601120",
+        "latest_ci_head_sha": "95ee480017304db76fec37270c7daf568b9d3b86",
+        "latest_ci_conclusion": "success",
+        "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping"
+      }
+    }
+  ],
+  "decision": {
+    "goal_complete": false,
+    "goal_status": "active",
+    "open_requirements": [
+      "linux-target-isolation",
+      "prospective-packet-calibration"
+    ],
+    "production_ready": false,
+    "production_fail_closed": true
+  },
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; W32Time is running but unsynchronized, so preserve hosted-only Jev and paper-only mode."
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "market-os.btc-clock-recheck.v1",
+  "recorded_at": "2026-12-01T21:25:08.3885354Z",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false
+  },
+  "host": {
+    "os": "Microsoft Windows 11 Home Single Language",
+    "service": "w32time",
+    "service_status": "Running",
+    "start_type": "Manual"
+  },
+  "clock_diagnostic": {
+    "schema": "market-os.clock-diagnostic.v1",
+    "status": "observed",
+    "clock_error_bound_ms": null,
+    "query_started_at": "2026-12-02T04:25:09.388325+07:00",
+    "query_started_monotonic_ns": 30471593000000,
+    "exit_code": 0,
+    "fields": {
+      "leap_indicator": "3(not synchronized)",
+      "stratum": "0 (unspecified)",
+      "root_delay": "0.0000000s",
+      "root_dispersion": "0.0000000s",
+      "source": "Local CMOS Clock",
+      "phase_offset": "0.0000000s",
+      "last_sync_error": "1 (The computer did not resync because no time data was available.)",
+      "time_since_last_good_sync": "1651.9317800s"
+    },
+    "query_finished_at": "2026-12-02T04:25:09.421243+07:00",
+    "query_finished_monotonic_ns": 30471625000000
+  },
+  "w32tm_status": "Leap Indicator: 3(not synchronized)\r\nStratum: 0 (unspecified)\r\nPrecision: -23 (119.209ns per tick)\r\nRoot Delay: 0.0000000s\r\nRoot Dispersion: 0.0000000s\r\nReferenceId: 0x00000000 (unspecified)\r\nLast Successful Sync Time: unspecified\r\nSource: Local CMOS Clock\r\nPoll Interval: 10 (1024s)\r\n\r\nPhase Offset: 0.0000000s\r\nClockRate: 0.0156250s\r\nState Machine: 0 (Unset)\r\nTime Source Flags: 0 (None)\r\nServer Role: 0 (None)\r\nLast Sync Error: 1 (The computer did not resync because no time data was available.)\r\nTime since Last Good Sync Time: 1651.9658245s",
+  "w32tm_peers": "#Peers: 1\r\n\r\nPeer: time.windows.com,0x9\r\nState: Pending\r\nTime Remaining: 14732.0483446s\r\nMode: 0 (reserved)\r\nStratum: 0 (unspecified)\r\nPeerPoll Interval: 0 (unspecified)\r\nHostPoll Interval: 0 (unspecified)",
+  "interpretation": "W32Time is running but reports Local CMOS Clock, leap indicator 3/not synchronized, stratum 0, and no successful sync; the diagnostic remains clock_error_bound_ms=null, so no prospective packet is eligible. No service, clock, registry, BTC, Jev, package, or target mutation was performed.",
+  "decision": {
+    "linux_target_isolation": "open",
+    "prospective_packet_calibration": "open",
+    "production_ready": false,
+    "production_fail_closed": true
+  }
+}
