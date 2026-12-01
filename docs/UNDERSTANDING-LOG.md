@@ -3045,3 +3045,16 @@ does not authorize a connection; it requires separate date-bound approval.
 - Evidence is `docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json`.
   Hosted Jev remains synthetic-connectivity-only, BTC packet egress remains
   disabled, and Linux target isolation is still unverified.
+
+## 2026-12-01 — Completion audit
+
+- Recorded a requirement-by-requirement audit in
+  `docs/evidence/btc-goal-completion-audit-2026-12-01.json`.
+- Windows health/egress, bounded resources, persistence/replay, typed
+  failure/abstention, hosted synthetic Jev connectivity, and production
+  fail-closed startup are evidenced.
+- The goal remains active: authentic local Jev is unavailable under the
+  contacted TypeSafe offering, Linux target isolation is unverified on this
+  workstation, and no UTC-bounded prospective packet has reached B3.1 or
+  calibration. Production remains fail-closed and paper-only.
+

@@ -19,6 +19,19 @@ the local backend gate still requires an authentic local Jev identity, verified
 target isolation, and prospective packet/calibration evidence. The full Python
 suite passed 756 tests with 8 skips.
 
+## Current collaborator checkpoint — 2026-12-01 — completion audit
+
+The requirement-by-requirement audit is recorded in
+[`btc-goal-completion-audit-2026-12-01.json`](evidence/btc-goal-completion-audit-2026-12-01.json).
+Windows artifact identity, health/egress boundary, resource limits,
+persistence/replay, typed failure/abstention, hosted Jev synthetic connectivity,
+and production fail-closed startup are evidenced. The goal remains active with
+three unresolved requirements: authentic local Jev is closed-as-unavailable for
+the contacted TypeSafe offering, Linux target isolation is unverified because
+this workstation has no Linux target, and no prospective packet with a defensible
+UTC error bound has reached B3.1/calibration. Keep production fail-closed,
+paper-only, and BTC packet egress disabled.
+
 ## Current collaborator checkpoint — 2026-12-01 — production fail-closed runtime check
 
 A direct runtime check confirmed the production boundary: `market-os serve`
