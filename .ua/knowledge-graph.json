@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T20:17:33.081Z",
-    "gitCommitHash": "2969b08d7126a837ee70ab695e4adc6b05bead84"
+    "analyzedAt": "2026-12-01T20:38:13.750Z",
+    "gitCommitHash": "c9fd39599429326d84b9df9255f31dd3ac845dec"
   },
   "nodes": [
     {
@@ -39977,6 +39977,20 @@
       "complexity": "moderate"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-555332b.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
+      "summary": "Current project evidence and handoff artifact.",
+      "tags": [
+        "documentation",
+        "evidence",
+        "btc",
+        "jev"
+      ],
+      "complexity": "complex"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40007,6 +40021,19 @@
       "complexity": "complex"
     },
     {
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+      "type": "config",
+      "name": "btc-gate-recheck-2026-12-01-latest.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+      "summary": "Current BTC gate evidence and collaborator handoff.",
+      "tags": [
+        "btc",
+        "evidence",
+        "gates"
+      ],
+      "complexity": "complex"
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-01.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-01.json",
@@ -40018,20 +40045,6 @@
         "gates",
         "jev",
         "paper-only"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
-      "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-02-555332b.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
-      "summary": "Current project evidence and handoff artifact.",
-      "tags": [
-        "documentation",
-        "evidence",
-        "btc",
-        "jev"
       ],
       "complexity": "complex"
     }
@@ -67952,7 +67965,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
+        "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json"
       ]
     },
     {

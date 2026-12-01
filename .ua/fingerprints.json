@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "2969b08d7126a837ee70ab695e4adc6b05bead84",
-  "generatedAt": "2026-12-01T20:17:33.204Z",
+  "gitCommitHash": "c9fd39599429326d84b9df9255f31dd3ac845dec",
+  "generatedAt": "2026-12-01T20:38:13.874Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "04608daa2686b5ba1cacd512ffb4be030d623e8be394a845ad157360f392f5f5",
+      "contentHash": "47b4bf5f1c11e227f86cd7715962cfe57d5574f991378cb307b603574ddd18f7",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1627,
+      "totalLines": 1638,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "9981b183b4db1f45b00f0c008cc6a3fbeb8f8580baea1423129588bde5e703be",
+      "contentHash": "ece8938dd345bddd53a518dedd784adb93d54299a1c77feb8e6eb13b5d30bb41",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3155,
+      "totalLines": 3166,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -7220,12 +7220,12 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-01.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
-      "contentHash": "94da3b400d29a014b945ce48c2e2f6ad811bbadeece1653c4a9ac2e07883efb6",
+      "contentHash": "4a20825f7808dd8f60ee805f2643922620276d7185f6885b7ca59082788529e5",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 150,
+      "totalLines": 151,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
@@ -42404,6 +42404,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 47,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-gate-recheck-2026-12-01-latest.json": {
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+      "contentHash": "de9acf29ef3514ec2ddbae94d940c2d75cab982861a404749ea8c230df128d6f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 51,
       "hasStructuralAnalysis": false
     }
   }
