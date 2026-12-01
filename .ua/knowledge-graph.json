@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T15:11:58.916Z",
-    "gitCommitHash": "37e8cefd4c5fcd31cfa817a8533854b952c19ab0"
+    "analyzedAt": "2026-12-01T15:21:19.910Z",
+    "gitCommitHash": "2d1b2bb4ee1d3cb315a4d072e75f1541b0bc1730"
   },
   "nodes": [
     {
@@ -39870,11 +39870,26 @@
       "complexity": "moderate"
     },
     {
+      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
+      "type": "config",
+      "name": "jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
+      "summary": "Redacted evidence for one bounded authenticated hosted Jev synthetic connectivity request with deterministic local replay, no BTC or MiniRAG data transmission, and no production-readiness claim.",
+      "tags": [
+        "evidence",
+        "jev",
+        "hosted-api",
+        "synthetic-connectivity",
+        "offline-replay"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including current gates, evidence links, production boundaries, and next actions.",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current gates, evidence links, production boundaries, and next actions.",
       "tags": [
         "documentation",
         "handoff",
@@ -39889,7 +39904,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log recording BTC evidence work, Jev connectivity checks, runtime gates, verification results, and architecture decisions.",
+      "summary": "Chronological project understanding log for BTC evidence work, Jev connectivity checks, runtime gates, verification results, and architecture decisions.",
       "tags": [
         "documentation",
         "understanding",
@@ -39904,27 +39919,13 @@
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-01.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
-      "summary": "Requirement-by-requirement audit showing verified Windows boundaries, hosted-only Jev, production fail-closed behavior, and open Linux/prospective-packet gates.",
+      "summary": "Machine-readable completion audit for the BTC math and probability system, recording hosted Jev boundaries, runtime gates, open Linux and prospective-packet requirements, and fail-closed production status.",
       "tags": [
         "evidence",
+        "configuration",
         "btc",
         "jev",
-        "production-gate"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
-      "type": "config",
-      "name": "jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
-      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
-      "summary": "Redacted evidence for one bounded authenticated hosted Jev synthetic connectivity request with deterministic local replay, no BTC or MiniRAG data transmission, and no production-readiness claim.",
-      "tags": [
-        "evidence",
-        "jev",
-        "hosted-api",
-        "synthetic-connectivity",
-        "offline-replay"
+        "gates"
       ],
       "complexity": "moderate"
     }
