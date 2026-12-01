@@ -1,0 +1,39 @@
+{
+  "schema": "market-os.btc-production-preflight-runtime-check.v1",
+  "recorded_at": "2026-12-01T14:25:00Z",
+  "scope": {
+    "product": "BTC MiniRAG evidence flow",
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "host": "127.0.0.1",
+    "local_assessor_identity": "local_qwen_evidence_assessor",
+    "typesafe_jev_identity": false
+  },
+  "production": {
+    "deployment_wrapper_validation": "blocked",
+    "direct_cli_exit_code": 1,
+    "listener_open_after_exit": false,
+    "error": "local backend gate requires an authentic local Jev identity",
+    "process_started": false
+  },
+  "preflight": {
+    "deployment_mode": "preflight",
+    "ready": true,
+    "normalized_exit_code": 0,
+    "listener_closed_after_stop": true,
+    "provider_requests": 0,
+    "paper_only": true
+  },
+  "decision": {
+    "production_ready": false,
+    "production_fail_closed_verified": true,
+    "preflight_boundary_verified": true,
+    "hosted_jev_allowed": "synthetic connectivity only",
+    "btc_packet_egress": false
+  },
+  "limitations": [
+    "Preflight is a bounded lifecycle probe and is not production readiness.",
+    "Authentic local Jev remains unavailable under the contacted TypeSafe offering.",
+    "Linux target isolation remains unverified on the Windows workstation."
+  ]
+}

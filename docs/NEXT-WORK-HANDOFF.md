@@ -19,6 +19,19 @@ the local backend gate still requires an authentic local Jev identity, verified
 target isolation, and prospective packet/calibration evidence. The full Python
 suite passed 756 tests with 8 skips.
 
+## Current collaborator checkpoint — 2026-12-01 — production fail-closed runtime check
+
+A direct runtime check confirmed the production boundary: `market-os serve`
+exited before opening a listener with `local backend gate requires an authentic
+local Jev identity`. The same wrapper in explicit `preflight` mode reached
+`/readyz`, stopped cleanly, and left no listener. Evidence is
+[`btc-production-preflight-runtime-check-2026-12-01.json`](evidence/btc-production-preflight-runtime-check-2026-12-01.json).
+
+Preflight is a bounded lifecycle probe only. It does not relax the authentic
+local Jev, Linux target-isolation, prospective packet, calibration, or paper
+only gates. Hosted Jev remains synthetic connectivity only and BTC packet
+egress remains disabled.
+
 ## Current collaborator checkpoint — 2026-12-01 — Linux target availability rechecked
 
 A direct workstation inventory found Windows only: `wsl.exe --status` reports

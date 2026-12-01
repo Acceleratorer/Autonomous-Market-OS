@@ -3034,3 +3034,15 @@ does not authorize a connection; it requires separate date-bound approval.
   No package was installed and no external target was contacted. Production
   remains fail-closed; Qwen is not Jev and hosted Jev remains synthetic
   connectivity only.
+
+## 2026-12-01 — Production fail-closed runtime check
+
+- Direct `market-os serve` startup exited before opening a listener with
+  `local backend gate requires an authentic local Jev identity`.
+- The same wrapper in explicit `preflight` mode reached `/readyz`, stopped
+  cleanly, and left no listener. This verifies the bounded lifecycle probe,
+  not production readiness.
+- Evidence is `docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json`.
+  Hosted Jev remains synthetic-connectivity-only, BTC packet egress remains
+  disabled, and Linux target isolation is still unverified.
+
