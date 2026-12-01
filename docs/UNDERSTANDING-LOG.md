@@ -3176,3 +3176,8 @@ does not authorize a connection; it requires separate date-bound approval.
 - CI run `46722839331` for commit `ae1e5c326b36a8010b61318f556767b02a1bda43` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog.
 - Its Linux isolation artifact again returned `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited evidence and does not close owner-target Linux isolation.
 - The completion audit now records this run and its redacted Linux evidence; production remains fail-closed and paper-only.
+# 2026-12-02 — CI run 46756394530 completion
+
+- Polled the current `main` CI run `46756394530` for commit `fe76b434d11c9a3201e8dbb459bfcc092c9157c1`; all seven jobs completed successfully, including offline tests, target-native U6.4 Windows/Linux hardening, container build, dashboard packaging, release contract, and U7 release catalog.
+- Downloaded the hosted Linux isolation artifact. The smoke remains `status=unavailable` because `unshare` could not write `/proc/self/uid_map` (`Operation not permitted`) on `ubuntu26`. Recorded the redacted result in `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json`.
+- Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. The prospective UTC-bounded packet/calibration gate remains open; production stays fail-closed, paper-only, and BTC packet egress remains disabled.

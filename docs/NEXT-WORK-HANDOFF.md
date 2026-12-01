@@ -1661,3 +1661,8 @@ provision a target in this work unless the owner changes the decision.
 ## Current collaborator checkpoint — 2026-12-02 — CI run 46722839331 complete
 
 CI run `46722839331` for commit `ae1e5c326b36a8010b61318f556767b02a1bda43` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog. Its Linux isolation smoke again reported `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. Keep the Linux gate open, production fail-closed, paper-only, and BTC packet egress disabled.
+## Current collaborator checkpoint — 2026-12-02 — CI run 46756394530 complete
+
+CI run `46756394530` for commit `fe76b434d11c9a3201e8dbb459bfcc092c9157c1` completed successfully across offline tests, target-native U6.4 Windows/Linux hardening, container build, read-only dashboard packaging, release contract, and U7 release catalog. The hosted Linux isolation smoke artifact reports `status=unavailable` because the `ubuntu26` runner denied unprivileged user-namespace UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`). This remains limited hosted capability evidence and does not prove isolation on the owner Linux target. Keep the Linux target and prospective UTC-bounded packet/calibration gates open; preserve hosted-only Jev connectivity, Qwen as a separate assessor, paper-only mode, BTC packet egress disabled, and production fail-closed.
+
+Evidence: [`btc-local-assessor-linux-ci-2026-12-02-46756394530.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json).
