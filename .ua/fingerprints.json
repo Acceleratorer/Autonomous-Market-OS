@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "3bf0b414ed245a2b8ec7b92c6f68ae068fc5fd08",
-  "generatedAt": "2026-12-01T14:37:29.255Z",
+  "gitCommitHash": "37e8cefd4c5fcd31cfa817a8533854b952c19ab0",
+  "generatedAt": "2026-12-01T15:11:59.343Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "bc2c9a27ff864026808b2e5b12906d98e4674d8c9df6779fc807c825f682f6fa",
+      "contentHash": "a8c86126d79446be70c327ee09c3d43d7a14e5573c0579628888e8c22f5d5b19",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1534,
+      "totalLines": 1550,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "d2a3933c7a38387521222e6d7b06771c7c743b847cb648ca77627f8cc412340c",
+      "contentHash": "f000f6a86ba0c064fe6e16593f16c91b7246f29b0c825480bb42f59fa6e25170",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3060,
+      "totalLines": 3081,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -7220,7 +7220,7 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-01.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
-      "contentHash": "1fa7d9a344ece2fe3e6f3bf91bb75889b926f989068049d1a827e36214145a2c",
+      "contentHash": "758791b49164dec819409fa4a6c2d247f78ade671aec3f534d0144c548f64eae",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -42325,6 +42325,16 @@
       "exports": [],
       "totalLines": 74,
       "hasStructuralAnalysis": true
+    },
+    "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json": {
+      "filePath": "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
+      "contentHash": "90375ad8f0a96c597edf3a37b2a1b101858e76a37dfaf463918b8e73d8503983",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 56,
+      "hasStructuralAnalysis": false
     }
   }
 }
