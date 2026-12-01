@@ -22,7 +22,7 @@
       "status": "pass",
       "evidence": [
         "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
-        "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json"
+        "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json"
       ]
     },
     {
@@ -113,5 +113,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target or new TypeSafe local deployment evidence; otherwise preserve hosted-only boundary and paper-only mode."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; otherwise preserve hosted-only boundary and paper-only mode."
 }

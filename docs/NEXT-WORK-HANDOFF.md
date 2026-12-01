@@ -1,5 +1,21 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-12-01 — hosted Jev smoke #18 valid
+
+The owner-requested bounded hosted Jev smoke ran through the system Python
+connectivity runtime using the saved `TYPESAFE_API_KEY`. It sent one synthetic
+`jev-1.14.0` request, used paper-only mode, zero retries, and the exact `$0.05`
+estimate guard. TypeSafe returned a valid response after 436 ms; the local
+estimate was `$0.0000089775`. Evidence is
+[`jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json`](evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json).
+
+The immutable local replay returned `replayed=true` with zero network and
+provider requests. No BTC packet, MiniRAG context, project data, raw provider
+body, or credential was stored or transmitted. This confirms the hosted API
+connectivity seam only. It does not establish local Jev, qualify B3.1, or
+relax the local-backend, Linux-target, or prospective-packet gates. Production
+remains fail-closed and paper-only.
+
 ## Current collaborator checkpoint — 2026-12-01 — local Jev gate closed as unavailable
 
 TypeSafe Support's authenticated response, recorded in
@@ -25,11 +41,11 @@ The requirement-by-requirement audit is recorded in
 [`btc-goal-completion-audit-2026-12-01.json`](evidence/btc-goal-completion-audit-2026-12-01.json).
 Windows artifact identity, health/egress boundary, resource limits,
 persistence/replay, typed failure/abstention, hosted Jev synthetic connectivity,
-and production fail-closed startup are evidenced. The goal remains active with
-three unresolved requirements: authentic local Jev is closed-as-unavailable for
-the contacted TypeSafe offering, Linux target isolation is unverified because
-this workstation has no Linux target, and no prospective packet with a defensible
-UTC error bound has reached B3.1/calibration. Keep production fail-closed,
+and production fail-closed startup are evidenced. The contacted TypeSafe local
+Jev gate is closed-as-unavailable; two requirements remain open: Linux target
+isolation is unverified because this workstation has no Linux target, and no
+prospective packet with a defensible UTC error bound has reached B3.1/calibration.
+Keep production fail-closed,
 paper-only, and BTC packet egress disabled.
 
 ## Current collaborator checkpoint — 2026-12-01 — production fail-closed runtime check
