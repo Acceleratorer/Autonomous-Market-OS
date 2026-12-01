@@ -3122,6 +3122,19 @@ does not authorize a connection; it requires separate date-bound approval.
   contacted TypeSafe offering, Linux target isolation is unverified on this
   workstation, and no UTC-bounded prospective packet has reached B3.1 or
   calibration. Production remains fail-closed and paper-only.
+## 2026-12-02 — Latest CI pass and freshness failure closure
+
+- CI run `46740078983` for commit `04c9f23` passed all jobs: offline tests,
+  target-native Windows/Linux hardening, container build, dashboard packaging,
+  release contract, and U7 release catalog.
+- The preceding run `46739783641` failed at the shared-knowledge checkpoint
+  because the canonical docs/evidence changed after the graph checkpoint. The
+  graph was refreshed and the next run passed; no source or security failure
+  was found.
+- Hosted Linux isolation remains unavailable, and the prospective UTC-bounded
+  packet/calibration gate remains open. Production stays fail-closed and
+  paper-only.
+
 ## 2026-12-02 — Latest open-gate recheck
 
 - A read-only workstation recheck again found W32Time `Stopped/Manual`; the

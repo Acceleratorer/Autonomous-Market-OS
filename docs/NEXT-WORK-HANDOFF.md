@@ -1,3 +1,15 @@
+## Current collaborator checkpoint — 2026-12-02 — latest CI pass after graph checkpoint repair
+
+CI run `46740078983` for commit `04c9f23` passed all jobs, including offline
+tests, Windows/Linux U6.4 hardening, container build, dashboard packaging,
+release contract, and U7 release catalog. An earlier run `46739783641` failed
+only because the docs/evidence changes had not yet been reflected in the
+Understand checkpoint; the graph refresh and subsequent run resolved that
+freshness failure. The latest Linux smoke remains unavailable because the
+hosted runner denied unprivileged user-namespace UID mapping. Keep Linux
+owner-target isolation and prospective calibration open, production
+fail-closed, paper-only, and BTC packet egress disabled.
+
 ## Current collaborator checkpoint — 2026-12-02 — latest gate recheck remains blocked
 
 The latest read-only recheck recorded in
