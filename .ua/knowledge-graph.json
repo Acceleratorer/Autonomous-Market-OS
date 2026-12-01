@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T20:38:13.750Z",
-    "gitCommitHash": "c9fd39599429326d84b9df9255f31dd3ac845dec"
+    "analyzedAt": "2026-12-01T20:57:21.007Z",
+    "gitCommitHash": "620519a3c3483ebc69c9a67b243e655208541e1a"
   },
   "nodes": [
     {
@@ -39991,6 +39991,19 @@
       "complexity": "complex"
     },
     {
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+      "type": "config",
+      "name": "btc-gate-recheck-2026-12-01-latest.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+      "summary": "Current BTC gate evidence and collaborator handoff.",
+      "tags": [
+        "btc",
+        "evidence",
+        "gates"
+      ],
+      "complexity": "complex"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40017,19 +40030,6 @@
         "btc",
         "jev",
         "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
-      "type": "config",
-      "name": "btc-gate-recheck-2026-12-01-latest.json",
-      "filePath": "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
-      "summary": "Current BTC gate evidence and collaborator handoff.",
-      "tags": [
-        "btc",
-        "evidence",
-        "gates"
       ],
       "complexity": "complex"
     },
