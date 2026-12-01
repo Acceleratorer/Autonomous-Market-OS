@@ -1,5 +1,19 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-12-01 — local backend gate audit
+
+The current owner workstation audit confirms the Windows local Qwen backend is
+healthy with zero AppContainer network capabilities, a 25% CPU cap, and a 6 GiB
+Job Object commit cap. Focused local-assessor, Linux-isolation, and deployment
+guard tests passed 43/43 with one platform skip. Production startup still fails
+closed before process creation because authentic local Jev is unavailable.
+
+Linux target-host isolation remains `unverified` because this workstation is not
+Linux and has no local Linux target. The gate therefore remains open with the
+same three reasons: Linux target isolation, authentic local Jev availability,
+and prospective market packet/calibration evidence. The redacted audit is
+[`btc-local-backend-gate-audit-2026-12-01.json`](evidence/btc-local-backend-gate-audit-2026-12-01.json).
+
 ## Current collaborator checkpoint — 2026-12-01 — hosted Jev smoke #17 valid
 
 The owner-requested bounded hosted Jev smoke ran through the system Python

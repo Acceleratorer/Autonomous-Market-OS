@@ -1,0 +1,64 @@
+{
+  "schema": "market-os.btc-local-backend-gate-audit.v1",
+  "recorded_at": "2026-12-01T08:35:00+07:00",
+  "scope": {
+    "product": "BTC MiniRAG evidence flow",
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "market_authority": "Market OS owns math, probability, calibration, stability, risk, and paper decisions",
+    "local_assessor_identity": "local_qwen_evidence_assessor",
+    "typesafe_jev_identity": false
+  },
+  "observations": {
+    "windows_health": {
+      "status": "healthy",
+      "provider": "local_qwen_evidence_assessor",
+      "model": "bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+      "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "runtime": "llama.cpp-b12478",
+      "execution_device": "CPU",
+      "network_capability_count": 0,
+      "outbound_probe_performed": false,
+      "resource_limits": {
+        "cpu_hard_cap_percent": 25,
+        "job_commit_limit_bytes": 6442450944,
+        "process_commit_limit_bytes": 6442450944,
+        "status": "enforced",
+        "supervisor": "Windows Job Object"
+      },
+      "network_supervisor": "Windows AppContainer"
+    },
+    "linux_target_isolation": {
+      "status": "unverified",
+      "reason": "Linux isolation was requested on a non-Linux host",
+      "owner_linux_target_host_verified": false
+    },
+    "focused_tests": {
+      "command": "python -m pytest market_os/tests/test_btc_local_assessor.py market_os/tests/test_btc_assessor_linux_isolation.py market_os/tests/test_deployment_wrapper.py -q",
+      "passed": 43,
+      "failed": 0,
+      "skipped": 1
+    },
+    "production_startup": {
+      "status": "blocked",
+      "process_started": false,
+      "error": "local backend gate requires an authentic local Jev identity"
+    },
+    "open_pull_requests": 0
+  },
+  "decision": {
+    "deployment_ready": false,
+    "overall_local_backend_gate": "open",
+    "reason_codes": [
+      "linux_target_isolation_unverified",
+      "authentic_local_jev_unavailable_hosted_only",
+      "real_market_prospective_packet_and_calibration_not_run"
+    ]
+  },
+  "limitations": [
+    "Qwen is not Jev and is not presented as a substitute identity.",
+    "Hosted Jev remains a bounded synthetic connectivity seam only.",
+    "Hosted Linux CI capability does not prove isolation on the owner's target host.",
+    "No BTC packet, MiniRAG context, or project data was sent to a provider."
+  ]
+}
