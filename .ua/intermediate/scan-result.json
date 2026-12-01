@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1443,
+      "sizeLines": 1457,
       "fileCategory": "docs"
     },
     {
@@ -2163,6 +2163,12 @@
       "path": "docs/evidence/btc-local-assessor-windows-egress-2026-11-27.json",
       "language": "json",
       "sizeLines": 95,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+      "language": "json",
+      "sizeLines": 64,
       "fileCategory": "config"
     },
     {
@@ -4476,7 +4482,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 741,
+  "totalFiles": 742,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -4976,6 +4982,7 @@
     "docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json": [],
     "docs/evidence/btc-local-assessor-windows-egress-2026-11-21.json": [],
     "docs/evidence/btc-local-assessor-windows-egress-2026-11-27.json": [],
+    "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json": [],
     "docs/evidence/btc-minirag-corpus-build-2026-11-18.json": [],
     "docs/evidence/btc-minirag-post-guard-retrieval-2026-11-19.json": [],
     "docs/evidence/btc-minirag-retrieval-2026-11-19.json": [],
@@ -5861,6 +5868,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "6087d24e611cc4c460519805ff8fe4520c387347c7be0f171d35906dde774c10",
+  "contentDigest": "5fbafbdfc2f0c385fa3890fc2fe682921d1837d2a6c93c028cd37b7022c48889",
   "filesScanned": 740
 }

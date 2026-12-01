@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "87ce57898ca0369de27ab0b276ccba60c7daebac",
-  "generatedAt": "2026-11-30T18:30:51.624Z",
+  "gitCommitHash": "910b9900bfe0760a3ed089e13bff2e9b4becfe14",
+  "generatedAt": "2026-12-01T08:49:58.237Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "b359d267cc6626e9f65a395bbc38fabf9e17029ab092ad11517e59fe66aa9254",
+      "contentHash": "a93fbe5a12ca549b74ebd7bdf25e62113081f393003db305b5b9e0456ed86b2e",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1444,
+      "totalLines": 1458,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -42264,6 +42264,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 60,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+      "contentHash": "e388b4aa2a71fa63c537f4162b5f66ad2095d5a62272d558780f48ba2cfffc29",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 65,
       "hasStructuralAnalysis": false
     }
   }

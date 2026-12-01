@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-11-30T18:30:51.502Z",
-    "gitCommitHash": "87ce57898ca0369de27ab0b276ccba60c7daebac"
+    "analyzedAt": "2026-12-01T08:49:58.067Z",
+    "gitCommitHash": "910b9900bfe0760a3ed089e13bff2e9b4becfe14"
   },
   "nodes": [
     {
@@ -39792,21 +39792,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Handoff for the BTC MiniRAG and Jev evidence path, including hosted connectivity probes, local assessor gates, quantitative ownership, and next steps.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-research",
-        "jev",
-        "local-backend"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
       "type": "config",
       "name": "jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
@@ -39820,6 +39805,34 @@
         "paper-only"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Collaborator handoff recording the current BTC local-backend evidence, hosted Jev boundary, and remaining production gates.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-research",
+        "jev"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+      "type": "config",
+      "name": "btc-local-backend-gate-audit-2026-12-01.json",
+      "filePath": "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+      "summary": "Redacted audit evidence recording current local backend health, isolation, test, and production gate status.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "local-backend",
+        "gate"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -67727,7 +67740,8 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-11-30-user-probe-15.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
         "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
-        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json"
+        "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
+        "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json"
       ]
     },
     {
