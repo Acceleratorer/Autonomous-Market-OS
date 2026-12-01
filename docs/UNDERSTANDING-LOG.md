@@ -3045,4 +3045,3 @@ does not authorize a connection; it requires separate date-bound approval.
 - Evidence is `docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json`.
   Hosted Jev remains synthetic-connectivity-only, BTC packet egress remains
   disabled, and Linux target isolation is still unverified.
-
