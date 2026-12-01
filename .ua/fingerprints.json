@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "910b9900bfe0760a3ed089e13bff2e9b4becfe14",
-  "generatedAt": "2026-12-01T08:49:58.237Z",
+  "gitCommitHash": "be53e2514d5c69b4b81435ef167dd8a2b64d094c",
+  "generatedAt": "2026-12-01T13:13:57.909Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5780,12 +5780,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "a93fbe5a12ca549b74ebd7bdf25e62113081f393003db305b5b9e0456ed86b2e",
+      "contentHash": "098754aaa5914216e95703f3c772997af17e581b208cd19cc3086fdd2c75945f",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1458,
+      "totalLines": 1476,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -42274,6 +42274,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 65,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
+      "contentHash": "b53d3c7b453b64d9aa9cb21abc04fe748cf1e083fa82094533dcdc49948a0578",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 95,
       "hasStructuralAnalysis": false
     }
   }

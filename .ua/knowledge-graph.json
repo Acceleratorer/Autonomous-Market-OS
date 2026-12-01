@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-12-01T08:49:58.067Z",
-    "gitCommitHash": "910b9900bfe0760a3ed089e13bff2e9b4becfe14"
+    "analyzedAt": "2026-12-01T13:13:57.795Z",
+    "gitCommitHash": "be53e2514d5c69b4b81435ef167dd8a2b64d094c"
   },
   "nodes": [
     {
@@ -39807,20 +39807,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Collaborator handoff recording the current BTC local-backend evidence, hosted Jev boundary, and remaining production gates.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-research",
-        "jev"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
       "type": "config",
       "name": "btc-local-backend-gate-audit-2026-12-01.json",
@@ -39831,6 +39817,36 @@
         "evidence",
         "local-backend",
         "gate"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Collaborator handoff documenting the BTC MiniRAG and recorded Jev evidence path, including the new bounded Binance diagnostic capture, replay verification, local-backend gate, and remaining production restrictions.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-research",
+        "jev",
+        "production-gates"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
+      "type": "config",
+      "name": "btc-realtime-diagnostic-capture-2026-12-01.json",
+      "filePath": "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
+      "summary": "Redacted evidence record for a bounded local Binance BTCUSDT 1m diagnostic capture, recording request outcomes, artifact hashes, offline replay integrity, unknown clock bound, and explicit exclusion from B3.1 and paper decisions.",
+      "tags": [
+        "evidence",
+        "btc-capture",
+        "binance",
+        "offline-replay",
+        "clock-bound"
       ],
       "complexity": "moderate"
     }
@@ -67741,7 +67757,8 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-16.json",
         "config:docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
-        "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json"
+        "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+        "config:docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json"
       ]
     },
     {
