@@ -1,3 +1,14 @@
+## Current collaborator checkpoint — 2026-12-02 — latest gate recheck remains blocked
+
+The latest read-only recheck recorded in
+[`btc-gate-recheck-2026-12-01-latest.json`](evidence/btc-gate-recheck-2026-12-01-latest.json)
+again found W32Time `Stopped/Manual`; the Market OS clock diagnostic returned
+`query_failed` with `clock_error_bound_ms: null`. The Linux isolation command
+returned `status=unverified` because the owner host is Windows, with WSL,
+Docker, Podman, and QEMU unavailable. No service, clock, registry, package,
+target, BTC, or Jev mutation occurred. Keep both gates open and production
+fail-closed.
+
 ## Current collaborator checkpoint — 2026-12-02 — final graph CI run complete
 
 CI run `46731870091` for graph commit `555332b` completed successfully across

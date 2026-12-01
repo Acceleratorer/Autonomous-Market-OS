@@ -1,0 +1,50 @@
+{
+  "schema": "market-os.btc-gate-recheck.v1",
+  "recorded_at": "2026-12-01T20:36:02Z",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false
+  },
+  "clock_gate": {
+    "host_os": "Microsoft Windows 11 Home Single Language",
+    "service": "w32time",
+    "service_status": "Stopped",
+    "start_type": "Manual",
+    "status_query_exit_code": 2147943462,
+    "market_os_clock_diagnostic_status": "query_failed",
+    "market_os_clock_diagnostic_exit_code": 2147943462,
+    "clock_error_bound_ms": null,
+    "packet_eligible": false,
+    "interpretation": "The Windows Time service is stopped and the bounded Market OS clock diagnostic failed; no defensible UTC error bound is available. No service, clock, registry, or configuration change was made by this recheck."
+  },
+  "linux_target_gate": {
+    "owner_workstation_os": "Windows",
+    "market_os_isolation_status": "unverified",
+    "market_os_isolation_exit_code": 2,
+    "market_os_isolation_reason": "Linux isolation was requested on a non-Linux host",
+    "wsl": "not_installed",
+    "docker": "missing",
+    "podman": "missing",
+    "qemu": "missing",
+    "owner_target_isolation_verified": false,
+    "hosted_ci_evidence": "limited_only",
+    "interpretation": "No supported Linux target is installed or configured on the owner workstation. Hosted CI source/build evidence does not prove target-host isolation or GPU access."
+  },
+  "actions": {
+    "network_requests": 0,
+    "jev_requests": 0,
+    "btc_requests": 0,
+    "time_service_started": false,
+    "time_resync_requested": false,
+    "package_or_target_provisioning": false
+  },
+  "decision": {
+    "linux_target_isolation": "open",
+    "prospective_packet_calibration": "open",
+    "production_ready": false,
+    "production_fail_closed": true,
+    "next_condition": "Obtain a supported Linux target for owner-target isolation evidence and a separately approved prospective capture with a continuously defensible UTC error bound."
+  }
+}

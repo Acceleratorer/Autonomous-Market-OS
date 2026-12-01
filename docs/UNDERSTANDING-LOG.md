@@ -3122,6 +3122,17 @@ does not authorize a connection; it requires separate date-bound approval.
   contacted TypeSafe offering, Linux target isolation is unverified on this
   workstation, and no UTC-bounded prospective packet has reached B3.1 or
   calibration. Production remains fail-closed and paper-only.
+## 2026-12-02 — Latest open-gate recheck
+
+- A read-only workstation recheck again found W32Time `Stopped/Manual`; the
+  bounded Market OS clock diagnostic returned `query_failed` and no UTC error
+  bound. The new evidence is
+  `docs/evidence/btc-gate-recheck-2026-12-01-latest.json`.
+- The Linux isolation probe returned `unverified` on the Windows owner host;
+  WSL, Docker, Podman, and QEMU remain unavailable. No target provisioning or
+  network/provider request occurred. Both gates remain open and production is
+  fail-closed.
+
 ## 2026-12-02 — Final graph checkpoint CI completion
 
 - CI run `46731870091` completed successfully for graph commit `555332b`,

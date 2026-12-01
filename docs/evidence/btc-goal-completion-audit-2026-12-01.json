@@ -89,7 +89,8 @@
       "evidence": [
         "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
         "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
-        "docs/evidence/btc-gate-recheck-2026-12-01.json"
+        "docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01-latest.json"
       ],
       "reason": "current recheck finds W32Time stopped/manual with no defensible UTC error bound; capture remains ineligible and calibration was not run"
     },
