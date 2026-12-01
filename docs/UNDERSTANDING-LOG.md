@@ -3122,3 +3122,8 @@ does not authorize a connection; it requires separate date-bound approval.
   contacted TypeSafe offering, Linux target isolation is unverified on this
   workstation, and no UTC-bounded prospective packet has reached B3.1 or
   calibration. Production remains fail-closed and paper-only.
+# 2026-12-02 — Latest CI run completion
+
+- CI run `46722839331` for commit `ae1e5c326b36a8010b61318f556767b02a1bda43` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog.
+- Its Linux isolation artifact again returned `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited evidence and does not close owner-target Linux isolation.
+- The completion audit now records this run and its redacted Linux evidence; production remains fail-closed and paper-only.

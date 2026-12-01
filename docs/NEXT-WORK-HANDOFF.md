@@ -1598,3 +1598,6 @@ provision a target in this work unless the owner changes the decision.
 - [U8-C permanent paper-only decision](U8-C-PERMANENT-PAPER-ONLY.md)
 - [BTC prospective capture proposal](BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md)
 - [Goal prompt for the next implementation chat](GOAL-PROMPT.md)
+## Current collaborator checkpoint — 2026-12-02 — CI run 46722839331 complete
+
+CI run `46722839331` for commit `ae1e5c326b36a8010b61318f556767b02a1bda43` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog. Its Linux isolation smoke again reported `status=unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI remains limited capability evidence and does not close owner-target Linux isolation. Keep the Linux gate open, production fail-closed, paper-only, and BTC packet egress disabled.

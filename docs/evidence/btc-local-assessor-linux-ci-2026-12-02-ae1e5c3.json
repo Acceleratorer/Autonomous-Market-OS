@@ -1,0 +1,9 @@
+{
+  "schema": "market-os.btc-local-assessor-linux-ci-evidence.v1",
+  "recorded_on": "2026-12-02",
+  "source": {"provider":"GitHub Actions","repository":"Acceleratorer/Autonomous-Market-OS","workflow_run_id":46722839331,"head_sha":"ae1e5c326b36a8010b61318f556767b02a1bda43","branch":"main","job_id":142912632431,"job":"offline-tests","step":"Live Linux BTC assessor isolation smoke","artifact_name":"market-os-btc-assessor-linux-isolation"},
+  "runner": {"os":"Linux","arch":"X64","image_os":"ubuntu26","image_version":"20261122.9.1"},
+  "verification": {"workflow_status":"completed","workflow_conclusion":"success","step_status":"completed","step_conclusion":"success","artifact_published":true,"smoke_status":"unavailable","smoke_reason":"host runner denied unprivileged user-namespace UID mapping","isolation_status":"unavailable","resource_limits_verified":false,"network_namespace_verified":false},
+  "scope": {"target":"hosted Linux CI runner","owner_linux_target_host_verified":false,"owner_gpu_device_verified":false,"authentic_local_jev_verified":false,"provider_packet_egress":false,"paper_only":true,"deployment_ready":false},
+  "limitations":["The current main-branch hosted runner could not create the unprivileged user namespace required by the smoke, so this run does not prove Linux assessor isolation.","Hosted CI does not prove isolation on the owner's Linux hardware, GPU access, driver behavior, or target-host kernel policy.","The assessor remains the separately named local Qwen runtime, not TypeSafe Jev."]
+}
