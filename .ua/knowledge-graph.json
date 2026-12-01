@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T21:39:22.310Z",
-    "gitCommitHash": "0719cf5e85ff2e98ed198fbefa0fc2ec3e77e7c2"
+    "analyzedAt": "2026-12-01T21:43:04.027Z",
+    "gitCommitHash": "ff60899fcc315d0bc0dadfb19c5633faad3e7128"
   },
   "nodes": [
     {
@@ -40034,21 +40034,6 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the latest clock and CI rechecks, repeated hosted Linux isolation limitations, hosted-only Jev connectivity, open owner-target isolation and calibration gates, and fail-closed paper-only boundaries.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "gates"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
       "type": "config",
       "name": "btc-clock-recheck-2026-12-01-running-unsynced.json",
@@ -40075,6 +40060,21 @@
         "goal-audit",
         "jev-boundary",
         "production-gate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the synchronized graph checkpoint, latest CI status, unsynchronized clock boundary, hosted-only Jev connectivity, open isolation and calibration gates, and fail-closed paper-only operation.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "gates"
       ],
       "complexity": "complex"
     }
