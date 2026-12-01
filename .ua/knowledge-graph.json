@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T21:43:04.027Z",
-    "gitCommitHash": "ff60899fcc315d0bc0dadfb19c5633faad3e7128"
+    "analyzedAt": "2026-12-01T22:07:05.868Z",
+    "gitCommitHash": "37e75dce9b7abc62bf9b6f2fb79dc591218e451a"
   },
   "nodes": [
     {
@@ -40049,11 +40049,26 @@
       "complexity": "moderate"
     },
     {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the latest production fail-closed probe, CI status, unsynchronized clock boundary, hosted-only Jev connectivity, open isolation and calibration gates, and paper-only operation.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "complexity": "complex"
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-02.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Requirement-level audit for the BTC math-first Market OS goal, recording hosted-only Jev, local Qwen separation, fail-closed production, synchronized repository state, and the two remaining open gates.",
+      "summary": "Requirement-level audit for the BTC math-first Market OS goal, including the latest fail-closed probe, hosted-only Jev boundary, local Qwen separation, synchronized repository state, and remaining open gates.",
       "tags": [
         "evidence",
         "btc",
@@ -40064,19 +40079,19 @@
       "complexity": "complex"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the synchronized graph checkpoint, latest CI status, unsynchronized clock boundary, hosted-only Jev connectivity, open isolation and calibration gates, and fail-closed paper-only operation.",
+      "id": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-01.json",
+      "type": "config",
+      "name": "btc-production-fail-closed-probe-2026-12-01.json",
+      "filePath": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json",
+      "summary": "Bounded production startup evidence showing the Market OS exits before listener creation when authentic local Jev is unavailable, preserving fail-closed paper-only behavior.",
       "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "gates"
+        "evidence",
+        "production-gate",
+        "fail-closed",
+        "local-jev",
+        "paper-only"
       ],
-      "complexity": "complex"
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -67998,7 +68013,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
         "config:docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
         "config:docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
-        "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json"
+        "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+        "config:docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
       ]
     },
     {

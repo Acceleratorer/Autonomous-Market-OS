@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "ff60899fcc315d0bc0dadfb19c5633faad3e7128",
-  "generatedAt": "2026-12-01T21:43:04.147Z",
+  "gitCommitHash": "37e75dce9b7abc62bf9b6f2fb79dc591218e451a",
+  "generatedAt": "2026-12-01T22:07:05.991Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "44dad44b7e9fd29003a7e62c751044ada3c91992ee9d3cfaa2259ddc5dcd99d2",
+      "contentHash": "eb6af29122d4ac15875ad307bc1a81baffda96296d6b12a26940b11df34d4ec9",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1660,
+      "totalLines": 1664,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -42428,12 +42428,22 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "contentHash": "ab27de33d03fc032730364e3ecdcc22a4252b360fadf4be7f52d4ae82027c3c5",
+      "contentHash": "9c43566d8a3a1bbb13bbea55249f6c231f22d07aed01748fbe4303eec6a980e0",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 152,
+      "totalLines": 154,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json": {
+      "filePath": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json",
+      "contentHash": "3f2738e88f38898fae5775a65f908e887ec5b39aa1996a01d1b84e376d68d387",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
       "hasStructuralAnalysis": false
     }
   }
