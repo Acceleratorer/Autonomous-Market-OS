@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T16:49:46.323Z",
-    "gitCommitHash": "d902dce4181b3b92a5081edfccc760af671a400c"
+    "analyzedAt": "2026-12-01T17:36:16.434Z",
+    "gitCommitHash": "6c3300311c83aaea1defc982e983379f551dd3fe"
   },
   "nodes": [
     {
@@ -39900,11 +39900,26 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "summary": "Hosted Linux CI evidence showing the isolation smoke was unavailable because user-namespace mapping was denied; resource and network isolation remain unverified and owner-target readiness is false.",
+      "tags": [
+        "evidence",
+        "linux-ci",
+        "isolation",
+        "local-assessor",
+        "not-ready"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including hosted-only Jev connectivity, local-backend and Linux gates, production fail-closed checks, and current gate recheck findings.",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including the 2026-12-02 hosted Linux CI recheck, hosted-only Jev connectivity, open owner-target isolation, and fail-closed paper-only boundaries.",
       "tags": [
         "documentation",
         "handoff",
@@ -39919,13 +39934,13 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log for BTC evidence work, Jev connectivity checks, runtime gates, verification results, and architecture decisions.",
+      "summary": "Chronological project understanding log covering BTC evidence, Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions.",
       "tags": [
         "documentation",
-        "understanding",
-        "evidence",
+        "understand",
         "btc",
-        "jev"
+        "jev",
+        "evidence"
       ],
       "complexity": "complex"
     },
@@ -39934,22 +39949,22 @@
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-01.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
-      "summary": "Machine-readable completion audit for the BTC math and probability system, recording current hosted Jev boundary, runtime gates, open Linux and prospective-packet requirements, and fail-closed production status.",
+      "summary": "Machine-readable completion audit for the BTC math/probability-first goal, recording Market OS authority, hosted Jev limits, open Linux isolation and prospective calibration gates, and fail-closed production status.",
       "tags": [
         "evidence",
-        "configuration",
         "btc",
+        "gates",
         "jev",
-        "gates"
+        "paper-only"
       ],
-      "complexity": "moderate"
+      "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
       "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-01-main.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
-      "summary": "Hosted Linux CI evidence showing the isolation smoke was unavailable because user-namespace mapping was denied; resource and network isolation remain unverified and owner-target readiness is false.",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-main.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
+      "summary": "Hosted Linux CI evidence for the 2026-12-02 main recheck: the isolation smoke was unavailable because user-namespace mapping was denied, so resource and network isolation remain unverified and owner-target readiness is false.",
       "tags": [
         "evidence",
         "linux-ci",
@@ -67871,7 +67886,8 @@
         "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
         "config:docs/evidence/btc-gate-recheck-2026-12-01.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json"
       ]
     },
     {
