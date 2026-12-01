@@ -1,5 +1,23 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-12-01 — bounded BTC diagnostic capture replayed
+
+With owner approval for a 60-minute diagnostic window, the local Binance public
+adapter completed run `btc-live-20261201T085448Z-90d1247b`: 20 requests, zero
+failed polls, zero retries, and 61 newly closed BTCUSDT Spot 1m candles. Raw
+`candles.jsonl`, `polls.jsonl`, and `manifest.json` remain local under the
+ignored `.market_os/` store; their sizes and SHA-256 hashes are recorded in
+[`btc-realtime-diagnostic-capture-2026-12-01.json`](evidence/btc-realtime-diagnostic-capture-2026-12-01.json).
+
+The current-code offline replay verified integrity with zero network requests,
+61 candles, and replay fingerprint
+`3c632dea3471e7e0c41009d0e2e94ada941220b45ac57bf9b1f74907f5843510`. The run
+records local receipt timestamps only. Its bounded clock diagnostic failed on
+each poll, so `clock_error_bound_ms` remains `null`, source publication time
+remains unknown, and `packet_eligible` is `false`. This diagnostic sample is
+not eligible for B3.1, B2 calibration, Market OS fusion, or paper decisions.
+No BTC packet or MiniRAG context was sent to Jev or another hosted provider.
+
 ## Current collaborator checkpoint — 2026-12-01 — local backend gate audit
 
 The current owner workstation audit confirms the Windows local Qwen backend is

@@ -1,0 +1,94 @@
+{
+  "schema": "market-os.btc-realtime-diagnostic-capture-evidence.v1",
+  "recorded_at": "2026-12-01T16:05:00+07:00",
+  "scope": {
+    "product": "BTC MiniRAG evidence flow",
+    "purpose": "bounded diagnostic capture and offline replay verification",
+    "paper_only": true,
+    "provider": "binance_public",
+    "endpoint": "https://data-api.binance.vision/api/v3/klines",
+    "symbol": "BTCUSDT",
+    "market": "spot",
+    "interval": "1m",
+    "storage": "local-only under .market_os; raw artifacts are ignored and not committed",
+    "btc_packet_egress": false,
+    "jev_requests": 0,
+    "trading_action": "none"
+  },
+  "approval": {
+    "approved_by_owner": true,
+    "approved_window_minutes": 60,
+    "request_cap": 20,
+    "poll_interval_seconds": 180,
+    "one_attempt_per_poll": true
+  },
+  "capture": {
+    "run_id": "btc-live-20261201T085448Z-90d1247b",
+    "status": "completed",
+    "started_at": "2026-12-01T08:54:48.544+00:00",
+    "finished_at": "2026-12-01T09:51:49.543+00:00",
+    "duration_seconds": 3420.999,
+    "requested_polls": 20,
+    "request_count": 20,
+    "failed_polls": 0,
+    "retry_count": 0,
+    "new_closed_candles": 61,
+    "open_candles_excluded": true,
+    "source_published_at": null,
+    "clock_error_bound_ms": null,
+    "packet_eligible": false,
+    "eligibility_reason": "UTC receipt clock error bound has not been verified"
+  },
+  "artifacts": {
+    "raw_store_relative_path": ".market_os/btc-realtime-captures/btc-live-20261201T085448Z-90d1247b",
+    "retained_files": [
+      {
+        "name": "candles.jsonl",
+        "bytes": 66504,
+        "sha256": "adbdb83bb6cd0473548862dbb5e52aadbe8ba01df5d7369217b2f5c867e30b9d"
+      },
+      {
+        "name": "polls.jsonl",
+        "bytes": 26689,
+        "sha256": "04571e11754b25c7faf66d81b6c79d911139d8c430fc999fb4b2fbef1969871f"
+      },
+      {
+        "name": "manifest.json",
+        "bytes": 1096,
+        "sha256": "d8df8a1f37d3d75d421d1c59fe5f66442701ad69aa2c44c9feffcfb3a3b0ad44"
+      }
+    ]
+  },
+  "replay": {
+    "command": "python -c \"from market_os.btc_realtime_capture import replay_capture_run; print(replay_capture_run('.market_os/btc-realtime-captures/btc-live-20261201T085448Z-90d1247b'))\"",
+    "integrity_status": "verified",
+    "candle_count": 61,
+    "network_requests": 0,
+    "replay_fingerprint": "3c632dea3471e7e0c41009d0e2e94ada941220b45ac57bf9b1f74907f5843510",
+    "packet_eligible": false,
+    "trading_action": "none"
+  },
+  "clock_diagnostic": {
+    "status": "unverified",
+    "per_poll_query_status": "query_failed",
+    "clock_error_bound_ms": null,
+    "interpretation": "The capture records local receipt timestamps but does not establish a defensible UTC error bound. Binance event times are not treated as source publication times."
+  },
+  "decision": {
+    "diagnostic_capture_accepted": true,
+    "eligible_for_b31": false,
+    "eligible_for_b2_calibration": false,
+    "eligible_for_market_fusion_or_paper_decision": false,
+    "reason_codes": [
+      "clock_error_bound_unverified",
+      "source_publication_time_unknown",
+      "diagnostic_only_capture"
+    ]
+  },
+  "limitations": [
+    "No BTC packet, MiniRAG context, or project data was sent to Jev or any hosted provider.",
+    "The capture is a live diagnostic sample, not a point-in-time historical B2 replay.",
+    "Raw local artifacts remain outside Git and must not be redistributed.",
+    "The capture does not close the authentic local Jev gate or the Linux target-isolation gate."
+  ]
+}
