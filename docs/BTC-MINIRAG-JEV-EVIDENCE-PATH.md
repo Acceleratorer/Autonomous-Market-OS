@@ -228,9 +228,14 @@ snapshots. The observed series still cannot establish an absolute UTC error
 bound, so B3.1 remains ineligible. See the
 [retry evidence](evidence/btc-w32time-post-resync-retry-2026-11-25.json).
 
-Authentic local Jev availability and its offline-use terms remain unverified;
-the Windows CUDA fit margin also does not provide a hard VRAM cap. See the
-[local Jev runtime check](research/jev-local-runtime-availability-2026-11-25.md)
+The current TypeSafe offering has no local Jev package: Support confirmed that
+Jev is hosted-only and cannot be provided as an on-premises, VPC, or local
+package that runs without TypeSafe service calls. A private undisclosed offer
+is outside this evidence, so reopen local Jev only with a new written offer,
+local-use terms, and a vendor-authenticated runtime/weight manifest. The
+Windows CUDA fit margin also does not provide a hard VRAM cap. See the
+[vendor response](research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md),
+[closure evidence](evidence/btc-local-jev-hosted-only-closure-2026-12-01.json),
 and [VRAM budgeting options](research/btc-assessor-vram-budgeting-2026-11-25.md).
 Bootstrap may download pinned artifacts during setup; the verified assessment
 and replay used installed local files and loopback IPC only.

@@ -1,5 +1,24 @@
 # Next Work Handoff — BTC MiniRAG and recorded Jev evidence path
 
+## Current collaborator checkpoint — 2026-12-01 — local Jev gate closed as unavailable
+
+TypeSafe Support's authenticated response, recorded in
+[`typesafe-jev-local-runtime-vendor-response-2026-11-29.md`](research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md),
+states that Jev is currently hosted-only and that TypeSafe cannot provide an
+on-premises, VPC, or local package that runs without TypeSafe service calls.
+The bounded workstation inventory found no vendor-authenticated local Jev
+runtime, weights, or manifest; the only Jev-named local data are hosted
+connectivity reservation/replay stores. Closure evidence is
+[`btc-local-jev-hosted-only-closure-2026-12-01.json`](evidence/btc-local-jev-hosted-only-closure-2026-12-01.json).
+
+Treat the local Jev availability gate as **closed-as-unavailable**, not as a
+claim that a private undisclosed commercial offer cannot exist. Keep hosted Jev
+synthetic-connectivity-only, keep BTC packets and MiniRAG context local, and
+keep Qwen explicitly separate from Jev. Production remains fail-closed because
+the local backend gate still requires an authentic local Jev identity, verified
+target isolation, and prospective packet/calibration evidence. The full Python
+suite passed 756 tests with 8 skips.
+
 ## Current collaborator checkpoint — 2026-12-01 — bounded BTC diagnostic capture replayed
 
 With owner approval for a 60-minute diagnostic window, the local Binance public
@@ -1445,10 +1464,9 @@ offline packaging work and does not reopen connected or live execution.
 
 ## Next steps
 
-1. Resolve the authentic Jev availability gate using the existing TypeSafe
-   inquiry: require written local-use terms and a vendor-authenticated Jev
-   version/runtime/weight manifest. Until then, preserve Jev identity and keep
-   the goal open; see the current checkpoint above.
+1. Keep the authentic local Jev gate closed-as-unavailable unless TypeSafe later
+   supplies a new written local/VPC/on-premises offer, local-use terms, and a
+   vendor-authenticated Jev version/runtime/weight manifest.
 2. Keep BTC packet content local and Qwen separately identified. Do not use
    hosted Jev output to train, tune, or evaluate Qwen or another substitute.
 3. Keep B2 results classified as retrospective diagnostics and B3.1 blocked

@@ -1,0 +1,49 @@
+{
+  "schema": "market-os.btc-local-jev-hosted-only-closure-evidence.v1",
+  "recorded_at": "2026-12-01T20:30:41+07:00",
+  "scope": {
+    "product": "BTC MiniRAG evidence flow",
+    "paper_only": true,
+    "market_authority": "Market OS owns math, probability, calibration, stability, risk, fusion, and paper decisions",
+    "btc_packet_egress": false,
+    "local_assessor_identity": "local_qwen_evidence_assessor",
+    "typesafe_jev_identity": false
+  },
+  "vendor_evidence": {
+    "source": "support@typesafe.ai",
+    "source_note": "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md",
+    "authenticated_mail_checks": ["SPF", "DKIM", "DMARC"],
+    "finding": "TypeSafe Support states Jev is currently available only through the hosted TypeSafe API and cannot provide an on-premises, VPC, or local package that runs without calls to TypeSafe services.",
+    "local_runtime_manifest_provided": false,
+    "local_weight_hashes_provided": false,
+    "local_use_terms_provided": false
+  },
+  "workstation_inventory": {
+    "jev_weight_or_runtime_found": false,
+    "jev_named_local_stores": "hosted connectivity reservation and replay stores only",
+    "wsl_target": "not installed",
+    "local_qwen_runtime_present": true,
+    "qwen_is_jev": false
+  },
+  "decision": {
+    "authentic_local_jev_available": false,
+    "local_jev_gate": "closed-as-unavailable",
+    "production_deployment_ready": false,
+    "production_fail_closed_required": true,
+    "hosted_jev_allowed": "synthetic connectivity only",
+    "btc_packet_to_hosted_jev": false,
+    "reopen_condition": "Only a new written TypeSafe offer plus vendor-authenticated Jev version/runtime/weight manifest and local-use terms can reopen local Jev verification."
+  },
+  "verification": {
+    "full_python_suite": {"passed": 756, "failed": 0, "skipped": 8},
+    "production_gate_error": "local backend gate requires an authentic local Jev identity",
+    "process_started": false,
+    "linux_target_isolation": "unverified on owner Windows workstation",
+    "prospective_market_packet_and_calibration": "not run"
+  },
+  "limitations": [
+    "The vendor response closes the contacted support channel, not any undisclosed private commercial offer.",
+    "Hosted Linux CI evidence does not prove isolation on the owner's target host.",
+    "Qwen remains separately named and is not a Jev substitute."
+  ]
+}

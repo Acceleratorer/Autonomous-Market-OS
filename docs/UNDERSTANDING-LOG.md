@@ -233,15 +233,26 @@ Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
   supported targets, and offline/telemetry/egress behavior. It includes no BTC
   data, credentials, API keys, or private artifacts.
 
-## 2026-11-28 — TypeSafe mailbox recheck
+## 2026-12-01 — TypeSafe local Jev closure checkpoint
+
+- Read the existing TypeSafe Support thread without sending or modifying mail.
+  The authenticated reply states that Jev is currently hosted-only and that no
+  on-premises, VPC, or local package can run without TypeSafe service calls.
+  No local-deployment terms or Jev runtime/weight manifest were supplied.
+- Recorded the current offering as closed-as-unavailable for local Jev in the
+  handoff and closure evidence. A private undisclosed offer is not ruled out;
+  reopening requires a new written offer, local-use terms, and a
+  vendor-authenticated manifest. No BTC packet, credential, hosted request,
+  model download, or runtime behavior was introduced.
+
+## 2026-11-28 — TypeSafe mailbox recheck (historical)
 
 - Read the existing TypeSafe Sales thread without sending or modifying mail.
-  It contains three sent messages dated 21, 25, and 27 November and no vendor
-  reply, local-deployment terms, or Jev runtime/weight manifest.
+  It contained three sent messages dated 21, 25, and 27 November and no vendor
+  reply, local-deployment terms, or Jev runtime/weight manifest at that time.
 - Updated the 2026-11-28 research note and current handoff with this mailbox
-  evidence. Authentic local Jev remains unverified; no new outreach, BTC
-  packet, credential, hosted request, model download, or runtime behavior was
-  introduced.
+  evidence. No new outreach, BTC packet, credential, hosted request, model
+  download, or runtime behavior was introduced.
 
 ## 2026-11-28 — Contributor start packet and PR knowledge gate
 
@@ -351,16 +362,16 @@ Dates and times in this log use the workstation timezone, Asia/Ho_Chi_Minh
   `docs/UNDERSTAND-GRAPH.md` so project knowledge is shared through Git rather
   than one person's chat or local setup. The handoff now records that PR #109
   and PR #112 are merged and marks older status sections historical.
-- Reconciled the Jev gate with the 2026-11-27 primary-source recheck:
-  TypeSafeAI/Qyvos is a separate Open-Jev-derived model, not Jev; authentic
-  local Jev and local-use rights remain unverified; and the already-sent Sales
-  inquiry has no reply. No BTC packet, API call, or credential entered this
-  documentation update.
+- Reconciled the Jev gate with the authenticated TypeSafe Support response:
+  TypeSafeAI/Qyvos remains a separate Open-Jev-derived model, not Jev, while
+  the current TypeSafe offering is closed-as-unavailable for local Jev. A
+  private undisclosed offer is outside the reviewed channel; reopening requires
+  written local-use terms and a vendor-authenticated runtime/weight manifest.
+  No BTC packet, API call, or credential entered this documentation update.
 - The graph is intentionally refreshed after the documentation commit so its
-  source checkpoint and tracked fingerprints remain reviewable. The next gate
-  is written TypeSafe local-use terms plus a vendor-authenticated Jev runtime,
-  target, and weight manifest; until then Qwen remains separately named and
-  BTC packets remain local.
+  source checkpoint and tracked fingerprints remain reviewable. Until a new
+  vendor offer appears, Qwen remains separately named and BTC packets remain
+  local.
 
 ## 2026-11-27 — W32Time 50-minute passive observation completed
 
