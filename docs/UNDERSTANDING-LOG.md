@@ -3198,3 +3198,10 @@ does not authorize a connection; it requires separate date-bound approval.
   UTC-bounded packet/calibration are open; authentic local Jev is
   closed-as-unavailable. Production stays fail-closed and paper-only, with
   hosted Jev synthetic-connectivity-only and BTC packet egress disabled.
+
+# 2026-12-02 — Latest graph checkpoint CI, DevSecOps, and security/package completion
+
+- The Understand graph checkpoint is commit `f4d04403479d3095436b684b7e0f404e3ed725b9`; source/docs are anchored at `5003d17b1d05b93ae511164448bcefc9496cba62`.
+- CI `46770235483`, DevSecOps `46770235600`, and Security/package `46770235352` all completed successfully.
+- The hosted Linux isolation artifact is `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json`; it remains `unavailable` because the hosted runner denied unprivileged user-namespace UID mapping. Hosted CI is limited evidence and does not close owner-target Linux isolation.
+- The goal remains active: Linux owner-target isolation and prospective UTC-bounded packet/calibration are open; authentic local Jev is closed-as-unavailable. Production stays fail-closed and paper-only, hosted Jev remains synthetic-connectivity-only, Qwen remains separately named, and BTC packet egress remains disabled.

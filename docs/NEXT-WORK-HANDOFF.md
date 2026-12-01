@@ -1683,3 +1683,21 @@ closed-as-unavailable under the contacted TypeSafe offering. Keep hosted Jev
 synthetic-connectivity-only, keep Qwen explicitly separate from Jev, keep BTC
 packets and MiniRAG context local, and keep production paper-only and
 fail-closed.
+
+## Current collaborator checkpoint — 2026-12-02 — latest CI/security/package evidence
+
+CI run `46770235483`, DevSecOps run `46770235600`, and Security/package run
+`46770235352` completed successfully for graph commit
+`f4d04403479d3095436b684b7e0f404e3ed725b9`. The hosted Linux isolation
+artifact is recorded in
+[`btc-local-assessor-linux-ci-2026-12-02-46770235483.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json).
+It reports `status=unavailable` because the hosted `ubuntu26` runner denied
+unprivileged user-namespace UID mapping (`unshare: write failed
+/proc/self/uid_map: Operation not permitted`). This is limited hosted
+capability evidence and does not establish owner-target Linux isolation.
+
+The goal remains active: Linux owner-target isolation and prospective
+UTC-bounded BTC packet calibration are open; authentic local Jev remains
+closed-as-unavailable. Keep hosted Jev synthetic-connectivity-only, Qwen
+separate from Jev, BTC packets and MiniRAG context local, and production
+paper-only and fail-closed.
