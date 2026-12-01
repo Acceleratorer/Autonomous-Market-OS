@@ -1,3 +1,8 @@
+# 2026-12-02 — Final CI run and Linux smoke
+
+- CI run `46705306712` at commit `5b0290d04355e7bde0188e886765c78b9e2f6704` completed successfully across offline tests, U6.4 target hardening, container/dashboard packaging, and U7 release catalog.
+- The final Linux isolation artifact again returned `status=unavailable` because the `ubuntu26` host denied unprivileged user-namespace UID mapping. Added `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json`; hosted CI does not prove owner-target isolation.
+
 # 2026-12-02 — Current-main hosted Linux isolation smoke recheck
 
 - Polled CI run `46696039037` at commit `b093298d217363e35a44d2087f93408e56758801`; all jobs completed successfully.
