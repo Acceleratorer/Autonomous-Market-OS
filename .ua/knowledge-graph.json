@@ -30,8 +30,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 747 repository files.",
-    "analyzedAt": "2026-12-01T15:58:58.942Z",
-    "gitCommitHash": "0b0e7729ce50edce6e617c3956372105e55ca3b9"
+    "analyzedAt": "2026-12-01T16:08:37.489Z",
+    "gitCommitHash": "e85f45931e623d7061bec804285f12cc0a9af6f8"
   },
   "nodes": [
     {
@@ -39934,7 +39934,7 @@
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-01.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
-      "summary": "Machine-readable completion audit for the BTC math and probability system, recording hosted Jev boundaries, runtime gates, open Linux and prospective-packet requirements, and fail-closed production status.",
+      "summary": "Machine-readable completion audit for the BTC math and probability system, recording current hosted Jev boundary, runtime gates, open Linux and prospective-packet requirements, and fail-closed production status.",
       "tags": [
         "evidence",
         "configuration",
