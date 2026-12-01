@@ -29,8 +29,8 @@
       "GitHub Actions",
       "Terraform"
     ],
-    "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 720 repository files.",
-    "analyzedAt": "2026-12-01T14:11:52.335Z",
+    "description": "Autonomous Market OS is a paper-only quantitative market-research and portfolio-inspection workspace. Market OS owns quantitative math, probability, stability, calibration, risk, and paper decisions; Jev's intended role is advisory evidence assessment, but authentic local Jev remains unverified. Public market-data capture and synthetic hosted-Jev connectivity require bounded explicit opt-in. BTC evidence packets stay local; live trading and public mutation routes are disabled. The graph maps 745 repository files.",
+    "analyzedAt": "2026-12-01T14:16:23.650949Z",
     "gitCommitHash": "016420ee27f518c99847b3cec62ba00bedde57e6"
   },
   "nodes": [
@@ -13893,7 +13893,7 @@
         75,
         76
       ],
-      "summary": "Produces the current UTC timestamp in the moduleâ€™s canonical format.",
+      "summary": "Produces the current UTC timestamp in the module\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s canonical format.",
       "tags": [
         "btc-connectivity",
         "binance-public",
@@ -15388,7 +15388,7 @@
         86,
         87
       ],
-      "summary": "Rounds a monetary amount to the reportâ€™s canonical precision.",
+      "summary": "Rounds a monetary amount to the report\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s canonical precision.",
       "tags": [
         "synthetic-economics",
         "reporting",
@@ -15424,7 +15424,7 @@
         156,
         180
       ],
-      "summary": "Calculates one synthetic taskâ€™s cost from fixture usage and pricing.",
+      "summary": "Calculates one synthetic task\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s cost from fixture usage and pricing.",
       "tags": [
         "synthetic-economics",
         "reporting",
@@ -17175,7 +17175,7 @@
         98,
         109
       ],
-      "summary": "Normalizes a reportâ€™s shared safety boundary for comparison.",
+      "summary": "Normalizes a report\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s shared safety boundary for comparison.",
       "tags": [
         "u7-evidence",
         "catalog",
@@ -26528,7 +26528,7 @@
         374,
         386
       ],
-      "summary": "Summary of one foldâ€™s retained, purged, embargoed, and evaluated sample counts.",
+      "summary": "Summary of one fold\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s retained, purged, embargoed, and evaluated sample counts.",
       "tags": [
         "evaluation-protocol",
         "probability",
@@ -26715,7 +26715,7 @@
         799,
         835
       ],
-      "summary": "One chronological foldâ€™s frozen timing boundaries, sample identities, and eligibility accounting.",
+      "summary": "One chronological fold\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s frozen timing boundaries, sample identities, and eligibility accounting.",
       "tags": [
         "evaluation-protocol",
         "probability",
@@ -29644,7 +29644,7 @@
       "type": "document",
       "name": "README.md",
       "filePath": "deploy/u5-5/README.md",
-      "summary": "Documents the locally verified but disabled U5.5 private operator runtime, owner-run installation, promotion and rollback, and the evidence boundary for VM/Tailscale operations. It emphasizes loopback-only services, read-only paper operation, and the remaining steps that require the ownerâ€™s host access.",
+      "summary": "Documents the locally verified but disabled U5.5 private operator runtime, owner-run installation, promotion and rollback, and the evidence boundary for VM/Tailscale operations. It emphasizes loopback-only services, read-only paper operation, and the remaining steps that require the owner\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s host access.",
       "tags": [
         "documentation",
         "operations",
@@ -29865,7 +29865,7 @@
       "type": "document",
       "name": "B4-LOCAL-SLICE-CLOSEOUT-REPORT.md",
       "filePath": "docs/B4-LOCAL-SLICE-CLOSEOUT-REPORT.md",
-      "summary": "Reviews the locally verified B4.1â€“B4.14 synthetic paper-broker slice, its closed single-writer inspection boundary, and remaining gaps. It records later B4.15, B4.16, B4.19, and B4.20 follow-ups without claiming a complete shared or externally exposed mutation surface.",
+      "summary": "Reviews the locally verified B4.1\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u0153B4.14 synthetic paper-broker slice, its closed single-writer inspection boundary, and remaining gaps. It records later B4.15, B4.16, B4.19, and B4.20 follow-ups without claiming a complete shared or externally exposed mutation surface.",
       "tags": [
         "closeout-report",
         "paper-broker",
@@ -30192,7 +30192,7 @@
       "type": "document",
       "name": "BTC-PAPER-EXPERIMENT-ROADMAP.md",
       "filePath": "docs/BTC-PAPER-EXPERIMENT-ROADMAP.md",
-      "summary": "Sets the BTCUSDT paper-research sequence from data and replay foundations through B2/B3 evaluation, maps it to unified U0â€“U8, and keeps deterministic quantitative decisions authoritative over advisory models.",
+      "summary": "Sets the BTCUSDT paper-research sequence from data and replay foundations through B2/B3 evaluation, maps it to unified U0\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u0153U8, and keeps deterministic quantitative decisions authoritative over advisory models.",
       "tags": [
         "documentation",
         "btc",
@@ -30731,7 +30731,7 @@
       "type": "document",
       "name": "PROJECT-CONTEXT.md",
       "filePath": "docs/PROJECT-CONTEXT.md",
-      "summary": "Summarizes the projectâ€™s current position, completed local synthetic stack, accepted operator surface, product-surface order and non-negotiable boundaries.",
+      "summary": "Summarizes the project\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s current position, completed local synthetic stack, accepted operator surface, product-surface order and non-negotiable boundaries.",
       "tags": [
         "documentation",
         "project-context",
@@ -30804,7 +30804,7 @@
       "type": "document",
       "name": "TARGET-STRUCTURE.md",
       "filePath": "docs/TARGET-STRUCTURE.md",
-      "summary": "Defines the repositoryâ€™s current and staged target structure, ownership rules and integration order.",
+      "summary": "Defines the repository\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s current and staged target structure, ownership rules and integration order.",
       "tags": [
         "documentation",
         "repository-structure",
@@ -31104,7 +31104,7 @@
       "type": "document",
       "name": "U5.22-BOUNDED-PORTFOLIO-EQUITY-HISTORY.md",
       "filePath": "docs/U5.22-BOUNDED-PORTFOLIO-EQUITY-HISTORY.md",
-      "summary": "Adds a bounded view of the Python brokerâ€™s retained paper-equity history to the local Next.js portfolio detail page.",
+      "summary": "Adds a bounded view of the Python broker\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s retained paper-equity history to the local Next.js portfolio detail page.",
       "tags": [
         "documentation",
         "portfolio-equity",
@@ -31344,7 +31344,7 @@
       "type": "document",
       "name": "U7-I-LOCAL-EVIDENCE-PACK.md",
       "filePath": "docs/U7-I-LOCAL-EVIDENCE-PACK.md",
-      "summary": "Collects the local U7 evidence pack used to substantiate the projectâ€™s recorded checks and decisions.",
+      "summary": "Collects the local U7 evidence pack used to substantiate the project\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s recorded checks and decisions.",
       "tags": [
         "documentation",
         "evidence-pack",
@@ -31779,7 +31779,7 @@
       "type": "document",
       "name": "ADR-0015-btc-math-first-jev-experiment.md",
       "filePath": "docs/decisions/ADR-0015-btc-math-first-jev-experiment.md",
-      "summary": "Sets the BTC experimentâ€™s quantitative, deterministic math as the core and Jev as an optional experimental typed probabilistic evidence assessor. Market OS owns data eligibility, features, calibration, risk, paper state, and execution policy; Jev is neither the default forecaster nor an execution authority.",
+      "summary": "Sets the BTC experiment\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s quantitative, deterministic math as the core and Jev as an optional experimental typed probabilistic evidence assessor. Market OS owns data eligibility, features, calibration, risk, paper state, and execution policy; Jev is neither the default forecaster nor an execution authority.",
       "tags": [
         "adr",
         "btc-quantitative-core",
@@ -31809,7 +31809,7 @@
       "type": "document",
       "name": "ADR-0017-unified-roadmap.md",
       "filePath": "docs/decisions/ADR-0017-unified-roadmap.md",
-      "summary": "Unifies the historical M and B delivery tracks into a forward U0â€“U8 roadmap, with shared Market OS capabilities and the BTC quantitative experiment as a product track.",
+      "summary": "Unifies the historical M and B delivery tracks into a forward U0\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u20ac\u0153U8 roadmap, with shared Market OS capabilities and the BTC quantitative experiment as a product track.",
       "tags": [
         "adr",
         "unified-roadmap",
@@ -39825,6 +39825,38 @@
       "complexity": "complex"
     },
     {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Provides the current BTC MiniRAG and recorded Jev evidence handoff, including the closed hosted-only Jev finding, local Qwen boundaries, Linux target availability recheck, and remaining production gates.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-evidence",
+        "jev",
+        "runtime-status",
+        "collaboration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological project record covering BTC MiniRAG/Jev decisions, runtime and isolation checks, evidence updates, and the current Linux target availability blocker.",
+      "tags": [
+        "documentation",
+        "project-history",
+        "chronology",
+        "worktree",
+        "evidence",
+        "collaboration"
+      ],
+      "complexity": "complex"
+    },
+    {
       "id": "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
       "type": "config",
       "name": "btc-local-jev-hosted-only-closure-2026-12-01.json",
@@ -39840,39 +39872,10 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "summary": "Provides the current BTC MiniRAG and recorded Jev evidence handoff, including the closed hosted-only Jev finding, local Qwen boundaries, Linux target availability recheck, and remaining production gates.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-evidence",
-        "jev",
-        "runtime-status"
-      ],
-      "complexity": "complex",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "summary": "Chronological project record covering BTC MiniRAG/Jev decisions, runtime and isolation checks, evidence updates, and the current Linux target availability blocker.",
-      "tags": [
-        "documentation",
-        "project-history",
-        "chronology",
-        "evidence",
-        "collaboration"
-      ],
-      "complexity": "complex",
-      "filePath": "docs/UNDERSTANDING-LOG.md"
-    },
-    {
       "id": "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
       "type": "config",
       "name": "btc-linux-target-availability-check-2026-12-01.json",
+      "filePath": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
       "summary": "Evidence record of the Windows workstation Linux-target inventory and fail-closed isolation result: WSL, Docker, Podman, and QEMU unavailable; Market OS isolation status unverified.",
       "tags": [
         "evidence",
@@ -39881,8 +39884,7 @@
         "isolation",
         "production-gate"
       ],
-      "complexity": "moderate",
-      "filePath": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json"
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -46143,7 +46145,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_features.py",
@@ -46151,7 +46153,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_history.py",
@@ -46159,7 +46161,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -46167,7 +46169,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -46175,7 +46177,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -46183,7 +46185,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_btc_history.py",
@@ -46807,7 +46809,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/api.py",
@@ -46815,7 +46817,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_history.py",
@@ -46823,7 +46825,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -46831,7 +46833,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -46839,7 +46841,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_btc_jev_evaluation.py",
@@ -47071,7 +47073,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_features.py",
@@ -47079,7 +47081,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_history.py",
@@ -47087,7 +47089,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_jev_evaluation.py",
@@ -47095,7 +47097,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -47103,7 +47105,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -47111,7 +47113,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -47119,7 +47121,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -47127,7 +47129,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_btc_research_inspection.py",
@@ -47485,7 +47487,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_features.py",
@@ -47493,7 +47495,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_history.py",
@@ -47501,7 +47503,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_jev_evaluation.py",
@@ -47509,7 +47511,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_research_inspection.py",
@@ -47517,7 +47519,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -47525,7 +47527,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -47533,7 +47535,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -47541,7 +47543,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/__init__.py",
@@ -47549,7 +47551,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/api.py",
@@ -47557,7 +47559,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -47565,7 +47567,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/contracts.py",
@@ -47573,7 +47575,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/providers.py",
@@ -47581,7 +47583,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/research.py",
@@ -47589,7 +47591,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/research_brief.py",
@@ -47597,7 +47599,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -47605,7 +47607,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -47613,7 +47615,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "class:market_os/tests/test_cited_research.py:UnsupportedFixtureProvider",
@@ -47782,7 +47784,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/deployment_probe.py",
@@ -47790,7 +47792,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_metrics.py",
@@ -47868,7 +47870,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/metrics.py",
@@ -47876,7 +47878,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -47884,7 +47886,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -47892,7 +47894,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/openharness_adapter.py",
@@ -47900,7 +47902,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/recovery.py",
@@ -47908,7 +47910,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_openharness_recovery.py",
@@ -48042,7 +48044,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/openharness_adapter.py",
@@ -48050,7 +48052,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/recovery.py",
@@ -48058,7 +48060,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -48066,7 +48068,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/contracts.py",
@@ -48074,7 +48076,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/openharness_adapter.py",
@@ -48082,7 +48084,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/parity.py",
@@ -48090,7 +48092,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_orchestration_parity.py",
@@ -48336,7 +48338,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/openharness_adapter.py",
@@ -48344,7 +48346,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/orchestration/parity.py",
@@ -48352,7 +48354,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -48360,7 +48362,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/__init__.py",
@@ -48368,7 +48370,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/api.py",
@@ -48376,7 +48378,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -48384,7 +48386,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/quality_benchmark.py",
@@ -48392,7 +48394,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -48400,7 +48402,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -48408,7 +48410,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_synthetic_session_api.py",
@@ -48500,7 +48502,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -48508,7 +48510,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/synthetic_session.py",
@@ -48516,7 +48518,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/synthetic_session_api.py",
@@ -48524,7 +48526,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -48532,7 +48534,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/api.py",
@@ -48540,7 +48542,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/portfolio_broker.py",
@@ -48548,7 +48550,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -48556,7 +48558,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -48564,7 +48566,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_u55_access.py",
@@ -49188,7 +49190,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/portfolio_broker.py",
@@ -49196,7 +49198,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -49204,7 +49206,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/u55_access.py",
@@ -49212,7 +49214,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -49220,7 +49222,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/api.py",
@@ -49228,7 +49230,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/contracts.py",
@@ -49236,7 +49238,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/providers.py",
@@ -49244,7 +49246,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/store.py",
@@ -49252,7 +49254,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/workflow.py",
@@ -51081,7 +51083,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_clock.py",
@@ -51089,7 +51091,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_paper.py",
@@ -51097,7 +51099,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/contracts.py",
@@ -51105,7 +51107,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_btc_realtime_capture.py",
@@ -51421,7 +51423,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_paper.py",
@@ -51429,7 +51431,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/btc_realtime_capture.py",
@@ -51437,7 +51439,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/__init__.py",
@@ -51445,7 +51447,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -51453,7 +51455,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/synthetic_economic_report.py",
@@ -51461,7 +51463,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/__init__.py",
@@ -51469,7 +51471,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -51477,7 +51479,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tool_registry_report.py",
@@ -51485,7 +51487,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tests/test_u7_evidence_catalog.py",
@@ -51787,7 +51789,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/synthetic_economic_report.py",
@@ -51795,7 +51797,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tool_registry_report.py",
@@ -51803,7 +51805,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/u7_evidence_catalog.py",
@@ -51811,7 +51813,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/u7_evidence_register.py",
@@ -51819,7 +51821,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/cli.py",
@@ -51827,7 +51829,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/u7_evidence_reproducibility.py",
@@ -51835,7 +51837,7 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
-      "description": "Direction corrected (was test â†’ production)"
+      "description": "Direction corrected (was test \u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122 production)"
     },
     {
       "source": "file:market_os/tool_registry_report.py",
@@ -63490,6 +63492,475 @@
       "weight": 0.5
     },
     {
+      "source": "document:CONTRIBUTING.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/COLLABORATION-WORKFLOW.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/GOAL-PROMPT.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-assessor-cpython-3.11-runtime-2026-11-20.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-assessor-cpython-3.11.18-local-health-2026-11-20.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-assessor-runtime-isolation-implementation-2026-11-20.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-b31-synthetic-alignment-2026-11-19.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-artifact-integrity-2026-11-19.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-current-main-verification-2026-11-27.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-primary-checkout-50m-2026-11-25.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-resource-guard-2026-11-20.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-secondary-checkout-50m-2026-11-25.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-windows-appcontainer-smoke-2026-11-27.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-windows-egress-2026-11-21.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-windows-egress-2026-11-27.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-minirag-retrieval-2026-11-19.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-2026-11-25.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-045839.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-062923.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-085131.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-101323.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-143611.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26-202154.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-50m-retry-2026-11-26.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-status-only-50m-2026-11-27-093621.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-status-only-50m-2026-11-27-114326.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-uac-cancelled-2026-11-27-085131.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-observation-uac-cancelled-2026-11-27-093233.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-post-resync-observation-2026-11-25.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-w32time-post-resync-retry-2026-11-25.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/u6-4-f-hosted-installation.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/u6-4-f-installation-contract.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/COLLABORATION-WORKFLOW.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/GOAL-PROMPT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/PHASES.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/PROJECT-CONTEXT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/ROADMAP.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U3-API-CONNECTIVITY-REPORT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/decisions/ADR-0060-btc-local-assessment-store-quota.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/evidence/btc-minirag-runtime-freeze-2026-11-19.txt",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-local-assessor-50m-observation-2026-11-25.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-local-assessor-os-isolation-2026-11-20.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-local-assessor-os-isolation-2026-11-21.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-local-assessor-primary-checkout-50m-observation-2026-11-25.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-local-assessor-secondary-checkout-50m-observation-2026-11-25.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-local-assessor-windows-egress-2026-11-27.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/btc-utc-clock-error-bound.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/jev-local-runtime-availability-2026-11-25.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/typesafe-jev-local-deployment-primary-source-check-2026-11-26.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-23.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-25.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-28.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/PHASES.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/ROADMAP.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/UNDERSTAND-GRAPH.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -67793,8 +68264,7 @@
         "config:docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-17.json",
         "config:docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
         "config:docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
-        "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
-        "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json"
+        "config:docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json"
       ]
     },
     {
@@ -67942,7 +68412,8 @@
         "file:docs/hosting/market-os/.htaccess",
         "file:docs/hosting/market-os/index.html",
         "config:market_os/models/btc_assessor_python_runtime.lock.json",
-        "config:market_os/models/btc_local_assessor_runtime.lock.json"
+        "config:market_os/models/btc_local_assessor_runtime.lock.json",
+        "config:docs/evidence/btc-linux-target-availability-check-2026-12-01.json"
       ]
     },
     {
