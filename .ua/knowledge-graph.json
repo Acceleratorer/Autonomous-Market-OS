@@ -40501,21 +40501,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions.",
-      "tags": [
-        "documentation",
-        "understand",
-        "btc",
-        "jev",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-03.json",
@@ -40534,16 +40519,58 @@
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI and graph checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only operation, and open Linux isolation and prospective UTC calibration gates.",
+      "summary": "Live handoff describing open BTC isolation and clock qualification gates, hosted Jev boundaries, paper-only operation, and the next collaborator action.",
       "tags": [
         "documentation",
         "handoff",
         "btc",
         "jev",
+        "gates"
+      ],
+      "complexity": "complex",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "summary": "Append-only understanding history that records project decisions, evidence, gates, and graph checkpoints.",
+      "tags": [
+        "documentation",
+        "understand",
+        "btc",
         "evidence"
       ],
-      "complexity": "complex"
+      "complexity": "complex",
+      "filePath": "docs/UNDERSTANDING-LOG.md"
+    },
+    {
+      "id": "config:docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json",
+      "type": "config",
+      "name": "btc-binance-server-time-clock-bound-2026-12-03.json",
+      "summary": "Sanitized evidence record rejecting Binance server time as sufficient for ADR-0057 UTC receipt qualification.",
+      "tags": [
+        "evidence",
+        "btc",
+        "clock",
+        "qualification"
+      ],
+      "complexity": "moderate",
+      "filePath": "docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json"
+    },
+    {
+      "id": "document:docs/research/btc-binance-server-time-clock-bound-2026-12-03.md",
+      "type": "document",
+      "name": "btc-binance-server-time-clock-bound-2026-12-03.md",
+      "summary": "Research note explaining why Binance server time cannot establish the end-to-end UTC bound required for BTC packet eligibility.",
+      "tags": [
+        "research",
+        "btc",
+        "clock",
+        "availability"
+      ],
+      "complexity": "moderate",
+      "filePath": "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md"
     }
   ],
   "edges": [
@@ -67894,8 +67921,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T21:51:35.863Z",
-    "gitCommitHash": "defa1396865b22d88eaf6b3a8ea211dbe30c5afd"
+    "analyzedAt": "2026-12-02T23:15:26.823Z",
+    "gitCommitHash": "ff0b35fe6595d436c4d9cac81c456473b51e3294"
   },
   "layers": [
     {
@@ -68536,7 +68563,9 @@
         "config:docs/evidence/jev-connectivity-2026-12-03.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-03.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
+        "config:docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json",
+        "document:docs/research/btc-binance-server-time-clock-bound-2026-12-03.md"
       ]
     },
     {

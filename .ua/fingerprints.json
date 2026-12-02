@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "defa1396865b22d88eaf6b3a8ea211dbe30c5afd",
-  "generatedAt": "2026-12-02T21:51:35.986Z",
+  "gitCommitHash": "ff0b35fe6595d436c4d9cac81c456473b51e3294",
+  "generatedAt": "2026-12-02T23:15:26.952Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "ff09c79c84b19cec19d0e74e6e5aec2336523c72a9ee7f89b2be23830b25ace5",
+      "contentHash": "ceec937e552ecc93cf7e6195e50c229ee57530f552f2dd0f649565f19a213549",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1900,
+      "totalLines": 1916,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "2ae46bf226014a1b2b7d279e7c95b4bc7bd34910400552f270504afd0b3d855b",
+      "contentHash": "6f29bb977fd8873739716cf5f5b3ecc597368b846718d9667bc80c5a2eb56b16",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3374,
+      "totalLines": 3384,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42774,6 +42774,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json": {
+      "filePath": "docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json",
+      "contentHash": "b60f75f69203b90b34eae34ab803c1d400a7ca3f3da7820371b240a9c02b99f6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 37,
+      "hasStructuralAnalysis": false
+    },
+    "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md": {
+      "filePath": "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md",
+      "contentHash": "dcb135bac5f0b2940f9f811a5e63171db1f24bacde4283e3eca9d2a043270119",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 25,
       "hasStructuralAnalysis": false
     }
   }

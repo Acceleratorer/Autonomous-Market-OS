@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1899,
+      "sizeLines": 1915,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3373,
+      "sizeLines": 3383,
       "fileCategory": "docs"
     },
     {
@@ -2025,6 +2025,12 @@
       "path": "docs/evidence/btc-b31-synthetic-alignment-2026-11-19.json",
       "language": "json",
       "sizeLines": 228,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json",
+      "language": "json",
+      "sizeLines": 36,
       "fileCategory": "config"
     },
     {
@@ -3309,6 +3315,12 @@
       "path": "docs/research/btc-assessor-vram-budgeting-2026-11-25.md",
       "language": "markdown",
       "sizeLines": 52,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md",
+      "language": "markdown",
+      "sizeLines": 24,
       "fileCategory": "docs"
     },
     {
@@ -4782,7 +4794,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 792,
+  "totalFiles": 794,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5259,6 +5271,7 @@
     "docs/evidence/btc-b2-daily-stability-diagnostic-2026-11-20.json": [],
     "docs/evidence/btc-b2-temporal-dependence-audit-2026-11-19.json": [],
     "docs/evidence/btc-b31-synthetic-alignment-2026-11-19.json": [],
+    "docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json": [],
     "docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json": [],
     "docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json": [],
     "docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json": [],
@@ -5473,6 +5486,7 @@
     "docs/research/U6-NATIVE-PLATFORM-OPTIONS.md": [],
     "docs/research/binance-public-spot-market-data-2026-10-21.md": [],
     "docs/research/btc-assessor-vram-budgeting-2026-11-25.md": [],
+    "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md": [],
     "docs/research/btc-local-assessor-50m-observation-2026-11-25.md": [],
     "docs/research/btc-local-assessor-os-isolation-2026-11-20.md": [],
     "docs/research/btc-local-assessor-os-isolation-2026-11-21.md": [],
@@ -6218,6 +6232,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "46a9ad2554a639d5b1e4d5978c98da4980463ff42cf76086b8afbc5744132e15",
+  "contentDigest": "a1b95a96b224cfc1fdb3ff4b65280561873d8ed25d62205a17eb34067fca63b3",
   "filesScanned": 740
 }
