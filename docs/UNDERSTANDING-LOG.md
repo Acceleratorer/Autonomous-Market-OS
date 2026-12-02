@@ -18,8 +18,8 @@
   remained unavailable because the runner denied unprivileged UID mapping.
   Evidence is recorded in the three `btc-*-2026-12-03*.json` artifacts.
 - The post-audit Understand refresh reconciled the scan and fingerprint
-  inventories at 792 files and finalized the graph with 2,448 nodes and 3,818
-  edges. Evidence validation covers 210 JSON files; shared-knowledge
+  inventories at 794 files and finalized the graph with 2,450 nodes and 3,818
+  edges. Evidence validation covers 211 JSON files; shared-knowledge
   validation passes. The graph checkpoint and remote are synchronized, and no
   open PRs exist.
 

@@ -22,7 +22,7 @@ risk, fusion, and paper decisions; Qwen remains a separately named local
 evidence assessor and is not Jev. Production is paper-only and fail-closed.
 
 The English Understand graph is synchronized at the source checkpoint recorded in `.ua/meta.json`
-and contains 792 analyzed files, 2,448 nodes, and 3,818 edges. Two
+and contains 794 analyzed files, 2,450 nodes, and 3,818 edges. Two
 requirements remain open: owner-target Linux isolation and a prospective BTC
 packet with a defensible UTC error bound. The current Windows host still has no
 WSL, Docker, Podman, or QEMU target, and W32Time is stopped/manual with
@@ -1912,4 +1912,3 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
-
