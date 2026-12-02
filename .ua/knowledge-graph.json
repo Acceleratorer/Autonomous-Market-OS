@@ -40149,11 +40149,27 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/jev-connectivity-2026-12-02.json",
+      "type": "config",
+      "name": "jev-connectivity-2026-12-02.json",
+      "filePath": "docs/evidence/jev-connectivity-2026-12-02.json",
+      "summary": "Redacted evidence for one bounded hosted TypeSafe Jev synthetic connectivity request with typed validation and offline replay; no BTC packet, market observation, or execution action was used.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "jev",
+        "connectivity",
+        "synthetic",
+        "paper-only"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, consolidating current CI, graph, security, package, hosted-only Jev, local Qwen, production fail-closed, and open Linux isolation and UTC calibration gates.",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current gate status, hosted-only Jev, local Qwen separation, production fail-closed, and open Linux isolation and UTC calibration gates.",
       "tags": [
         "documentation",
         "handoff",
@@ -40181,18 +40197,18 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/jev-connectivity-2026-12-02.json",
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-02.json",
       "type": "config",
-      "name": "jev-connectivity-2026-12-02.json",
-      "filePath": "docs/evidence/jev-connectivity-2026-12-02.json",
-      "summary": "Redacted evidence for one bounded hosted TypeSafe Jev synthetic connectivity request with typed validation and offline replay; no BTC packet, market observation, or execution action was used.",
+      "name": "btc-gate-recheck-2026-12-02.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-02.json",
+      "summary": "Typed read-only BTC gate recheck showing Linux target isolation remains unverified on Windows and the UTC clock diagnostic remains query_failed with no defensible error bound.",
       "tags": [
         "configuration",
         "evidence",
-        "jev",
-        "connectivity",
-        "synthetic",
-        "paper-only"
+        "btc",
+        "gates",
+        "clock",
+        "isolation"
       ],
       "complexity": "simple"
     },
@@ -40201,7 +40217,7 @@
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-02.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Current completion audit for the BTC math/probability-first Market OS. It records hosted-only Jev connectivity, separate local Qwen evidence assessment, open Linux isolation and prospective calibration gates, fail-closed production, and synchronized graph/test evidence.",
+      "summary": "Current completion audit for the BTC math/probability-first Market OS, hosted-only Jev boundary, separate Qwen assessor, open Linux/calibration gates, fail-closed production, and synchronized evidence.",
       "tags": [
         "configuration",
         "evidence",
@@ -67561,8 +67577,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T08:02:22.471Z",
-    "gitCommitHash": "1679c149a41a5d67c1e65f44dbf472bb4664c041"
+    "analyzedAt": "2026-12-02T08:14:52.264Z",
+    "gitCommitHash": "2da9c1ffc1852898995dfb6e6da0d86121d410ab"
   },
   "layers": [
     {
@@ -68180,7 +68196,8 @@
         "config:docs/evidence/btc-ci-security-package-2026-12-02-46797340995.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
-        "config:docs/evidence/jev-connectivity-2026-12-02.json"
+        "config:docs/evidence/jev-connectivity-2026-12-02.json",
+        "config:docs/evidence/btc-gate-recheck-2026-12-02.json"
       ]
     },
     {

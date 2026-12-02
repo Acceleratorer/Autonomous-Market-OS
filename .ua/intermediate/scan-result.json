@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1764,
+      "sizeLines": 1768,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3252,
+      "sizeLines": 3262,
       "fileCategory": "docs"
     },
     {
@@ -2064,6 +2064,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-gate-recheck-2026-12-02.json",
+      "language": "json",
+      "sizeLines": 57,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
       "language": "json",
       "sizeLines": 150,
@@ -2072,7 +2078,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "language": "json",
-      "sizeLines": 165,
+      "sizeLines": 167,
       "fileCategory": "config"
     },
     {
@@ -4644,7 +4650,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 769,
+  "totalFiles": 770,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5127,6 +5133,7 @@
     "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01-latest.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01.json": [],
+    "docs/evidence/btc-gate-recheck-2026-12-02.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-01.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": [],
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": [],
@@ -6057,6 +6064,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "3668fd514673865f080c8f6ac90b2e70f9c3d479bc21423ee83b4f924d9c1e40",
+  "contentDigest": "4480cc6599d6441ed5d6d34d93b8c8d7ee6ad81523ec548ae0cba26fc1c36166",
   "filesScanned": 740
 }
