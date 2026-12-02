@@ -3231,3 +3231,12 @@ does not authorize a connection; it requires separate date-bound approval.
 - CI passed offline tests, Linux/Windows U6.4 hardening, container build, paper-only dashboard packaging, release contract, and U7 release catalog. DevSecOps passed SBOM, CodeQL, IaC validation, and Trivy; Security/package checks passed.
 - The new hosted Linux isolation artifact is `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json`; it reports `status=unavailable` because `unshare` could not write `/proc/self/uid_map` on `ubuntu26` (`ImageVersion 20261129.15.1`). SHA-256: `16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd`.
 - Hosted CI remains bounded capability evidence and does not close owner-target Linux isolation. Authentic local Jev remains closed-as-unavailable; hosted Jev stays synthetic-connectivity-only; Qwen remains separate; BTC packet egress remains disabled; production remains paper-only and fail-closed.
+
+## 2026-12-02 — Hosted Linux isolation capability result
+
+- The current hosted Linux smoke returned `status=unavailable` because the
+  `ubuntu26` runner denied unprivileged user-namespace UID mapping.
+- Added the redacted evidence record
+  `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json`.
+- Hosted CI remains limited capability evidence; owner-target Linux isolation,
+  GPU access, and hard resource enforcement stay open.

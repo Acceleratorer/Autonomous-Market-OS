@@ -1735,3 +1735,14 @@ The goal remains active: authentic local Jev is closed-as-unavailable under the 
 ## Current collaborator checkpoint — 2026-12-02 — terminal CI/security/package completion
 
 CI `46797340995`, DevSecOps `46797340954`, and Security/package `46797340827` all passed for graph commit `d14266fe90059634c8447bbd96f072362896ebf1`. CI covered offline tests, target-native Linux/Windows U6.4 hardening, container build, read-only dashboard packaging, release contract, and U7 catalog. The hosted Linux smoke artifact is [`btc-local-assessor-linux-ci-2026-12-02-46797340995.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json); it remains `status=unavailable` because `unshare` could not write `/proc/self/uid_map` on `ubuntu26`. Hosted CI is bounded capability evidence, not owner-target isolation proof. Keep the Linux and prospective UTC-bounded packet/calibration gates open; authentic local Jev remains closed-as-unavailable, hosted Jev remains synthetic-connectivity-only, Qwen remains separate, BTC packet egress remains disabled, and production remains paper-only/fail-closed.
+
+## 2026-12-02 — Hosted Linux isolation capability result
+
+The hosted Linux isolation smoke for the current main line returned
+`status: unavailable` on the `ubuntu26` runner because unprivileged user
+namespace UID mapping was denied (`unshare: write failed /proc/self/uid_map:
+Operation not permitted`). The redacted record is
+[evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json](evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json).
+This is bounded hosted capability evidence only; it does not verify isolation,
+GPU access, or resource enforcement on the owner's Linux target. Keep the Linux
+gate open and production fail-closed.
