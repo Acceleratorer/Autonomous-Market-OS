@@ -1,3 +1,15 @@
+# 2026-12-02 — Production fail-closed probe on current main
+
+- A fresh bounded `market-os serve --deployment-mode production` probe on
+  `0f00c13` exited with code `1` before opening listener port `18787` because
+  the authentic local Jev identity is unavailable.
+- Focused deployment/runtime tests passed `22 passed, 1 skipped`; the full
+  Python suite passed `756 passed, 8 skipped`.
+- Added `docs/evidence/btc-production-fail-closed-probe-2026-12-02.json`.
+  Hosted Jev remains synthetic-connectivity-only, Qwen remains separate, BTC
+  packet egress remains disabled, and the Linux/prospective-calibration gates
+  remain open.
+
 # 2026-12-02 — Hosted Jev connectivity evidence
 
 - Ran the explicitly approved synthetic Jev probe with `jev-1.14.0` and one

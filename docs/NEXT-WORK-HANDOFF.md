@@ -1,3 +1,20 @@
+# Production fail-closed probe — 2026-12-02 08:31 UTC
+
+A fresh bounded production startup probe on `main` (`0f00c13`) exited with code
+`1` before opening port `18787` because the authentic local Jev gate is
+unavailable. The redacted record is
+[`btc-production-fail-closed-probe-2026-12-02.json`](evidence/btc-production-fail-closed-probe-2026-12-02.json).
+Focused deployment/runtime checks passed (`22 passed, 1 skipped`), and the full
+Python suite passed (`756 passed, 8 skipped`). This reconfirms production
+fail-closed, paper-only operation, hosted Jev synthetic-connectivity-only, and
+BTC packet egress disabled.
+
+The remaining open gates are unchanged: owner-target Linux isolation and a
+prospective BTC packet with a defensible UTC error bound for B3.1/calibration.
+Hosted Linux CI is limited capability evidence because its runner denied
+unprivileged user-namespace UID mapping; it does not close the owner-target
+gate.
+
 ## Hosted Jev connectivity probe — 2026-12-02
 
 An explicitly approved synthetic TypeSafe connectivity probe completed against

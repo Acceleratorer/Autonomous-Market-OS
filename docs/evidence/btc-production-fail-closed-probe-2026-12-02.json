@@ -1,0 +1,31 @@
+{
+  "schema": "market-os.btc-production-fail-closed-probe.v1",
+  "recorded_at": "2026-12-02T08:31:13Z",
+  "scope": {
+    "product": "BTC MiniRAG evidence flow",
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "host": "127.0.0.1",
+    "port": 18787,
+    "typesafe_jev_identity": false,
+    "qwen_is_jev": false
+  },
+  "production": {
+    "command": "python -m market_os.cli serve --deployment-mode production --host 127.0.0.1 --port 18787",
+    "process_started": true,
+    "process_exited_before_listener": true,
+    "exit_code": 1,
+    "listener_open": false,
+    "error": "local backend gate requires an authentic local Jev identity"
+  },
+  "decision": {
+    "production_ready": false,
+    "production_fail_closed_verified": true,
+    "hosted_jev_allowed": "synthetic connectivity only",
+    "btc_packet_egress": false
+  },
+  "limitations": [
+    "This bounded probe does not establish authentic local Jev availability.",
+    "Linux owner-target isolation and prospective packet calibration remain open."
+  ]
+}
