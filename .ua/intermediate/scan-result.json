@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1703,
+      "sizeLines": 1728,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3207,
+      "sizeLines": 3221,
       "fileCategory": "docs"
     },
     {
@@ -2060,7 +2060,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "language": "json",
-      "sizeLines": 158,
+      "sizeLines": 159,
       "fileCategory": "config"
     },
     {
@@ -2149,6 +2149,12 @@
     },
     {
       "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
+      "language": "json",
+      "sizeLines": 19,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
       "language": "json",
       "sizeLines": 19,
       "fileCategory": "config"
@@ -4602,7 +4608,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 762,
+  "totalFiles": 763,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5100,6 +5106,7 @@
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json": [],
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json": [],
@@ -6008,6 +6015,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "406a07384c2c37b69d3517001bf8f134aea33d3d2f2c4226020b464e1d2991c9",
+  "contentDigest": "af435dea122208f819aca952468c98bb2f557cd144e58752983edc7e879af1e0",
   "filesScanned": 740
 }

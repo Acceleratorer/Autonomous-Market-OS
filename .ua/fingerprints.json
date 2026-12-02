@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "193ddbf784b03786824fd696365eeef4e36678f6",
-  "generatedAt": "2026-12-02T00:41:12.221Z",
+  "gitCommitHash": "0810f641df5d416293027c4c73e16ce9446fa870",
+  "generatedAt": "2026-12-02T01:39:09.559Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "52c46f095e77e28714e63989492f351f71002a9b38caa8dcbba938e643a9cbc3",
+      "contentHash": "48b1b8dbbb39d8f96aecec9a71bced1a59b5099e0f9264b277d80e0c0f92afe8",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1720,
+      "totalLines": 1729,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "115318652b3afa006e38162f952391b35df5f7cb36e2714f826b3f9c40fd9a99",
+      "contentHash": "2dc6c1553395699b7265619de396cd9609fc94ce290466e0e36872c9133ba69b",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3216,
+      "totalLines": 3222,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -7260,12 +7260,12 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "contentHash": "627bfaca106af5facae484147e9f39dae4b5c8a5ada2930d292ecdb0c9676878",
+      "contentHash": "7abfd0adac1e6882dda5a4c4854bbf3c0b8f3b370e0c0a0f122b4186bd425455",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 159,
+      "totalLines": 160,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
@@ -42469,6 +42469,16 @@
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json": {
       "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
       "contentHash": "798f583aae499687057242b7ae9e78943b23a4ffb6d58f676268b3d198fe4800",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 20,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json": {
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+      "contentHash": "2f1f8b312a50b6d28d4b83a3bbc25a9950055c9cc6498676754e5c1d5805e873",
       "functions": [],
       "classes": [],
       "imports": [],
