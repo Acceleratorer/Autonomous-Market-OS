@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1737,
+      "sizeLines": 1748,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3233,
+      "sizeLines": 3242,
       "fileCategory": "docs"
     },
     {
@@ -2181,6 +2181,12 @@
       "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
       "language": "json",
       "sizeLines": 25,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
+      "language": "json",
+      "sizeLines": 14,
       "fileCategory": "config"
     },
     {
@@ -4632,7 +4638,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 767,
+  "totalFiles": 768,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5135,6 +5141,7 @@
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json": [],
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json": [],
@@ -6043,6 +6050,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "adbeedc265cc7908afa6dd35af932e1838a83514a030ac534aa74d255ab266f0",
+  "contentDigest": "dfbedf1021cac71323ec8177c14a9a539aa8f49fc9015462d651d57317627a79",
   "filesScanned": 740
 }
