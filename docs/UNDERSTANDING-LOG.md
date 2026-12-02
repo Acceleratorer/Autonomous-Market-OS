@@ -20,8 +20,8 @@
 - The post-audit Understand refresh reconciled the scan and fingerprint
   inventories at 792 files and finalized the graph at source checkpoint
   `0612ef4` with 2,448 nodes and 3,818 edges. Evidence validation covers 210
-  JSON files; shared-knowledge validation passes. The branch still needs its
-  graph checkpoint pushed, and no open PRs exist.
+  JSON files; shared-knowledge validation passes. The graph checkpoint is ready
+  to push with this update, and no open PRs exist.
 
 # 2026-12-03 — Terminal CI/security/package completion for dd2aca6
 
