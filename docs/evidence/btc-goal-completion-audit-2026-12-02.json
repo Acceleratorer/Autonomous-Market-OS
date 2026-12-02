@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-02T23:43:27Z",
+  "recorded_at": "2026-12-02T00:30:00Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -111,7 +111,7 @@
         "synchronization_check": "At the final audit check, local main and origin/main were equal; the live SHA must be read from Git rather than copied into this durable snapshot.",
         "open_pull_requests": 0,
         "working_tree": "clean before this audit snapshot was published",
-        "graph_checkpoint": "f4d04403479d3095436b684b7e0f404e3ed725b9 graph commit; source docs at 5003d17",
+        "graph_checkpoint": "6af8b7fb6b9b2cedaf95e37eabeeea9da39b0b40 graph commit; source docs at 2d6759f",
         "graph_files": 759,
         "graph_nodes": 2415,
         "graph_edges": 3818,
@@ -134,12 +134,12 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46770235483",
-        "latest_ci_head_sha": "f4d04403479d3095436b684b7e0f404e3ed725b9",
+        "latest_ci_run": "46777002739",
+        "latest_ci_head_sha": "6af8b7fb6b9b2cedaf95e37eabeeea9da39b0b40",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46770235600",
-        "latest_security_package_run": "46770235352",
+        "latest_devsecops_run": "46777002747",
+        "latest_security_package_run": "46777002809",
         "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
       }
     }
@@ -154,5 +154,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46770235483 confirms hosted Linux isolation remains unavailable and production remains fail-closed."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46777002739, DevSecOps 46777002747, and Security/package 46777002809 all pass; production remains fail-closed."
 }

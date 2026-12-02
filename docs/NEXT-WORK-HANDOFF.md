@@ -1701,3 +1701,19 @@ UTC-bounded BTC packet calibration are open; authentic local Jev remains
 closed-as-unavailable. Keep hosted Jev synthetic-connectivity-only, Qwen
 separate from Jev, BTC packets and MiniRAG context local, and production
 paper-only and fail-closed.
+
+## Current collaborator checkpoint — 2026-12-02 — graph CI and security gates complete
+
+CI run `46777002739` completed successfully across offline tests, Linux and
+Windows U6.4 hardening, container build, dashboard packaging, release
+contract, and U7 release catalog. DevSecOps `46777002747` and Security/package
+`46777002809` also passed. The graph checkpoint for this run is
+`6af8b7fb6b9b2cedaf95e37eabeeea9da39b0b40`; the source/docs checkpoint is
+`2d6759f8a3c0dd2a10a683bcaeb56a5dceb387a1`.
+
+The Linux smoke remains hosted capability evidence only: its target-native
+runner path passed packaging and hardening, but the isolation smoke still
+reported unavailable UID mapping. Owner-target Linux isolation and prospective
+UTC-bounded BTC calibration remain open. Hosted Jev stays synthetic-connectivity
+only, Qwen stays separate from Jev, BTC/MiniRAG context stays local, and
+production stays paper-only and fail-closed.

@@ -3205,3 +3205,11 @@ does not authorize a connection; it requires separate date-bound approval.
 - CI `46770235483`, DevSecOps `46770235600`, and Security/package `46770235352` all completed successfully.
 - The hosted Linux isolation artifact is `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json`; it remains `unavailable` because the hosted runner denied unprivileged user-namespace UID mapping. Hosted CI is limited evidence and does not close owner-target Linux isolation.
 - The goal remains active: Linux owner-target isolation and prospective UTC-bounded packet/calibration are open; authentic local Jev is closed-as-unavailable. Production stays fail-closed and paper-only, hosted Jev remains synthetic-connectivity-only, Qwen remains separately named, and BTC packet egress remains disabled.
+
+
+# 2026-12-02 — Graph CI, DevSecOps, and security/package gates complete
+
+- CI `46777002739` passed all seven jobs, including offline tests, Linux/Windows U6.4 hardening, container and dashboard packaging, release contract, and U7 catalog.
+- DevSecOps `46777002747` and Security/package `46777002809` passed.
+- Graph checkpoint: `6af8b7fb6b9b2cedaf95e37eabeeea9da39b0b40`; source/docs checkpoint: `2d6759f8a3c0dd2a10a683bcaeb56a5dceb387a1`.
+- Hosted Linux isolation remains limited evidence and does not prove owner-target isolation. Prospective UTC-bounded packet/calibration remains open; hosted Jev is synthetic-connectivity-only, Qwen is separate, packet egress is disabled, and production remains paper-only/fail-closed.
