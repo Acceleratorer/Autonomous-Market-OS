@@ -40501,21 +40501,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI and graph checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only operation, and open Linux isolation and prospective UTC calibration gates.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:docs/UNDERSTANDING-LOG.md",
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
@@ -40542,6 +40527,21 @@
         "goal-audit",
         "jev-boundary",
         "production-gate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI and graph checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only operation, and open Linux isolation and prospective UTC calibration gates.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "evidence"
       ],
       "complexity": "complex"
     }
@@ -67894,8 +67894,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T21:50:23.651Z",
-    "gitCommitHash": "c7c5f12773cc5aa0f08d2bbd6006b966b9b64ec9"
+    "analyzedAt": "2026-12-02T21:51:35.863Z",
+    "gitCommitHash": "defa1396865b22d88eaf6b3a8ea211dbe30c5afd"
   },
   "layers": [
     {
