@@ -40196,34 +40196,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Durable handoff recording current BTC MiniRAG, hosted Jev evidence, runtime health, open gates, and next verification steps.",
-      "tags": [
-        "documentation",
-        "btc",
-        "handoff",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological repository understanding log capturing graph, runtime, evidence, and gate decisions for collaborators.",
-      "tags": [
-        "documentation",
-        "btc",
-        "handoff",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
       "type": "config",
       "name": "btc-local-assessor-health-pinned-runtime-2026-12-02.json",
@@ -40252,6 +40224,48 @@
       "complexity": "simple"
     },
     {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Durable handoff documenting the BTC math-first Market OS, MiniRAG and hosted Jev evidence path, local assessor runtime verification, CI release evidence, production fail-closed boundary, and remaining Linux and prospective-calibration gates.",
+      "tags": [
+        "documentation",
+        "btc",
+        "handoff",
+        "evidence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological repository understanding log covering architecture, runtime, BTC evidence, Jev boundaries, CI gates, and collaborator checkpoints.",
+      "tags": [
+        "documentation",
+        "understanding",
+        "btc",
+        "evidence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-02-46896977229.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json",
+      "summary": "Redacted release register for the synchronized CI, DevSecOps, and security/package runs plus target runtime and U7/U8 artifact digests.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "ci-cd",
+        "release"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-02.json",
@@ -40264,6 +40278,20 @@
         "validation"
       ],
       "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
+      "summary": "Redacted hosted Linux assessor isolation result showing unavailable user-namespace mapping and preserving the owner-target Linux gate.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "linux",
+        "isolation"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -67614,8 +67642,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T13:47:26.277Z",
-    "gitCommitHash": "0df07a3a5b6952cc63e086ea6f95d9da191c02e2"
+    "analyzedAt": "2026-12-02T14:53:44.196Z",
+    "gitCommitHash": "7bdc03015d25295ee1268cf9064f8b0c3df6a441"
   },
   "layers": [
     {
@@ -68237,7 +68265,9 @@
         "config:docs/evidence/btc-gate-recheck-2026-12-02.json",
         "config:docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
         "config:docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
-        "config:docs/evidence/jev-connectivity-2026-12-02-rerun.json"
+        "config:docs/evidence/jev-connectivity-2026-12-02-rerun.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json"
       ]
     },
     {

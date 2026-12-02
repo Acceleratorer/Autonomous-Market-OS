@@ -1,3 +1,15 @@
+# 2026-12-02 — Understand incremental refresh finalized
+
+The docs and evidence refresh was incorporated into the Understand graph with
+`PARTIAL_UPDATE`. Symbol validation passed for all five changed files. The
+finalized graph contains 775 analyzed files, 2,431 nodes, and 3,818 edges;
+`.ua/meta.json`, `.ua/fingerprints.json`, and `.ua/knowledge-graph.json` are
+ready to be committed with the documentation checkpoint. The remaining goal
+boundaries are unchanged: hosted Jev is synthetic connectivity only, Qwen is
+not Jev, BTC packet egress is disabled, production is paper-only/fail-closed,
+and owner-target Linux isolation plus prospective UTC-bounded calibration stay
+open.
+
 # 2026-12-02 — CI release, DevSecOps, and U7/U8 evidence synchronized
 
 The current `main` commit `54b3fae6d503e5d6b1d545cc8c8bb9cfdd43e240` passed

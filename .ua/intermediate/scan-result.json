@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1803,
+      "sizeLines": 1826,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3290,
+      "sizeLines": 3308,
       "fileCategory": "docs"
     },
     {
@@ -2028,6 +2028,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json",
+      "language": "json",
+      "sizeLines": 20,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json",
       "language": "json",
       "sizeLines": 48,
@@ -2078,7 +2084,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "language": "json",
-      "sizeLines": 171,
+      "sizeLines": 173,
       "fileCategory": "config"
     },
     {
@@ -2199,6 +2205,12 @@
       "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
       "language": "json",
       "sizeLines": 14,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
+      "language": "json",
+      "sizeLines": 12,
       "fileCategory": "config"
     },
     {
@@ -4668,7 +4680,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 773,
+  "totalFiles": 775,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5145,6 +5157,7 @@
     "docs/evidence/btc-b2-daily-stability-diagnostic-2026-11-20.json": [],
     "docs/evidence/btc-b2-temporal-dependence-audit-2026-11-19.json": [],
     "docs/evidence/btc-b31-synthetic-alignment-2026-11-19.json": [],
+    "docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-46797340995.json": [],
     "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json": [],
@@ -5174,6 +5187,7 @@
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json": [],
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json": [],
@@ -6085,6 +6099,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "56eb1206d2b1750dabbaee960b6c65929da076d2d55b23d46d459a04ad8885b9",
+  "contentDigest": "7001ff6f677330acec5beafeea878c87d51c8f5f9fdfbf082f0347fc19e6ded6",
   "filesScanned": 740
 }
