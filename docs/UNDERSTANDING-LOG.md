@@ -17,10 +17,11 @@
   subsequently completed successfully for `099d702`; the hosted Linux smoke
   remained unavailable because the runner denied unprivileged UID mapping.
   Evidence is recorded in the three `btc-*-2026-12-03*.json` artifacts.
-- Main was synchronized at `099d702`; the Understand source checkpoint is
-  `105f51d` with 789 files, 2,445 nodes, and 3,818 edges. Focused BTC tests
-  passed `151`, evidence validation passed `207` JSON files, shared knowledge
-  validation passed, and no open PRs exist.
+- The post-audit Understand refresh reconciled the scan and fingerprint
+  inventories at 792 files and finalized the graph at source checkpoint
+  `0612ef4` with 2,448 nodes and 3,818 edges. Evidence validation covers 210
+  JSON files; shared-knowledge validation passes. The branch still needs its
+  graph checkpoint pushed, and no open PRs exist.
 
 # 2026-12-03 — Terminal CI/security/package completion for dd2aca6
 

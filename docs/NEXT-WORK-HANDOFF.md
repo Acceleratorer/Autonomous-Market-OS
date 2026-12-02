@@ -1,11 +1,12 @@
 # 2026-12-03 — Current synchronized checkpoint after Jev connectivity recheck
 
-The current `main` commit is `099d702` and matches `origin/main`. CI
-`46957282357`, DevSecOps `46957282637`, and Security/package `46957282479`
-all completed successfully for this commit; their synchronized evidence is in
+The latest completed CI, DevSecOps, and Security/package runs are recorded for
+source commit `099d702`; their synchronized evidence is in
 [`btc-ci-security-package-2026-12-03.json`](evidence/btc-ci-security-package-2026-12-03.json),
 [`btc-ci-release-evidence-2026-12-03-099d702.json`](evidence/btc-ci-release-evidence-2026-12-03-099d702.json),
 and [`btc-local-assessor-linux-ci-2026-12-03-46957282357.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json).
+The current local branch contains the follow-up audit checkpoint; its
+official graph reconciliation is finalized before the branch is pushed.
 The latest
 bounded hosted Jev probe is recorded in
 [`jev-connectivity-2026-12-03.json`](evidence/jev-connectivity-2026-12-03.json):
@@ -20,15 +21,14 @@ Market OS remains authoritative for math, probability, calibration, stability,
 risk, fusion, and paper decisions; Qwen remains a separately named local
 evidence assessor and is not Jev. Production is paper-only and fail-closed.
 
-The English Understand graph is synchronized at source checkpoint `105f51d`
-and currently contains 789 analyzed files, 2,445 nodes, and 3,818 edges; the
-graph-only commit is `099d702`. Two requirements remain open: owner-target
-Linux isolation and a prospective BTC packet with a defensible UTC error bound.
-The current Windows host still has no WSL, Docker, Podman, or QEMU target, and
-W32Time is stopped/manual with `clock_error_bound_ms: null`. The next action is
-to obtain an approved Linux target and qualified prospective clock evidence;
-until then keep hosted Jev synthetic-connectivity-only, BTC packet egress
-disabled, and deployment closed.
+The English Understand graph is synchronized at the source checkpoint recorded in `.ua/meta.json`
+and contains 792 analyzed files, 2,448 nodes, and 3,818 edges. Two
+requirements remain open: owner-target Linux isolation and a prospective BTC
+packet with a defensible UTC error bound. The current Windows host still has no
+WSL, Docker, Podman, or QEMU target, and W32Time is stopped/manual with
+`clock_error_bound_ms: null`. The next action is to obtain an approved Linux
+target and qualified prospective clock evidence; until then keep hosted Jev
+synthetic-connectivity-only, BTC packet egress disabled, and deployment closed.
 
 # 2026-12-03 — Terminal CI/security/package completion for graph commit dd2aca6
 
