@@ -40148,6 +40148,22 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-468035.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
+      "summary": "Redacted hosted Linux assessor isolation result: ubuntu26 denied unprivileged user-namespace UID mapping, so isolation is unavailable and the Linux gate remains open.",
+      "tags": [
+        "evidence",
+        "btc",
+        "linux",
+        "isolation",
+        "ci",
+        "unavailable"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40180,18 +40196,18 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
+      "id": "config:docs/evidence/jev-connectivity-2026-12-02.json",
       "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-02-468035.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
-      "summary": "Redacted hosted Linux assessor isolation result: ubuntu26 denied unprivileged user-namespace UID mapping, so isolation is unavailable and the Linux gate remains open.",
+      "name": "jev-connectivity-2026-12-02.json",
+      "filePath": "docs/evidence/jev-connectivity-2026-12-02.json",
+      "summary": "Redacted evidence for one bounded hosted TypeSafe Jev synthetic connectivity request with typed validation and offline replay; no BTC packet, market observation, or execution action was used.",
       "tags": [
+        "configuration",
         "evidence",
-        "btc",
-        "linux",
-        "isolation",
-        "ci",
-        "unavailable"
+        "jev",
+        "connectivity",
+        "synthetic",
+        "paper-only"
       ],
       "complexity": "simple"
     }
@@ -67544,8 +67560,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T06:33:55.593Z",
-    "gitCommitHash": "761ef89fe18cd253a73b9e484cdbb3aac32d1d60"
+    "analyzedAt": "2026-12-02T07:48:08.923Z",
+    "gitCommitHash": "3eca9c64ab3ace0fcab75d5421c8c7879edc4a7d"
   },
   "layers": [
     {
@@ -68162,7 +68178,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-02-46797340995.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
+        "config:docs/evidence/jev-connectivity-2026-12-02.json"
       ]
     },
     {

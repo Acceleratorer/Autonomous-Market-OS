@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1748,
+      "sizeLines": 1764,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3242,
+      "sizeLines": 3252,
       "fileCategory": "docs"
     },
     {
@@ -2463,6 +2463,12 @@
       "path": "docs/evidence/directadmin-static-preview.json",
       "language": "json",
       "sizeLines": 88,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-connectivity-2026-12-02.json",
+      "language": "json",
+      "sizeLines": 86,
       "fileCategory": "config"
     },
     {
@@ -4638,7 +4644,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 768,
+  "totalFiles": 769,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5188,6 +5194,7 @@
     "docs/evidence/btc-w32time-post-resync-retry-2026-11-25.json": [],
     "docs/evidence/codebase-stack-understanding.json": [],
     "docs/evidence/directadmin-static-preview.json": [],
+    "docs/evidence/jev-connectivity-2026-12-02.json": [],
     "docs/evidence/jev-connectivity-reauthorized-2026-11-19.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": [],
@@ -6050,6 +6057,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "dfbedf1021cac71323ec8177c14a9a539aa8f49fc9015462d651d57317627a79",
+  "contentDigest": "8301334b055a598e10143a8c376963088c4315efd9e87be2339fd4c785c246d8",
   "filesScanned": 740
 }

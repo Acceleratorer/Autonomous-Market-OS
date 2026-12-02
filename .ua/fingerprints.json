@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "761ef89fe18cd253a73b9e484cdbb3aac32d1d60",
-  "generatedAt": "2026-12-02T06:33:55.715Z",
+  "gitCommitHash": "3eca9c64ab3ace0fcab75d5421c8c7879edc4a7d",
+  "generatedAt": "2026-12-02T07:48:09.042Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "1624d72d56f00e0fb9b708a001a7f5db8eb2afb3099aa7ab5565a4b2fa0c4150",
+      "contentHash": "8f065add9e2f005aac804dd279a641c8162e4f4939448d97b54373a2789e5c59",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1749,
+      "totalLines": 1765,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "78e8bf74dc3fa2c1aae6b80661bf873b3d2ea7c5bee39b226a73a0b133c59aa8",
+      "contentHash": "8e337a24a5f79bfab4a4c881c8ed50eba70b3489449827f9c38ef610a4af2f54",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3243,
+      "totalLines": 3253,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42534,6 +42534,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 15,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-connectivity-2026-12-02.json": {
+      "filePath": "docs/evidence/jev-connectivity-2026-12-02.json",
+      "contentHash": "22fbcb6e2d1d035e066d873137122c976adf03edd4f1b52e43ad92911833d8c9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
       "hasStructuralAnalysis": false
     }
   }
