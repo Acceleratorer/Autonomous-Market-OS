@@ -1,0 +1,48 @@
+{
+  "schema": "market-os.btc-ci-security-package.v1",
+  "recorded_at": "2026-12-02T02:09:32Z",
+  "head_sha": "1ec62a55b52d03322d20548e4464bc421dcecf21",
+  "runs": [
+    {
+      "run_id": "46789104961",
+      "workflow": "CI",
+      "conclusion": "success",
+      "jobs": [
+        "offline-tests",
+        "u6-4-release-hardening (linux-x64, ubuntu-latest, btc-assessor-python-runtime-linux-x64.tar.gz)",
+        "u6-4-release-contract",
+        "u6-4-release-hardening (windows-x64, windows-latest, btc-assessor-python-runtime-windows-x64.zip)",
+        "container-build",
+        "package-readonly-dashboard",
+        "u7-release-catalog"
+      ],
+      "linux_isolation_evidence": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json"
+    },
+    {
+      "run_id": "46789105080",
+      "workflow": "DevSecOps",
+      "conclusion": "success",
+      "jobs": [
+        "Generate source SBOM",
+        "CodeQL (python)",
+        "CodeQL (javascript-typescript)",
+        "IaC validation",
+        "Trivy filesystem and IaC scan"
+      ]
+    },
+    {
+      "run_id": "46789105063",
+      "workflow": "Security and package checks",
+      "conclusion": "success",
+      "jobs": ["checks"]
+    }
+  ],
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "All terminal CI, DevSecOps, and security/package jobs passed for the current main SHA. Hosted Linux isolation remains unavailable and is limited capability evidence; it does not close owner-target isolation or production readiness."
+}

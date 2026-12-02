@@ -1,3 +1,9 @@
+## Current collaborator checkpoint — 2026-12-02 — terminal CI, DevSecOps, and security/package runs
+
+CI run `46789104961`, DevSecOps run `46789105080`, and Security/package run `46789105063` all completed successfully for `1ec62a55b52d03322d20548e4464bc421dcecf21`. The CI run passed offline tests, target-native Windows/Linux U6.4 hardening, container build, dashboard packaging, release contract, and U7 release catalog.
+
+The downloaded hosted Linux isolation artifact is [`btc-local-assessor-linux-ci-2026-12-02-46789104961.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json); it reports `status=unavailable` because `unshare` could not write `/proc/self/uid_map` on `ubuntu26`. This is bounded hosted capability evidence only and does not close owner-target Linux isolation. Keep the Linux gate and prospective UTC-bounded BTC calibration gate open; authentic local Jev remains closed-as-unavailable, hosted Jev remains synthetic-connectivity-only, Qwen remains separate, BTC packet egress remains disabled, and production remains paper-only/fail-closed. The redacted terminal-run register is [`btc-ci-security-package-2026-12-02-46789104961.json`](evidence/btc-ci-security-package-2026-12-02-46789104961.json).
+
 ## Current collaborator checkpoint — 2026-12-02 — production fail-closed probe on current main
 
 A bounded production startup probe on current `main` (`e97f2fe`) exited with code `1` before opening a listener because the authentic local Jev gate is unavailable; the target port remained closed. Evidence is [`btc-production-fail-closed-probe-2026-12-01.json`](evidence/btc-production-fail-closed-probe-2026-12-01.json). This reconfirms production fail-closed, paper-only operation, hosted Jev synthetic-connectivity-only, and BTC packet egress disabled. Linux owner-target isolation and prospective packet calibration remain open.

@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-02T00:30:00Z",
+  "recorded_at": "2026-12-02T02:09:32Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -58,9 +58,10 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json"
       ],
-      "reason": "current owner workstation still has no Linux target; CI run 46781295914 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
+      "reason": "current owner workstation still has no Linux target; CI run 46789104961 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
@@ -106,7 +107,9 @@
       "evidence": [
         ".ua/knowledge-graph.json",
         ".ua/meta.json",
-        ".ua/fingerprints.json"
+        ".ua/fingerprints.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json"
       ],
       "observed": {
         "synchronization_check": "At the final audit check, local main and origin/main were equal; the live SHA must be read from Git rather than copied into this durable snapshot.",
@@ -135,13 +138,14 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46781295914",
-        "latest_ci_head_sha": "05ab345ee448d1cb0361c33df65d41fbe08c1922",
+        "latest_ci_run": "46789104961",
+        "latest_ci_head_sha": "1ec62a55b52d03322d20548e4464bc421dcecf21",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46781295835",
-        "latest_security_package_run": "46781295898",
-        "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
+        "latest_devsecops_run": "46789105080",
+        "latest_security_package_run": "46789105063",
+        "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json",
+        "latest_terminal_runs": "CI 46789104961, DevSecOps 46789105080, Security/package 46789105063 all succeeded for 1ec62a55"
       }
     }
   ],
@@ -155,5 +159,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46781295914, DevSecOps 46781295835, and Security/package 46781295898 all pass; production remains fail-closed."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46789104961, DevSecOps 46789105080, and Security/package 46789105063 all pass; hosted Linux isolation remains unavailable and production remains fail-closed."
 }

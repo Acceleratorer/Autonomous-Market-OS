@@ -1,3 +1,9 @@
+# 2026-12-02 — Terminal CI, DevSecOps, and security/package completion
+
+- CI run `46789104961`, DevSecOps run `46789105080`, and Security/package run `46789105063` all completed successfully for `1ec62a55b52d03322d20548e4464bc421dcecf21`.
+- The hosted Linux isolation artifact is recorded in `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json`; it remains `status=unavailable` because the `ubuntu26` runner denied unprivileged user-namespace UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`).
+- The terminal-run register is `docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json`. Hosted CI remains limited capability evidence and does not establish owner-target Linux isolation. The goal stays active with Linux isolation and prospective UTC-bounded packet calibration open; hosted Jev remains synthetic-connectivity-only, Qwen remains separate, BTC packet egress remains disabled, and production remains paper-only/fail-closed.
+
 # 2026-12-02 — Latest CI, DevSecOps, and security/package completion
 
 - CI run `46781295914` for graph commit `05ab345ee448d1cb0361c33df65d41fbe08c1922` passed all seven jobs: offline tests, target-native U6.4 Windows/Linux hardening, container build, dashboard packaging, release contract, and U7 release catalog.
