@@ -67894,8 +67894,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T21:48:45.242Z",
-    "gitCommitHash": "b96a4edf7147ae0727a964dac3e2722589472839"
+    "analyzedAt": "2026-12-02T21:50:23.651Z",
+    "gitCommitHash": "c7c5f12773cc5aa0f08d2bbd6006b966b9b64ec9"
   },
   "layers": [
     {
