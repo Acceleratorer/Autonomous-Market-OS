@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-02T07:59:06Z",
+  "recorded_at": "2026-12-02T08:07:42Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -61,9 +61,10 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
+        "docs/evidence/btc-gate-recheck-2026-12-02.json"
       ],
-      "reason": "current owner workstation still has no Linux target; CI run 46789104961 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
+      "reason": "current read-only recheck confirms WSL is not installed, Docker/Podman/QEMU are missing, and the Linux wrapper is unverified on Windows",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
@@ -99,9 +100,10 @@
         "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
         "docs/evidence/btc-gate-recheck-2026-12-01.json",
         "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
-        "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json"
+        "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
+        "docs/evidence/btc-gate-recheck-2026-12-02.json"
       ],
-      "reason": "latest read-only recheck finds W32Time running but unsynchronized against Local CMOS Clock (leap indicator 3, stratum 0, no successful sync); clock_error_bound_ms remains null and capture is ineligible"
+      "reason": "current read-only recheck confirms w32time is Stopped/Manual and capture_clock_status returned query_failed with clock_error_bound_ms=null"
     },
     {
       "id": "repository-synchronization",
@@ -146,7 +148,7 @@
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
         "latest_devsecops_run": "46797340954",
         "latest_security_package_run": "46797340827",
-        "latest_probe": "docs/evidence/jev-connectivity-2026-12-02.json",
+        "latest_probe": "docs/evidence/btc-gate-recheck-2026-12-02.json",
         "latest_terminal_runs": "CI 46797340995, DevSecOps 46797340954, Security/package 46797340827 all succeeded for d14266fe"
       }
     }
@@ -161,5 +163,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46797340995, DevSecOps 46797340954, and Security/package 46797340827 all pass; hosted Linux isolation remains unavailable and production remains fail-closed."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. The 2026-12-02 read-only gate recheck confirms Linux isolation and prospective calibration remain open; production remains fail-closed."
 }

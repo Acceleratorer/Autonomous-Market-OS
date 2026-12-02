@@ -8,6 +8,16 @@
   provider response was committed. This does not close the authentic local Jev
   gate or authorize BTC packet egress.
 
+# 2026-12-02 — Typed Linux and clock gate recheck
+
+- WSL was not installed; Docker, Podman, and QEMU were missing. The Linux
+  assessor wrapper returned typed `unverified` on the Windows workstation.
+- `w32time` was `Stopped/Manual`; `capture_clock_status()` returned
+  `query_failed` with `clock_error_bound_ms: null`.
+- No network, BTC, Jev, service, registry, package, or target mutation occurred.
+- Added `docs/evidence/btc-gate-recheck-2026-12-02.json`; Linux isolation and
+  prospective calibration remain open and production remains fail-closed.
+
 # 2026-12-02 — Terminal CI, DevSecOps, and security/package completion
 
 - CI run `46789104961`, DevSecOps run `46789105080`, and Security/package run `46789105063` all completed successfully for `1ec62a55b52d03322d20548e4464bc421dcecf21`.

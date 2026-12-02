@@ -14,6 +14,10 @@ Jev runtime, local weights, VPC/on-prem deployment, BTC packet eligibility,
 calibration, or permission to send BTC packets to Jev. Keep the local Jev gate
 open and preserve the Qwen-not-Jev boundary under ADR-0058.
 
+## Gate recheck — 2026-12-02 08:07 UTC
+
+A read-only recheck recorded [`btc-gate-recheck-2026-12-02.json`](evidence/btc-gate-recheck-2026-12-02.json). WSL is not installed and Docker, Podman, and QEMU are missing; the Linux isolation wrapper returned typed `unverified` on this Windows host. `w32time` is stopped/manual and the Market OS clock diagnostic returned `query_failed` with `clock_error_bound_ms: null`. No network, BTC, Jev, service, registry, package, or target mutation occurred. Keep Linux owner-target isolation and prospective packet calibration open; production remains paper-only and fail-closed.
+
 ## Current collaborator checkpoint — 2026-12-02 — terminal CI, DevSecOps, and security/package runs
 
 CI run `46789104961`, DevSecOps run `46789105080`, and Security/package run `46789105063` all completed successfully for `1ec62a55b52d03322d20548e4464bc421dcecf21`. The CI run passed offline tests, target-native Windows/Linux U6.4 hardening, container build, dashboard packaging, release contract, and U7 release catalog.
