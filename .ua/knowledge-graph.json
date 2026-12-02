@@ -40256,12 +40256,12 @@
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Durable handoff documenting the BTC math-first Market OS, hosted Jev evidence path, local assessor runtime verification, CI release evidence, production fail-closed boundary, and remaining gates.",
+      "summary": "Durable handoff documenting the BTC math-first Market OS, MiniRAG and hosted Jev evidence path, local assessor runtime verification, CI release evidence, production fail-closed boundary, and remaining Linux and prospective-calibration gates.",
       "tags": [
         "documentation",
+        "btc",
         "handoff",
-        "evidence",
-        "btc"
+        "evidence"
       ],
       "complexity": "complex"
     },
@@ -40270,7 +40270,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological repository understanding log covering architecture, runtime, BTC evidence, Jev boundaries, CI gates, and collaborator checkpoints.",
+      "summary": "Chronological repository understanding log recording BTC math, MiniRAG and hosted Jev evidence, runtime and isolation checks, CI outcomes, knowledge graph checkpoints, and collaborator handoffs.",
       "tags": [
         "documentation",
         "understanding",
@@ -40280,11 +40280,39 @@
       "complexity": "complex"
     },
     {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-02-46909055996.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json",
+      "summary": "Redacted terminal CI release register for commit 894e9116, recording successful CI, DevSecOps, and security/package runs plus target runtime and U7/U8 artifact digests and their bounded Linux isolation interpretation.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "ci-cd",
+        "release"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-02-46909055996.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json",
+      "summary": "Redacted terminal CI, DevSecOps, and security/package register for commit 894e9116, preserving job outcomes, paper-only boundaries, and hosted Linux capability interpretation.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "ci-cd",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-02.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Structured completion audit for the math-first BTC Market OS, hosted Jev boundary, local assessor gates, and fail-closed production status.",
+      "summary": "Structured completion audit for the math-first BTC Market OS, hosted Jev boundary, local assessor gates, current CI synchronization, and fail-closed paper-only production decision.",
       "tags": [
         "configuration",
         "evidence",
@@ -40292,6 +40320,20 @@
         "validation"
       ],
       "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+      "summary": "Redacted hosted Linux assessor isolation result for CI run 46909055996, preserving the runner image, artifact digest, unprivileged user-namespace failure, and interpretation as limited capability evidence.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "linux",
+        "isolation"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -67642,8 +67684,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T14:57:43.528Z",
-    "gitCommitHash": "37059c5d6c7f521f40bb041b26b73be4bb240a1b"
+    "analyzedAt": "2026-12-02T16:28:25.732Z",
+    "gitCommitHash": "d079bc153514b67abe8a6d04c13bf7b735a873ec"
   },
   "layers": [
     {
@@ -68267,7 +68309,10 @@
         "config:docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
         "config:docs/evidence/jev-connectivity-2026-12-02-rerun.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json"
       ]
     },
     {
