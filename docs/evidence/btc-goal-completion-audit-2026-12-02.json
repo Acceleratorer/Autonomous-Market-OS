@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-02T08:07:42Z",
+  "recorded_at": "2026-12-02T13:05:00Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -89,7 +89,8 @@
       "evidence": [
         "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
         "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
-        "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json"
       ]
     },
     {
@@ -113,15 +114,16 @@
         ".ua/meta.json",
         ".ua/fingerprints.json",
         "docs/evidence/btc-ci-security-package-2026-12-02-46797340995.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json"
       ],
       "observed": {
-        "synchronization_check": "At the final audit check, local main and origin/main were equal; the live SHA must be read from Git rather than copied into this durable snapshot.",
+        "synchronization_check": "At the current audit check, local main and origin/main are equal at the synchronized graph commit; read Git for the live SHA.",
         "open_pull_requests": 0,
         "working_tree": "clean before this audit snapshot was published",
-        "graph_checkpoint": "4de75e541c42c9f84dfdcf519ac4167acf53ade7",
-        "graph_files": 769,
-        "graph_nodes": 2425,
+        "graph_checkpoint": "see .ua/meta.json",
+        "graph_files": 771,
+        "graph_nodes": 2427,
         "graph_edges": 3818,
         "full_suite": {
           "passed": 756,
@@ -129,14 +131,14 @@
           "failed": 0
         },
         "focused_btc_runtime_suite": {
-          "passed": 84,
+          "passed": 92,
           "skipped": 0,
           "failed": 0
         },
         "latest_gate_runtime_suite": {
-          "passed": 48,
+          "passed": 22,
           "failed": 0,
-          "skipped": 0
+          "skipped": 1
         },
         "latest_linux_isolation_command": {
           "status": "unverified",
@@ -148,7 +150,7 @@
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
         "latest_devsecops_run": "46797340954",
         "latest_security_package_run": "46797340827",
-        "latest_probe": "docs/evidence/btc-gate-recheck-2026-12-02.json",
+        "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
         "latest_terminal_runs": "CI 46797340995, DevSecOps 46797340954, Security/package 46797340827 all succeeded for d14266fe"
       }
     }
