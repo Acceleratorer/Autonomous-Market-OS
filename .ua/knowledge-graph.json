@@ -40044,6 +40044,21 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
+      "summary": "Redacted hosted Linux assessor capability record for CI run 46770235483, documenting unavailable user-namespace isolation and clarifying that hosted evidence does not establish owner-target Linux isolation.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "linux",
+        "ci",
+        "isolation"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40088,21 +40103,6 @@
         "gates"
       ],
       "complexity": "complex"
-    },
-    {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
-      "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
-      "summary": "Redacted hosted Linux assessor capability record for CI run 46770235483, documenting unavailable user-namespace isolation and clarifying that hosted evidence does not establish owner-target Linux isolation.",
-      "tags": [
-        "configuration",
-        "evidence",
-        "linux",
-        "ci",
-        "isolation"
-      ],
-      "complexity": "simple"
     }
   ],
   "edges": [
@@ -67453,8 +67453,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T00:12:59.003Z",
-    "gitCommitHash": "2d6759f8a3c0dd2a10a683bcaeb56a5dceb387a1"
+    "analyzedAt": "2026-12-02T00:41:12.097Z",
+    "gitCommitHash": "193ddbf784b03786824fd696365eeef4e36678f6"
   },
   "layers": [
     {
