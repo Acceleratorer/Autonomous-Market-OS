@@ -1,0 +1,36 @@
+{
+  "schema": "market-os.btc-binance-server-time-clock-bound.v1",
+  "recorded_at": "2026-12-03T00:00:00Z",
+  "scope": {
+    "purpose": "prospective BTCUSDT receipt-time qualification review",
+    "paper_only": true,
+    "read_only": true,
+    "btc_packet_egress": false,
+    "jev_requests": 0,
+    "btc_requests": 0
+  },
+  "candidate": {
+    "provider": "binance_public",
+    "endpoint": "GET /api/v3/time",
+    "role": "bracketed remote-clock offset diagnostic",
+    "qualification_status": "rejected"
+  },
+  "reasons": [
+    "provider UTC accuracy is not independently established",
+    "network request/response asymmetry is not bounded",
+    "continuous holdover and freshness are not established for later candle receipts",
+    "clock-step, suspend/resume, and source-loss invalidation rules are not established",
+    "a single remote timestamp cannot establish the ADR-0057 end-to-end UTC bound"
+  ],
+  "decision": {
+    "clock_error_bound_ms": null,
+    "packet_eligible": false,
+    "prospective_packet_calibration": "open",
+    "next_condition": "qualify an accepted time source and capture-time freshness/invalidation policy"
+  },
+  "references": [
+    "docs/decisions/ADR-0057-btc-strict-recorded-availability.md",
+    "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md",
+    "https://developers.binance.com/en/docs/products/spot/rest-api"
+  ]
+}

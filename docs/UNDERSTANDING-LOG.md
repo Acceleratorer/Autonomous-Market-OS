@@ -3371,3 +3371,13 @@ does not authorize a connection; it requires separate date-bound approval.
 - CI passed offline tests, Windows/Linux U6.4 hardening, container build, read-only dashboard packaging, release contract, and U7 release catalog.
 - Hosted Linux isolation artifact: `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json`; it remains `status=unavailable` because unprivileged UID mapping was denied by `ubuntu26`.
 - Linux owner-target isolation and prospective UTC-bounded BTC packet calibration remain open. Authentic local Jev remains closed-as-unavailable; hosted Jev is synthetic-connectivity-only; Qwen is separate; packet egress is disabled; production remains paper-only/fail-closed.
+# 2026-12-03 — Binance server-time clock candidate rejected for qualification
+
+Reviewed Binance's public Spot `GET /api/v3/time` as a possible source for the
+prospective BTC receipt bound. The endpoint could provide a bracketed offset
+diagnostic, but not an end-to-end UTC qualification: provider clock accuracy,
+network asymmetry, holdover/freshness, and invalidation behavior remain
+unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
+packet eligibility false, and the prospective calibration gate open. The
+investigation is recorded in
+[`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).

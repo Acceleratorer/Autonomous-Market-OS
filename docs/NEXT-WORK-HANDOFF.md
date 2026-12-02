@@ -1897,3 +1897,19 @@ CI `46941975151`, DevSecOps `46941975106`, and Security/package `46941975135` al
 
 The hosted Linux isolation artifact is [`btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json); it remains `status=unavailable` because `unshare` could not write `/proc/self/uid_map` on the hosted `ubuntu26` runner. Hosted CI remains bounded capability evidence and does not close owner-target Linux isolation. Authentic local Jev remains closed-as-unavailable; hosted Jev remains synthetic-connectivity-only; Qwen remains separate; BTC packet egress remains disabled; production remains paper-only and fail-closed.
 
+# 2026-12-03 — Binance server-time clock investigation remains diagnostic-only
+
+The next candidate for prospective BTC receipt timing was reviewed against the
+public Binance Spot `GET /api/v3/time` endpoint. A request/response bracket can
+estimate local-versus-provider offset, but it cannot establish provider UTC
+accuracy, network-delay asymmetry, continuous holdover/freshness, or clock-step
+invalidations. It therefore cannot satisfy ADR-0057's defensible end-to-end
+UTC bound. No provider request or capture was made; the connector and capture
+remain unchanged and fail closed with `clock_error_bound_ms: null`.
+
+The two open gates remain owner-target Linux isolation and a prospective BTC
+packet with a qualified UTC bound from an accepted time source. Hosted Jev is
+still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
+Jev, and production remains paper-only/fail-closed. See
+[`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
