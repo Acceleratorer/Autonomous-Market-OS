@@ -3225,3 +3225,9 @@ does not authorize a connection; it requires separate date-bound approval.
 - DevSecOps `46777002747` and Security/package `46777002809` passed.
 - Graph checkpoint: `6af8b7fb6b9b2cedaf95e37eabeeea9da39b0b40`; source/docs checkpoint: `2d6759f8a3c0dd2a10a683bcaeb56a5dceb387a1`.
 - Hosted Linux isolation remains limited evidence and does not prove owner-target isolation. Prospective UTC-bounded packet/calibration remains open; hosted Jev is synthetic-connectivity-only, Qwen is separate, packet egress is disabled, and production remains paper-only/fail-closed.
+## 2026-12-02 — Terminal CI/security/package completion for graph commit d14266f
+
+- CI `46797340995`, DevSecOps `46797340954`, and Security/package `46797340827` all completed successfully for `d14266fe90059634c8447bbd96f072362896ebf1`.
+- CI passed offline tests, Linux/Windows U6.4 hardening, container build, paper-only dashboard packaging, release contract, and U7 release catalog. DevSecOps passed SBOM, CodeQL, IaC validation, and Trivy; Security/package checks passed.
+- The new hosted Linux isolation artifact is `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json`; it reports `status=unavailable` because `unshare` could not write `/proc/self/uid_map` on `ubuntu26` (`ImageVersion 20261129.15.1`). SHA-256: `16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd`.
+- Hosted CI remains bounded capability evidence and does not close owner-target Linux isolation. Authentic local Jev remains closed-as-unavailable; hosted Jev stays synthetic-connectivity-only; Qwen remains separate; BTC packet egress remains disabled; production remains paper-only and fail-closed.
