@@ -40118,21 +40118,6 @@
       "complexity": "simple"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-02.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Requirement-level audit for the BTC math-first Market OS goal, retaining open Linux isolation and prospective calibration gates.",
-      "tags": [
-        "configuration",
-        "evidence",
-        "btc",
-        "jev",
-        "gates"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
       "type": "config",
       "name": "btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
@@ -40210,6 +40195,22 @@
         "paper-only"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-02.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "summary": "Current completion audit for the BTC math/probability-first Market OS. It records hosted-only Jev connectivity, separate local Qwen evidence assessment, open Linux isolation and prospective calibration gates, fail-closed production, and synchronized graph/test evidence.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "btc",
+        "goal-audit",
+        "jev",
+        "paper-only"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -67560,8 +67561,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T07:48:08.923Z",
-    "gitCommitHash": "3eca9c64ab3ace0fcab75d5421c8c7879edc4a7d"
+    "analyzedAt": "2026-12-02T08:02:22.471Z",
+    "gitCommitHash": "1679c149a41a5d67c1e65f44dbf472bb4664c041"
   },
   "layers": [
     {
