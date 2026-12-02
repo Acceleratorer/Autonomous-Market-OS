@@ -40294,34 +40294,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Durable handoff documenting the BTC math-first Market OS, MiniRAG and hosted Jev evidence path, runtime verification, synchronized CI evidence, production fail-closed boundary, and remaining isolation and calibration gates.",
-      "tags": [
-        "documentation",
-        "btc",
-        "handoff",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological repository understanding log recording BTC math, MiniRAG and hosted Jev evidence, runtime and isolation checks, CI outcomes, graph checkpoints, and collaborator handoffs.",
-      "tags": [
-        "documentation",
-        "understanding",
-        "btc",
-        "evidence"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-dd2aca6.json",
       "type": "config",
       "name": "btc-ci-release-evidence-2026-12-02-dd2aca6.json",
@@ -40350,20 +40322,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-02.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Structured completion audit for the math-first BTC Market OS, hosted Jev boundary, local assessor gates, CI synchronization, and fail-closed paper-only production decision.",
-      "tags": [
-        "configuration",
-        "evidence",
-        "btc",
-        "validation"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
       "type": "config",
       "name": "btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
@@ -40376,6 +40334,97 @@
         "isolation"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Provides the current BTC math/probability-first handoff, hosted Jev boundary, local runtime and isolation status, open gates, evidence references, and next actions.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc-evidence",
+        "jev",
+        "runtime-status",
+        "collaboration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Records Understand graph refreshes, source and evidence checkpoints, validation results, and the remaining Linux isolation and prospective calibration gates.",
+      "tags": [
+        "documentation",
+        "understand",
+        "knowledge-graph",
+        "evidence",
+        "btc"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "summary": "Records terminal CI release jobs, artifact digests, runner boundaries, and paper-only interpretation for the synchronized 6220f90 graph commit.",
+      "tags": [
+        "evidence",
+        "ci",
+        "release",
+        "btc",
+        "paper-only"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-02-6220f90.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+      "summary": "Records successful CI, DevSecOps, and security/package workflow runs and the hosted-only Linux isolation boundary for the 6220f90 checkpoint.",
+      "tags": [
+        "evidence",
+        "security",
+        "devsecops",
+        "ci",
+        "btc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-02.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "summary": "Audits the BTC math/probability-first goal, preserves hosted Jev and paper-only boundaries, and lists open Linux isolation and prospective calibration requirements.",
+      "tags": [
+        "evidence",
+        "goal-audit",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+      "summary": "Records the hosted Linux assessor isolation result, including unavailable user-namespace mapping and the limitation that owner-target isolation remains unverified.",
+      "tags": [
+        "evidence",
+        "linux",
+        "isolation",
+        "btc",
+        "hosted-ci"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -67726,8 +67775,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T18:07:13.222Z",
-    "gitCommitHash": "78f195e108d0e9c80d251d177e0a8561554687a0"
+    "analyzedAt": "2026-12-02T18:34:12.880Z",
+    "gitCommitHash": "bcb2daf2c6360996f89af8ad38c0b6ae6bc2d822"
   },
   "layers": [
     {
@@ -68357,7 +68406,10 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-02-dd2aca6.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-02-dd2aca6.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json"
       ]
     },
     {
