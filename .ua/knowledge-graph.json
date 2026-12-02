@@ -40336,6 +40336,51 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "summary": "Records terminal CI release jobs, artifact digests, runner boundaries, and paper-only interpretation for the synchronized 6220f90 graph commit.",
+      "tags": [
+        "evidence",
+        "ci",
+        "release",
+        "btc",
+        "paper-only"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-02-6220f90.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+      "summary": "Records successful CI, DevSecOps, and security/package workflow runs and the hosted-only Linux isolation boundary for the 6220f90 checkpoint.",
+      "tags": [
+        "evidence",
+        "security",
+        "devsecops",
+        "ci",
+        "btc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+      "summary": "Records the hosted Linux assessor isolation result, including unavailable user-namespace mapping and the limitation that owner-target isolation remains unverified.",
+      "tags": [
+        "evidence",
+        "linux",
+        "isolation",
+        "btc",
+        "hosted-ci"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40367,11 +40412,11 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
       "type": "config",
-      "name": "btc-ci-release-evidence-2026-12-02-6220f90.json",
-      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
-      "summary": "Records terminal CI release jobs, artifact digests, runner boundaries, and paper-only interpretation for the synchronized 6220f90 graph commit.",
+      "name": "btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
+      "summary": "Records terminal CI release jobs, artifact digests, runner boundaries, and paper-only interpretation for the synchronized 7ebf9d3 graph commit.",
       "tags": [
         "evidence",
         "ci",
@@ -40382,17 +40427,32 @@
       "complexity": "moderate"
     },
     {
-      "id": "config:docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-02-7ebf9d3.json",
       "type": "config",
-      "name": "btc-ci-security-package-2026-12-02-6220f90.json",
-      "filePath": "docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
-      "summary": "Records successful CI, DevSecOps, and security/package workflow runs and the hosted-only Linux isolation boundary for the 6220f90 checkpoint.",
+      "name": "btc-ci-security-package-2026-12-02-7ebf9d3.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-02-7ebf9d3.json",
+      "summary": "Records successful CI, DevSecOps, and security/package workflow runs and the hosted-only Linux isolation boundary for the 7ebf9d3 checkpoint.",
       "tags": [
         "evidence",
         "security",
         "devsecops",
         "ci",
         "btc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json",
+      "summary": "Records the hosted Linux assessor isolation result, including unavailable user-namespace mapping and the limitation that owner-target isolation remains unverified.",
+      "tags": [
+        "evidence",
+        "linux",
+        "isolation",
+        "btc",
+        "hosted-ci"
       ],
       "complexity": "moderate"
     },
@@ -40409,22 +40469,7 @@
         "jev",
         "gates"
       ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
-      "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
-      "summary": "Records the hosted Linux assessor isolation result, including unavailable user-namespace mapping and the limitation that owner-target isolation remains unverified.",
-      "tags": [
-        "evidence",
-        "linux",
-        "isolation",
-        "btc",
-        "hosted-ci"
-      ],
-      "complexity": "moderate"
+      "complexity": "complex"
     }
   ],
   "edges": [
@@ -67775,8 +67820,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T18:34:12.880Z",
-    "gitCommitHash": "bcb2daf2c6360996f89af8ad38c0b6ae6bc2d822"
+    "analyzedAt": "2026-12-02T19:01:12.293Z",
+    "gitCommitHash": "4c3f48d94f8e58b5abfb86c8d4b7dbc4942b24a4"
   },
   "layers": [
     {
@@ -68409,7 +68454,10 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-02-7ebf9d3.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json"
       ]
     },
     {
