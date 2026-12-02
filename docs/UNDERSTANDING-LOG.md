@@ -1,3 +1,19 @@
+# 2026-12-02 — Pinned Windows assessor health and Jev probe rerun
+
+- Re-ran the local assessor health command under the exact pinned CPython
+  3.11.18 interpreter. Health returned `healthy` for the separately named
+  `local_qwen_evidence_assessor`; AppContainer network capability count was
+  zero and Job Object CPU/commit limits were enforced. Evidence:
+  `docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json`.
+- Preserved the latest approved hosted Jev connectivity result in
+  `docs/evidence/jev-connectivity-2026-12-02-rerun.json`. It was one synthetic
+  `jev-1.14.0` request with zero retries, typed validation success, and offline
+  replay with zero network/provider requests. No BTC packet or MiniRAG context
+  was sent; Qwen remains not Jev.
+- No gate changed: authentic local Jev remains closed-as-unavailable,
+  owner-target Linux isolation remains open, prospective UTC-bounded packet
+  calibration remains open, and production remains paper-only/fail-closed.
+
 # 2026-12-02 — Production fail-closed probe on current main
 
 - A fresh bounded `market-os serve --deployment-mode production` probe on

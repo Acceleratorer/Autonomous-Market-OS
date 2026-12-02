@@ -1,3 +1,21 @@
+# 2026-12-02 — Pinned Windows assessor health and Jev probe rerun
+
+- Re-ran `btc-paper local-assessor health` with the exact pinned
+  `.market_os/runtimes/btc-assessor-py311/python.exe` (CPython 3.11.18).
+  The local Qwen assessor is `healthy` on CPU with Windows AppContainer zero
+  network capabilities and Windows Job Object limits of 25% CPU and 6 GiB
+  commit. Evidence is
+  [`btc-local-assessor-health-pinned-runtime-2026-12-02.json`](evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json).
+- The latest approved synthetic hosted Jev probe is preserved separately as
+  [`jev-connectivity-2026-12-02-rerun.json`](evidence/jev-connectivity-2026-12-02-rerun.json): one request,
+  zero retries, valid `jev-1.14.0`, replay verified with zero network/provider
+  requests, and estimate-only cost `$0.0000089775`. No BTC, MiniRAG, raw key,
+  or raw provider body was stored or sent.
+- This does not change the boundary: Qwen is not Jev, hosted Jev is synthetic
+  connectivity only, BTC packet egress remains disabled, and production stays
+  paper-only/fail-closed. Linux owner-target isolation and prospective
+  UTC-bounded packet calibration remain open.
+
 # Production fail-closed probe — 2026-12-02 08:31 UTC
 
 A fresh bounded production startup probe on `main` (`0f00c13`) exited with code

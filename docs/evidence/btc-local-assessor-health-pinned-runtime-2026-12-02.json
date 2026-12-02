@@ -1,0 +1,45 @@
+{
+  "schema": "market-os.btc-local-assessor-health-pinned-runtime.v1",
+  "recorded_at": "2026-12-02T13:30:58Z",
+  "runtime": {
+    "interpreter": ".market_os/runtimes/btc-assessor-py311/python.exe",
+    "python": "3.11.18",
+    "identity": "pinned target CPython 3.11.x"
+  },
+  "health": {
+    "status": "healthy",
+    "provider": "local_qwen_evidence_assessor",
+    "is_typesafe_jev": false,
+    "execution_device": "CPU",
+    "model": "bc640142c66e1fdd12af0bd68f40445458f3869b:Qwen3-4B-Q4_K_M.gguf",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_engine": "llama.cpp-b12478"
+  },
+  "network_isolation": {
+    "status": "enforced",
+    "supervisor": "Windows AppContainer",
+    "checked_executables": ["llama-cli"],
+    "network_capability_count": 0,
+    "outbound_probe_performed": false
+  },
+  "resource_limits": {
+    "status": "enforced",
+    "supervisor": "Windows Job Object",
+    "cpu_hard_cap_percent": 25,
+    "process_commit_limit_bytes": 6442450944,
+    "job_commit_limit_bytes": 6442450944,
+    "working_set_limit_bytes": null
+  },
+  "command": ".market_os/runtimes/btc-assessor-py311/python.exe -m market_os.cli btc-paper local-assessor health --install-root .market_os/local-evidence-runtime/windows-x64-cuda-13.5",
+  "boundary": {
+    "market_data_requests": 0,
+    "typesafe_jev_requests": 0,
+    "paper_only": true,
+    "deployment_ready": false
+  },
+  "limitations": [
+    "Qwen is a separately identified local evidence assessor and is not Jev.",
+    "This Windows health result does not close the owner-target Linux isolation gate.",
+    "No non-loopback network denial probe was performed; the result verifies zero AppContainer network capabilities."
+  ]
+}
