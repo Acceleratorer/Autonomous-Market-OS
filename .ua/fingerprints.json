@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "2da9c1ffc1852898995dfb6e6da0d86121d410ab",
-  "generatedAt": "2026-12-02T08:14:52.392Z",
+  "gitCommitHash": "b28e10361475f2b477b03353ab3d337039241426",
+  "generatedAt": "2026-12-02T12:52:28.748Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "1d58d0832395220737b40690add939195d640d2a6aafa2d6922d5021f20fd276",
+      "contentHash": "54087022fc75bed71cb75d3dfc31f78e8b7427b11fa56433db04fd85132383d0",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1769,
+      "totalLines": 1786,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "32aab19693f13360196fffd502d7ad15d1147b9187035840a624057cc2993b82",
+      "contentHash": "ac5ec4d16a974c3d4c03f5928321bb8ab72a6b87b43ec38b0bfeb14118fd44ef",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3263,
+      "totalLines": 3275,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -42554,6 +42554,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 58,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json": {
+      "filePath": "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
+      "contentHash": "c7c86f87bdbe8578276f9c0ab8b7059e5fa3eea1d9e07fff9198ed65887ee4b9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
       "hasStructuralAnalysis": false
     }
   }

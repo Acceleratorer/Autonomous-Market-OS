@@ -40165,6 +40165,38 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-02.json",
+      "type": "config",
+      "name": "btc-gate-recheck-2026-12-02.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-02.json",
+      "summary": "Typed read-only BTC gate recheck showing Linux target isolation remains unverified on Windows and the UTC clock diagnostic remains query_failed with no defensible error bound.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "btc",
+        "gates",
+        "clock",
+        "isolation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-02.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "summary": "Current completion audit for the BTC math/probability-first Market OS, hosted-only Jev boundary, separate Qwen assessor, open Linux/calibration gates, fail-closed production, and synchronized evidence.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "btc",
+        "goal-audit",
+        "jev",
+        "paper-only"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40197,36 +40229,19 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-gate-recheck-2026-12-02.json",
+      "id": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
       "type": "config",
-      "name": "btc-gate-recheck-2026-12-02.json",
-      "filePath": "docs/evidence/btc-gate-recheck-2026-12-02.json",
-      "summary": "Typed read-only BTC gate recheck showing Linux target isolation remains unverified on Windows and the UTC clock diagnostic remains query_failed with no defensible error bound.",
+      "name": "btc-production-fail-closed-probe-2026-12-02.json",
+      "filePath": "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
+      "summary": "Records a bounded loopback production-startup probe that exited before opening a listener because authentic local Jev identity was unavailable. It verifies fail-closed, paper-only behavior with BTC packet egress disabled, while leaving owner-target Linux isolation and prospective packet calibration open.",
       "tags": [
-        "configuration",
         "evidence",
         "btc",
-        "gates",
-        "clock",
-        "isolation"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-02.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Current completion audit for the BTC math/probability-first Market OS, hosted-only Jev boundary, separate Qwen assessor, open Linux/calibration gates, fail-closed production, and synchronized evidence.",
-      "tags": [
-        "configuration",
-        "evidence",
-        "btc",
-        "goal-audit",
-        "jev",
+        "production-gate",
+        "fail-closed",
         "paper-only"
       ],
-      "complexity": "moderate"
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -67577,8 +67592,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T08:14:52.264Z",
-    "gitCommitHash": "2da9c1ffc1852898995dfb6e6da0d86121d410ab"
+    "analyzedAt": "2026-12-02T12:52:28.613Z",
+    "gitCommitHash": "b28e10361475f2b477b03353ab3d337039241426"
   },
   "layers": [
     {
@@ -68197,7 +68212,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
         "config:docs/evidence/jev-connectivity-2026-12-02.json",
-        "config:docs/evidence/btc-gate-recheck-2026-12-02.json"
+        "config:docs/evidence/btc-gate-recheck-2026-12-02.json",
+        "config:docs/evidence/btc-production-fail-closed-probe-2026-12-02.json"
       ]
     },
     {
