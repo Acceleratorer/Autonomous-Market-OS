@@ -40059,11 +40059,26 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+      "summary": "Redacted hosted Linux isolation evidence for CI run 46781295914; records unavailable user-namespace mapping and preserves the owner-target isolation boundary.",
+      "tags": [
+        "evidence",
+        "btc",
+        "linux-isolation",
+        "ci",
+        "gates"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path. It consolidates current CI, graph, security, and package checkpoints, hosted-only Jev connectivity, local Qwen separation, production fail-closed paper-only operation, and the still-open Linux isolation and prospective UTC calibration gates.",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path. It consolidates the latest terminal CI, graph, security, and package checkpoints, hosted-only Jev connectivity, local Qwen separation, production fail-closed paper-only operation, and the still-open Linux isolation and prospective UTC calibration gates.",
       "tags": [
         "documentation",
         "handoff",
@@ -40090,11 +40105,26 @@
       "complexity": "complex"
     },
     {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-02-46789104961.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json",
+      "summary": "Redacted terminal-run register for the current source SHA, recording successful CI, DevSecOps, and security/package workflows plus the paper-only and hosted-only Jev boundaries.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "ci-cd",
+        "security",
+        "gates"
+      ],
+      "complexity": "moderate"
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-02.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Requirement-level audit for the BTC math-first Market OS goal, recording hosted-only Jev, local Qwen separation, production fail-closed behavior, repository synchronization, and the remaining Linux isolation and prospective calibration gates.",
+      "summary": "Requirement-level audit for the BTC math-first Market OS goal, recording the latest CI/security evidence while keeping owner-target Linux isolation and prospective UTC-bounded calibration open.",
       "tags": [
         "configuration",
         "evidence",
@@ -40105,19 +40135,19 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
       "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
-      "summary": "Redacted hosted Linux isolation evidence for CI run 46781295914; records unavailable user-namespace mapping and preserves the owner-target isolation boundary.",
+      "name": "btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
+      "summary": "Redacted hosted Linux assessor isolation result for CI run 46789104961; the runner denied unprivileged user-namespace UID mapping, so the result is limited capability evidence and does not prove owner-target isolation.",
       "tags": [
+        "configuration",
         "evidence",
-        "btc",
-        "linux-isolation",
-        "ci",
+        "linux",
+        "isolation",
         "gates"
       ],
-      "complexity": "moderate"
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -67468,8 +67498,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T01:39:09.424Z",
-    "gitCommitHash": "0810f641df5d416293027c4c73e16ce9446fa870"
+    "analyzedAt": "2026-12-02T02:43:11.032Z",
+    "gitCommitHash": "b6052cda81d63ab11a3bc21c1e30d6e2a4e0883b"
   },
   "layers": [
     {
@@ -68081,7 +68111,9 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json"
       ]
     },
     {
