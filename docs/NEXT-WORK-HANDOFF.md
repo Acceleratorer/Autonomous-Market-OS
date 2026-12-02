@@ -1,3 +1,19 @@
+## Hosted Jev connectivity probe — 2026-12-02
+
+An explicitly approved synthetic TypeSafe connectivity probe completed against
+`https://api.typesafe.ai/v1/systemone` using requested/resolved model
+`jev-1.14.0`. It made exactly one request, used no BTC packet or market
+observation, remained paper-only with `action: none`, and recorded an estimated
+input cost of `$0.0000089775` against the `$0.05` probe ceiling. The saved
+response passed the typed validator and offline replay returned `verified` with
+zero network/provider requests. See
+[evidence/jev-connectivity-2026-12-02.json](evidence/jev-connectivity-2026-12-02.json).
+
+This is hosted connectivity evidence only. It does not prove an authentic local
+Jev runtime, local weights, VPC/on-prem deployment, BTC packet eligibility,
+calibration, or permission to send BTC packets to Jev. Keep the local Jev gate
+open and preserve the Qwen-not-Jev boundary under ADR-0058.
+
 ## Current collaborator checkpoint — 2026-12-02 — terminal CI, DevSecOps, and security/package runs
 
 CI run `46789104961`, DevSecOps run `46789105080`, and Security/package run `46789105063` all completed successfully for `1ec62a55b52d03322d20548e4464bc421dcecf21`. The CI run passed offline tests, target-native Windows/Linux U6.4 hardening, container build, dashboard packaging, release contract, and U7 release catalog.

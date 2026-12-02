@@ -1,3 +1,13 @@
+# 2026-12-02 — Hosted Jev connectivity evidence
+
+- Ran the explicitly approved synthetic Jev probe with `jev-1.14.0` and one
+  request. The typed response was valid, paper-only, and recorded no BTC
+  observations or execution action.
+- Replayed the saved probe offline with zero network/provider requests.
+- Added `docs/evidence/jev-connectivity-2026-12-02.json`; no credential or raw
+  provider response was committed. This does not close the authentic local Jev
+  gate or authorize BTC packet egress.
+
 # 2026-12-02 — Terminal CI, DevSecOps, and security/package completion
 
 - CI run `46789104961`, DevSecOps run `46789105080`, and Security/package run `46789105063` all completed successfully for `1ec62a55b52d03322d20548e4464bc421dcecf21`.
