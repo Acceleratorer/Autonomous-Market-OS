@@ -1,3 +1,27 @@
+# 2026-12-03 — Hosted Jev connectivity recheck and synchronized gate audit
+
+- Ran one bounded synthetic TypeSafe request through the existing paper-only
+  connectivity seam with `jev-1.14.0`; the typed response was valid, with one
+  request, zero retries, and no BTC or MiniRAG content.
+- Replayed the saved result locally with zero network/provider requests. The
+  result is descriptive connectivity evidence only: it is not a B3.1 packet
+  assessment, BTC-return probability, calibration result, trading signal, or
+  local Jev verification. Evidence:
+  `docs/evidence/jev-connectivity-2026-12-03.json`.
+- Recorded the goal audit in
+  `docs/evidence/btc-goal-completion-audit-2026-12-03.json`. Linux owner-target
+  isolation and prospective UTC-bounded packet calibration remain open;
+  production remains paper-only/fail-closed and BTC packet egress remains
+  disabled.
+- CI `46957282357`, DevSecOps `46957282637`, and Security/package `46957282479`
+  subsequently completed successfully for `099d702`; the hosted Linux smoke
+  remained unavailable because the runner denied unprivileged UID mapping.
+  Evidence is recorded in the three `btc-*-2026-12-03*.json` artifacts.
+- Main was synchronized at `099d702`; the Understand source checkpoint is
+  `105f51d` with 789 files, 2,445 nodes, and 3,818 edges. Focused BTC tests
+  passed `151`, evidence validation passed `207` JSON files, shared knowledge
+  validation passed, and no open PRs exist.
+
 # 2026-12-03 — Terminal CI/security/package completion for dd2aca6
 
 - CI `46925942527`, DevSecOps `46925942447`, and Security/package `46925942440` passed for the graph checkpoint `dd2aca6`.

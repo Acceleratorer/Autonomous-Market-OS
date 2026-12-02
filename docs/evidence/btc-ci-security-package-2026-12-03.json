@@ -1,0 +1,34 @@
+{
+  "schema": "market-os.btc-ci-security-package.v1",
+  "recorded_at": "2026-12-03T03:12:00+07:00",
+  "head_sha": "099d702d5a8ef3f21755c1e00eefe17f27dfd96d",
+  "runs": [
+    {
+      "run_id": "46957282357",
+      "workflow": "CI",
+      "conclusion": "success",
+      "jobs": ["offline-tests", "u6-4-release-hardening", "u6-4-release-contract", "container-build", "u7-release-catalog"],
+      "linux_isolation_evidence": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json"
+    },
+    {
+      "run_id": "46957282637",
+      "workflow": "DevSecOps",
+      "conclusion": "success",
+      "jobs": ["Generate source SBOM", "Trivy filesystem and IaC scan", "CodeQL (python)", "IaC validation", "CodeQL (javascript-typescript)"]
+    },
+    {
+      "run_id": "46957282479",
+      "workflow": "Security and package checks",
+      "conclusion": "success",
+      "jobs": ["checks"]
+    }
+  ],
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "All terminal CI, DevSecOps, and security/package jobs passed for 099d702. Hosted Linux isolation remains unavailable and is bounded capability evidence only; it does not close owner-target isolation or production readiness."
+}

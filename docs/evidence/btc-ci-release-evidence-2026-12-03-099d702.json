@@ -1,0 +1,20 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-03T03:12:00+07:00",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "099d702d5a8ef3f21755c1e00eefe17f27dfd96d",
+  "runs": {
+    "ci": {"run_id": "46957282357", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46957282357"},
+    "devsecops": {"run_id": "46957282637", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46957282637"},
+    "security_package": {"run_id": "46957282479", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46957282479"}
+  },
+  "artifacts": [
+    {"id": "15647037790", "name": "market-os-btc-assessor-linux-isolation", "size_bytes": 431, "status": "unavailable", "reason": "host runner denied unprivileged user-namespace UID mapping"},
+    {"id": "15645204379", "name": "market-os-btc-assessor-runtime-linux-x64", "size_bytes": 179731499},
+    {"id": "15646423109", "name": "market-os-btc-assessor-runtime-windows-x64", "size_bytes": 57958874},
+    {"id": "15649646216", "name": "market-os-u7-release-catalog", "size_bytes": 4981}
+  ],
+  "runner": {"linux_image": "ubuntu26", "linux_image_version": "20261129.15.1", "windows_runner": "windows-latest"},
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "Target-native runtime/package and release evidence was produced and all terminal workflows passed. The hosted Linux isolation smoke is unavailable because UID mapping was denied; hosted CI does not prove owner-target Linux isolation."
+}
