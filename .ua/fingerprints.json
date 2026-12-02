@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "1cfed481546aee3529f4e2071db52e88e05964d8",
-  "generatedAt": "2026-12-02T12:57:36.228Z",
+  "gitCommitHash": "0df07a3a5b6952cc63e086ea6f95d9da191c02e2",
+  "generatedAt": "2026-12-02T13:47:26.382Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "54087022fc75bed71cb75d3dfc31f78e8b7427b11fa56433db04fd85132383d0",
+      "contentHash": "721afc35bb4cc999885220e132218bd48cab5bc2a0947cfa0b1331835c95a689",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 1786,
+      "totalLines": 1804,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "ac5ec4d16a974c3d4c03f5928321bb8ab72a6b87b43ec38b0bfeb14118fd44ef",
+      "contentHash": "53b86f77e69bb4083e06a0cdf8acbdcfc16fdd57f1cb224169b4d21cf0a13346",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3275,
+      "totalLines": 3291,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -7260,12 +7260,12 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "contentHash": "aefc3a261e56de11bf7182826b7f74d8dac229b2f9e014faef92f856899d1be5",
+      "contentHash": "76852712d75fd1855200df3b1081ccc9ccf1924e9504ff3af89ea120e4e95a31",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 170,
+      "totalLines": 172,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
@@ -42564,6 +42564,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 32,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json": {
+      "filePath": "docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
+      "contentHash": "46601caa3c3906c5be8eebec87625a0dbcb972fb7e1b2e52008c935df38aa677",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-connectivity-2026-12-02-rerun.json": {
+      "filePath": "docs/evidence/jev-connectivity-2026-12-02-rerun.json",
+      "contentHash": "aad80391aefa2f77f0cb2da8439b78d7676b84599ec85a5c7750b48f00cb6f44",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
       "hasStructuralAnalysis": false
     }
   }

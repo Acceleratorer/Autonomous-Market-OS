@@ -40181,38 +40181,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current gate status, hosted-only Jev, local Qwen separation, production fail-closed, and open Linux isolation and UTC calibration gates.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "evidence",
-        "gates"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity, local Qwen separation, CI isolation evidence, graph refreshes, and open gate decisions.",
-      "tags": [
-        "documentation",
-        "understand",
-        "btc",
-        "jev",
-        "evidence",
-        "gates"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
       "type": "config",
       "name": "btc-production-fail-closed-probe-2026-12-02.json",
@@ -40228,20 +40196,74 @@
       "complexity": "simple"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Durable handoff recording current BTC MiniRAG, hosted Jev evidence, runtime health, open gates, and next verification steps.",
+      "tags": [
+        "documentation",
+        "btc",
+        "handoff",
+        "evidence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological repository understanding log capturing graph, runtime, evidence, and gate decisions for collaborators.",
+      "tags": [
+        "documentation",
+        "btc",
+        "handoff",
+        "evidence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
       "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-02.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Current completion audit for the BTC math/probability-first Market OS, hosted-only Jev boundary, separate Qwen assessor, open Linux/calibration gates, fail-closed production, and synchronized evidence.",
+      "name": "btc-local-assessor-health-pinned-runtime-2026-12-02.json",
+      "filePath": "docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
+      "summary": "Redacted health evidence for the pinned Windows CPython runtime and isolated local Qwen assessor.",
       "tags": [
         "configuration",
         "evidence",
         "btc",
-        "goal-audit",
-        "jev",
-        "paper-only"
+        "validation"
       ],
-      "complexity": "moderate"
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/jev-connectivity-2026-12-02-rerun.json",
+      "type": "config",
+      "name": "jev-connectivity-2026-12-02-rerun.json",
+      "filePath": "docs/evidence/jev-connectivity-2026-12-02-rerun.json",
+      "summary": "Redacted evidence for one synthetic hosted Jev connectivity request and offline replay.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "btc",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-02.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "summary": "Structured completion audit for the math-first BTC Market OS, hosted Jev boundary, local assessor gates, and fail-closed production status.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "btc",
+        "validation"
+      ],
+      "complexity": "complex"
     }
   ],
   "edges": [
@@ -67592,8 +67614,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T12:57:36.092Z",
-    "gitCommitHash": "1cfed481546aee3529f4e2071db52e88e05964d8"
+    "analyzedAt": "2026-12-02T13:47:26.277Z",
+    "gitCommitHash": "0df07a3a5b6952cc63e086ea6f95d9da191c02e2"
   },
   "layers": [
     {
@@ -68213,7 +68235,9 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json",
         "config:docs/evidence/jev-connectivity-2026-12-02.json",
         "config:docs/evidence/btc-gate-recheck-2026-12-02.json",
-        "config:docs/evidence/btc-production-fail-closed-probe-2026-12-02.json"
+        "config:docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
+        "config:docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json",
+        "config:docs/evidence/jev-connectivity-2026-12-02-rerun.json"
       ]
     },
     {
