@@ -40181,22 +40181,6 @@
       "complexity": "simple"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-02.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "summary": "Current completion audit for the BTC math/probability-first Market OS, hosted-only Jev boundary, separate Qwen assessor, open Linux/calibration gates, fail-closed production, and synchronized evidence.",
-      "tags": [
-        "configuration",
-        "evidence",
-        "btc",
-        "goal-audit",
-        "jev",
-        "paper-only"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40242,6 +40226,22 @@
         "paper-only"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-02.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
+      "summary": "Current completion audit for the BTC math/probability-first Market OS, hosted-only Jev boundary, separate Qwen assessor, open Linux/calibration gates, fail-closed production, and synchronized evidence.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "btc",
+        "goal-audit",
+        "jev",
+        "paper-only"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -67592,8 +67592,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T12:52:28.613Z",
-    "gitCommitHash": "b28e10361475f2b477b03353ab3d337039241426"
+    "analyzedAt": "2026-12-02T12:57:36.092Z",
+    "gitCommitHash": "1cfed481546aee3529f4e2071db52e88e05964d8"
   },
   "layers": [
     {

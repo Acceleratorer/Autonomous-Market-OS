@@ -2078,7 +2078,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
       "language": "json",
-      "sizeLines": 167,
+      "sizeLines": 169,
       "fileCategory": "config"
     },
     {
@@ -6071,6 +6071,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "fa558e5d01d26c158a7b92ae8712020ef722c6e64d98ceb6c1d13a8014ee507b",
+  "contentDigest": "334b8263bc2354da8feb71862e3aed43e8ffc99a11c95ad6045652435a7e24be",
   "filesScanned": 740
 }

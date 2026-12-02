@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "b28e10361475f2b477b03353ab3d337039241426",
-  "generatedAt": "2026-12-02T12:52:28.748Z",
+  "gitCommitHash": "1cfed481546aee3529f4e2071db52e88e05964d8",
+  "generatedAt": "2026-12-02T12:57:36.228Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -7260,12 +7260,12 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-02.json",
-      "contentHash": "848ded3f19cd9f708d71943cf09c5694e924f1ee628e46de2fdbc2fd1b8714dc",
+      "contentHash": "aefc3a261e56de11bf7182826b7f74d8dac229b2f9e014faef92f856899d1be5",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 168,
+      "totalLines": 170,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": {
