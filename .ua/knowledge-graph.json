@@ -40501,35 +40501,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "summary": "Live handoff describing open BTC isolation and clock qualification gates, hosted Jev boundaries, paper-only operation, and the next collaborator action.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "gates"
-      ],
-      "complexity": "complex",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "summary": "Append-only understanding history that records project decisions, evidence, gates, and graph checkpoints.",
-      "tags": [
-        "documentation",
-        "understand",
-        "btc",
-        "evidence"
-      ],
-      "complexity": "complex",
-      "filePath": "docs/UNDERSTANDING-LOG.md"
-    },
-    {
       "id": "config:docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json",
       "type": "config",
       "name": "btc-binance-server-time-clock-bound-2026-12-03.json",
@@ -40558,11 +40529,40 @@
       "filePath": "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md"
     },
     {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Current collaborator handoff and graph checkpoint documentation.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Append-only understanding history and synchronized graph checkpoint log.",
+      "tags": [
+        "documentation",
+        "understand",
+        "btc",
+        "evidence"
+      ],
+      "complexity": "complex"
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-03.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Requirement-level audit for the BTC math-first Market OS goal, hosted-only Jev boundary, local Qwen separation, production fail-closed boundary, synchronized repository state, and remaining open gates.",
+      "summary": "Current BTC goal completion audit with open Linux isolation and prospective calibration gates.",
       "tags": [
         "evidence",
         "btc",
@@ -67921,8 +67921,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T23:23:56.204Z",
-    "gitCommitHash": "6d7396cce996ef45e8545299f3ee61933b3c2a58"
+    "analyzedAt": "2026-12-02T23:33:11.894Z",
+    "gitCommitHash": "4a7d46e2bf28e8c4ad533b4d786ed255595117b5"
   },
   "layers": [
     {
