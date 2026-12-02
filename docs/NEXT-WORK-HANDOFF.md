@@ -5,8 +5,8 @@ source commit `099d702`; their synchronized evidence is in
 [`btc-ci-security-package-2026-12-03.json`](evidence/btc-ci-security-package-2026-12-03.json),
 [`btc-ci-release-evidence-2026-12-03-099d702.json`](evidence/btc-ci-release-evidence-2026-12-03-099d702.json),
 and [`btc-local-assessor-linux-ci-2026-12-03-46957282357.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json).
-The current local branch contains the follow-up audit checkpoint; its
-official graph reconciliation is finalized before the branch is pushed.
+The current `main` branch contains the synchronized audit and graph
+checkpoint; the working tree and remote are kept aligned.
 The latest
 bounded hosted Jev probe is recorded in
 [`jev-connectivity-2026-12-03.json`](evidence/jev-connectivity-2026-12-03.json):
