@@ -6232,6 +6232,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "b2a3b878acfd9dd0d92063acc416546fc5e6f94057f8a03e7d0ab3a7516902cd",
+  "contentDigest": "b985d34aa425a67bd0269fb5e7d102e622661d3cf627b9b3fca634fbbc0d1be8",
   "filesScanned": 740
 }
