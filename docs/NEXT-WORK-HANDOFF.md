@@ -1717,3 +1717,12 @@ reported unavailable UID mapping. Owner-target Linux isolation and prospective
 UTC-bounded BTC calibration remain open. Hosted Jev stays synthetic-connectivity
 only, Qwen stays separate from Jev, BTC/MiniRAG context stays local, and
 production stays paper-only and fail-closed.
+# Current collaborator checkpoint — 2026-12-02 — latest CI/security/package completion
+
+CI run `46781295914` for the current graph commit `05ab345ee448d1cb0361c33df65d41fbe08c1922` completed successfully across offline tests, target-native U6.4 Windows/Linux hardening, container build, dashboard packaging, release contract, and U7 release catalog. DevSecOps run `46781295835` and Security/package run `46781295898` also passed.
+
+The hosted Linux isolation artifact is [`btc-local-assessor-linux-ci-2026-12-02-46781295914.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json). It remains `unavailable` because the hosted `ubuntu26` runner denied unprivileged user-namespace UID mapping. Hosted CI is limited capability evidence and does not establish owner-target Linux isolation. The owner decision remains to keep the Linux gate open and use hosted CI only as bounded evidence.
+
+The goal remains active: authentic local Jev is closed-as-unavailable under the contacted TypeSafe offering, prospective BTC packet calibration lacks a defensible UTC error bound, and production remains paper-only and fail-closed. Keep hosted Jev synthetic-connectivity-only, Qwen explicitly separate from Jev, BTC packets and MiniRAG context local, and BTC packet egress disabled.
+
+## Current collaborator checkpoint — 2026-12-02 — production fail-closed probe on current main

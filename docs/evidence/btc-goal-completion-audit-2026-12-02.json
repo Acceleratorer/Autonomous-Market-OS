@@ -57,9 +57,10 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json"
       ],
-      "reason": "current owner workstation still has no Linux target; CI run 46770235483 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
+      "reason": "current owner workstation still has no Linux target; CI run 46781295914 also reports isolation unavailable because unprivileged user-namespace UID mapping is denied; hosted CI is not owner-target proof",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
@@ -134,12 +135,12 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46777002739",
-        "latest_ci_head_sha": "6af8b7fb6b9b2cedaf95e37eabeeea9da39b0b40",
+        "latest_ci_run": "46781295914",
+        "latest_ci_head_sha": "05ab345ee448d1cb0361c33df65d41fbe08c1922",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46777002747",
-        "latest_security_package_run": "46777002809",
+        "latest_devsecops_run": "46781295835",
+        "latest_security_package_run": "46781295898",
         "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json"
       }
     }
@@ -154,5 +155,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46777002739, DevSecOps 46777002747, and Security/package 46777002809 all pass; production remains fail-closed."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. CI run 46781295914, DevSecOps 46781295835, and Security/package 46781295898 all pass; production remains fail-closed."
 }

@@ -1,3 +1,9 @@
+# 2026-12-02 — Latest CI, DevSecOps, and security/package completion
+
+- CI run `46781295914` for graph commit `05ab345ee448d1cb0361c33df65d41fbe08c1922` passed all seven jobs: offline tests, target-native U6.4 Windows/Linux hardening, container build, dashboard packaging, release contract, and U7 release catalog.
+- DevSecOps run `46781295835` and Security/package run `46781295898` also passed. The redacted hosted Linux isolation artifact is `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json`.
+- The hosted Linux smoke remains `unavailable` because `unshare` could not write `/proc/self/uid_map` (`Operation not permitted`) on `ubuntu26`. This is limited hosted capability evidence, not owner-target Linux proof. Keep Linux owner-target isolation and prospective UTC-bounded BTC calibration open; authentic local Jev remains closed-as-unavailable, hosted Jev remains synthetic-connectivity-only, Qwen remains separate, and production remains paper-only/fail-closed.
+
 # 2026-12-02 — Current CI run completion
 
 - CI run `46716706236` for commit `a4dc2d9274d970db9a78b1712a16379ce1de19cd` completed successfully across offline tests, U6.4 target-native Windows/Linux hardening, container build, read-only dashboard packaging, and U7 release catalog.
