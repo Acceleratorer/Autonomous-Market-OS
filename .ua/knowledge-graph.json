@@ -40501,21 +40501,6 @@
       "complexity": "simple"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-03.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Requirement-level audit for the BTC math-first Market OS goal, hosted-only Jev boundary, local Qwen separation, production fail-closed boundary, synchronized repository state, and remaining open gates.",
-      "tags": [
-        "evidence",
-        "btc",
-        "goal-audit",
-        "jev-boundary",
-        "production-gate"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40571,6 +40556,21 @@
       ],
       "complexity": "moderate",
       "filePath": "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-03.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "summary": "Requirement-level audit for the BTC math-first Market OS goal, hosted-only Jev boundary, local Qwen separation, production fail-closed boundary, synchronized repository state, and remaining open gates.",
+      "tags": [
+        "evidence",
+        "btc",
+        "goal-audit",
+        "jev-boundary",
+        "production-gate"
+      ],
+      "complexity": "complex"
     }
   ],
   "edges": [
@@ -67921,8 +67921,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T23:15:26.823Z",
-    "gitCommitHash": "ff0b35fe6595d436c4d9cac81c456473b51e3294"
+    "analyzedAt": "2026-12-02T23:23:56.204Z",
+    "gitCommitHash": "6d7396cce996ef45e8545299f3ee61933b3c2a58"
   },
   "layers": [
     {
