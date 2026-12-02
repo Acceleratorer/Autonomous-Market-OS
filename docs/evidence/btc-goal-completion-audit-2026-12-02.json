@@ -127,7 +127,10 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
         "docs/evidence/btc-ci-release-evidence-2026-12-02-dd2aca6.json",
         "docs/evidence/btc-ci-security-package-2026-12-02-dd2aca6.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json"
       ],
       "observed": {
         "synchronization_check": "Terminal CI, DevSecOps, and Security/package evidence for the current synchronized main SHA is recorded locally; the hosted Linux isolation result remains unavailable and owner-target isolation is not claimed.",
@@ -156,14 +159,14 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46925942527",
-        "latest_ci_head_sha": "dd2aca6555e6cd1e99ce5fc4f28d6ba384d047e0",
+        "latest_ci_run": "46936245860",
+        "latest_ci_head_sha": "6220f90412eb0d9ddc5df31f79d883c76495b20c",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46925942447",
-        "latest_security_package_run": "46925942440",
+        "latest_devsecops_run": "46936246091",
+        "latest_security_package_run": "46936246146",
         "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
-        "latest_terminal_runs": "CI 46925942527, DevSecOps 46925942447, Security/package 46925942440 all succeeded for dd2aca6555e6cd1e99ce5fc4f28d6ba384d047e0"
+        "latest_terminal_runs": "CI 46936245860, DevSecOps 46936246091, Security/package 46936246146 all succeeded for 6220f90412eb0d9ddc5df31f79d883c76495b20c"
       }
     }
   ],
@@ -177,5 +180,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. The synchronized graph covers 778 files, 2434 nodes, and 3818 edges; hosted Linux isolation remains unavailable and prospective calibration remains open."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. The synchronized graph covers 781 files, 2437 nodes, and 3818 edges; hosted Linux isolation remains unavailable and prospective calibration remains open."
 }

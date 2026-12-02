@@ -1,0 +1,12 @@
+{
+  "schema":"market-os.btc-ci-security-package.v1",
+  "recorded_at":"2026-12-02T18:27:23Z",
+  "head_sha":"6220f90412eb0d9ddc5df31f79d883c76495b20c",
+  "runs":[
+    {"run_id":"46936245860","workflow":"CI","conclusion":"success","jobs":["offline-tests","u6-4-release-hardening (linux-x64, ubuntu-latest, btc-assessor-python-runtime-linux-x64.tar.gz)","u6-4-release-hardening (windows-x64, windows-latest, btc-assessor-python-runtime-windows-x64.zip)","u6-4-release-contract","container-build","package-readonly-dashboard","u7-release-catalog"],"linux_isolation_evidence":"docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json"},
+    {"run_id":"46936246091","workflow":"DevSecOps","conclusion":"success","jobs":["Generate source SBOM","Trivy filesystem and IaC scan","CodeQL (python)","IaC validation","CodeQL (javascript-typescript)"]},
+    {"run_id":"46936246146","workflow":"Security and package checks","conclusion":"success","jobs":["checks"]}
+  ],
+  "boundary":{"paper_only":true,"btc_packet_egress":false,"hosted_jev_connectivity_only":true,"qwen_is_jev":false,"owner_target_linux_isolation":"unverified"},
+  "interpretation":"All terminal CI, DevSecOps, and security/package jobs passed for 6220f90. Hosted Linux isolation is unavailable and remains limited capability evidence; it does not close owner-target isolation or production readiness."
+}

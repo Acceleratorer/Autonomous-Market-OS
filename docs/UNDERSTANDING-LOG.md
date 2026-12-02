@@ -3332,3 +3332,10 @@ does not authorize a connection; it requires separate date-bound approval.
   `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-468035.json`.
 - Hosted CI remains limited capability evidence; owner-target Linux isolation,
   GPU access, and hard resource enforcement stay open.
+
+## 2026-12-02 — Terminal CI/security/package completion for graph commit 6220f90
+
+- CI `46936245860`, DevSecOps `46936246091`, and Security/package `46936246146` completed successfully for `6220f90412eb0d9ddc5df31f79d883c76495b20c`.
+- CI passed offline tests, Windows/Linux U6.4 hardening, container build, read-only dashboard packaging, release contract, and U7 release catalog.
+- Hosted Linux isolation artifact: `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json`; it remains `status=unavailable` because unprivileged UID mapping was denied by `ubuntu26`.
+- Linux owner-target isolation and prospective UTC-bounded BTC packet calibration remain open. Authentic local Jev remains closed-as-unavailable; hosted Jev is synthetic-connectivity-only; Qwen is separate; packet egress is disabled; production remains paper-only/fail-closed.

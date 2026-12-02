@@ -1852,3 +1852,9 @@ Operation not permitted`). The redacted record is
 This is bounded hosted capability evidence only; it does not verify isolation,
 GPU access, or resource enforcement on the owner's Linux target. Keep the Linux
 gate open and production fail-closed.
+
+## Current collaborator checkpoint — 2026-12-02 — terminal CI/security/package completion for graph commit 6220f90
+
+CI `46936245860`, DevSecOps `46936246091`, and Security/package `46936246146` all completed successfully for graph commit `6220f90412eb0d9ddc5df31f79d883c76495b20c`. CI passed offline tests, Windows/Linux U6.4 hardening, container build, read-only dashboard packaging, release contract, and U7 release catalog. DevSecOps passed SBOM, CodeQL, IaC validation, and Trivy; Security/package checks passed.
+
+The new hosted Linux isolation artifact is [`btc-local-assessor-linux-ci-2026-12-02-6220f90.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json); it reports `status=unavailable` because `unshare` could not write `/proc/self/uid_map` on the hosted `ubuntu26` runner. Hosted CI remains bounded capability evidence and does not close owner-target Linux isolation. Authentic local Jev remains closed-as-unavailable; hosted Jev remains synthetic-connectivity-only; Qwen remains separate; BTC packet egress remains disabled; production remains paper-only and fail-closed.
