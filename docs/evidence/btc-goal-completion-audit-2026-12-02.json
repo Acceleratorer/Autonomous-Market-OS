@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-02T15:15:31Z",
+  "recorded_at": "2026-12-03T00:00:00Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -65,7 +65,8 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
         "docs/evidence/btc-gate-recheck-2026-12-02.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json"
       ],
       "reason": "current read-only recheck confirms WSL is not installed, Docker/Podman/QEMU are missing, and the Linux wrapper is unverified on Windows",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
@@ -123,15 +124,18 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
         "docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json",
         "docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json"
       ],
       "observed": {
         "synchronization_check": "Terminal CI, DevSecOps, and Security/package evidence for the current synchronized main SHA is recorded locally; the hosted Linux isolation result remains unavailable and owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "clean after evidence/docs/graph checkpoint commit and push",
+        "working_tree": "clean after the dd2aca6 evidence/docs/graph checkpoint commit and push",
         "graph_checkpoint": ".ua/meta.json (incremental PARTIAL_UPDATE finalized with symbol validation passed)",
-        "graph_files": 775,
-        "graph_nodes": 2431,
+        "graph_files": 778,
+        "graph_nodes": 2434,
         "graph_edges": 3818,
         "full_suite": {
           "passed": 756,
@@ -152,14 +156,14 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46909055996",
-        "latest_ci_head_sha": "894e9116cf20288605741bd5cebc9556acd4a78f",
+        "latest_ci_run": "46925942527",
+        "latest_ci_head_sha": "dd2aca6555e6cd1e99ce5fc4f28d6ba384d047e0",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46909055560",
-        "latest_security_package_run": "46909055532",
+        "latest_devsecops_run": "46925942447",
+        "latest_security_package_run": "46925942440",
         "latest_probe": "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
-        "latest_terminal_runs": "CI 46909055996, DevSecOps 46909055560, Security/package 46909055532 all succeeded for 894e9116cf20288605741bd5cebc9556acd4a78f"
+        "latest_terminal_runs": "CI 46925942527, DevSecOps 46925942447, Security/package 46925942440 all succeeded for dd2aca6555e6cd1e99ce5fc4f28d6ba384d047e0"
       }
     }
   ],
@@ -173,5 +177,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. The synchronized graph now covers 775 files, 2431 nodes, and 3818 edges; hosted Linux isolation remains unavailable and prospective calibration remains open."
+  "next_action": "Obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode. The synchronized graph covers 778 files, 2434 nodes, and 3818 edges; hosted Linux isolation remains unavailable and prospective calibration remains open."
 }

@@ -1,0 +1,125 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-02T16:45:43Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "dd2aca6555e6cd1e99ce5fc4f28d6ba384d047e0",
+  "runs": {
+    "ci": {
+      "run_id": "46925942527",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46925942527"
+    },
+    "devsecops": {
+      "run_id": "46925942447",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46925942447"
+    },
+    "security_package": {
+      "run_id": "46925942440",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46925942440"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "15629429152",
+      "name": "market-os-btc-assessor-linux-isolation",
+      "sha256": "c1ed131fd4eb9de218b9636c94b16e173d3c654b1eae28f365a1b35b55833c7e",
+      "size_bytes": 430,
+      "status": "unavailable",
+      "reason": "host runner denied unprivileged user-namespace UID mapping"
+    },
+    {
+      "id": "15631318685",
+      "name": "market-os-btc-assessor-runtime-linux-x64",
+      "sha256": "87edf3e0bb0444427acfa4ea770f82501fe3b5bf756f9024c791d4a0f98b0516",
+      "size_bytes": 179754834
+    },
+    {
+      "id": "15629099906",
+      "name": "market-os-btc-assessor-runtime-windows-x64",
+      "sha256": "2e3a17f85bce4e8ac5abf0e7f884d82674974a496f2bc5c24affee7ee0e21758",
+      "size_bytes": 57958972
+    },
+    {
+      "id": "15632378062",
+      "name": "market-os-u7-release-catalog",
+      "sha256": "2a702167bc18a0b6dcb6fbb98b308abb2289350ed8180ed34515a593262ed5b4",
+      "size_bytes": 4993
+    },
+    {
+      "id": "15629219701",
+      "name": "market-os-u8-c-permanent-paper-only",
+      "sha256": "0ca44980179882967bc26d13bd0e1fdd2391e3e2a22c92718ed54e6eb7be6eb5",
+      "size_bytes": 2695
+    },
+    {
+      "id": "15628829930",
+      "name": "market-os-u8-a-live-readiness-decision",
+      "sha256": "6b126c1c2c884543209dc544a02b75551867673dd19dc165e948718f0cc9a4e4",
+      "size_bytes": 3550
+    },
+    {
+      "id": "15628689979",
+      "name": "market-os-u8-b-local-operational-readiness",
+      "sha256": "696cfbcf7b20755dc5cd7c81b81245e3b6c0c1dbac6c1491a05340ea651123a5",
+      "size_bytes": 2935
+    },
+    {
+      "id": "15629624110",
+      "name": "market-os-u7-n-unified-evidence-register",
+      "sha256": "2aef1311cf9f714cbbc985198c08a1b023cdec0a6397985ef66a1a3205bbe1e5",
+      "size_bytes": 1877
+    },
+    {
+      "id": "15628939590",
+      "name": "market-os-u7-i-local-evidence-pack",
+      "sha256": "326bf6b992e4e0b2275015e59d13b6412c44c637309496496ef887f2aa02b3e9",
+      "size_bytes": 2349
+    },
+    {
+      "id": "15628919818",
+      "name": "market-os-u7-h-synthetic-session",
+      "sha256": "6bd497d82afe7396b881d234315eed0d3f31aa0df5d1577e62c50f0c07c7c26c",
+      "size_bytes": 7085
+    },
+    {
+      "id": "15628654877",
+      "name": "market-os-u7-g-quality-benchmark",
+      "sha256": "1d9a3dd7ab43d9721dea478939afae967ccf7c731588df0904b4f0a53225708e",
+      "size_bytes": 11930
+    },
+    {
+      "id": "15631490129",
+      "name": "market-os-u7-o-evidence-catalog",
+      "sha256": "de1b0e2519309b52407d6bd88c3ab8a6f0856a79f9494a84b473703378eb1317",
+      "size_bytes": 2936
+    },
+    {
+      "id": "15633440154",
+      "name": "market-os-u6-4-windows-x64",
+      "sha256": "efa5f075a7a01de9747b3c2b3601ada7865e28c9e14d0d48c57038b400c5acb7",
+      "size_bytes": 726319483
+    },
+    {
+      "id": "15632652037",
+      "name": "market-os-u6-4-linux-x64",
+      "sha256": "d05281cbbea59669938655ac533912d7ce49025a5a21970fd53054f4a790920d",
+      "size_bytes": 919785022
+    }
+  ],
+  "runner": {
+    "linux_image": "ubuntu26",
+    "linux_image_version": "20261122.9.1",
+    "linux_arch": "X64",
+    "windows_runner": "windows-latest"
+  },
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "All terminal CI, DevSecOps, and security/package jobs passed for dd2aca6. Target-native Windows/Linux release evidence, runtime archives, U7/U8 packs, signatures, and read-only paper-only boundaries were produced. Hosted Linux isolation is unavailable and remains limited capability evidence; it does not close owner-target Linux isolation or production readiness."
+}

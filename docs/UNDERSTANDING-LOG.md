@@ -1,3 +1,10 @@
+# 2026-12-03 — Terminal CI/security/package completion for dd2aca6
+
+- CI `46925942527`, DevSecOps `46925942447`, and Security/package `46925942440` passed for the graph checkpoint `dd2aca6`.
+- CI covered offline tests, target-native Windows/Linux hardening, runtime packaging, container/dashboard packaging, release contract, and U7 catalog.
+- Added the redacted dd2aca6 release, security, and hosted Linux isolation records under `docs/evidence/`.
+- The Understand graph is synchronized at 778 files, 2,434 nodes, and 3,818 edges. Hosted Linux isolation remains unavailable; hosted Jev is synthetic-connectivity-only, Qwen is separate, packet egress is disabled, production is paper-only/fail-closed, and Linux/prospective-calibration gates remain open.
+
 # 2026-12-02 — Terminal CI/security/package completion for 894e911
 
 - CI `46909055996`, DevSecOps `46909055560`, and Security/package `46909055532` all passed for the current main SHA.
