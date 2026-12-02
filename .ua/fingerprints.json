@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "0715a7a0a76865d17e843befd7fc4d3c18f29578",
-  "generatedAt": "2026-12-02T21:47:28.869Z",
+  "gitCommitHash": "b96a4edf7147ae0727a964dac3e2722589472839",
+  "generatedAt": "2026-12-02T21:48:45.364Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -42728,7 +42728,7 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-03.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "contentHash": "7aa27efe18ea1e8f0ba759a8954f975cac5eefbb3f9385b1393846ccb9eda2ac",
+      "contentHash": "5f6da6d13fd3d36d5828e21fa54c0a0f8e939a516c0fead8cbf9776b3a00bb5a",
       "functions": [],
       "classes": [],
       "imports": [],
