@@ -2136,6 +2136,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "language": "json",
+      "sizeLines": 189,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
       "language": "json",
       "sizeLines": 36,
@@ -2577,6 +2583,12 @@
       "path": "docs/evidence/jev-connectivity-2026-12-02.json",
       "language": "json",
       "sizeLines": 86,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/jev-connectivity-2026-12-03.json",
+      "language": "json",
+      "sizeLines": 88,
       "fileCategory": "config"
     },
     {
@@ -4752,7 +4764,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 787,
+  "totalFiles": 789,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5247,6 +5259,7 @@
     "docs/evidence/btc-gate-recheck-2026-12-02.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-01.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": [],
+    "docs/evidence/btc-goal-completion-audit-2026-12-03.json": [],
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": [],
     "docs/evidence/btc-local-artifact-integrity-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json": [],
@@ -5321,6 +5334,7 @@
     "docs/evidence/directadmin-static-preview.json": [],
     "docs/evidence/jev-connectivity-2026-12-02-rerun.json": [],
     "docs/evidence/jev-connectivity-2026-12-02.json": [],
+    "docs/evidence/jev-connectivity-2026-12-03.json": [],
     "docs/evidence/jev-connectivity-reauthorized-2026-11-19.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-27.json": [],
     "docs/evidence/jev-hosted-synthetic-connectivity-2026-11-28.json": [],
@@ -6183,6 +6197,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "d0e169b0ad7669a94bf8e60f250da63257d3610e976baa638fee1a37038a2e0d",
+  "contentDigest": "e157ecfd0afb2179b756b86e66b1b589128fdac53c8ee86353ada056af5a89ed",
   "filesScanned": 740
 }

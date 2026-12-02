@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "4c3f48d94f8e58b5abfb86c8d4b7dbc4942b24a4",
-  "generatedAt": "2026-12-02T19:01:12.415Z",
+  "gitCommitHash": "105f51dc21645ca4e935757fe9538fe5d7fd8891",
+  "generatedAt": "2026-12-02T19:53:17.735Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -42724,6 +42724,26 @@
       "imports": [],
       "exports": [],
       "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-goal-completion-audit-2026-12-03.json": {
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "contentHash": "12c96ec94d44a1282748bfce962dcce709818101c0069363284d3466c2f5b0ae",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 190,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/jev-connectivity-2026-12-03.json": {
+      "filePath": "docs/evidence/jev-connectivity-2026-12-03.json",
+      "contentHash": "b9ef247786d229d969130b985f133a3977f6a128bb7061f0495031447e738636",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 89,
       "hasStructuralAnalysis": false
     }
   }
