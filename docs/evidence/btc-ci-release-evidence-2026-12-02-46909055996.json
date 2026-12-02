@@ -1,0 +1,28 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-02T15:15:31Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "894e9116cf20288605741bd5cebc9556acd4a78f",
+  "runs": {
+    "ci": {"run_id": "46909055996", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46909055996"},
+    "devsecops": {"run_id": "46909055560", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46909055560"},
+    "security_package": {"run_id": "46909055532", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46909055532"}
+  },
+  "artifacts": [
+    {"id": "15619620544", "name": "market-os-btc-assessor-linux-isolation", "sha256": "fa671035b28bc792917e629ad9cf8789e2d36495def7025b1e80531f450925bd", "size_bytes": 430, "status": "unavailable", "reason": "host runner denied unprivileged user-namespace UID mapping"},
+    {"id": "15621050556", "name": "market-os-btc-assessor-runtime-linux-x64", "sha256": "956700dc53569f05144cbee64811d6d92c6cafa8f5ddcc52594631f2e0227f57", "size_bytes": 179740999},
+    {"id": "15620940358", "name": "market-os-btc-assessor-runtime-windows-x64", "sha256": "118855b44bbb6908947b93cb0edf735656b21d8adbc8fe3f51aee53fdba6e258", "size_bytes": 57958855},
+    {"id": "15623830346", "name": "market-os-u7-release-catalog", "sha256": "157d3b27fb7ff93aea103e3f103990dc5c962d0180e0bc59f53cbf725808f386", "size_bytes": 4989},
+    {"id": "15618229962", "name": "market-os-u8-c-permanent-paper-only", "sha256": "818d96e9491d2efc2c9557306ec9d53e5e1540dfa229f8f5e2d4f76083672f11", "size_bytes": 2695},
+    {"id": "15620800119", "name": "market-os-u8-a-live-readiness-decision", "sha256": "99c3acdf40f96db28470d1d0470b356f2f6efe5cec916eef6b211642275771b1", "size_bytes": 3550},
+    {"id": "15621285497", "name": "market-os-u8-b-local-operational-readiness", "sha256": "612b6d04ff73ad195755ee39b72c5b8ff1fb7f3dcb0c0352d19b669d9b09b6bb", "size_bytes": 2935},
+    {"id": "15621445280", "name": "market-os-u7-n-unified-evidence-register", "sha256": "f1380d1e65ee5ec502dbfb9ae39ef7e4fcd6c1d28f091924327f1184b58f6be3", "size_bytes": 1877},
+    {"id": "15621400389", "name": "market-os-u7-i-local-evidence-pack", "sha256": "cd6abe57e6136a3e0890266a655ad5a61a704fa06e0847bf3308972b5c843aef", "size_bytes": 2349},
+    {"id": "15621500196", "name": "market-os-u7-h-synthetic-session", "sha256": "3df9b02deb4c1614b0c52c7230916f528d27a9fbfadc8400ae0cbb38fab4f0f6", "size_bytes": 7085},
+    {"id": "15618459414", "name": "market-os-u7-g-quality-benchmark", "sha256": "82e9bd4dccebaf837d7135bf9ad54ff6301da6657ad7a899ccd8d91696a8daab", "size_bytes": 11920},
+    {"id": "15618179891", "name": "market-os-u7-o-evidence-catalog", "sha256": "17e88149feb487e3c4bf4907daef3dcc623d711cf5f716757008c42df664f375", "size_bytes": 2936}
+  ],
+  "runner": {"linux_image": "ubuntu26", "linux_image_version": "20261122.9.1", "linux_arch": "X64", "windows_runner": "windows-latest"},
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "All terminal CI, DevSecOps, and security/package jobs passed for 894e9116. Target-native Windows/Linux release evidence, runtime archives, U7/U8 packs, signatures, and read-only paper-only boundaries were produced. Hosted Linux isolation is unavailable and is limited capability evidence; it does not close owner-target Linux isolation or production readiness."
+}

@@ -1,3 +1,10 @@
+# 2026-12-02 — Terminal CI/security/package completion for 894e911
+
+- CI `46909055996`, DevSecOps `46909055560`, and Security/package `46909055532` all passed for the current main SHA.
+- CI completed offline tests, target-native Windows/Linux U6.4 hardening, runtime packaging, container/dashboard packaging, release contract, and U7 cross-target release catalog; the catalog and drift audit passed.
+- Added `docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json`, `docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json`, and `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json`.
+- Hosted Linux isolation remains `unavailable` because unprivileged user-namespace UID mapping was denied on `ubuntu26`; this remains capability evidence only. Hosted Jev stays synthetic-connectivity-only, Qwen stays separate, packet egress stays disabled, production stays paper-only/fail-closed, and Linux/prospective-calibration gates remain open.
+
 # 2026-12-02 — Understand incremental refresh finalized
 
 The docs and evidence refresh was incorporated into the Understand graph with

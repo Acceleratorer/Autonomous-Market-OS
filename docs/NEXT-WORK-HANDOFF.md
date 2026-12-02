@@ -1,3 +1,11 @@
+# 2026-12-02 — Terminal CI/security/package completion for graph commit 894e911
+
+CI `46909055996`, DevSecOps `46909055560`, and Security/package `46909055532` all completed successfully for `894e9116cf20288605741bd5cebc9556acd4a78f`. CI covered offline tests, target-native Windows/Linux U6.4 hardening, embedded CPython runtime verification, container build, read-only dashboard packaging, release contract, and U7 cross-target release catalog. The release catalog and drift audit passed with signed Windows/Linux artifacts and consistent paper-only, loopback-only, read-only boundaries.
+
+The redacted records are [`btc-ci-release-evidence-2026-12-02-46909055996.json`](evidence/btc-ci-release-evidence-2026-12-02-46909055996.json), [`btc-ci-security-package-2026-12-02-46909055996.json`](evidence/btc-ci-security-package-2026-12-02-46909055996.json), and [`btc-local-assessor-linux-ci-2026-12-02-46909055996.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json). The hosted Linux smoke remains `unavailable` because the `ubuntu26` runner denied unprivileged user-namespace UID mapping; its digest was verified through the GitHub API and a local ZIP hash. This is bounded hosted capability evidence and does not close owner-target Linux isolation.
+
+The goal remains active: authentic local Jev is closed-as-unavailable, hosted Jev is synthetic-connectivity-only, Qwen is not Jev, BTC packet egress is disabled, production is paper-only/fail-closed, and owner-target Linux isolation plus prospective UTC-bounded calibration remain open.
+
 # 2026-12-02 — Understand incremental refresh finalized
 
 The docs and evidence refresh was incorporated into the Understand graph with
