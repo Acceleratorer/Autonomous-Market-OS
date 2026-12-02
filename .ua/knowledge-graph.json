@@ -40381,37 +40381,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Provides the current BTC math/probability-first handoff, hosted Jev boundary, local runtime and isolation status, open gates, evidence references, and next actions.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc-evidence",
-        "jev",
-        "runtime-status",
-        "collaboration"
-      ],
-      "complexity": "complex"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Records Understand graph refreshes, source and evidence checkpoints, validation results, and the remaining Linux isolation and prospective calibration gates.",
-      "tags": [
-        "documentation",
-        "understand",
-        "knowledge-graph",
-        "evidence",
-        "btc"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
       "type": "config",
       "name": "btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
@@ -40472,21 +40441,6 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-03.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Records the current BTC math and probability system gate audit, including hosted Jev connectivity evidence, production fail-closed status, and the two remaining owner-target requirements.",
-      "tags": [
-        "evidence",
-        "btc",
-        "gate-audit",
-        "paper-only",
-        "verification"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "config:docs/evidence/jev-connectivity-2026-12-03.json",
       "type": "config",
       "name": "jev-connectivity-2026-12-03.json",
@@ -40500,6 +40454,96 @@
         "paper-only"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-03-099d702.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json",
+      "summary": "Redacted release evidence for the 099d702 CI, DevSecOps, and security/package workflows, including target artifacts and the hosted Linux isolation limitation.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "ci-cd",
+        "release",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-03.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-03.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-03.json",
+      "summary": "Terminal workflow record for the current commit, documenting successful CI, DevSecOps, and security/package jobs while preserving the hosted-only Linux isolation boundary.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "ci-cd",
+        "security",
+        "boundary"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
+      "summary": "Hosted Linux assessor smoke evidence for CI run 46957282357, recording unavailable user namespace UID mapping and preserving the owner-target isolation gate.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "linux",
+        "isolation",
+        "ci-cd"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI and graph checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only operation, and open Linux isolation and prospective UTC calibration gates.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "evidence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-03.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "summary": "Requirement-level audit for the BTC math-first Market OS goal, hosted-only Jev boundary, local Qwen separation, production fail-closed boundary, synchronized repository state, and remaining open gates.",
+      "tags": [
+        "evidence",
+        "btc",
+        "goal-audit",
+        "jev-boundary",
+        "production-gate"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local Qwen runtime checks, CI isolation evidence, and graph refresh decisions.",
+      "tags": [
+        "documentation",
+        "understand",
+        "btc",
+        "jev",
+        "evidence"
+      ],
+      "complexity": "complex"
     }
   ],
   "edges": [
@@ -67850,8 +67894,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T19:53:17.607Z",
-    "gitCommitHash": "105f51dc21645ca4e935757fe9538fe5d7fd8891"
+    "analyzedAt": "2026-12-02T21:45:14.689Z",
+    "gitCommitHash": "207291c3ab91b07e9572578449d992211b3d1a08"
   },
   "layers": [
     {
@@ -68489,7 +68533,10 @@
         "config:docs/evidence/btc-ci-security-package-2026-12-02-7ebf9d3.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json",
         "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-        "config:docs/evidence/jev-connectivity-2026-12-03.json"
+        "config:docs/evidence/jev-connectivity-2026-12-03.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-03.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json"
       ]
     },
     {
