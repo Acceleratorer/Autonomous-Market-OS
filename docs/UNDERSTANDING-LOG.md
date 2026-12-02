@@ -1,3 +1,21 @@
+# 2026-12-02 — CI release and security evidence synchronized
+
+- Current `main` commit `54b3fae6d503e5d6b1d545cc8c8bb9cfdd43e240` passed CI
+  `46896977229`, DevSecOps `46896977939`, and Security/package `46896977242`.
+- CI passed offline tests, target-native Windows/Linux U6.4 hardening, pinned
+  assessor runtime packaging, container/dashboard packaging, release contract,
+  and U7 release catalog. DevSecOps passed CodeQL, IaC, Trivy, and SBOM checks.
+- Added the redacted release register
+  `docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json` and the
+  hosted Linux isolation record
+  `docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json`.
+  The Linux smoke is `unavailable` because the hosted runner denied
+  unprivileged user-namespace UID mapping; this is limited hosted evidence and
+  does not close owner-target Linux isolation.
+- Hosted Jev remains synthetic connectivity only, Qwen remains separate, BTC
+  packet egress remains disabled, production remains paper-only/fail-closed,
+  and Linux/prospective-calibration gates remain open.
+
 # 2026-12-02 — Pinned Windows assessor health and Jev probe rerun
 
 - Re-ran the local assessor health command under the exact pinned CPython

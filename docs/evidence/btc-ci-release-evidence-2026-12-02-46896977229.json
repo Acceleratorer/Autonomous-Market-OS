@@ -1,0 +1,20 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-02T14:10:59Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "54b3fae6d503e5d6b1d545cc8c8bb9cfdd43e240",
+  "runs": {
+    "ci": {"run_id": "46896977229", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46896977229"},
+    "devsecops": {"run_id": "46896977939", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46896977939"},
+    "security_package": {"run_id": "46896977242", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46896977242"}
+  },
+  "artifacts": [
+    {"id": "15614765175", "name": "market-os-btc-assessor-linux-isolation", "sha256": "099f56cde7dfa518fb4a04a3c75d9f0637f60182a36a324e2d996830e4a6b506", "status": "unavailable", "reason": "host runner denied unprivileged user-namespace UID mapping"},
+    {"id": "15612716625", "name": "market-os-btc-assessor-runtime-linux-x64", "sha256": "6380dc937939ae3767d69f92592efd0b236e9bfde37c66004f087758bcce0a02"},
+    {"id": "15614895803", "name": "market-os-btc-assessor-runtime-windows-x64", "sha256": "8e6716a1b6b59f9725ce398becbd6dd90c319073debed4cc18e778924c4369c5"},
+    {"id": "15615643098", "name": "market-os-u7-release-catalog", "sha256": "1e05c39eaab2e2e23fd13738502dceac9d551d3b8b9dee50014e78b6f168f9e0"},
+    {"id": "15615095432", "name": "market-os-u8-c-permanent-paper-only", "sha256": "85fa26cab8645e0d06a374d007dfaa06768551caa04250000892336f94d7f2b3"}
+  ],
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "All terminal CI, DevSecOps, and security/package jobs passed for 54b3fae. Hosted Linux isolation is unavailable and is limited capability evidence; it does not close owner-target Linux isolation or production readiness."
+}

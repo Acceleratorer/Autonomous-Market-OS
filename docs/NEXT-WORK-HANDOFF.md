@@ -1,3 +1,26 @@
+# 2026-12-02 — CI release, DevSecOps, and U7/U8 evidence synchronized
+
+The current `main` commit `54b3fae6d503e5d6b1d545cc8c8bb9cfdd43e240` passed
+CI run `46896977229`, DevSecOps run `46896977939`, and Security/package run
+`46896977242`. CI passed offline tests, Windows/Linux U6.4 hardening, runtime
+packaging, container build, dashboard packaging, release contract, and U7
+release catalog. DevSecOps passed CodeQL, IaC, Trivy, and SBOM checks.
+
+The synchronized release evidence is
+[`btc-ci-release-evidence-2026-12-02-46896977229.json`](evidence/btc-ci-release-evidence-2026-12-02-46896977229.json).
+Its artifact set includes the Linux and Windows assessor runtimes and the U7/U8
+catalog/evidence bundles. The hosted Linux isolation artifact is also recorded
+in [`btc-local-assessor-linux-ci-2026-12-02-46896977229.json`](evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json):
+the runner denied unprivileged user-namespace UID mapping, so the result is
+`unavailable` and remains limited hosted capability evidence. It does not close
+the owner-target Linux gate.
+
+No goal boundary changes: authentic local Jev remains closed-as-unavailable,
+hosted Jev remains synthetic-connectivity-only, Qwen is not Jev, BTC packet
+egress remains disabled, and production remains paper-only/fail-closed. The
+remaining open gates are owner-target Linux isolation and a prospective BTC
+packet with a defensible UTC error bound for B3.1/calibration.
+
 # 2026-12-02 — Pinned Windows assessor health and Jev probe rerun
 
 - Re-ran `btc-paper local-assessor health` with the exact pinned
