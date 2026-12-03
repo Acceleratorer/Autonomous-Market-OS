@@ -1,0 +1,13 @@
+{
+  "schema": "market-os.btc-ci-security-package.v1",
+  "recorded_at": "2026-12-03T13:47:52Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "f24d95607d56e4c066e545fa5db6b217e891fdfb",
+  "runs": [
+    {"run_id": "47115576914", "workflow": "CI", "conclusion": "success"},
+    {"run_id": "47115577051", "workflow": "DevSecOps", "conclusion": "success"},
+    {"run_id": "47115576986", "workflow": "Security and package checks", "conclusion": "success"}
+  ],
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "All three workflows passed for f24d956; hosted Linux isolation remains unavailable due to UID-map denial."
+}

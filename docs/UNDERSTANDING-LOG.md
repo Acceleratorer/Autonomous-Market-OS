@@ -3454,3 +3454,10 @@ investigation is recorded in
 
 
 
+# 2026-12-03 — Current CI/security/package checkpoint for f24d956
+
+- CI `47115576914`, DevSecOps `47115577051`, and Security/package `47115576986` passed for source checkpoint `f24d95607d56e4c066e545fa5db6b217e891fdfb`.
+- U6.4 target-native runtimes/packaging, U7 release catalog, offline tests, security scans, container/dashboard checks, and drift checks passed. Evidence: `btc-ci-release-evidence-2026-12-03-f24d956.json` and `btc-ci-security-package-2026-12-03-f24d956.json`.
+- Hosted Linux isolation remains unavailable on `ubuntu26` image `20261122.9.1` because `/proc/self/uid_map` was denied. Artifact member SHA-256: `e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d`. Owner-target Linux isolation remains unverified.
+- Prospective UTC-bounded BTC calibration remains open because `clock_error_bound_ms` is null. Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed. No PRs are open.
+

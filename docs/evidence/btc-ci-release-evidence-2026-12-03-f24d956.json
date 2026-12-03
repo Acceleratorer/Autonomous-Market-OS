@@ -1,0 +1,21 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-03T13:47:52Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "f24d95607d56e4c066e545fa5db6b217e891fdfb",
+  "runs": {
+    "ci": {"run_id": "47115576914", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47115576914"},
+    "devsecops": {"run_id": "47115577051", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47115577051"},
+    "security_package": {"run_id": "47115576986", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47115576986"}
+  },
+  "artifacts": [
+    {"id": "15726040816", "name": "market-os-btc-assessor-linux-isolation", "sha256": "e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d", "size_bytes": 430, "status": "unavailable", "reason": "host runner denied unprivileged user-namespace UID mapping"},
+    {"id": "15725991677", "name": "market-os-btc-assessor-runtime-windows-x64", "status": "passed"},
+    {"id": "15726387120", "name": "market-os-btc-assessor-runtime-linux-x64", "status": "passed"},
+    {"id": "15727240314", "name": "market-os-u7-k-cli-tool-registry", "status": "passed"},
+    {"id": "15726733492", "name": "market-os-u7-release-catalog", "status": "passed"}
+  ],
+  "runner": {"linux_image": "ubuntu26", "linux_image_version": "20261122.9.1", "linux_arch": "X64", "windows_runner": "windows-latest"},
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "CI, DevSecOps, and Security/package workflows passed for f24d956. Offline tests, target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, container and dashboard checks passed. Hosted Linux isolation remains unavailable because UID mapping was denied; this is limited hosted capability evidence and does not close owner-target Linux isolation."
+}
