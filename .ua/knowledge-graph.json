@@ -40719,7 +40719,7 @@
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC math-first Market OS path, terminal CI evidence, hosted-only Jev boundary, paper-only fail-closed posture, and remaining Linux isolation and UTC calibration gates.",
+      "summary": "Agent-facing handoff for BTC math-first Market OS, terminal CI evidence, hosted-only Jev, paper-only fail-closed posture, and remaining Linux isolation and UTC calibration gates.",
       "tags": [
         "documentation",
         "handoff",
@@ -40734,7 +40734,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity, local Qwen checks, CI/isolation results, clock calibration, and Understand graph checkpoints.",
+      "summary": "Chronological understanding log for BTC evidence, hosted Jev, local Qwen checks, CI/isolation, clock calibration, and graph checkpoints.",
       "tags": [
         "documentation",
         "understand",
@@ -40749,7 +40749,7 @@
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-03.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Current BTC goal completion audit covering Market OS authority, hosted Jev connectivity, local-assessor gates, fail-closed production, synchronization, and remaining open requirements.",
+      "summary": "Current BTC goal completion audit covering Market OS authority, hosted Jev, local-assessor gates, fail-closed production, synchronization, and open requirements.",
       "tags": [
         "evidence",
         "btc",
@@ -68108,8 +68108,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-03T12:10:34.463Z",
-    "gitCommitHash": "b834841c41a7166010b59863904ae0189da29f99"
+    "analyzedAt": "2026-12-03T12:14:04.022Z",
+    "gitCommitHash": "76fe24f8e0d7636f730dbbef87dc20e6b0fa0b8f"
   },
   "layers": [
     {
