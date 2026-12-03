@@ -1,3 +1,10 @@
+# 2026-12-03 — Terminal CI evidence for 3255566
+
+CI `47071008216`, DevSecOps `47071008101`, and Security/package `47071008200` all passed for source checkpoint `3255566fdd57d11b8fb1050e19928b96fdd9509c`. U6.4 Windows/Linux target-native runtime packaging, U7 cross-target release catalog, and same-run drift checks passed. Evidence is in [`btc-ci-release-evidence-2026-12-03-3255566.json`](evidence/btc-ci-release-evidence-2026-12-03-3255566.json) and [`btc-ci-security-package-2026-12-03-3255566.json`](evidence/btc-ci-security-package-2026-12-03-3255566.json).
+
+The hosted Linux assessor smoke remains `unavailable`: `ubuntu26` image `20261129.15.1` denied unprivileged UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`). The downloaded artifact member hash is `16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd`; see [`btc-local-assessor-linux-ci-2026-12-03-3255566.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json). Hosted CI remains limited capability evidence and does not prove owner-target Linux isolation.
+
+The goal audit remains active: authentic local Jev is closed-as-unavailable, hosted Jev is synthetic-connectivity-only, Qwen is not Jev, BTC packet egress is disabled, and production is paper-only/fail-closed. Prospective BTC calibration remains open because `clock_error_bound_ms` is null. Refresh the English Understand graph after this documentation checkpoint, then keep the Linux isolation and UTC calibration gates open.
 # 2026-12-03 — Current checkpoint after terminal CI and gate recheck
 
 CI `47009001097`, DevSecOps `47009001118`, and Security/package `47009001069` all passed for source checkpoint `44fbd095c0dc7c1623a9f5b48910243c4e13c16c`. The full suite reports 754 passed, 10 skipped, and 0 failed. Linux/Windows release hardening and package jobs passed. See [`btc-ci-release-evidence-2026-12-03-44fbd09.json`](evidence/btc-ci-release-evidence-2026-12-03-44fbd09.json) and [`btc-ci-security-package-2026-12-03-44fbd09.json`](evidence/btc-ci-security-package-2026-12-03-44fbd09.json).
@@ -1920,3 +1927,4 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+

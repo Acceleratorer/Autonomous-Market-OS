@@ -1,3 +1,9 @@
+## 2026-12-03 — Terminal CI evidence for 3255566
+
+- CI `47071008216`, DevSecOps `47071008101`, and Security/package `47071008200` passed for `3255566fdd57d11b8fb1050e19928b96fdd9509c`. U6.4 target-native packaging, U7 cross-target catalog, and same-run drift checks passed.
+- The hosted Linux isolation smoke remains unavailable on `ubuntu26` image `20261129.15.1`; `unshare` could not write `/proc/self/uid_map`. Downloaded member SHA-256 is `16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd`; owner-target Linux isolation remains open.
+- Evidence: `docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json`, `docs/evidence/btc-ci-security-package-2026-12-03-3255566.json`, and `docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json`.
+- Prospective UTC-bounded BTC calibration remains open; hosted Jev stays synthetic-connectivity-only, Qwen stays distinct, BTC packet egress remains disabled, and production stays paper-only/fail-closed.
 ## 2026-12-03 — Latest terminal CI and Linux isolation smoke recheck
 
 - CI `47009001097`, DevSecOps `47009001118`, and Security/package `47009001069` passed for source checkpoint `44fbd095c0dc7c1623a9f5b48910243c4e13c16c`; the full suite reports 754 passed, 10 skipped, 0 failed.
@@ -3401,3 +3407,4 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
