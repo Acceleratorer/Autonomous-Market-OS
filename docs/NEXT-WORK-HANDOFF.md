@@ -1981,3 +1981,11 @@ The hosted Linux isolation artifact [`btc-local-assessor-linux-ci-2026-12-03-f24
 
 The prospective UTC-bounded BTC calibration gate also remains open because `clock_error_bound_ms` is null. Authentic local Jev remains closed-as-unavailable; hosted Jev remains synthetic-connectivity-only; Qwen remains separately named; BTC packet egress remains disabled; and production remains paper-only/fail-closed. No PRs are open.
 
+# 2026-12-03 — Current collaborator checkpoint — 86ee232 CI/security/package completion
+
+CI `47123574352`, DevSecOps `47123574570`, and Security/package `47123574475` all completed successfully for source checkpoint `86ee232b4325376e684e18dc475dcda44b9155a0`. Offline tests, target-native BTC assessor runtimes, U6.4 packaging, U7 release catalog, security scans, container/dashboard checks, and same-run drift checks passed. Evidence is [`btc-ci-release-evidence-2026-12-03-86ee232.json`](evidence/btc-ci-release-evidence-2026-12-03-86ee232.json) and [`btc-ci-security-package-2026-12-03-86ee232.json`](evidence/btc-ci-security-package-2026-12-03-86ee232.json).
+
+The hosted Linux isolation artifact [`btc-local-assessor-linux-ci-2026-12-03-86ee232.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-86ee232.json) remains `unavailable`: `ubuntu26` image `20261129.15.1` denied unprivileged UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`). Artifact member SHA-256 is `16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd`. Hosted CI is bounded capability evidence only and does not establish owner-target Linux isolation. Keep that gate open; do not provision WSL, Docker, Podman, or QEMU.
+
+The prospective UTC-bounded BTC calibration gate also remains open because `clock_error_bound_ms` is null. Authentic local Jev remains closed-as-unavailable; hosted Jev remains synthetic-connectivity-only; Qwen remains separately named; BTC packet egress remains disabled; and production remains paper-only/fail-closed. No PRs are open.
+

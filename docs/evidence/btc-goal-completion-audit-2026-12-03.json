@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-03T13:47:52Z",
+  "recorded_at": "2026-12-03T14:20:00Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -74,9 +74,10 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e449af8.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-86ee232.json"
       ],
-      "reason": "Latest hosted Linux smoke on ubuntu26 image 20261122.9.1 remains unavailable because unprivileged user-namespace UID mapping is denied; artifact member SHA-256 e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d. This is limited hosted CI evidence and does not prove owner-target isolation.",
+      "reason": "Latest hosted Linux smoke on ubuntu26 image 20261129.15.1 remains unavailable because unprivileged user-namespace UID mapping is denied; artifact member SHA-256 16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd. This is limited hosted CI evidence and does not prove owner-target isolation.",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
@@ -170,12 +171,15 @@
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e449af8.json",
         "docs/evidence/btc-ci-release-evidence-2026-12-03-f24d956.json",
         "docs/evidence/btc-ci-security-package-2026-12-03-f24d956.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-86ee232.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-86ee232.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-86ee232.json"
       ],
       "observed": {
         "synchronization_check": "CI 47115576914, DevSecOps 47115577051, and Security/package 47115576986 all passed for source checkpoint f24d95607d56e4c066e545fa5db6b217e891fdfb. U6.4 target-native packaging, U7 release catalog, offline tests, security scans, and drift checks passed. Hosted Linux smoke remains unavailable due to UID-map denial; owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "clean and synchronized",
+        "working_tree": "documentation update in progress",
         "graph_checkpoint": "English Understand graph metadata is bound to source/docs checkpoint 641f4590d4a8ec6d6abeb38229f64dd2de895abe and contains 816 analyzed files, 2472 nodes, and 3818 edges; .ua publication is synchronized on main and must be refreshed after future source/docs changes.",
         "graph_files": 816,
         "graph_nodes": 2472,
@@ -200,14 +204,14 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "47115576914",
-        "latest_ci_head_sha": "f24d95607d56e4c066e545fa5db6b217e891fdfb",
+        "latest_ci_run": "47123574352",
+        "latest_ci_head_sha": "86ee232b4325376e684e18dc475dcda44b9155a0",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "47115577051",
-        "latest_security_package_run": "47115576986",
+        "latest_devsecops_run": "47123574570",
+        "latest_security_package_run": "47123574475",
         "latest_probe": "docs/evidence/jev-connectivity-2026-12-03.json",
-        "latest_terminal_runs": "CI 47115576914, DevSecOps 47115577051, and Security/package 47115576986 all succeeded for f24d956; hosted Linux smoke remains unavailable due to UID-map denial.",
+        "latest_terminal_runs": "CI 47123574352, DevSecOps 47123574570, and Security/package 47123574475 all succeeded for 86ee232; hosted Linux smoke remains unavailable due to UID-map denial.",
         "latest_jev_probe": "one valid synthetic hosted Jev request; one request, zero retries, paper-only, replay verified with zero network/provider requests",
         "latest_full_suite_ci_run": "47009001097",
         "latest_full_suite_ci_conclusion": "success"
@@ -224,5 +228,5 @@
     "production_ready": false,
     "production_fail_closed": true
   },
-  "next_action": "Refresh the English Understand graph after the f24d956 CI evidence update, then obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode."
+  "next_action": "Refresh the English Understand graph after the 86ee232 CI evidence update, then obtain an approved Linux target and a prospective packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode."
 }
