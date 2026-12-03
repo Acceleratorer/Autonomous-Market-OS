@@ -1,3 +1,9 @@
+## 2026-12-03 — Understand graph synchronized at a9b8b15
+
+- Official incremental Understand flow completed for six changed docs/evidence files; symbol validation passed.
+- Graph counts: 804 analyzed files, 2,460 nodes, 3,818 edges. `.ua/meta.json`, `.ua/fingerprints.json`, `.ua/knowledge-graph.json`, and scan inventory are bound to checkpoint `a9b8b15d83490c0c331c4d52ac577ff13fbac5f1`.
+- Terminal CI `47071008216`, DevSecOps `47071008101`, and Security/package `47071008200` passed. Hosted Linux isolation remains unavailable due to UID-map denial; prospective UTC-bounded calibration remains open (`clock_error_bound_ms: null`).
+- Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed.
 ## 2026-12-03 — Terminal CI evidence for 3255566
 
 - CI `47071008216`, DevSecOps `47071008101`, and Security/package `47071008200` passed for `3255566fdd57d11b8fb1050e19928b96fdd9509c`. U6.4 target-native packaging, U7 cross-target catalog, and same-run drift checks passed.
@@ -3407,4 +3413,5 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 

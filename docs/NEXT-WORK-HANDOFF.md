@@ -1,3 +1,10 @@
+# 2026-12-03 — Understand graph synchronized at a9b8b15
+
+The terminal evidence follow-up was incorporated through the official incremental Understand pipeline. Symbol validation passed for six changed files; the English graph contains **804 analyzed files, 2,460 nodes, and 3,818 edges**, with `.ua/meta.json`, `.ua/fingerprints.json`, `.ua/knowledge-graph.json`, and the preserved scan inventory bound to checkpoint `a9b8b15d83490c0c331c4d52ac577ff13fbac5f1`.
+
+The terminal CI evidence is [`btc-ci-release-evidence-2026-12-03-3255566.json`](evidence/btc-ci-release-evidence-2026-12-03-3255566.json): CI `47071008216`, DevSecOps `47071008101`, and Security/package `47071008200` passed. U6.4 target-native packaging, U7 catalog, and same-run drift checks passed. Hosted Linux isolation remains unavailable because `ubuntu26` denied UID mapping; owner-target Linux isolation is unverified. Prospective BTC calibration remains open because `clock_error_bound_ms` is null.
+
+Keep Market OS authoritative for math, probability, calibration, stability, risk, fusion, and paper decisions; hosted Jev synthetic-connectivity-only; Qwen separately named; BTC packet egress disabled; and production paper-only/fail-closed. No PRs are open.
 # 2026-12-03 — Terminal CI evidence for 3255566
 
 CI `47071008216`, DevSecOps `47071008101`, and Security/package `47071008200` all passed for source checkpoint `3255566fdd57d11b8fb1050e19928b96fdd9509c`. U6.4 Windows/Linux target-native runtime packaging, U7 cross-target release catalog, and same-run drift checks passed. Evidence is in [`btc-ci-release-evidence-2026-12-03-3255566.json`](evidence/btc-ci-release-evidence-2026-12-03-3255566.json) and [`btc-ci-security-package-2026-12-03-3255566.json`](evidence/btc-ci-security-package-2026-12-03-3255566.json).
@@ -1927,4 +1934,5 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
