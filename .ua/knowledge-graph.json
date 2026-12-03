@@ -40674,7 +40674,7 @@
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC math-first Market OS path, consolidating the latest terminal CI and hosted Linux capability evidence, hosted-only Jev connectivity boundary, paper-only fail-closed production posture, and the remaining owner-target Linux isolation and UTC calibration gates.",
+      "summary": "Agent-facing handoff for the BTC math-first Market OS path, consolidating terminal CI and hosted Linux capability evidence, the hosted-only Jev boundary, paper-only fail-closed posture, and the remaining Linux isolation and UTC calibration gates.",
       "tags": [
         "documentation",
         "handoff",
@@ -40700,18 +40700,64 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json",
       "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-03.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
+      "name": "btc-ci-release-evidence-2026-12-03-e4ef8a5.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json",
+      "summary": "Terminal CI release evidence for source checkpoint e4ef8a5, including workflow outcomes, packaged artifacts, runner versions, and the hosted Linux isolation limitation.",
       "tags": [
         "evidence",
         "btc",
         "ci",
-        "gates"
+        "release",
+        "isolation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-03-e4ef8a5.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json",
+      "summary": "Terminal DevSecOps and security/package evidence for source checkpoint e4ef8a5, preserving workflow conclusions and the hosted-only Linux isolation boundary.",
+      "tags": [
+        "evidence",
+        "btc",
+        "ci",
+        "security",
+        "packaging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-03.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "summary": "Current BTC goal completion audit covering Market OS authority, hosted Jev connectivity, local-assessor gates, production fail-closed behavior, repository synchronization, and the two remaining open requirements.",
+      "tags": [
+        "evidence",
+        "btc",
+        "goal-audit",
+        "gates",
+        "paper-only"
       ],
       "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json",
+      "summary": "Hosted Linux local-assessor isolation result for e4ef8a5, recording the ubuntu26 runner, artifact hash, UID-map failure, and the resulting owner-target isolation limitation.",
+      "tags": [
+        "evidence",
+        "btc",
+        "linux",
+        "isolation",
+        "local-assessor"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -68062,8 +68108,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-03T10:56:00.855Z",
-    "gitCommitHash": "e1cb4980149f459e61d283c0deb0753b36b90295"
+    "analyzedAt": "2026-12-03T11:43:36.798Z",
+    "gitCommitHash": "cba1a635d34498007552a06efdc75e6d65441eb6"
   },
   "layers": [
     {
@@ -68716,7 +68762,10 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-03-3255566.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json"
       ]
     },
     {
