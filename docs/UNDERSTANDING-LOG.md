@@ -1,3 +1,10 @@
+## 2026-12-03 — Latest terminal CI and Linux isolation smoke recheck
+
+- CI `47009001097`, DevSecOps `47009001118`, and Security/package `47009001069` passed for source checkpoint `44fbd095c0dc7c1623a9f5b48910243c4e13c16c`; the full suite reports 754 passed, 10 skipped, 0 failed.
+- The hosted Linux isolation smoke remains unavailable on `ubuntu26` because unprivileged user-namespace UID mapping was denied. Downloaded artifact member SHA-256 is `e5e87d14003aa399b769ebd1e3ec6a2deeb4f7341c89cb1ba34064656445d`; owner-target Linux isolation remains open.
+- Evidence: `docs/evidence/btc-ci-release-evidence-2026-12-03-44fbd09.json`, `docs/evidence/btc-ci-security-package-2026-12-03-44fbd09.json`, and `docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json`. The Understand graph contains 798 files, 2,454 nodes, and 3,818 edges.
+- Prospective UTC-bounded BTC calibration remains open; hosted Jev is synthetic-connectivity-only, Qwen is distinct, BTC packet egress remains disabled, and production stays paper-only/fail-closed. No BTC packet or Jev request was made.
+
 ## 2026-12-03 — Incremental Understand graph refresh for terminal gate evidence
 
 - Reconciled seven changed documentation/evidence files from 68ec8ed with the official incremental pipeline. The finalized English graph now contains 798 analyzed files, 2,454 nodes, and 3,818 edges; symbol validation passed and .ua/meta.json advanced to the local checkpoint.

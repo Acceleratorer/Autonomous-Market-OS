@@ -1,0 +1,41 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-03T01:34:00Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "44fbd095c0dc7c1623a9f5b48910243c4e13c16c",
+  "runs": {
+    "ci": {
+      "run_id": "47009001097",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47009001097"
+    },
+    "devsecops": {
+      "run_id": "47009001118",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47009001118"
+    },
+    "security_package": {
+      "run_id": "47009001069",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47009001069"
+    }
+  },
+  "full_suite": {
+    "passed": 754,
+    "skipped": 10,
+    "failed": 0,
+    "ci_run": "47009001097"
+  },
+  "linux_isolation": {
+    "status": "unavailable",
+    "evidence": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json"
+  },
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "All three terminal workflows passed for the recorded source checkpoint. Hosted Linux assessor isolation is unavailable because UID mapping was denied; this is not owner-target proof."
+}

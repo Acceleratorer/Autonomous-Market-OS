@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-03T00:39:39Z",
+  "recorded_at": "2026-12-03T01:34:00Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -68,9 +68,10 @@
         "docs/evidence/btc-gate-recheck-2026-12-02.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
-        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json"
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json"
       ],
-      "reason": "current read-only recheck confirms WSL launcher is present but WSL is not installed, Docker/Podman/QEMU are missing, and the Linux wrapper is unverified on Windows; latest hosted Linux smoke is unavailable due to UID-map denial",
+      "reason": "Latest hosted Linux smoke on ubuntu26 remains unavailable because unprivileged user-namespace UID mapping is denied; this is limited hosted CI evidence and does not prove owner-target isolation.",
       "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
     },
     {
@@ -145,21 +146,24 @@
         "docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json",
         "docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json",
         "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
-        "docs/evidence/btc-gate-recheck-2026-12-03.json"
+        "docs/evidence/btc-gate-recheck-2026-12-03.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-44fbd09.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-44fbd09.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json"
       ],
       "observed": {
-        "synchronization_check": "Terminal CI, DevSecOps, and Security/package evidence is recorded for source checkpoint bcb6495b2af1738ffddd8b69f040c2d5f4c7c536 (CI 46997684565, DevSecOps 46997684718, Security/package 46997684691); this audit and graph refresh are local follow-up work on 68ec8ed and are not yet pushed. The hosted Linux isolation result remains unavailable and owner-target isolation is not claimed.",
+        "synchronization_check": "CI 47009001097, DevSecOps 47009001118, and Security/package 47009001069 all passed for source checkpoint 44fbd095c0dc7c1623a9f5b48910243c4e13c16c. This audit/evidence/graph follow-up is documentation-only; the source checkpoint was pushed and remote SHA verified. The current hosted Linux smoke remains unavailable and owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "local graph refresh pending commit and push",
-        "graph_checkpoint": ".ua/meta.json (official incremental reconciliation finalized; scan/fingerprint inventories agree; synchronized with repository checkpoint)",
+        "working_tree": "clean at synchronized checkpoint verification",
+        "graph_checkpoint": "Understand incremental graph finalized after the audit/evidence snapshot; graph counts match the current 798-file scan and fingerprints.",
         "graph_files": 798,
         "graph_nodes": 2454,
         "graph_edges": 3818,
         "full_suite": {
-          "passed": 756,
-          "skipped": 8,
+          "passed": 754,
+          "skipped": 10,
           "failed": 0,
-          "scope": "latest completed full suite before current HEAD CI run"
+          "scope": "CI 47009001097 full suite on source checkpoint 44fbd095c0dc7c1623a9f5b48910243c4e13c16c"
         },
         "focused_btc_runtime_suite": {
           "passed": 151,
@@ -175,16 +179,16 @@
           "status": "unverified",
           "exit_code": 2
         },
-        "latest_ci_run": "46997684565",
-        "latest_ci_head_sha": "bcb6495b2af1738ffddd8b69f040c2d5f4c7c536",
+        "latest_ci_run": "47009001097",
+        "latest_ci_head_sha": "44fbd095c0dc7c1623a9f5b48910243c4e13c16c",
         "latest_ci_conclusion": "success",
-        "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46997684718",
-        "latest_security_package_run": "46997684691",
+        "latest_linux_smoke": "unavailable: ubuntu26 runner denied unprivileged user-namespace UID mapping",
+        "latest_devsecops_run": "47009001118",
+        "latest_security_package_run": "47009001069",
         "latest_probe": "docs/evidence/jev-connectivity-2026-12-03.json",
-        "latest_terminal_runs": "CI 46997684565, DevSecOps 46997684718, and Security/package 46997684691 all succeeded for bcb6495b2af1738ffddd8b69f040c2d5f4c7c536; hosted Linux isolation remained unavailable due to runner UID-map denial.",
+        "latest_terminal_runs": "CI 47009001097, DevSecOps 47009001118, and Security/package 47009001069 all succeeded for 44fbd095c0dc7c1623a9f5b48910243c4e13c16c; hosted Linux smoke remained unavailable due to UID-map denial.",
         "latest_jev_probe": "one valid synthetic hosted Jev request; one request, zero retries, paper-only, replay verified with zero network/provider requests",
-        "latest_full_suite_ci_run": "46997684565",
+        "latest_full_suite_ci_run": "47009001097",
         "latest_full_suite_ci_conclusion": "success"
       }
     }
