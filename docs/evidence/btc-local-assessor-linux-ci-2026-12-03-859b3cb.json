@@ -1,0 +1,11 @@
+{
+  "schema": "market-os.btc-local-assessor-linux-ci.v1",
+  "recorded_at": "2026-12-03T14:54:03Z",
+  "ci_run": "47128756965",
+  "head_sha": "859b3cba35cad64200903a9da5cb953ac0c9f078",
+  "artifact": {"id": "15733937688", "name": "market-os-btc-assessor-linux-isolation", "size_bytes": 431, "sha256": "16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd"},
+  "runner": {"os": "Linux", "image": "ubuntu26", "image_version": "20261129.15.1", "arch": "X64"},
+  "isolation": {"status": "unavailable", "exit_code": 1, "reason": "host runner denied unprivileged user-namespace UID mapping"},
+  "stderr": "unshare: write failed /proc/self/uid_map: Operation not permitted\n",
+  "interpretation": "Hosted CI capability evidence only; it does not establish owner-target Linux isolation or hard resource enforcement. Linux owner-target gate remains open."
+}
