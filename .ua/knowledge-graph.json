@@ -40715,49 +40715,91 @@
       "complexity": "simple"
     },
     {
+      "name": "NEXT-WORK-HANDOFF.md",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only production, and open Linux isolation and UTC calibration gates.",
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
+      "complexity": "complex",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for BTC math-first Market OS, terminal CI evidence, hosted-only Jev, paper-only fail-closed posture, and remaining Linux isolation and UTC calibration gates.",
       "tags": [
         "documentation",
         "handoff",
         "btc",
         "jev",
-        "gates"
-      ],
-      "complexity": "complex"
+        "evidence"
+      ]
     },
     {
+      "name": "UNDERSTANDING-LOG.md",
+      "summary": "Chronological understanding and evidence log for the Market OS graph, CI checkpoints, Jev boundary, BTC calibration, and open target gates.",
       "id": "document:docs/UNDERSTANDING-LOG.md",
       "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
+      "complexity": "complex",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronological understanding log for BTC evidence, hosted Jev, local Qwen checks, CI/isolation, clock calibration, and graph checkpoints.",
       "tags": [
         "documentation",
-        "understand",
-        "btc",
-        "jev",
+        "understanding",
+        "graph",
         "evidence"
-      ],
-      "complexity": "complex"
+      ]
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "name": "btc-ci-release-evidence-2026-12-03-0c68631.json",
+      "summary": "Redacted release evidence for CI, DevSecOps, Security/package, target-native runtimes, U6.4 packaging, U7 catalog, and hosted Linux isolation status at checkpoint 0c68631.",
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-0c68631.json",
       "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-03.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Current BTC goal completion audit covering Market OS authority, hosted Jev, local-assessor gates, fail-closed production, synchronization, and open requirements.",
+      "complexity": "moderate",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-0c68631.json",
       "tags": [
         "evidence",
+        "ci",
+        "release",
+        "linux",
+        "btc"
+      ]
+    },
+    {
+      "name": "btc-ci-security-package-2026-12-03-0c68631.json",
+      "summary": "Security and package workflow evidence for checkpoint 0c68631, preserving paper-only, hosted Jev connectivity-only, and unverified owner-target Linux isolation boundaries.",
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-03-0c68631.json",
+      "type": "config",
+      "complexity": "moderate",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-03-0c68631.json",
+      "tags": [
+        "evidence",
+        "security",
+        "package",
+        "boundary"
+      ]
+    },
+    {
+      "name": "btc-goal-completion-audit-2026-12-03.json",
+      "summary": "Goal completion audit recording Market OS authority, hosted-only Jev, local Qwen separation, open Linux isolation and prospective BTC calibration gates, and fail-closed production.",
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "type": "config",
+      "complexity": "complex",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "tags": [
+        "evidence",
+        "audit",
         "btc",
-        "goal-audit",
-        "gates",
-        "paper-only"
-      ],
-      "complexity": "complex"
+        "jev",
+        "gates"
+      ]
+    },
+    {
+      "name": "btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
+      "summary": "Hosted ubuntu26 Linux assessor isolation result for 0c68631; UID mapping was denied, so owner-target isolation remains unverified.",
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
+      "type": "config",
+      "complexity": "simple",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
+      "tags": [
+        "evidence",
+        "linux",
+        "isolation",
+        "unavailable"
+      ]
     }
   ],
   "edges": [
@@ -68108,8 +68150,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-03T12:14:04.022Z",
-    "gitCommitHash": "76fe24f8e0d7636f730dbbef87dc20e6b0fa0b8f"
+    "analyzedAt": "2026-12-03T12:53:41.814Z",
+    "gitCommitHash": "7fe7be618c76d51ea6479955cc7545e9cc76c8c6"
   },
   "layers": [
     {
@@ -68765,7 +68807,10 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-03-0c68631.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-03-0c68631.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json"
       ]
     },
     {
