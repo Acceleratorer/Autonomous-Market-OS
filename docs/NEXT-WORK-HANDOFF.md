@@ -1,3 +1,8 @@
+# 2026-12-03 — Understand graph synchronized after 0c68631 evidence
+
+The official incremental Understand flow was finalized after the latest CI/evidence update. The graph is published at synchronization commit `d2336d4`, with source/docs checkpoint `7fe7be618c76d51ea6479955cc7545e9cc76c8c6`. It contains **810 analyzed files, 2,466 nodes, and 3,818 edges**. Symbol validation, evidence validation, secret scan, shared-knowledge validation, and diff checks passed.
+
+The current audit records CI `47103734957`, DevSecOps `47103734691`, and Security/package `47103734786`; hosted Linux isolation remains unavailable due to UID-map denial, and prospective UTC-bounded calibration remains open (`clock_error_bound_ms: null`).
 # 2026-12-03 — Latest CI/security/package checkpoint for 0c68631
 
 CI `47103734957`, DevSecOps `47103734691`, and Security/package `47103734786` all passed for source checkpoint `0c68631fbdce3fdd24f1368393d26e39667ffe7a`. Target-native BTC assessor runtimes, U6.4 Windows/Linux packaging, offline tests, security scans, U7 release catalog, and drift checks passed. Evidence is [`btc-ci-release-evidence-2026-12-03-0c68631.json`](evidence/btc-ci-release-evidence-2026-12-03-0c68631.json) and [`btc-ci-security-package-2026-12-03-0c68631.json`](evidence/btc-ci-security-package-2026-12-03-0c68631.json).
@@ -1952,6 +1957,7 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 

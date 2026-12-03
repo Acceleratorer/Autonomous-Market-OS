@@ -1,3 +1,8 @@
+# 2026-12-03 — Understand graph synchronized after 0c68631 evidence
+
+- Official incremental refresh finalized and published at synchronization commit `d2336d4`; source/docs checkpoint: `7fe7be618c76d51ea6479955cc7545e9cc76c8c6`.
+- Graph counts: **810 analyzed files, 2,466 nodes, 3,818 edges**. Symbol validation, evidence validation, secret scan, shared-knowledge validation, and diff checks passed.
+- CI `47103734957`, DevSecOps `47103734691`, and Security/package `47103734786` passed. Hosted Linux isolation remains unavailable due to UID-map denial; prospective UTC-bounded calibration remains open (`clock_error_bound_ms: null`).
 # 2026-12-03 — Latest CI/security/package checkpoint for 0c68631
 
 - CI `47103734957`, DevSecOps `47103734691`, and Security/package `47103734786` passed for source checkpoint `0c68631fbdce3fdd24f1368393d26e39667ffe7a`.
@@ -3431,6 +3436,7 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 
