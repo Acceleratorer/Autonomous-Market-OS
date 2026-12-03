@@ -3489,3 +3489,10 @@ investigation is recorded in
 - Hosted Linux isolation remains unavailable on `ubuntu26` image `20261122.9.1` because `/proc/self/uid_map` was denied. Artifact member SHA-256: `e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d`. Owner-target Linux isolation remains unverified.
 - Prospective UTC-bounded BTC calibration remains open because `clock_error_bound_ms` is null. Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed. No PRs are open.
 
+
+
+# 2026-12-03 — Current CI/security/package checkpoint for b87dbfe
+
+- CI `47144950834`, DevSecOps `47144950644`, and Security/package `47144950680` passed for source checkpoint `b87dbfede4ad0b0939b260baea6b6a2652f71c5a`.
+- U6.4 target-native runtimes/packaging, U7 release catalog, offline tests, security scans, container/dashboard checks, and drift checks passed. Evidence: `btc-ci-release-evidence-2026-12-03-b87dbfe.json` and `btc-ci-security-package-2026-12-03-b87dbfe.json`.
+- Hosted Linux isolation remains unavailable because unprivileged UID mapping was denied; owner-target Linux isolation remains open.

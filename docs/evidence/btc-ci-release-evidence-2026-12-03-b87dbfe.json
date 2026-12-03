@@ -1,0 +1,56 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-03T16:12:00Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "b87dbfede4ad0b0939b260baea6b6a2652f71c5a",
+  "runs": {
+    "ci": {
+      "run_id": "47144950834",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47144950834"
+    },
+    "devsecops": {
+      "run_id": "47144950644",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47144950644"
+    },
+    "security_package": {
+      "run_id": "47144950680",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47144950680"
+    }
+  },
+  "artifacts": [
+    {
+      "name": "market-os-btc-assessor-runtime-windows-x64",
+      "status": "passed"
+    },
+    {
+      "name": "market-os-btc-assessor-runtime-linux-x64",
+      "status": "passed"
+    },
+    {
+      "name": "market-os-u7-release-catalog",
+      "status": "passed"
+    },
+    {
+      "name": "market-os-btc-assessor-linux-isolation",
+      "status": "unavailable",
+      "reason": "host runner denied unprivileged user-namespace UID mapping"
+    }
+  ],
+  "runner": {
+    "linux_image": "ubuntu26",
+    "linux_image_version": "20261122.9.1",
+    "linux_arch": "X64",
+    "windows_runner": "windows-latest"
+  },
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "CI, DevSecOps, and Security/package workflows passed for b87dbfe. Offline tests, target-native runtimes, U6.4 packaging, U7 release catalog, security scans, container and dashboard checks passed. Hosted Linux isolation remains unavailable because UID mapping was denied; this is limited hosted capability evidence and does not close owner-target Linux isolation."
+}
