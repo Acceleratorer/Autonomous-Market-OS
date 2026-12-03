@@ -40715,35 +40715,6 @@
       "complexity": "simple"
     },
     {
-      "name": "NEXT-WORK-HANDOFF.md",
-      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only production, and open Linux isolation and UTC calibration gates.",
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "complexity": "complex",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "evidence"
-      ]
-    },
-    {
-      "name": "UNDERSTANDING-LOG.md",
-      "summary": "Chronological understanding and evidence log for the Market OS graph, CI checkpoints, Jev boundary, BTC calibration, and open target gates.",
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "complexity": "complex",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "tags": [
-        "documentation",
-        "understanding",
-        "graph",
-        "evidence"
-      ]
-    },
-    {
       "name": "btc-ci-release-evidence-2026-12-03-0c68631.json",
       "summary": "Redacted release evidence for CI, DevSecOps, Security/package, target-native runtimes, U6.4 packaging, U7 catalog, and hosted Linux isolation status at checkpoint 0c68631.",
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-0c68631.json",
@@ -40773,21 +40744,6 @@
       ]
     },
     {
-      "name": "btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Goal completion audit recording Market OS authority, hosted-only Jev, local Qwen separation, open Linux isolation and prospective BTC calibration gates, and fail-closed production.",
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "type": "config",
-      "complexity": "complex",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "tags": [
-        "evidence",
-        "audit",
-        "btc",
-        "jev",
-        "gates"
-      ]
-    },
-    {
       "name": "btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
       "summary": "Hosted ubuntu26 Linux assessor isolation result for 0c68631; UID mapping was denied, so owner-target isolation remains unverified.",
       "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
@@ -40800,6 +40756,50 @@
         "isolation",
         "unavailable"
       ]
+    },
+    {
+      "name": "NEXT-WORK-HANDOFF.md",
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "complexity": "complex",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "evidence"
+      ],
+      "type": "document",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, current CI checkpoints, hosted-only Jev connectivity, local Qwen separation, fail-closed paper-only production, and open Linux isolation and UTC calibration gates."
+    },
+    {
+      "name": "UNDERSTANDING-LOG.md",
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "complexity": "complex",
+      "tags": [
+        "documentation",
+        "understanding",
+        "graph",
+        "evidence"
+      ],
+      "type": "document",
+      "summary": "Chronological understanding and evidence log for the Market OS graph, CI checkpoints, Jev boundary, BTC calibration, and open target gates."
+    },
+    {
+      "name": "btc-goal-completion-audit-2026-12-03.json",
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "complexity": "complex",
+      "tags": [
+        "evidence",
+        "audit",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "type": "config",
+      "summary": "Goal completion audit recording Market OS authority, hosted-only Jev, local Qwen separation, open Linux isolation and prospective BTC calibration gates, and fail-closed production."
     }
   ],
   "edges": [
@@ -68150,8 +68150,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-03T12:53:41.814Z",
-    "gitCommitHash": "7fe7be618c76d51ea6479955cc7545e9cc76c8c6"
+    "analyzedAt": "2026-12-03T12:59:49.758Z",
+    "gitCommitHash": "8848c7cf01e5d3e0a4d08497834c43291c40db4a"
   },
   "layers": [
     {

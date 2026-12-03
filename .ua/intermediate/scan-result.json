@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1958,
+      "sizeLines": 1968,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3437,
+      "sizeLines": 3449,
       "fileCategory": "docs"
     },
     {
@@ -2222,7 +2222,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
       "language": "json",
-      "sizeLines": 217,
+      "sizeLines": 220,
       "fileCategory": "config"
     },
     {
@@ -6344,6 +6344,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "689706cc24f52e17df12c0407417a307581b26da50c09d3cbebac0b179e2159c",
+  "contentDigest": "e0d8854eded85030ee934d3299a018cfd8f2c3011300255ef9d229a6c7390922",
   "filesScanned": 740
 }
