@@ -4,7 +4,7 @@ CI `47009001097`, DevSecOps `47009001118`, and Security/package `47009001069` al
 
 The hosted Linux assessor isolation smoke remains `unavailable`: `ubuntu26` denied unprivileged UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`). The artifact is recorded in [`btc-local-assessor-linux-ci-2026-12-03-47009001097.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json). This is limited hosted CI evidence and does not prove owner-target isolation; keep that gate open.
 
-The refreshed graph contains 798 analyzed files, 2,454 nodes, and 3,818 edges. Prospective BTC calibration also remains open because the local Windows clock is unsynchronized and `clock_error_bound_ms` is null. Keep hosted Jev synthetic-connectivity-only, Qwen separately named, BTC packet egress disabled, and production paper-only/fail-closed. The audit/evidence/graph follow-up is documentation-only; no new Jev or BTC packet request was made.
+The refreshed graph contains 801 analyzed files, 2,457 nodes, and 3,818 edges. Prospective BTC calibration also remains open because the local Windows clock is unsynchronized and `clock_error_bound_ms` is null. Keep hosted Jev synthetic-connectivity-only, Qwen separately named, BTC packet egress disabled, and production paper-only/fail-closed. The audit/evidence/graph follow-up is documentation-only; no new Jev or BTC packet request was made.
 
 # 2026-12-03 — Previous synchronized checkpoint after Jev connectivity recheck
 
