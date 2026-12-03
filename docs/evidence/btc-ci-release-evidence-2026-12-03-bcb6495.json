@@ -1,0 +1,70 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-03T00:39:39Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "bcb6495b2af1738ffddd8b69f040c2d5f4c7c536",
+  "runs": {
+    "ci": {
+      "run_id": "46997684565",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46997684565"
+    },
+    "devsecops": {
+      "run_id": "46997684718",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46997684718"
+    },
+    "security_package": {
+      "run_id": "46997684691",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/46997684691"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "15667647102",
+      "name": "market-os-btc-assessor-linux-isolation",
+      "size_bytes": 430,
+      "status": "unavailable",
+      "reason": "host runner denied unprivileged user-namespace UID mapping"
+    },
+    {
+      "id": "15667832584",
+      "name": "market-os-btc-assessor-runtime-linux-x64",
+      "size_bytes": 179782721
+    },
+    {
+      "id": "15668537317",
+      "name": "market-os-btc-assessor-runtime-windows-x64",
+      "size_bytes": 57958991
+    },
+    {
+      "id": "15668247931",
+      "name": "market-os-u6-4-linux-x64",
+      "size_bytes": 919739413
+    },
+    {
+      "id": "15669950123",
+      "name": "market-os-u6-4-windows-x64",
+      "size_bytes": 726263530
+    },
+    {
+      "id": "15668053876",
+      "name": "market-os-u7-release-catalog",
+      "size_bytes": 4987
+    }
+  ],
+  "runner": {
+    "linux_image": "ubuntu26",
+    "linux_image_version": "20261122.9.1",
+    "windows_runner": "windows-latest"
+  },
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "CI, DevSecOps, and Security/package workflows passed. Windows/Linux target-native release hardening, runtime packaging, U6.4 packaging, and U7 catalog completed. Hosted Linux assessor isolation is unavailable because UID mapping was denied; this does not close owner-target isolation."
+}

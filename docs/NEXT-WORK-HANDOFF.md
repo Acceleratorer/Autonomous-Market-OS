@@ -1,4 +1,12 @@
-# 2026-12-03 — Current synchronized checkpoint after Jev connectivity recheck
+# 2026-12-03 — Current checkpoint after terminal CI and gate recheck
+
+The latest terminal CI, DevSecOps, and Security/package runs all passed for source checkpoint `bcb6495b2af1738ffddd8b69f040c2d5f4c7c536`: CI `46997684565`, DevSecOps `46997684718`, and Security/package `46997684691`. Windows/Linux target-native release hardening and packaging passed. The hosted Linux assessor-isolation smoke is recorded as `unavailable` because `unshare` could not write `/proc/self/uid_map`; this does not prove isolation on the owner target. See [`btc-ci-release-evidence-2026-12-03-bcb6495.json`](evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json), [`btc-ci-security-package-2026-12-03-bcb6495.json`](evidence/btc-ci-security-package-2026-12-03-bcb6495.json), and [`btc-local-assessor-linux-ci-2026-12-03-46997684565.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json).
+
+A fresh read-only host check found W32Time Running/Manual, but its source is Local CMOS Clock, leap indicator is 3, stratum is 0, last successful sync is unspecified, and the configured peer is pending. `clock_error_bound_ms` remains null, so no prospective packet is eligible. The `wsl.exe` launcher exists, but WSL reports it is not installed; Docker, Podman, and QEMU are unavailable. No package or target was provisioned, and this recheck made no BTC or Jev request. Evidence: [`btc-gate-recheck-2026-12-03.json`](evidence/btc-gate-recheck-2026-12-03.json).
+
+The graph contains 794 analyzed files, 2,450 nodes, and 3,818 edges. The two open requirements remain owner-target Linux isolation and prospective BTC calibration under a defensible UTC error bound. Keep hosted Jev synthetic-connectivity-only, Qwen separately named, BTC packet egress disabled, and production paper-only/fail-closed.
+
+# 2026-12-03 — Previous synchronized checkpoint after Jev connectivity recheck
 
 The latest completed CI, DevSecOps, and Security/package runs are recorded for
 source commit `099d702`; their synchronized evidence is in

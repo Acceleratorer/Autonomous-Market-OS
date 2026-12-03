@@ -1,3 +1,10 @@
+## 2026-12-03 — Terminal CI and current Linux/clock gate evidence
+
+- CI `46997684565`, DevSecOps `46997684718`, and Security/package `46997684691` passed for `bcb6495b2af1738ffddd8b69f040c2d5f4c7c536`. Windows/Linux release hardening and packaging passed. The hosted Linux assessor smoke remains unavailable because the runner denied user-namespace UID mapping.
+- The owner host reports W32Time Running/Manual but unsynchronized to Local CMOS Clock (leap indicator 3, stratum 0, no successful sync, peer pending). clock_error_bound_ms stays null. The WSL launcher is present but WSL itself is not installed; Docker, Podman, and QEMU are missing.
+- Current evidence: docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json, docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json, docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json, and docs/evidence/btc-gate-recheck-2026-12-03.json. No BTC or Jev request, resynchronization, configuration change, or target provisioning occurred.
+- Owner-target Linux isolation and prospective UTC-bounded calibration remain open. Hosted Jev stays synthetic-connectivity-only, Qwen stays distinct, BTC packet egress stays disabled, and production remains paper-only/fail-closed.
+
 # 2026-12-03 — Hosted Jev connectivity recheck and synchronized gate audit
 
 - Ran one bounded synthetic TypeSafe request through the existing paper-only

@@ -1,0 +1,61 @@
+{
+  "schema": "market-os.btc-gate-recheck.v3",
+  "recorded_at": "2026-12-03T00:39:39Z",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "read_only": true
+  },
+  "clock_gate": {
+    "host_os": "Microsoft Windows",
+    "service": "w32time",
+    "service_status": "Running",
+    "start_type": "Manual",
+    "status_query_exit_code": 0,
+    "fields": {
+      "leap_indicator": "3(not synchronized)",
+      "stratum": "0 (unspecified)",
+      "root_delay": "0.0000000s",
+      "root_dispersion": "0.0000000s",
+      "source": "Local CMOS Clock",
+      "last_successful_sync_time": "unspecified",
+      "last_sync_error": "1 (no time data was available)"
+    },
+    "peer_query_exit_code": 0,
+    "peer_state": "Pending",
+    "clock_error_bound_ms": null,
+    "packet_eligible": false,
+    "interpretation": "W32Time is running but not synchronized to a time source; status reports Local CMOS Clock, stratum 0, no successful sync, and a pending peer. No defensible UTC error bound is available."
+  },
+  "linux_target_gate": {
+    "owner_workstation_os": "Windows",
+    "market_os_isolation_status": "unverified",
+    "market_os_isolation_exit_code": 2,
+    "market_os_isolation_reason": "Linux isolation requested on a non-Linux host",
+    "wsl_executable_present": true,
+    "wsl_distribution_status": "not_installed",
+    "wsl_list_exit_code": 1,
+    "docker": "missing",
+    "podman": "missing",
+    "qemu": "missing",
+    "hosted_ci_evidence": "limited_only",
+    "owner_target_isolation_verified": false,
+    "interpretation": "The wsl.exe launcher is present but reports that WSL itself is not installed; no Linux environment is available on the owner workstation. Hosted CI remains limited evidence only."
+  },
+  "actions": {
+    "btc_market_data_requests": 0,
+    "jev_requests": 0,
+    "explicit_w32time_resync": false,
+    "time_service_configuration_changed": false,
+    "package_or_target_provisioning": false
+  },
+  "decision": {
+    "linux_target_isolation": "open",
+    "prospective_packet_calibration": "open",
+    "production_ready": false,
+    "production_fail_closed": true,
+    "next_condition": "Obtain a supported Linux target and synchronized accepted time source with a defensible capture-time uncertainty and freshness/invalidation policy."
+  }
+}
