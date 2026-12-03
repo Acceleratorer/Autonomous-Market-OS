@@ -1,3 +1,8 @@
+## 2026-12-03 — Terminal CI evidence for e4ef8a5
+
+- CI `47091180289`, DevSecOps `47091180501`, and Security/package `47091180621` passed for `e4ef8a5c3b69389d045d603247d3c2f8577922ff`; Windows/Linux hardening, U7 catalog, and drift checks passed.
+- Hosted Linux isolation remains unavailable on `ubuntu26` image `20261122.9.1` because `/proc/self/uid_map` was denied. Member SHA-256: `e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d`.
+- Prospective UTC-bounded BTC calibration remains open; hosted Jev stays synthetic-connectivity-only, Qwen stays distinct, BTC packet egress remains disabled, and production stays paper-only/fail-closed.
 ## 2026-12-03 — Understand graph synchronized at a9b8b15
 
 - Official incremental Understand flow completed for six changed docs/evidence files; symbol validation passed.
@@ -3413,5 +3418,6 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 

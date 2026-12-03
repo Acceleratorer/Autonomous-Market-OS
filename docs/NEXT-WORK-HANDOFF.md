@@ -1,3 +1,8 @@
+# 2026-12-03 — Terminal CI evidence for e4ef8a5
+
+CI `47091180289`, DevSecOps `47091180501`, and Security/package `47091180621` all passed for source checkpoint `e4ef8a5c3b69389d045d603247d3c2f8577922ff`. Windows/Linux U6.4 hardening, embedded runtime packaging, U7 cross-target catalog, and same-run drift checks passed. Evidence is [`btc-ci-release-evidence-2026-12-03-e4ef8a5.json`](evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json) and [`btc-ci-security-package-2026-12-03-e4ef8a5.json`](evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json).
+
+The hosted Linux isolation smoke remains `unavailable`: `ubuntu26` image `20261122.9.1` denied unprivileged UID mapping. The downloaded member hash is `e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d`; owner-target Linux isolation remains unverified. Prospective BTC calibration remains open because `clock_error_bound_ms` is null.
 # 2026-12-03 — Understand graph synchronized at a9b8b15
 
 The terminal evidence follow-up was incorporated through the official incremental Understand pipeline. Symbol validation passed for six changed files; the English graph contains **804 analyzed files, 2,460 nodes, and 3,818 edges**, with `.ua/meta.json`, `.ua/fingerprints.json`, `.ua/knowledge-graph.json`, and the preserved scan inventory bound to checkpoint `a9b8b15d83490c0c331c4d52ac577ff13fbac5f1`.
@@ -1934,5 +1939,6 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
