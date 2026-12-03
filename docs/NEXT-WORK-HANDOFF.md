@@ -4,7 +4,7 @@ The latest terminal CI, DevSecOps, and Security/package runs all passed for sour
 
 A fresh read-only host check found W32Time Running/Manual, but its source is Local CMOS Clock, leap indicator is 3, stratum is 0, last successful sync is unspecified, and the configured peer is pending. `clock_error_bound_ms` remains null, so no prospective packet is eligible. The `wsl.exe` launcher exists, but WSL reports it is not installed; Docker, Podman, and QEMU are unavailable. No package or target was provisioned, and this recheck made no BTC or Jev request. Evidence: [`btc-gate-recheck-2026-12-03.json`](evidence/btc-gate-recheck-2026-12-03.json).
 
-The graph contains 794 analyzed files, 2,450 nodes, and 3,818 edges. The two open requirements remain owner-target Linux isolation and prospective BTC calibration under a defensible UTC error bound. Keep hosted Jev synthetic-connectivity-only, Qwen separately named, BTC packet egress disabled, and production paper-only/fail-closed.
+The refreshed graph contains 798 analyzed files, 2,454 nodes, and 3,818 edges. The two open requirements remain owner-target Linux isolation and prospective BTC calibration under a defensible UTC error bound. Keep hosted Jev synthetic-connectivity-only, Qwen separately named, BTC packet egress disabled, and production paper-only/fail-closed.
 
 # 2026-12-03 — Previous synchronized checkpoint after Jev connectivity recheck
 
@@ -30,7 +30,7 @@ risk, fusion, and paper decisions; Qwen remains a separately named local
 evidence assessor and is not Jev. Production is paper-only and fail-closed.
 
 The English Understand graph is synchronized at the source checkpoint recorded in `.ua/meta.json`
-and contains 794 analyzed files, 2,450 nodes, and 3,818 edges. Two
+and contains 798 analyzed files, 2,454 nodes, and 3,818 edges. Two
 requirements remain open: owner-target Linux isolation and a prospective BTC
 packet with a defensible UTC error bound. The current Windows host still has no
 WSL, Docker, Podman, or QEMU target, and W32Time is stopped/manual with

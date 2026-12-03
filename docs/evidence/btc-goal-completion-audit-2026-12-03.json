@@ -148,12 +148,12 @@
         "docs/evidence/btc-gate-recheck-2026-12-03.json"
       ],
       "observed": {
-        "synchronization_check": "Terminal CI, DevSecOps, and Security/package evidence for the current synchronized main SHA is recorded locally; the hosted Linux isolation result remains unavailable and owner-target isolation is not claimed.",
+        "synchronization_check": "Terminal CI, DevSecOps, and Security/package evidence is recorded for source checkpoint bcb6495b2af1738ffddd8b69f040c2d5f4c7c536 (CI 46997684565, DevSecOps 46997684718, Security/package 46997684691); this audit and graph refresh are local follow-up work on 68ec8ed and are not yet pushed. The hosted Linux isolation result remains unavailable and owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "clean after synchronized graph checkpoint commit and remote push",
+        "working_tree": "local graph refresh pending commit and push",
         "graph_checkpoint": ".ua/meta.json (official incremental reconciliation finalized; scan/fingerprint inventories agree; synchronized with repository checkpoint)",
-        "graph_files": 794,
-        "graph_nodes": 2450,
+        "graph_files": 798,
+        "graph_nodes": 2454,
         "graph_edges": 3818,
         "full_suite": {
           "passed": 756,
