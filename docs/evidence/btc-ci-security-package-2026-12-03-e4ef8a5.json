@@ -1,0 +1,13 @@
+{
+  "schema": "market-os.btc-ci-security-package.v1",
+  "recorded_at": "2026-12-03T11:16:00Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "e4ef8a5c3b69389d045d603247d3c2f8577922ff",
+  "runs": [
+    {"run_id": "47091180289", "workflow": "CI", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47091180289", "linux_isolation_evidence": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json"},
+    {"run_id": "47091180501", "workflow": "DevSecOps", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47091180501"},
+    {"run_id": "47091180621", "workflow": "Security and package checks", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47091180621"}
+  ],
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "All three terminal workflows passed for e4ef8a5. Hosted Linux assessor isolation remains unavailable due to UID-map denial and is limited hosted capability evidence only."
+}
