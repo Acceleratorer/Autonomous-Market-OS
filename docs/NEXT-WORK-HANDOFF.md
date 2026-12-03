@@ -1,6 +1,6 @@
 # 2026-12-03 — Graph checkpoint after fa37fa2 CI
 
-Understand graph refresh for the terminal-evidence follow-up is committed locally and synchronized to `origin/main` at `fa37fa2af78c63999ac049235d67a958f711254e`. CI `47099150467`, DevSecOps `47099150469`, and Security/package `47099150511` all passed. The run produced target-native U6.4 archives, U7/U8 evidence, and the hosted Linux isolation artifact; hosted Linux isolation remains unavailable because the runner denied unprivileged UID mapping.
+The terminal-evidence source checkpoint is `fa37fa2af78c63999ac049235d67a958f711254e`; its Understand graph is published at synchronization commit `d5bae593bb164b563e2c3c947497eb8874010dbf`. CI `47099150467`, DevSecOps `47099150469`, and Security/package `47099150511` all passed for the source checkpoint. The run produced target-native U6.4 archives, U7/U8 evidence, and the hosted Linux isolation artifact; hosted Linux isolation remains unavailable because the runner denied unprivileged UID mapping.
 
 Current graph counts are 807 analyzed files, 2,463 nodes, and 3,818 edges. Keep Market OS authoritative for math, probability, calibration, stability, risk, fusion, and paper decisions; hosted Jev synthetic-connectivity-only; Qwen separately named; BTC packet egress disabled; and production paper-only/fail-closed. Linux owner-target isolation and prospective UTC calibration remain open gates.
 

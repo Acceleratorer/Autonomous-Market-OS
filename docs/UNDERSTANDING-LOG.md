@@ -1,6 +1,6 @@
 ## 2026-12-03 — CI terminal checkpoint for fa37fa2
 
-- Understand graph refresh and terminal-evidence synchronization are at `fa37fa2af78c63999ac049235d67a958f711254e`; graph counts are 807 analyzed files, 2,463 nodes, and 3,818 edges.
+- Terminal-evidence source checkpoint is `fa37fa2af78c63999ac049235d67a958f711254e`; its Understand graph is published at synchronization commit `d5bae593bb164b563e2c3c947497eb8874010dbf`. Graph counts are 807 analyzed files, 2,463 nodes, and 3,818 edges.
 - CI `47099150467`, DevSecOps `47099150469`, and Security/package `47099150511` passed. U6.4 target-native archives, U7/U8 evidence, dashboard/container checks, and shared-knowledge validation completed.
 - Hosted Linux isolation remains unavailable because the runner denied unprivileged UID mapping; this does not prove owner-target Linux isolation. Prospective UTC-bounded BTC calibration remains open because `clock_error_bound_ms` is null.
 - Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed. No PRs are open.
