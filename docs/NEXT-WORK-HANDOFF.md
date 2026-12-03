@@ -1,3 +1,9 @@
+# 2026-12-03 — Graph checkpoint after fa37fa2 CI
+
+Understand graph refresh for the terminal-evidence follow-up is committed locally and synchronized to `origin/main` at `fa37fa2af78c63999ac049235d67a958f711254e`. CI `47099150467`, DevSecOps `47099150469`, and Security/package `47099150511` all passed. The run produced target-native U6.4 archives, U7/U8 evidence, and the hosted Linux isolation artifact; hosted Linux isolation remains unavailable because the runner denied unprivileged UID mapping.
+
+Current graph counts are 807 analyzed files, 2,463 nodes, and 3,818 edges. Keep Market OS authoritative for math, probability, calibration, stability, risk, fusion, and paper decisions; hosted Jev synthetic-connectivity-only; Qwen separately named; BTC packet egress disabled; and production paper-only/fail-closed. Linux owner-target isolation and prospective UTC calibration remain open gates.
+
 # 2026-12-03 — Terminal CI evidence for e4ef8a5
 
 CI `47091180289`, DevSecOps `47091180501`, and Security/package `47091180621` all passed for source checkpoint `e4ef8a5c3b69389d045d603247d3c2f8577922ff`. Windows/Linux U6.4 hardening, embedded runtime packaging, U7 cross-target catalog, and same-run drift checks passed. Evidence is [`btc-ci-release-evidence-2026-12-03-e4ef8a5.json`](evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json) and [`btc-ci-security-package-2026-12-03-e4ef8a5.json`](evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json).
