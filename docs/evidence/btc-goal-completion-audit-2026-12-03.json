@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-03T12:54:30Z",
+  "recorded_at": "2026-12-03T12:58:30Z",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -167,8 +167,8 @@
       "observed": {
         "synchronization_check": "CI 47103734957, DevSecOps 47103734691, and Security/package 47103734786 all passed for source checkpoint 0c68631fbdce3fdd24f1368393d26e39667ffe7a. Target-native runtime/U6.4 packaging, U7 catalog, offline tests, security scans, and drift checks passed. Hosted Linux smoke remains unavailable due to UID-map denial; owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "clean after graph and terminal CI synchronization",
-        "graph_checkpoint": "English Understand incremental graph finalized after the 0c68631 evidence update and published at synchronization commit d2336d4; source/docs checkpoint is 7fe7be618c76d51ea6479955cc7545e9cc76c8c6; graph contains 810 analyzed files, 2466 nodes, and 3818 edges.",
+        "working_tree": "documentation/provenance update in progress",
+        "graph_checkpoint": "English Understand incremental graph finalized from the latest documentation checkpoint; current graph metadata is bound to source/docs checkpoint 0f9b1b72de6309238d28082b7ef9fc259b06b3a4 and contains 810 analyzed files, 2466 nodes, and 3818 edges.",
         "graph_files": 810,
         "graph_nodes": 2466,
         "graph_edges": 3818,

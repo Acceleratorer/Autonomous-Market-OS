@@ -1,3 +1,8 @@
+# 2026-12-03 — Graph metadata bound to latest documentation checkpoint
+
+- The English Understand graph metadata is bound to source/docs checkpoint `0f9b1b72de6309238d28082b7ef9fc259b06b3a4`.
+- Graph counts remain **810 analyzed files, 2,466 nodes, 3,818 edges**; symbol validation passed.
+- The remaining open gates are unchanged: hosted Linux owner-target isolation and prospective BTC UTC calibration.
 # 2026-12-03 — Understand graph synchronized after 0c68631 evidence
 
 - Official incremental refresh finalized and published at synchronization commit `d2336d4`; source/docs checkpoint: `7fe7be618c76d51ea6479955cc7545e9cc76c8c6`.
@@ -3436,6 +3441,7 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 

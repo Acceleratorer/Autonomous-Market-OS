@@ -1,3 +1,6 @@
+# 2026-12-03 — Graph metadata bound to latest documentation checkpoint
+
+The English Understand graph has been incrementally refreshed after the CI/evidence and provenance updates. Its metadata is bound to source/docs checkpoint `0f9b1b72de6309238d28082b7ef9fc259b06b3a4`; the graph contains **810 analyzed files, 2,466 nodes, and 3,818 edges**. The refresh passed symbol validation and the repository checks remain green.
 # 2026-12-03 — Understand graph synchronized after 0c68631 evidence
 
 The official incremental Understand flow was finalized after the latest CI/evidence update. The graph is published at synchronization commit `d2336d4`, with source/docs checkpoint `7fe7be618c76d51ea6479955cc7545e9cc76c8c6`. It contains **810 analyzed files, 2,466 nodes, and 3,818 edges**. Symbol validation, evidence validation, secret scan, shared-knowledge validation, and diff checks passed.
@@ -1957,6 +1960,7 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 
