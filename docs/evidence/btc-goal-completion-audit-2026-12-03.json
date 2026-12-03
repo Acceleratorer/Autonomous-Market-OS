@@ -191,10 +191,10 @@
       "observed": {
         "synchronization_check": "CI 47115576914, DevSecOps 47115577051, and Security/package 47115576986 all passed for source checkpoint f24d95607d56e4c066e545fa5db6b217e891fdfb. U6.4 target-native packaging, U7 release catalog, offline tests, security scans, and drift checks passed. Hosted Linux smoke remains unavailable due to UID-map denial; owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "documentation update in progress",
-        "graph_checkpoint": "English Understand graph metadata is bound to source/docs checkpoint 47cde4830f6f and contains 825 analyzed files, 2481 nodes, and 3818 edges; final graph publication commit is pending.",
-        "graph_files": 825,
-        "graph_nodes": 2481,
+        "working_tree": "graph publication update in progress",
+        "graph_checkpoint": "English Understand graph metadata is bound to source/docs checkpoint 720eea11428a and contains 828 analyzed files, 2484 nodes, and 3818 edges; final graph publication commit is pending.",
+        "graph_files": 828,
+        "graph_nodes": 2484,
         "graph_edges": 3818,
         "full_suite": {
           "passed": 754,
