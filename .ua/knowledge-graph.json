@@ -40628,6 +40628,48 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-03-3255566.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json",
+      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
+      "tags": [
+        "evidence",
+        "btc",
+        "ci",
+        "gates"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-03-3255566.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-03-3255566.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-03-3255566.json",
+      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
+      "tags": [
+        "evidence",
+        "btc",
+        "ci",
+        "gates"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-03-3255566.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
+      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
+      "tags": [
+        "evidence",
+        "btc",
+        "ci",
+        "gates"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -40658,34 +40700,6 @@
       "complexity": "complex"
     },
     {
-      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json",
-      "type": "config",
-      "name": "btc-ci-release-evidence-2026-12-03-3255566.json",
-      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json",
-      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
-      "tags": [
-        "evidence",
-        "btc",
-        "ci",
-        "gates"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "config:docs/evidence/btc-ci-security-package-2026-12-03-3255566.json",
-      "type": "config",
-      "name": "btc-ci-security-package-2026-12-03-3255566.json",
-      "filePath": "docs/evidence/btc-ci-security-package-2026-12-03-3255566.json",
-      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
-      "tags": [
-        "evidence",
-        "btc",
-        "ci",
-        "gates"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-03.json",
@@ -40698,20 +40712,6 @@
         "gates"
       ],
       "complexity": "complex"
-    },
-    {
-      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
-      "type": "config",
-      "name": "btc-local-assessor-linux-ci-2026-12-03-3255566.json",
-      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
-      "summary": "Committed BTC terminal evidence for CI, release, and isolation gate verification.",
-      "tags": [
-        "evidence",
-        "btc",
-        "ci",
-        "gates"
-      ],
-      "complexity": "simple"
     }
   ],
   "edges": [
@@ -68062,8 +68062,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-03T09:46:35.506Z",
-    "gitCommitHash": "a9b8b15d83490c0c331c4d52ac577ff13fbac5f1"
+    "analyzedAt": "2026-12-03T10:56:00.855Z",
+    "gitCommitHash": "e1cb4980149f459e61d283c0deb0753b36b90295"
   },
   "layers": [
     {
