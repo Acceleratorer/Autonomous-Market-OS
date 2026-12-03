@@ -1,3 +1,8 @@
+# 2026-12-03 — Final CI/security/package checkpoint for e449af8
+
+CI `47111666520`, DevSecOps `47111666569`, and Security/package `47111666513` all completed successfully for graph commit `e449af86c8c1e43c861e6b3e7f1c42c87c649dc8`. Offline tests, target-native BTC assessor runtimes, U6.4 packaging, U7/U8 evidence, security scans, container build, and read-only dashboard packaging passed. Evidence is [`btc-ci-release-evidence-2026-12-03-e449af8.json`](evidence/btc-ci-release-evidence-2026-12-03-e449af8.json) and [`btc-ci-security-package-2026-12-03-e449af8.json`](evidence/btc-ci-security-package-2026-12-03-e449af8.json).
+
+The hosted Linux isolation artifact [`btc-local-assessor-linux-ci-2026-12-03-e449af8.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-e449af8.json) remains `unavailable` because `ubuntu26` denied unprivileged UID mapping. This is limited hosted capability evidence and does not close owner-target Linux isolation. Prospective UTC-bounded BTC calibration remains open (`clock_error_bound_ms: null`). No PRs are open.
 # 2026-12-03 — Graph metadata bound to latest documentation checkpoint
 
 The English Understand graph has been incrementally refreshed after the CI/evidence and provenance updates. Its metadata is bound to source/docs checkpoint `8848c7cf01e5d3e0a4d08497834c43291c40db4a`; the graph contains **810 analyzed files, 2,466 nodes, and 3,818 edges**. The refresh passed symbol validation and the repository checks remain green.
@@ -1960,6 +1965,7 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 

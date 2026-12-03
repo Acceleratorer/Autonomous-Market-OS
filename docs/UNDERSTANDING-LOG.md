@@ -1,3 +1,8 @@
+# 2026-12-03 — Final CI/security/package checkpoint for e449af8
+
+- CI `47111666520`, DevSecOps `47111666569`, and Security/package `47111666513` passed for graph commit `e449af86c8c1e43c861e6b3e7f1c42c87c649dc8`.
+- Offline tests, target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, container and dashboard checks passed.
+- Hosted Linux isolation remains unavailable due to UID-map denial; prospective UTC-bounded BTC calibration remains open (`clock_error_bound_ms: null`).
 # 2026-12-03 — Graph metadata bound to latest documentation checkpoint
 
 - The English Understand graph metadata is bound to source/docs checkpoint `0f9b1b72de6309238d28082b7ef9fc259b06b3a4`.
@@ -3441,6 +3446,7 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 
