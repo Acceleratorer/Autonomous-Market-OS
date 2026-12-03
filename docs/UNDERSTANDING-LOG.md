@@ -3475,3 +3475,10 @@ investigation is recorded in
 - Hosted Linux isolation remains unavailable on `ubuntu26` image `20261129.15.1` because `/proc/self/uid_map` was denied. Artifact member SHA-256: `16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd`. Owner-target Linux isolation remains unverified.
 - Prospective UTC-bounded BTC calibration remains open because `clock_error_bound_ms` is null. Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed. No PRs are open.
 
+# 2026-12-03 — Current CI/security/package checkpoint for 14b4be1
+
+- CI `47133490299`, DevSecOps `47133490416`, and Security/package `47133490361` passed for source checkpoint `14b4be19bd21fce5cd4ecc8958a83b20165ebe2b`.
+- U6.4 target-native runtimes/packaging, U7 release catalog, offline tests, security scans, container/dashboard checks, and drift checks passed. Evidence: `btc-ci-release-evidence-2026-12-03-14b4be1.json` and `btc-ci-security-package-2026-12-03-14b4be1.json`.
+- Hosted Linux isolation remains unavailable on `ubuntu26` image `20261122.9.1` because `/proc/self/uid_map` was denied. Artifact member SHA-256: `e5e87d14003aa399b769ebebd63e3ec6a2deeb4f7341c89cb1ba34064656445d`. Owner-target Linux isolation remains unverified.
+- Prospective UTC-bounded BTC calibration remains open because `clock_error_bound_ms` is null. Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed. No PRs are open.
+
