@@ -7,8 +7,8 @@
 
 ## 2026-12-03 — Incremental Understand graph refresh for terminal gate evidence
 
-- Reconciled seven changed documentation/evidence files from 68ec8ed with the official incremental pipeline. The finalized English graph now contains 801 analyzed files, 2,457 nodes, and 3,818 edges; symbol validation passed and .ua/meta.json advanced to the local checkpoint.
-- Corrected the completion audit wording to bind terminal CI evidence to source checkpoint cb6495b2af1738ffddd8b69f040c2d5f4c7c536; the graph refresh itself is pending commit/push verification.
+- Reconciled seven changed documentation/evidence files from 68ec8ed with the official incremental pipeline. The finalized English graph contained 798 analyzed files, 2,454 nodes, and 3,818 edges at that checkpoint; symbol validation passed and .ua/meta.json advanced to the local checkpoint.
+- Corrected the completion audit wording to bind terminal CI evidence to source checkpoint `bcb6495b2af1738ffddd8b69f040c2d5f4c7c536`; the graph refresh itself is pending commit/push verification.
 - Linux owner-target isolation and prospective UTC-bounded calibration remain open; hosted Jev remains synthetic-connectivity-only, Qwen is separate, BTC packet egress is disabled, and production remains paper-only/fail-closed.
 
 ## 2026-12-03 — Terminal CI and current Linux/clock gate evidence
