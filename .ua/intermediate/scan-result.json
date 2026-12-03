@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 1914,
+      "sizeLines": 1922,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3383,
+      "sizeLines": 3396,
       "fileCategory": "docs"
     },
     {
@@ -2070,6 +2070,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json",
+      "language": "json",
+      "sizeLines": 70,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json",
       "language": "json",
       "sizeLines": 48,
@@ -2103,6 +2109,12 @@
       "path": "docs/evidence/btc-ci-security-package-2026-12-02-dd2aca6.json",
       "language": "json",
       "sizeLines": 50,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json",
+      "language": "json",
+      "sizeLines": 34,
       "fileCategory": "config"
     },
     {
@@ -2142,6 +2154,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-gate-recheck-2026-12-03.json",
+      "language": "json",
+      "sizeLines": 61,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-01.json",
       "language": "json",
       "sizeLines": 150,
@@ -2156,7 +2174,7 @@
     {
       "path": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
       "language": "json",
-      "sizeLines": 193,
+      "sizeLines": 203,
       "fileCategory": "config"
     },
     {
@@ -2343,6 +2361,12 @@
       "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
       "language": "json",
       "sizeLines": 12,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+      "language": "json",
+      "sizeLines": 26,
       "fileCategory": "config"
     },
     {
@@ -4794,7 +4818,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 794,
+  "totalFiles": 798,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5278,18 +5302,21 @@
     "docs/evidence/btc-ci-release-evidence-2026-12-02-7ebf9d3.json": [],
     "docs/evidence/btc-ci-release-evidence-2026-12-02-dd2aca6.json": [],
     "docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json": [],
+    "docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-46789104961.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-46797340995.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-7ebf9d3.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-02-dd2aca6.json": [],
+    "docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-03.json": [],
     "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json": [],
     "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01-latest.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-02.json": [],
+    "docs/evidence/btc-gate-recheck-2026-12-03.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-01.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-03.json": [],
@@ -5324,6 +5351,7 @@
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json": [],
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json": [],
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json": [],
     "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json": [],
     "docs/evidence/btc-local-assessor-os-isolation-2026-11-20.json": [],
     "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json": [],
@@ -6232,6 +6260,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "f915dcb873c68a6e053ee9e3bc7a679cbab3e5c41212e7bb21365e3fc4dc8f66",
+  "contentDigest": "c9e709c34373ed16ae89855621906c1d4a35cc113789a306820a287b9c60e5dd",
   "filesScanned": 740
 }

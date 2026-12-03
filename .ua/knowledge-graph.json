@@ -40529,11 +40529,68 @@
       "filePath": "docs/research/btc-binance-server-time-clock-bound-2026-12-03.md"
     },
     {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-03-bcb6495.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json",
+      "summary": "Redacted terminal CI release evidence for source checkpoint bcb6495, including target hardening, packaging, and bounded hosted Linux capability results.",
+      "tags": [
+        "evidence",
+        "ci-cd",
+        "release",
+        "btc"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-03-bcb6495.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json",
+      "summary": "Redacted DevSecOps and security/package evidence for source checkpoint bcb6495.",
+      "tags": [
+        "evidence",
+        "security",
+        "ci-cd",
+        "btc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-03.json",
+      "type": "config",
+      "name": "btc-gate-recheck-2026-12-03.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-03.json",
+      "summary": "Read-only host recheck recording the unsynchronized Windows clock and unavailable Linux target prerequisites for BTC calibration and isolation gates.",
+      "tags": [
+        "evidence",
+        "btc",
+        "gates",
+        "calibration",
+        "isolation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+      "summary": "Hosted Linux local-assessor smoke result for CI 46997684565, recorded as unavailable because the runner denied UID mapping.",
+      "tags": [
+        "evidence",
+        "linux",
+        "isolation",
+        "ci-cd"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Current collaborator handoff and graph checkpoint documentation.",
+      "summary": "Agent-facing handoff for the BTC MiniRAG and recorded Jev evidence path, including current CI, gate status, hosted-only Jev connectivity, and open Linux isolation and UTC calibration gates.",
       "tags": [
         "documentation",
         "handoff",
@@ -40548,11 +40605,12 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Append-only understanding history and synchronized graph checkpoint log.",
+      "summary": "Chronological project understanding log covering BTC evidence, hosted Jev connectivity boundaries, local assessor checks, CI isolation evidence, and graph refresh decisions.",
       "tags": [
         "documentation",
         "understand",
         "btc",
+        "jev",
         "evidence"
       ],
       "complexity": "complex"
@@ -40562,7 +40620,7 @@
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-03.json",
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "summary": "Current BTC goal completion audit with open Linux isolation and prospective calibration gates.",
+      "summary": "Current BTC goal completion audit with hosted-only Jev boundary, Market OS authority, terminal CI evidence, and open Linux isolation and prospective calibration gates.",
       "tags": [
         "evidence",
         "btc",
@@ -67921,8 +67979,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-02T23:46:30.775Z",
-    "gitCommitHash": "99eab031fb55416c66cb566dd3c7d55c443f6159"
+    "analyzedAt": "2026-12-03T01:07:07.221Z",
+    "gitCommitHash": "88d4e7f174b6ba273c45352a3946a3dcd1e489fb"
   },
   "layers": [
     {
@@ -68565,7 +68623,11 @@
         "config:docs/evidence/btc-ci-security-package-2026-12-03.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
         "config:docs/evidence/btc-binance-server-time-clock-bound-2026-12-03.json",
-        "document:docs/research/btc-binance-server-time-clock-bound-2026-12-03.md"
+        "document:docs/research/btc-binance-server-time-clock-bound-2026-12-03.md",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json",
+        "config:docs/evidence/btc-gate-recheck-2026-12-03.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json"
       ]
     },
     {
