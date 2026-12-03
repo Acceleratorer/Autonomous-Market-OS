@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-goal-completion-audit.v1",
-  "recorded_at": "2026-12-03T07:02:00+07:00",
+  "recorded_at": "2026-12-03T07:31:00+07:00",
   "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
   "scope": {
     "paper_only": true,
@@ -173,10 +173,10 @@
         "latest_ci_head_sha": "bcb6495b2af1738ffddd8b69f040c2d5f4c7c536",
         "latest_ci_conclusion": "success",
         "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
-        "latest_devsecops_run": "46957282637",
-        "latest_security_package_run": "46957282479",
+        "latest_devsecops_run": "46997684718",
+        "latest_security_package_run": "46997684691",
         "latest_probe": "docs/evidence/jev-connectivity-2026-12-03.json",
-        "latest_terminal_runs": "CI 46997684565, DevSecOps 46997684718, and Security/package 46997684691 all succeeded for bcb6495b2af1738ffddd8b69f040c2d5f4c7c536; hosted Linux isolation remained unavailable due to runner UID-map denial.",
+        "latest_terminal_runs": "CI 46997684565, DevSecOps 46997684718, and Security/package 46997684691 all succeeded for bcb6495b2af1738ffddd8b69f040c2d5f4c7c536; hosted Linux isolation artifact remains unavailable because the runner denied UID mapping.",
         "latest_jev_probe": "one valid synthetic hosted Jev request; one request, zero retries, paper-only, replay verified with zero network/provider requests"
       }
     }
