@@ -1,3 +1,9 @@
+# 2026-12-03 — Latest CI/security/package checkpoint for 0c68631
+
+- CI `47103734957`, DevSecOps `47103734691`, and Security/package `47103734786` passed for source checkpoint `0c68631fbdce3fdd24f1368393d26e39667ffe7a`.
+- Target-native BTC assessor runtimes, U6.4 Windows/Linux packaging, offline tests, security scans, U7 catalog, and drift checks passed. Evidence: `btc-ci-release-evidence-2026-12-03-0c68631.json` and `btc-ci-security-package-2026-12-03-0c68631.json`.
+- Hosted Linux isolation remains unavailable on `ubuntu26` image `20261122.9.1` because `/proc/self/uid_map` was denied. Artifact digest: `ad087f854f58326c33e75ed67792a0ea7b340625a8ed326899459aa75639d004`. Owner-target Linux isolation remains unverified.
+- Prospective UTC-bounded BTC calibration remains open because `clock_error_bound_ms` is null. Hosted Jev remains synthetic-connectivity-only, Qwen remains distinct, BTC packet egress is disabled, and production stays paper-only/fail-closed. No PRs are open.
 ## 2026-12-03 — CI terminal checkpoint for fa37fa2
 
 - Terminal-evidence source checkpoint is `fa37fa2af78c63999ac049235d67a958f711254e`; its Understand graph is published at synchronization commit `d5bae593bb164b563e2c3c947497eb8874010dbf`. Graph counts are 807 analyzed files, 2,463 nodes, and 3,818 edges.
@@ -3425,6 +3431,7 @@ unproven. No request or capture was made. Keep `clock_error_bound_ms` null,
 packet eligibility false, and the prospective calibration gate open. The
 investigation is recorded in
 [`docs/research/btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 

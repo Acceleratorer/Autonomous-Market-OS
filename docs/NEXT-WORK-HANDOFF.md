@@ -1,3 +1,10 @@
+# 2026-12-03 — Latest CI/security/package checkpoint for 0c68631
+
+CI `47103734957`, DevSecOps `47103734691`, and Security/package `47103734786` all passed for source checkpoint `0c68631fbdce3fdd24f1368393d26e39667ffe7a`. Target-native BTC assessor runtimes, U6.4 Windows/Linux packaging, offline tests, security scans, U7 release catalog, and drift checks passed. Evidence is [`btc-ci-release-evidence-2026-12-03-0c68631.json`](evidence/btc-ci-release-evidence-2026-12-03-0c68631.json) and [`btc-ci-security-package-2026-12-03-0c68631.json`](evidence/btc-ci-security-package-2026-12-03-0c68631.json).
+
+The hosted Linux isolation artifact [`btc-local-assessor-linux-ci-2026-12-03-0c68631.json`](evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json) remains `unavailable`: `ubuntu26` image `20261122.9.1` denied unprivileged UID mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`). This is bounded hosted capability evidence only and does not verify owner-target Linux isolation. Keep the Linux gate open, as selected by the owner, and do not provision WSL, Docker, Podman, or QEMU.
+
+The prospective BTC calibration gate also remains open because `clock_error_bound_ms` is null. Market OS remains authoritative for math, probability, calibration, stability, risk, fusion, and paper decisions; hosted Jev remains synthetic-connectivity-only; Qwen remains separately named; BTC packet egress remains disabled; and production remains paper-only/fail-closed. No PRs are open.
 # 2026-12-03 — Graph checkpoint after fa37fa2 CI
 
 The terminal-evidence source checkpoint is `fa37fa2af78c63999ac049235d67a958f711254e`; its Understand graph is published at synchronization commit `d5bae593bb164b563e2c3c947497eb8874010dbf`. CI `47099150467`, DevSecOps `47099150469`, and Security/package `47099150511` all passed for the source checkpoint. The run produced target-native U6.4 archives, U7/U8 evidence, and the hosted Linux isolation artifact; hosted Linux isolation remains unavailable because the runner denied unprivileged UID mapping.
@@ -1945,6 +1952,7 @@ packet with a qualified UTC bound from an accepted time source. Hosted Jev is
 still synthetic connectivity only, BTC packet egress is disabled, Qwen is not
 Jev, and production remains paper-only/fail-closed. See
 [`btc-binance-server-time-clock-bound-2026-12-03.md`](research/btc-binance-server-time-clock-bound-2026-12-03.md).
+
 
 
 

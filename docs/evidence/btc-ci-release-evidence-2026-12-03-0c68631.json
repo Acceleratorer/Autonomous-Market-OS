@@ -1,0 +1,22 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-03T12:30:23Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "0c68631fbdce3fdd24f1368393d26e39667ffe7a",
+  "runs": {
+    "ci": {"run_id": "47103734957", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47103734957"},
+    "devsecops": {"run_id": "47103734691", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47103734691"},
+    "security_package": {"run_id": "47103734786", "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47103734786"}
+  },
+  "artifacts": [
+    {"id": "15716773519", "name": "market-os-btc-assessor-linux-isolation", "sha256": "ad087f854f58326c33e75ed67792a0ea7b340625a8ed326899459aa75639d004", "size_bytes": 430, "status": "unavailable", "reason": "host runner denied unprivileged user-namespace UID mapping"},
+    {"name": "market-os-btc-assessor-runtime-linux-x64", "status": "passed"},
+    {"name": "market-os-btc-assessor-runtime-windows-x64", "status": "passed"},
+    {"name": "market-os-u6-4-linux-x64", "status": "passed"},
+    {"name": "market-os-u6-4-windows-x64", "status": "passed"},
+    {"name": "market-os-u7-release-catalog", "status": "passed"}
+  ],
+  "runner": {"linux_image": "ubuntu26", "linux_image_version": "20261122.9.1", "linux_arch": "X64", "windows_runner": "windows-latest"},
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "CI, DevSecOps, and Security/package workflows passed for 0c68631. Target-native runtime/U6.4 packaging, U7 catalog, offline tests, security scans, and drift checks passed. Hosted Linux isolation is unavailable because UID mapping was denied; this is limited hosted capability evidence and does not close owner-target Linux isolation."
+}
