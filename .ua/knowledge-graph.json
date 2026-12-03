@@ -40859,21 +40859,6 @@
       "summary": "Security and package workflow evidence preserving paper-only, hosted Jev connectivity-only, and unverified owner-target Linux isolation boundaries."
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-03.json",
-      "tags": [
-        "evidence",
-        "audit",
-        "btc",
-        "jev",
-        "gates"
-      ],
-      "complexity": "complex",
-      "summary": "Goal completion audit recording Market OS authority, hosted-only Jev, local Qwen separation, open Linux isolation and prospective BTC calibration gates, and fail-closed production."
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json",
       "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json",
       "type": "config",
@@ -40887,6 +40872,21 @@
       ],
       "complexity": "moderate",
       "summary": "Hosted Linux isolation smoke result for f24d956; UID mapping was denied, so owner-target Linux isolation remains unverified."
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-03.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-03.json",
+      "tags": [
+        "evidence",
+        "audit",
+        "btc",
+        "jev",
+        "gates"
+      ],
+      "complexity": "complex",
+      "summary": "Goal completion audit recording Market OS authority, hosted-only Jev, local Qwen separation, open Linux isolation and prospective BTC calibration gates, synchronized evidence, and fail-closed production."
     }
   ],
   "edges": [
@@ -68237,8 +68237,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-03T14:00:30.735Z",
-    "gitCommitHash": "745718ea2ed625423d3da177a02df6c571a0e0c1"
+    "analyzedAt": "2026-12-03T14:03:34.485Z",
+    "gitCommitHash": "a8952025546eb50285ca80eb7affef1381d0ff83"
   },
   "layers": [
     {
