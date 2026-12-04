@@ -1,0 +1,59 @@
+{
+  "schema": "market-os.btc-clock-recheck.v1",
+  "recorded_at": "2026-12-04T19:59:27Z",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false
+  },
+  "host": {
+    "os": "Microsoft Windows 11 Home Single Language",
+    "service": "w32time",
+    "service_status": "Running",
+    "start_type": "Manual"
+  },
+  "clock_diagnostic": {
+    "schema": "market-os.clock-diagnostic.v1",
+    "status": "observed",
+    "clock_error_bound_ms": null,
+    "exit_code": 0,
+    "fields": {
+      "leap_indicator": "3(not synchronized)",
+      "stratum": "0 (unspecified)",
+      "root_delay": "0.0000000s",
+      "root_dispersion": "0.0000000s",
+      "source": "Local CMOS Clock",
+      "last_successful_sync_time": "unspecified"
+    }
+  },
+  "w32tm_peers": {
+    "peer": "time.windows.com,0x9",
+    "state": "Pending",
+    "mode": "0 (reserved)",
+    "stratum": "0 (unspecified)"
+  },
+  "linux_target": {
+    "wsl_command": "present",
+    "wsl_distribution": "not_installed",
+    "docker": "missing",
+    "podman": "missing",
+    "qemu": "missing",
+    "owner_target_isolation_verified": false
+  },
+  "actions": {
+    "network_requests": 0,
+    "jev_requests": 0,
+    "btc_requests": 0,
+    "time_service_started": false,
+    "time_resync_requested": false,
+    "package_or_target_provisioning": false
+  },
+  "interpretation": "W32Time is running but remains unsynchronized with Local CMOS Clock, stratum 0, no successful synchronization, and a pending peer. The WSL command is present but no Linux distribution or supported owner Linux target is installed. clock_error_bound_ms remains null, so no prospective BTC packet is eligible and owner-target isolation remains unverified.",
+  "decision": {
+    "linux_target_isolation": "open",
+    "prospective_packet_calibration": "open",
+    "production_ready": false,
+    "production_fail_closed": true
+  }
+}

@@ -2050,3 +2050,18 @@ The prospective UTC-bounded BTC calibration gate remains open because
 `clock_error_bound_ms` is null. Authentic local Jev remains closed-as-unavailable;
 hosted Jev remains synthetic-connectivity-only; Qwen remains separately named; and
 BTC packet egress remains disabled. No PRs are open.
+
+# 2026-12-05 — Read-only clock and Linux-target recheck
+
+The latest workstation recheck is recorded in
+[`btc-clock-recheck-2026-12-05-running-unsynced.json`](evidence/btc-clock-recheck-2026-12-05-running-unsynced.json).
+`w32time` is running, but Windows reports `Local CMOS Clock`, leap indicator
+`3(not synchronized)`, stratum `0`, no successful synchronization, and a pending
+`time.windows.com` peer. The clock error bound remains `null`, so no prospective
+BTC packet or calibration run is eligible.
+
+The `wsl.exe` command exists, but Windows reports that the Linux subsystem is not
+installed; Docker, Podman, and QEMU are absent. Owner-target Linux isolation remains
+unverified. This recheck made no network, Jev, BTC, time-service, package, or target
+provisioning requests. Keep hosted Jev synthetic-connectivity-only, Qwen separate,
+BTC packet egress disabled, and production paper-only/fail-closed.
