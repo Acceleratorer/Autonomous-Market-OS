@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "e748cb49653ca063c3c7f15bdbe426bf58e69be8",
-  "generatedAt": "2026-12-04T19:00:41.145Z",
+  "gitCommitHash": "6ff92df4c695d0d126b83d3abe657d8ff39df00b",
+  "generatedAt": "2026-12-04T21:48:35.630Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "2a967d0abed499ed1d8d19e68e96d2467c933814c756c79c53d91865ae32f497",
+      "contentHash": "99339479640c4b22da102929f8b3743bd57f7f2a509a5ecdba4765c483f558ac",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2053,
+      "totalLines": 2068,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -43224,6 +43224,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 26,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json": {
+      "filePath": "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "contentHash": "8f6ce4d8640e4b004e075c7ec59e65e6980a95234a5dbdcfe1a72f29ef4083c2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 60,
       "hasStructuralAnalysis": false
     }
   }

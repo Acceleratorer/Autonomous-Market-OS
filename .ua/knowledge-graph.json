@@ -41136,20 +41136,6 @@
       "summary": "Hosted Linux isolation smoke result for fa04006; UID mapping was denied, so owner-target Linux isolation remains unverified."
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Current BTC MiniRAG and hosted Jev handoff with synchronized CI evidence and open Linux/calibration gates.",
-      "tags": [
-        "docs",
-        "handoff",
-        "btc",
-        "jev"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
       "type": "config",
       "name": "btc-ci-release-evidence-2026-12-04-e5da70f.json",
@@ -41193,6 +41179,38 @@
         "evidence"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Living handoff for the BTC MiniRAG and hosted Jev evidence path, including repeated CI and security checkpoints and the remaining owner-target Linux isolation and UTC clock calibration gates through 2026-12-05.",
+      "tags": [
+        "docs",
+        "handoff",
+        "btc",
+        "jev",
+        "evidence"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Chronological Markdown checkpoint log with current status, historical context, accepted contract decisions, and linked evidence artifacts."
+    },
+    {
+      "id": "config:docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "type": "config",
+      "name": "btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "filePath": "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "summary": "Read-only workstation evidence recording unsynchronized Windows W32Time diagnostics, unavailable owner-target Linux tooling, and the resulting BTC calibration and production fail-closed decisions.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "clock-diagnostic",
+        "linux-isolation",
+        "btc-calibration"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "JSON evidence record organized into scope, host and clock diagnostics, peer state, Linux-target availability, actions, interpretation, and gate decisions."
     }
   ],
   "edges": [
@@ -64800,27 +64818,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68564,8 +68561,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-04T19:00:41.000Z",
-    "gitCommitHash": "e748cb49653ca063c3c7f15bdbe426bf58e69be8"
+    "analyzedAt": "2026-12-04T21:48:35.501Z",
+    "gitCommitHash": "6ff92df4c695d0d126b83d3abe657d8ff39df00b"
   },
   "layers": [
     {
@@ -69251,7 +69248,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-fa04006.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
+        "config:docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json"
       ]
     },
     {

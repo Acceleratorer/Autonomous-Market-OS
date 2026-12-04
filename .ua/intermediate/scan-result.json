@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2052,
+      "sizeLines": 2067,
       "fileCategory": "docs"
     },
     {
@@ -2283,6 +2283,12 @@
       "path": "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
       "language": "json",
       "sizeLines": 45,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "language": "json",
+      "sizeLines": 59,
       "fileCategory": "config"
     },
     {
@@ -5052,7 +5058,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 837,
+  "totalFiles": 838,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5572,6 +5578,7 @@
     "docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json": [],
     "docs/evidence/btc-ci-security-package-2026-12-04-fa04006.json": [],
     "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json": [],
+    "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json": [],
     "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01-latest.json": [],
     "docs/evidence/btc-gate-recheck-2026-12-01.json": [],
@@ -6533,6 +6540,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "844f05831b04236f8b01570f835a8e2c176a20654b3618f9938aaebc84228255",
+  "contentDigest": "63bdfe77ba434ac1b67276f2edfa7be5d85f789fc63a089b2a45e22f7af19faf",
   "filesScanned": 740
 }
