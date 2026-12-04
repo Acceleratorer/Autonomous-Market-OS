@@ -2019,3 +2019,8 @@ The hosted Linux isolation artifact [`btc-local-assessor-linux-ci-2026-12-03-549
 
 The prospective UTC-bounded BTC calibration gate also remains open because `clock_error_bound_ms` is null. Authentic local Jev remains closed-as-unavailable; hosted Jev remains synthetic-connectivity-only; Qwen remains separately named; BTC packet egress remains disabled; and production remains paper-only/fail-closed. No PRs are open.
 
+
+
+# 2026-12-04 — Understand graph publication synchronized
+
+The tracked English Understand graph is current after the b87dbfe evidence update: 831 analyzed files, 2,487 nodes, and 3,818 edges. The repository is clean after graph publication `762cccf`. The remaining goal gates are owner-target Linux isolation and prospective BTC packet calibration with a defensible UTC error bound.

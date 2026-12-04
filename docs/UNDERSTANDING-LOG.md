@@ -3496,3 +3496,10 @@ investigation is recorded in
 - CI `47144950834`, DevSecOps `47144950644`, and Security/package `47144950680` passed for source checkpoint `b87dbfede4ad0b0939b260baea6b6a2652f71c5a`.
 - U6.4 target-native runtimes/packaging, U7 release catalog, offline tests, security scans, container/dashboard checks, and drift checks passed. Evidence: `btc-ci-release-evidence-2026-12-03-b87dbfe.json` and `btc-ci-security-package-2026-12-03-b87dbfe.json`.
 - Hosted Linux isolation remains unavailable because unprivileged UID mapping was denied; owner-target Linux isolation remains open.
+
+
+# 2026-12-04 — Understand graph publication synchronized
+
+- The English graph now records 831 analyzed files, 2,487 nodes, and 3,818 edges after the b87dbfe evidence update.
+- Graph publication `762cccf` is pushed to `origin/main`; the working tree is clean.
+- Linux owner-target isolation and prospective BTC packet calibration remain open.
