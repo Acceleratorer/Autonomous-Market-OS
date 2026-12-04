@@ -2029,3 +2029,24 @@ The tracked English Understand graph is current after the b87dbfe evidence updat
 # 2026-12-04 — CI/security/package checkpoint for fa04006
 
 CI `47300042039`, DevSecOps `47300042049`, and Security/package `47300042152` passed for `fa04006d1213d730a5c87942f7f272617aea82e7`. Target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, container/dashboard checks, and drift checks passed. Hosted Linux isolation remains unavailable because UID mapping was denied; keep the owner-target Linux gate open.
+
+# 2026-12-04 — Graph-publication CI/security/package checkpoint for e5da70f
+
+The refreshed Understand graph is published at `e5da70f18ddf73761affe00f10d079f505dcf52b`.
+CI `47358497143`, DevSecOps `47358497387`, and Security/package `47358497309`
+all completed successfully. CI covered offline tests, target-native Windows/Linux
+U6.4 hardening, container build, read-only dashboard packaging, and the U7 release
+catalog; security workflows passed their scans and package checks.
+
+The hosted Linux isolation artifact is
+[`btc-local-assessor-linux-ci-2026-12-04-e5da70f.json`](evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json).
+It remains `unavailable` because the `ubuntu26` runner denied unprivileged UID
+mapping (`unshare: write failed /proc/self/uid_map: Operation not permitted`).
+Hosted CI is bounded capability evidence and does not establish owner-target Linux
+isolation. Keep that gate open, do not provision WSL, Docker, Podman, or QEMU, and
+keep production paper-only and fail-closed.
+
+The prospective UTC-bounded BTC calibration gate remains open because
+`clock_error_bound_ms` is null. Authentic local Jev remains closed-as-unavailable;
+hosted Jev remains synthetic-connectivity-only; Qwen remains separately named; and
+BTC packet egress remains disabled. No PRs are open.
