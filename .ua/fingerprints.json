@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "6ff92df4c695d0d126b83d3abe657d8ff39df00b",
-  "generatedAt": "2026-12-04T21:48:35.630Z",
+  "gitCommitHash": "34866cc660d3411a01fba0853ddcebc3e874d5eb",
+  "generatedAt": "2026-12-04T23:01:21.813Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "99339479640c4b22da102929f8b3743bd57f7f2a509a5ecdba4765c483f558ac",
+      "contentHash": "30a870f904a0fa6ea38da9e9794fb5fa156e85930b04a89423cebc95c58c1e0f",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2068,
+      "totalLines": 2091,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -43234,6 +43234,46 @@
       "imports": [],
       "exports": [],
       "totalLines": 60,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json": {
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+      "contentHash": "7d765155ce7a2bb4e2d5ced4b26edf4a955efce1eb38bca8cf0c16bdc5422423",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 65,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json": {
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+      "contentHash": "47be4bde4ac35fc9551a03a4f2b1ba670c47d179ac89d4c39f79b14b8ac2649a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-goal-completion-audit-2026-12-05.json": {
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "contentHash": "7cecf3c2e09fffad30461f6be9fe1185c6cc7b0eddd1333869d26ca574e891c0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 261,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json": {
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+      "contentHash": "16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 15,
       "hasStructuralAnalysis": false
     }
   }

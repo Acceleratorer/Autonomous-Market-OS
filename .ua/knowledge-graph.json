@@ -41181,6 +41181,22 @@
       "complexity": "simple"
     },
     {
+      "id": "config:docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "type": "config",
+      "name": "btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "filePath": "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "summary": "Read-only workstation evidence recording unsynchronized Windows W32Time diagnostics, unavailable owner-target Linux tooling, and the resulting BTC calibration and production fail-closed decisions.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "clock-diagnostic",
+        "linux-isolation",
+        "btc-calibration"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "JSON evidence record organized into scope, host and clock diagnostics, peer state, Linux-target availability, actions, interpretation, and gate decisions."
+    },
+    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -41197,20 +41213,67 @@
       "languageNotes": "Chronological Markdown checkpoint log with current status, historical context, accepted contract decisions, and linked evidence artifacts."
     },
     {
-      "id": "config:docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
       "type": "config",
-      "name": "btc-clock-recheck-2026-12-05-running-unsynced.json",
-      "filePath": "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
-      "summary": "Read-only workstation evidence recording unsynchronized Windows W32Time diagnostics, unavailable owner-target Linux tooling, and the resulting BTC calibration and production fail-closed decisions.",
+      "name": "btc-ci-release-evidence-2026-12-05-5054f37.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+      "summary": "Records successful CI, DevSecOps, and Security/package workflow runs and release artifacts for source checkpoint 5054f37, including the bounded hosted Linux isolation result and paper-only boundary.",
       "tags": [
         "configuration",
-        "evidence",
-        "clock-diagnostic",
-        "linux-isolation",
-        "btc-calibration"
+        "evidence-record",
+        "ci-cd",
+        "release",
+        "security"
       ],
-      "complexity": "moderate",
-      "languageNotes": "JSON evidence record organized into scope, host and clock diagnostics, peer state, Linux-target availability, actions, interpretation, and gate decisions."
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-05-5054f37.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+      "summary": "CI, DevSecOps, and security/package evidence for source checkpoint 5054f37, recording successful workflow runs and the bounded paper-only, hosted-Jev, and unverified owner-target Linux boundaries.",
+      "tags": [
+        "configuration",
+        "ci-cd",
+        "security",
+        "evidence",
+        "fail-closed"
+      ],
+      "complexity": "simple",
+      "languageNotes": "JSON evidence artifact keyed by workflow run IDs, conclusions, and explicit capability boundaries."
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-05.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "summary": "Completion audit for the BTC math and probability-first Market OS goal, enumerating requirement statuses and evidence while keeping Linux-target isolation and prospective packet calibration open and production fail-closed.",
+      "tags": [
+        "configuration",
+        "audit",
+        "btc",
+        "evidence",
+        "fail-closed"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Nested JSON checklist combines requirement status, evidence paths, reopen conditions, observed synchronization data, and owner decisions."
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+      "summary": "Hosted Ubuntu26 Linux assessor capability evidence showing the isolation probe was unavailable because unprivileged UID mapping was denied, leaving owner-target Linux isolation unverified.",
+      "tags": [
+        "configuration",
+        "linux-isolation",
+        "ci-evidence",
+        "security",
+        "diagnostic"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Compact JSON diagnostic records the exit code, runner identity, isolation status, and unshare error."
     }
   ],
   "edges": [
@@ -64818,6 +64881,13 @@
       "weight": 0.5
     },
     {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68561,8 +68631,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-04T21:48:35.501Z",
-    "gitCommitHash": "6ff92df4c695d0d126b83d3abe657d8ff39df00b"
+    "analyzedAt": "2026-12-04T23:01:21.666Z",
+    "gitCommitHash": "34866cc660d3411a01fba0853ddcebc3e874d5eb"
   },
   "layers": [
     {
@@ -69249,7 +69319,11 @@
         "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
-        "config:docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json"
+        "config:docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+        "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json"
       ]
     },
     {
