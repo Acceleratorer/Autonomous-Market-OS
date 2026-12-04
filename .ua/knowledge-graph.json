@@ -41064,20 +41064,6 @@
       "summary": "Hosted Linux isolation smoke result for b87dbfe; UID mapping was denied, so owner-target Linux isolation remains unverified."
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "tags": [
-        "docs",
-        "handoff",
-        "btc",
-        "jev"
-      ],
-      "complexity": "complex",
-      "summary": "Current BTC MiniRAG and hosted Jev handoff with synchronized CI evidence and open Linux/calibration gates."
-    },
-    {
       "id": "document:docs/UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
       "type": "document",
@@ -41148,6 +41134,65 @@
       ],
       "complexity": "moderate",
       "summary": "Hosted Linux isolation smoke result for fa04006; UID mapping was denied, so owner-target Linux isolation remains unverified."
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Current BTC MiniRAG and hosted Jev handoff with synchronized CI evidence and open Linux/calibration gates.",
+      "tags": [
+        "docs",
+        "handoff",
+        "btc",
+        "jev"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
+      "type": "config",
+      "name": "btc-ci-release-evidence-2026-12-04-e5da70f.json",
+      "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
+      "summary": "Records successful CI, DevSecOps, and Security/package workflow runs and artifact hashes for source e5da70f, including the bounded hosted Linux isolation result and paper-only boundary.",
+      "tags": [
+        "configuration",
+        "ci-cd",
+        "security",
+        "evidence",
+        "deployment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
+      "type": "config",
+      "name": "btc-ci-security-package-2026-12-04-e5da70f.json",
+      "filePath": "docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
+      "summary": "Compact evidence register for successful CI, DevSecOps, and Security/package workflows at e5da70f, preserving the paper-only and hosted-capability boundaries.",
+      "tags": [
+        "configuration",
+        "ci-cd",
+        "security",
+        "evidence",
+        "compliance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
+      "type": "config",
+      "name": "btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
+      "filePath": "docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
+      "summary": "Hosted Linux assessor CI evidence for e5da70f, recording the unavailable UID-map isolation result and its bounded capability interpretation.",
+      "tags": [
+        "configuration",
+        "ci-cd",
+        "security",
+        "linux",
+        "evidence"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -64755,6 +64800,27 @@
       "weight": 0.5
     },
     {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68498,8 +68564,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-04T09:22:02.008Z",
-    "gitCommitHash": "095c7fa641249ecc371f7e8f7b7f01eeba55c4d8"
+    "analyzedAt": "2026-12-04T19:00:41.000Z",
+    "gitCommitHash": "e748cb49653ca063c3c7f15bdbe426bf58e69be8"
   },
   "layers": [
     {
@@ -69182,7 +69248,10 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-03-b87dbfe.json",
         "config:docs/evidence/btc-ci-release-evidence-2026-12-04-fa04006.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-04-fa04006.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-fa04006.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-fa04006.json",
+        "config:docs/evidence/btc-ci-release-evidence-2026-12-04-e5da70f.json",
+        "config:docs/evidence/btc-ci-security-package-2026-12-04-e5da70f.json",
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-04-e5da70f.json"
       ]
     },
     {
