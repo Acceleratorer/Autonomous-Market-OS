@@ -1,0 +1,45 @@
+{
+  "schema": "market-os.btc-gate-recheck.v3",
+  "recorded_at": "2026-12-04T23:47:26Z",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "read_only": true
+  },
+  "linux_target_gate": {
+    "owner_workstation_os": "Windows",
+    "market_os_isolation_status": "unverified",
+    "market_os_isolation_exit_code": 2,
+    "market_os_isolation_reason": "Linux isolation requested on a non-Linux host",
+    "wsl_executable_present": true,
+    "wsl_distribution_status": "not_installed",
+    "wsl_status_exit_code": 0,
+    "docker_client": "present",
+    "docker_client_version": "29.10.1",
+    "docker_context": "desktop-linux",
+    "docker_daemon": "unavailable",
+    "docker_daemon_error": "dockerDesktopLinuxEngine named pipe was not found",
+    "docker_service": "not_listed",
+    "podman": "missing",
+    "qemu": "missing",
+    "hosted_ci_evidence": "limited_only",
+    "owner_target_isolation_verified": false,
+    "interpretation": "A Docker client is installed, but the selected Linux daemon is unavailable and WSL reports that Linux is not installed. No owner-target Linux environment is available for isolation verification."
+  },
+  "actions": {
+    "btc_market_data_requests": 0,
+    "jev_requests": 0,
+    "package_or_target_provisioning": false,
+    "docker_daemon_started": false,
+    "wsl_installed": false
+  },
+  "decision": {
+    "linux_target_isolation": "open",
+    "prospective_packet_calibration": "open",
+    "production_ready": false,
+    "production_fail_closed": true,
+    "next_condition": "Obtain an approved supported Linux target and a synchronized accepted time source with a defensible capture-time uncertainty and freshness/invalidation policy."
+  }
+}

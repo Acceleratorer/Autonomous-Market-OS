@@ -2097,3 +2097,13 @@ with **842 analyzed files, 2,498 nodes, and 3,819 edges**. CI
 `47443314059`, DevSecOps `47443314320`, and Security/package `47443314352` all
 passed for that graph publication. The owner-target Linux isolation gate and
 prospective UTC-bounded BTC calibration gate remain open.
+
+# 2026-12-05 — Read-only Linux target recheck
+
+The latest target check is recorded in
+[`btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json`](evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json).
+The Docker client is present at version `29.10.1`, but the selected
+`desktop-linux` daemon is unavailable; WSL reports that Linux is not installed,
+and Podman/QEMU are absent. No daemon start, WSL install, package install, or
+target provisioning was attempted. Owner-target Linux isolation remains
+unverified, so the gate stays open.
