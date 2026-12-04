@@ -41021,34 +41021,6 @@
       "summary": "Hosted Linux isolation smoke result for 549091e; UID mapping was denied, so owner-target Linux isolation remains unverified."
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "tags": [
-        "docs",
-        "handoff",
-        "btc",
-        "jev"
-      ],
-      "complexity": "complex",
-      "summary": "Current BTC MiniRAG and hosted Jev handoff with synchronized CI evidence and open Linux/calibration gates."
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "tags": [
-        "docs",
-        "understanding",
-        "graph",
-        "evidence"
-      ],
-      "complexity": "complex",
-      "summary": "Chronological Understand graph and CI evidence log for the Market OS project."
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-03-b87dbfe.json",
       "filePath": "docs/evidence/btc-ci-release-evidence-2026-12-03-b87dbfe.json",
       "type": "config",
@@ -41090,6 +41062,34 @@
       ],
       "complexity": "moderate",
       "summary": "Hosted Linux isolation smoke result for b87dbfe; UID mapping was denied, so owner-target Linux isolation remains unverified."
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "tags": [
+        "docs",
+        "handoff",
+        "btc",
+        "jev"
+      ],
+      "complexity": "complex",
+      "summary": "Current BTC MiniRAG and hosted Jev handoff with synchronized CI evidence and open Linux/calibration gates."
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "tags": [
+        "docs",
+        "understanding",
+        "graph",
+        "evidence"
+      ],
+      "complexity": "complex",
+      "summary": "Chronological Understand graph and CI evidence log for the Market OS project."
     },
     {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-03.json",
@@ -68455,8 +68455,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-04T07:59:40.636Z",
-    "gitCommitHash": "f2570e05ff47c42885b92a900ecd8037ba11fafa"
+    "analyzedAt": "2026-12-04T08:31:32.548Z",
+    "gitCommitHash": "d6bf15ba6fd378cbc8c4aefa6a88e28f1a4b4ed3"
   },
   "layers": [
     {
