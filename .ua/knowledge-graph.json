@@ -41197,22 +41197,6 @@
       "languageNotes": "JSON evidence record organized into scope, host and clock diagnostics, peer state, Linux-target availability, actions, interpretation, and gate decisions."
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Living handoff for the BTC MiniRAG and hosted Jev evidence path, including repeated CI and security checkpoints and the remaining owner-target Linux isolation and UTC clock calibration gates through 2026-12-05.",
-      "tags": [
-        "docs",
-        "handoff",
-        "btc",
-        "jev",
-        "evidence"
-      ],
-      "complexity": "complex",
-      "languageNotes": "Chronological Markdown checkpoint log with current status, historical context, accepted contract decisions, and linked evidence artifacts."
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
       "type": "config",
       "name": "btc-ci-release-evidence-2026-12-05-5054f37.json",
@@ -41244,22 +41228,6 @@
       "languageNotes": "JSON evidence artifact keyed by workflow run IDs, conclusions, and explicit capability boundaries."
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-05.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "summary": "Completion audit for the BTC math and probability-first Market OS goal, enumerating requirement statuses and evidence while keeping Linux-target isolation and prospective packet calibration open and production fail-closed.",
-      "tags": [
-        "configuration",
-        "audit",
-        "btc",
-        "evidence",
-        "fail-closed"
-      ],
-      "complexity": "complex",
-      "languageNotes": "Nested JSON checklist combines requirement status, evidence paths, reopen conditions, observed synchronization data, and owner decisions."
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
       "type": "config",
       "name": "btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
@@ -41274,6 +41242,38 @@
       ],
       "complexity": "simple",
       "languageNotes": "Compact JSON diagnostic records the exit code, runner identity, isolation status, and unshare error."
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Living handoff for the BTC MiniRAG and hosted Jev evidence path, including repeated CI and security checkpoints and the remaining owner-target Linux isolation and UTC clock calibration gates through 2026-12-05.",
+      "tags": [
+        "docs",
+        "handoff",
+        "btc",
+        "jev",
+        "evidence"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Chronological Markdown checkpoint log with current status, historical context, accepted contract decisions, and linked evidence artifacts."
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-05.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "summary": "Completion audit for the BTC math and probability-first Market OS goal, enumerating requirement statuses and evidence while keeping Linux-target isolation and prospective packet calibration open and production fail-closed.",
+      "tags": [
+        "configuration",
+        "audit",
+        "btc",
+        "evidence",
+        "fail-closed"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Nested JSON checklist combines requirement status, evidence paths, reopen conditions, observed synchronization data, and owner decisions."
     }
   ],
   "edges": [
@@ -64881,13 +64881,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68598,6 +68591,13 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
     }
   ],
   "version": "1.0.0",
@@ -68631,8 +68631,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-04T23:01:21.666Z",
-    "gitCommitHash": "34866cc660d3411a01fba0853ddcebc3e874d5eb"
+    "analyzedAt": "2026-12-04T23:26:18.021Z",
+    "gitCommitHash": "a0557f21937e3c1b4ac3e62bcd9eaba3ecd56b3b"
   },
   "layers": [
     {
