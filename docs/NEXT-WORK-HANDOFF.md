@@ -2088,3 +2088,12 @@ Authentic local Jev remains closed-as-unavailable; hosted Jev remains
 synthetic-connectivity-only; Qwen remains separately named; BTC packet egress
 remains disabled; and production remains paper-only/fail-closed. Prospective BTC
 calibration remains open because `clock_error_bound_ms` is null.
+
+# 2026-12-05 — Graph publication checkpoint 003641e
+
+The synchronized docs/evidence checkpoint is `34866cc660d3411a01fba0853ddcebc3e874d5eb`.
+The English Understand graph was then published at `003641e035d1d0d0a8bb3c8a2f70eb5e030d3ecb`
+with **842 analyzed files, 2,498 nodes, and 3,819 edges**. CI
+`47443314059`, DevSecOps `47443314320`, and Security/package `47443314352` all
+passed for that graph publication. The owner-target Linux isolation gate and
+prospective UTC-bounded BTC calibration gate remain open.
