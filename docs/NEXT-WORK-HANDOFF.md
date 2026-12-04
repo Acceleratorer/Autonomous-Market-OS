@@ -2065,3 +2065,26 @@ installed; Docker, Podman, and QEMU are absent. Owner-target Linux isolation rem
 unverified. This recheck made no network, Jev, BTC, time-service, package, or target
 provisioning requests. Keep hosted Jev synthetic-connectivity-only, Qwen separate,
 BTC packet egress disabled, and production paper-only/fail-closed.
+
+# 2026-12-05 — Current CI/security/package checkpoint for 5054f37
+
+CI `47435070383`, DevSecOps `47435070312`, and Security/package `47435070338`
+all passed for graph publication commit `5054f37d6dab993ccd786721ae6a68128ef2d953`.
+Offline tests, Linux/Windows target-native release hardening, U7 release catalog,
+container build, dashboard packaging, security scans, and drift checks passed.
+Evidence is [`btc-ci-release-evidence-2026-12-05-5054f37.json`](evidence/btc-ci-release-evidence-2026-12-05-5054f37.json)
+and [`btc-ci-security-package-2026-12-05-5054f37.json`](evidence/btc-ci-security-package-2026-12-05-5054f37.json).
+
+The hosted Linux isolation artifact
+[`btc-local-assessor-linux-ci-2026-12-05-5054f37.json`](evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json)
+remains `unavailable`: the `ubuntu26` runner denied unprivileged UID mapping.
+Hosted CI is bounded capability evidence only and does not establish owner-target
+Linux isolation. Keep that gate open, as selected by the owner; do not provision
+WSL, Docker, Podman, or QEMU.
+
+The current completion audit is
+[`btc-goal-completion-audit-2026-12-05.json`](evidence/btc-goal-completion-audit-2026-12-05.json).
+Authentic local Jev remains closed-as-unavailable; hosted Jev remains
+synthetic-connectivity-only; Qwen remains separately named; BTC packet egress
+remains disabled; and production remains paper-only/fail-closed. Prospective BTC
+calibration remains open because `clock_error_bound_ms` is null.

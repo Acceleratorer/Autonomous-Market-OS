@@ -1,0 +1,14 @@
+{
+  "exit_code": 1,
+  "isolation": {
+    "reason": "host runner denied unprivileged user-namespace UID mapping",
+    "status": "unavailable"
+  },
+  "runner": {
+    "ImageOS": "ubuntu26",
+    "ImageVersion": "20261129.15.1",
+    "RUNNER_ARCH": "X64",
+    "RUNNER_OS": "Linux"
+  },
+  "stderr": "unshare: write failed /proc/self/uid_map: Operation not permitted\n"
+}
