@@ -1,0 +1,64 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-04T09:00:00Z",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "fa04006d1213d730a5c87942f7f272617aea82e7",
+  "runs": {
+    "ci": {
+      "run_id": "47300042039",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47300042039"
+    },
+    "devsecops": {
+      "run_id": "47300042049",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47300042049"
+    },
+    "security_package": {
+      "run_id": "47300042152",
+      "conclusion": "success",
+      "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47300042152"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "15823219201",
+      "name": "market-os-btc-assessor-runtime-windows-x64",
+      "status": "passed",
+      "sha256": "15adfb1049ff56620e2f262a572fa8643bde188d687796849733db06d800c27a"
+    },
+    {
+      "id": "15823108889",
+      "name": "market-os-btc-assessor-runtime-linux-x64",
+      "status": "passed",
+      "sha256": "c9ce472a8d8dbe8256a74f795c0b8d48450f89b92febea94bdbff95614c1235e"
+    },
+    {
+      "id": "15824765926",
+      "name": "market-os-u7-release-catalog",
+      "status": "passed",
+      "sha256": "243655189b96f0a0b937a5b8cfe542f4c9f590c999389ffce35f855333b8c2c4"
+    },
+    {
+      "id": "15823622237",
+      "name": "market-os-btc-assessor-linux-isolation",
+      "status": "unavailable",
+      "sha256": "859f0da342ca75c5790cfa5ee8d88626d10514f1f818422c94c2056ccbbb6517",
+      "reason": "host runner denied unprivileged user-namespace UID mapping"
+    }
+  ],
+  "runner": {
+    "linux_image": "ubuntu26",
+    "linux_image_version": "20261122.9.1",
+    "linux_arch": "X64",
+    "windows_runner": "windows-latest"
+  },
+  "boundary": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "owner_target_linux_isolation": "unverified"
+  },
+  "interpretation": "CI, DevSecOps, and Security/package workflows passed for fa04006. Offline tests, target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, container and dashboard checks passed. Hosted Linux isolation remains unavailable because UID mapping was denied; this is limited hosted capability evidence and does not close owner-target Linux isolation."
+}

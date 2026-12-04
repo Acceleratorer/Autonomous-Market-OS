@@ -2024,3 +2024,8 @@ The prospective UTC-bounded BTC calibration gate also remains open because `cloc
 # 2026-12-04 — Understand graph publication synchronized
 
 The tracked English Understand graph is current after the b87dbfe evidence update: 831 analyzed files, 2,487 nodes, and 3,818 edges. The repository is clean after graph publication `762cccf`. The remaining goal gates are owner-target Linux isolation and prospective BTC packet calibration with a defensible UTC error bound.
+
+
+# 2026-12-04 — CI/security/package checkpoint for fa04006
+
+CI `47300042039`, DevSecOps `47300042049`, and Security/package `47300042152` passed for `fa04006d1213d730a5c87942f7f272617aea82e7`. Target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, container/dashboard checks, and drift checks passed. Hosted Linux isolation remains unavailable because UID mapping was denied; keep the owner-target Linux gate open.

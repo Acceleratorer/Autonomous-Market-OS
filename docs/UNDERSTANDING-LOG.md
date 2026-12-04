@@ -3503,3 +3503,10 @@ investigation is recorded in
 - The English graph now records 831 analyzed files, 2,487 nodes, and 3,818 edges after the b87dbfe evidence update.
 - Graph publication `762cccf` is pushed to `origin/main`; the working tree is clean.
 - Linux owner-target isolation and prospective BTC packet calibration remain open.
+
+
+# 2026-12-04 — CI/security/package checkpoint for fa04006
+
+- CI `47300042039`, DevSecOps `47300042049`, and Security/package `47300042152` passed for `fa04006d1213d730a5c87942f7f272617aea82e7`.
+- Target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, and container/dashboard checks passed.
+- Hosted Linux isolation remains unavailable due to UID-map denial; owner-target Linux isolation remains open.
