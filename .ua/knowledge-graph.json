@@ -41260,20 +41260,35 @@
       "languageNotes": "Chronological Markdown checkpoint log with current status, historical context, accepted contract decisions, and linked evidence artifacts."
     },
     {
+      "id": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "type": "config",
+      "name": "btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "tags": [
+        "evidence",
+        "btc",
+        "linux",
+        "isolation",
+        "recheck",
+        "docker"
+      ],
+      "complexity": "moderate",
+      "summary": "Read-only Linux target recheck recording a present Docker client with unavailable desktop-linux daemon, uninstalled WSL, and absent Podman/QEMU; owner-target isolation remains unverified."
+    },
+    {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
       "type": "config",
       "name": "btc-goal-completion-audit-2026-12-05.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "summary": "Completion audit for the BTC math and probability-first Market OS goal, enumerating requirement statuses and evidence while keeping Linux-target isolation and prospective packet calibration open and production fail-closed.",
       "tags": [
-        "configuration",
-        "audit",
-        "btc",
         "evidence",
-        "fail-closed"
+        "btc",
+        "goal",
+        "audit",
+        "boundary"
       ],
-      "complexity": "complex",
-      "languageNotes": "Nested JSON checklist combines requirement status, evidence paths, reopen conditions, observed synchronization data, and owner decisions."
+      "complexity": "moderate",
+      "summary": "Current BTC goal completion audit preserving hosted-only Jev, paper-only fail-closed production, and open Linux isolation and prospective calibration requirements."
     }
   ],
   "edges": [
@@ -64881,6 +64896,20 @@
       "weight": 0.5
     },
     {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68591,13 +68620,6 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
     }
   ],
   "version": "1.0.0",
@@ -68631,8 +68653,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-04T23:26:18.021Z",
-    "gitCommitHash": "a0557f21937e3c1b4ac3e62bcd9eaba3ecd56b3b"
+    "analyzedAt": "2026-12-05T16:39:42.792Z",
+    "gitCommitHash": "b4d8836d5078aed616ebaedc36bbc3051765696b"
   },
   "layers": [
     {
@@ -69323,7 +69345,8 @@
         "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
         "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+        "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json"
       ]
     },
     {

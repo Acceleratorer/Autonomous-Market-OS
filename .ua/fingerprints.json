@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "a0557f21937e3c1b4ac3e62bcd9eaba3ecd56b3b",
-  "generatedAt": "2026-12-04T23:26:18.145Z",
+  "gitCommitHash": "b4d8836d5078aed616ebaedc36bbc3051765696b",
+  "generatedAt": "2026-12-05T16:39:43.040Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "d305d79b2d81738b550702dfd3343a91810d4056bd2670ec14fbbe27b87ae512",
+      "contentHash": "a59b6e05b876b9c812ee2fe32e14d5681b4c5b7898a8960f914fdd1e2fc8a7bd",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2100,
+      "totalLines": 2110,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -43258,12 +43258,12 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-05.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "contentHash": "80601feada183556378b6ca3321e78e7539ebf3d7b4da1781dbd2d9292193176",
+      "contentHash": "e0d52e54773ccfc8289f84b8daae909a66b958da7e4ce69e6a7ef8c95679ec52",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 261,
+      "totalLines": 264,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json": {
@@ -43274,6 +43274,16 @@
       "imports": [],
       "exports": [],
       "totalLines": 15,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json": {
+      "filePath": "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "contentHash": "4a47bb19728ac9d5cfc8d5c1b2223c8c26e622fcab64e523b5c32086308afd1e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 46,
       "hasStructuralAnalysis": false
     }
   }
