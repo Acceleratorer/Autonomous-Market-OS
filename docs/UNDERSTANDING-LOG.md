@@ -1,3 +1,10 @@
+# 2026-12-07 — Dependency PR closure, CI repair, and graph synchronization
+
+- PR129 (`@types/node` 26.6.11) and PR130 (`postcss` 8.5.34) were rebuilt on the Next.js 16.5.0 baseline, checked, merged, and source branches deleted. `main` is `e846ae3`; CI `47683693437`, DevSecOps `47683693453`, and Security/package `47683693414` pass.
+- The post-merge CI failure was isolated to an unreachable graph checkpoint left by a squashed dependency branch. The three graph checkpoint fields now resolve through the reachable source history; local shared-knowledge validation, evidence validation, secret scan, graph dangling-edge validation, and `git diff --check` pass.
+- The English graph contains **845 analyzed files, 2,501 nodes, and 3,827 edges**. Its source checkpoint is recorded in `.ua/meta.json`, with no source drift after the checkpoint and no open PRs.
+- Goal boundaries remain unchanged: Market OS owns math, probability, calibration, stability, risk, fusion, and paper decisions; hosted Jev is synthetic-connectivity-only; Qwen is not Jev; BTC packet egress is disabled; production is paper-only/fail-closed; owner-target Linux isolation and prospective UTC-bounded BTC calibration remain open.
+
 # 2026-12-03 — Final CI/security/package checkpoint for e449af8
 
 - CI `47111666520`, DevSecOps `47111666569`, and Security/package `47111666513` passed for graph commit `e449af86c8c1e43c861e6b3e7f1c42c87c649dc8`.

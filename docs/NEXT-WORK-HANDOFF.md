@@ -1,3 +1,13 @@
+# 2026-12-07 — Dependency PR closure and graph checkpoint repair
+
+PR129 (`@types/node` 26.6.11) and PR130 (`postcss` 8.5.34) were rebuilt on the current Next.js 16.5.0 baseline, passed their checks, merged under the Acceleratorer account, and had their source branches deleted. `main` is now `e846ae3`; CI `47683693437`, DevSecOps `47683693453`, and Security/package `47683693414` all pass. The one post-merge CI failure was a stale graph checkpoint from a squashed Dependabot branch; the graph metadata now points to the reachable source checkpoint and shared-knowledge validation passes.
+
+The English Understand graph currently contains **845 analyzed files, 2,501 nodes, and 3,827 edges**. The graph, metadata, and fingerprint checkpoint is recorded in `.ua/meta.json`; the working tree and `origin/main` are synchronized and no PRs are open.
+
+Goal boundaries remain unchanged: Market OS is authoritative for math, probability, calibration, stability, risk, fusion, and paper decisions; hosted Jev is synthetic-connectivity-only; Qwen is separately named and is not Jev; BTC packet egress remains disabled; and production remains paper-only/fail-closed. Owner-target Linux isolation and prospective BTC calibration with a defensible UTC error bound remain open gates.
+
+Next work is to obtain an approved owner-target Linux environment and prospective UTC-bounded BTC observations. Until those gates close, preserve the hosted-only Jev boundary and fail-closed production behavior.
+
 # 2026-12-06 — Production fail-closed probe reverified
 
 The bounded production startup probe on `main` exited with code `1` before opening loopback port `18787`; the deployment wrapper rejected the run because an authentic local Jev identity is unavailable. Evidence is [`btc-production-fail-closed-probe-2026-12-06.json`](evidence/btc-production-fail-closed-probe-2026-12-06.json), with the refreshed completion audit in [`btc-goal-completion-audit-2026-12-06.json`](evidence/btc-goal-completion-audit-2026-12-06.json). Hosted Jev remains synthetic-connectivity-only, Qwen remains separately named, BTC packet egress remains disabled, and production remains paper-only/fail-closed.
