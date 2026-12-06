@@ -2150,8 +2150,9 @@ close owner-target Linux isolation.
 
 The current completion audit is
 [`btc-goal-completion-audit-2026-12-07.json`](evidence/btc-goal-completion-audit-2026-12-07.json).
-The incremental English Understand graph refresh from source checkpoint
-`b8f725e` contains **850 analyzed files, 2,506 nodes, and 3,832 edges**;
+The final English Understand graph refresh from source/docs checkpoint
+`36fb52d` is published at `7a045e9` and contains **850 analyzed files,
+2,506 nodes, and 3,832 edges**;
 symbol validation passed. Linux owner-target isolation and prospective
 UTC-bounded BTC calibration remain open. Hosted Jev stays synthetic-connectivity
 only, authentic local Jev remains closed-as-unavailable, Qwen remains separate,
