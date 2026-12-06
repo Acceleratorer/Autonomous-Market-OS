@@ -1,6 +1,6 @@
 # 2026-12-07 — Dependency PR closure and graph checkpoint repair
 
-PR129 (`@types/node` 26.6.11) and PR130 (`postcss` 8.5.34) were rebuilt on the current Next.js 16.5.0 baseline, passed their checks, merged under the Acceleratorer account, and had their source branches deleted. `main` is now `e846ae3`; CI `47683693437`, DevSecOps `47683693453`, and Security/package `47683693414` all pass. The one post-merge CI failure was a stale graph checkpoint from a squashed Dependabot branch; the graph metadata now points to the reachable source checkpoint and shared-knowledge validation passes.
+PR129 (`@types/node` 26.6.11) and PR130 (`postcss` 8.5.34) were rebuilt on the current Next.js 16.5.0 baseline, passed their checks, merged under the Acceleratorer account, and had their source branches deleted. The source/CI checkpoint is `e846ae3`; graph publication is `05e7142`. CI `47692485493`, DevSecOps `47692485367`, and Security/package `47692485256` all pass. The one post-merge CI failure was a stale graph checkpoint from a squashed Dependabot branch; the graph metadata now points to the reachable source checkpoint and shared-knowledge validation passes.
 
 The English Understand graph currently contains **845 analyzed files, 2,501 nodes, and 3,827 edges**. The graph, metadata, and fingerprint checkpoint is recorded in `.ua/meta.json`; the working tree and `origin/main` are synchronized and no PRs are open.
 
