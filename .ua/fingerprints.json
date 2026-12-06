@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "0b0803c2ec8bd7f63fccef6b6b6fbe25de0254b4",
-  "generatedAt": "2026-12-06T19:35:42.661Z",
+  "gitCommitHash": "48593fd66f8a088a6cf1c2a9eb28002deced6817",
+  "generatedAt": "2026-12-06T19:52:08.128Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,7 +5820,7 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "7d5f04d3d39799ef1df88393cc7ca5b2689eae4f05973701a8027beae8d80447",
+      "contentHash": "b51e338048a582761325cfd6237414294babfb9ae662982a1613821fc43121b5",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -6380,7 +6380,7 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "22c65b8d3f5fd57858c2e6954c395b18ee7d6f06c8e2ddd92cb1dc14634da504",
+      "contentHash": "ba09d9e553f58d3d620c0a922478fbdcadc52a0b01fad51ef4da0db4aa056e90",
       "functions": [],
       "classes": [],
       "imports": [],
