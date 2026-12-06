@@ -209,7 +209,7 @@
       "observed": {
         "synchronization_check": "CI 47435070383, DevSecOps 47435070312, and Security/package 47435070338 all passed for source checkpoint 5054f37d6dab993ccd786721ae6a68128ef2d953. Offline tests, target-native packaging, U7 release catalog, security scans, container/dashboard checks, and drift checks passed. Hosted Linux smoke remains unavailable due to UID-map denial; owner-target isolation is not claimed.",
         "open_pull_requests": 0,
-        "working_tree": "graph refresh finalized for source checkpoint 75ecc52; publication commit pending",
+        "working_tree": "clean after b911dca Understand graph publication",
         "graph_checkpoint": "English Understand graph metadata is bound to source/docs checkpoint 75ecc527ed5be6e674d03b6b33729f2147d7d5c6; it contains 845 analyzed files, 2501 nodes, and 3829 edges, and symbol validation passed.",
         "graph_files": 845,
         "graph_nodes": 2501,
@@ -245,7 +245,7 @@
         "latest_jev_probe": "one valid synthetic hosted Jev request; one request, zero retries, paper-only, replay verified with zero network/provider requests",
         "latest_full_suite_ci_run": "47009001097",
         "latest_full_suite_ci_conclusion": "success",
-        "latest_graph_publication": "pending graph publication for source checkpoint 75ecc52",
+        "latest_graph_publication": "b911dcac62c2673a39b0bc058873e1cc672267a1",
         "latest_target_recheck": "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json: Docker client present, Linux daemon unavailable, WSL not installed, Podman/QEMU absent; no provisioning performed."
       }
     }
