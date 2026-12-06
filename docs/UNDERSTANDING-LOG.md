@@ -1,3 +1,10 @@
+# 2026-12-07 — Owner-selected Linux gate recheck and graph refresh
+
+- Read-only recheck evidence is [`btc-gate-recheck-2026-12-07-hosted-ci-only.json`](evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json). The owner-selected Linux isolation gate remains open; hosted CI is limited capability evidence, and no WSL, Docker, Podman, or QEMU target was provisioned.
+- The Windows clock diagnostic remains `query_failed` with `clock_error_bound_ms: null`, so prospective BTC receipt evidence stays ineligible. The existing 61-candle replay is integrity-verified with zero network requests and no packet or trading action.
+- Hosted Jev remains synthetic-connectivity-only, authentic local Jev remains unavailable, Qwen remains separate, BTC packet egress remains disabled, production remains paper-only/fail-closed, and the GitHub connector reports no open PRs. Focused checks passed (`20 passed, 0 failed, 1 skipped`; `48 passed`).
+- The English Understand graph was incrementally refreshed at source checkpoint `fe33bb4` and now contains **846 analyzed files, 2,502 nodes, and 3,828 edges**; symbol validation, evidence validation, secret scan, shared-knowledge validation, and `git diff --check` pass.
+
 # 2026-12-07 — Dependency PR closure, CI repair, and graph synchronization
 
 - PR129 (`@types/node` 26.6.11) and PR130 (`postcss` 8.5.34) were rebuilt on the Next.js 16.5.0 baseline, checked, merged, and source branches deleted. The source/CI checkpoint is `e846ae3`; graph publication is `05e7142`; CI `47692485493`, DevSecOps `47692485367`, and Security/package `47692485256` pass.
