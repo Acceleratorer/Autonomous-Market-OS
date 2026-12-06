@@ -1,3 +1,11 @@
+# 2026-12-07 — Owner-selected Linux gate remains open
+
+The read-only gate recheck in [`btc-gate-recheck-2026-12-07-hosted-ci-only.json`](evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json) records the owner decision to keep Linux isolation open and use hosted CI only as limited capability evidence. On the current Windows workstation, the Linux isolation wrapper returned `unverified`; WSL has no installed distribution, Docker `desktop-linux` has no reachable Linux daemon, and Podman/QEMU are absent. No target provisioning or daemon start was performed. The latest hosted artifact remains bounded evidence and does not prove owner-target isolation.
+
+The same recheck confirms the Windows clock diagnostic is `query_failed` with `clock_error_bound_ms: null`, so prospective BTC receipt evidence remains ineligible for B3.1 or calibration. The existing 61-candle diagnostic replay passed integrity verification with zero network requests, `packet_eligible: false`, and `trading_action: none`. Hosted Jev remains synthetic-connectivity-only, authentic local Jev remains closed-as-unavailable, Qwen remains separately named, BTC packet egress remains disabled, and production remains paper-only/fail-closed. The GitHub connector found no open PRs. Focused BTC/runtime checks passed (`20 passed, 0 failed, 1 skipped` and `48 passed`).
+
+Next work is to obtain an approved supported Linux target and a synchronized accepted time source with a defensible capture-time uncertainty and freshness/invalidation policy; until then, keep both gates open and do not provision a target or send BTC packets to hosted Jev.
+
 # 2026-12-07 — Dependency PR closure and graph checkpoint repair
 
 PR129 (`@types/node` 26.6.11) and PR130 (`postcss` 8.5.34) were rebuilt on the current Next.js 16.5.0 baseline, passed their checks, merged under the Acceleratorer account, and had their source branches deleted. The source/CI checkpoint is `e846ae3`; graph publication is `05e7142`. CI `47692485493`, DevSecOps `47692485367`, and Security/package `47692485256` all pass. The one post-merge CI failure was a stale graph checkpoint from a squashed Dependabot branch; the graph metadata now points to the reachable source checkpoint and shared-knowledge validation passes.

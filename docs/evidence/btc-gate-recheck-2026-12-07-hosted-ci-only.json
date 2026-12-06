@@ -1,0 +1,72 @@
+{
+  "schema": "market-os.btc-gate-recheck.v4",
+  "recorded_at": "2026-12-06T20:51:10.8830771Z",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "hosted_jev_connectivity_only": true,
+    "qwen_is_jev": false,
+    "read_only": true
+  },
+  "linux_target_gate": {
+    "owner_workstation_os": "Windows",
+    "market_os_isolation_status": "unverified",
+    "market_os_isolation_exit_code": 2,
+    "market_os_isolation_reason": "Linux assessor isolation wrapper cannot run on this platform",
+    "wsl_executable_present": true,
+    "wsl_distribution_status": "not_installed",
+    "docker_client": "present",
+    "docker_client_version": "Docker version 29.10.1, build c48360f",
+    "docker_context": "desktop-linux",
+    "docker_daemon": "unavailable",
+    "docker_daemon_error": "dockerDesktopLinuxEngine named pipe was not found",
+    "podman": "missing",
+    "qemu": "missing",
+    "hosted_ci_evidence": "limited_only",
+    "hosted_ci_artifact": "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+    "owner_target_isolation_verified": false,
+    "interpretation": "Owner-selected boundary remains open. Hosted Linux CI is limited capability evidence; this Windows workstation has no usable Linux target and no provisioning was performed."
+  },
+  "clock_gate": {
+    "status": "query_failed",
+    "clock_error_bound_ms": null,
+    "exit_code": 2147943462,
+    "interpretation": "The bounded Windows clock diagnostic still cannot establish a defensible UTC error bound, so prospective BTC receipt evidence remains ineligible."
+  },
+  "replay_gate": {
+    "run_id": "btc-live-20261201T085448Z-90d1247b",
+    "integrity_status": "verified",
+    "candle_count": 61,
+    "replay_fingerprint": "3c632dea3471e7e0c41009d0e2e94ada941220b45ac57bf9b1f74907f5843510",
+    "clock_error_bound_ms": null,
+    "packet_eligible": false,
+    "trading_action": "none",
+    "network_requests": 0
+  },
+  "jev_boundary": {
+    "local_jev": "closed-as-unavailable",
+    "hosted_jev": "synthetic_connectivity_only",
+    "btc_packet_to_hosted_jev": false,
+    "qwen_is_jev": false
+  },
+  "repository": {
+    "open_pull_requests": 0,
+    "open_pr_source": "GitHub connector search for Acceleratorer/Autonomous-Market-OS",
+    "focused_tests": "20 passed, 0 failed, 1 skipped; 48 passed",
+    "production_fail_closed": "verified by docs/evidence/btc-production-fail-closed-probe-2026-12-06.json"
+  },
+  "actions": {
+    "btc_market_data_requests": 0,
+    "jev_requests": 0,
+    "package_or_target_provisioning": false,
+    "docker_daemon_started": false,
+    "wsl_installed": false
+  },
+  "decision": {
+    "linux_target_isolation": "open",
+    "prospective_packet_calibration": "open",
+    "production_ready": false,
+    "production_fail_closed": true,
+    "next_condition": "Keep the Linux gate open using hosted CI only as limited evidence; obtain an approved supported Linux target and a synchronized accepted time source with a defensible capture-time uncertainty and freshness/invalidation policy before prospective packet calibration."
+  }
+}
