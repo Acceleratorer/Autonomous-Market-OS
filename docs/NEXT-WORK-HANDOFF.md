@@ -4,6 +4,8 @@ The read-only gate recheck in [`btc-gate-recheck-2026-12-07-hosted-ci-only.json`
 
 The same recheck confirms the Windows clock diagnostic is `query_failed` with `clock_error_bound_ms: null`, so prospective BTC receipt evidence remains ineligible for B3.1 or calibration. The existing 61-candle diagnostic replay passed integrity verification with zero network requests, `packet_eligible: false`, and `trading_action: none`. Hosted Jev remains synthetic-connectivity-only, authentic local Jev remains closed-as-unavailable, Qwen remains separately named, BTC packet egress remains disabled, and production remains paper-only/fail-closed. The GitHub connector found no open PRs. Focused BTC/runtime checks passed (`20 passed, 0 failed, 1 skipped` and `48 passed`).
 
+The pushed checkpoint `01d8f80` passed CI `47701172924`, DevSecOps `47701172956`, and Security/package `47701172968`. The hosted Linux smoke in CI run `47701172924` used `ubuntu26` image `20261129.15.1` and reported `unavailable` because `/proc/self/uid_map` denied unprivileged user-namespace mapping; artifact `market-os-btc-assessor-linux-isolation` (ID `16008573526`, SHA-256 `bded78ce71af6f0893328188a441aa1c02e6054522ea0a8b200a2de2d8144b24`) is limited capability evidence only.
+
 Next work is to obtain an approved supported Linux target and a synchronized accepted time source with a defensible capture-time uncertainty and freshness/invalidation policy; until then, keep both gates open and do not provision a target or send BTC packets to hosted Jev.
 
 # 2026-12-07 — Dependency PR closure and graph checkpoint repair

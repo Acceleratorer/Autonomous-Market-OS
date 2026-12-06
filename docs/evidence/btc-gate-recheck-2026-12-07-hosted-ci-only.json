@@ -1,6 +1,6 @@
 {
   "schema": "market-os.btc-gate-recheck.v4",
-  "recorded_at": "2026-12-06T20:51:10.8830771Z",
+  "recorded_at": "2026-12-06T21:19:34.848770+00:00",
   "scope": {
     "paper_only": true,
     "btc_packet_egress": false,
@@ -25,7 +25,24 @@
     "hosted_ci_evidence": "limited_only",
     "hosted_ci_artifact": "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
     "owner_target_isolation_verified": false,
-    "interpretation": "Owner-selected boundary remains open. Hosted Linux CI is limited capability evidence; this Windows workstation has no usable Linux target and no provisioning was performed."
+    "interpretation": "Run 47701172924 on ubuntu26 image 20261129.15.1 reproduced the bounded hosted smoke limitation: unprivileged UID mapping was denied and the smoke was skipped as unavailable. Hosted CI remains limited capability evidence and does not prove owner-target Linux isolation.",
+    "hosted_ci_run_id": 47701172924,
+    "hosted_ci_job_id": 146245349497,
+    "hosted_ci_runner": {
+      "RUNNER_OS": "Linux",
+      "RUNNER_ARCH": "X64",
+      "ImageOS": "ubuntu26",
+      "ImageVersion": "20261129.15.1"
+    },
+    "hosted_ci_smoke": {
+      "status": "unavailable",
+      "exit_code": 1,
+      "reason": "host runner denied unprivileged user-namespace UID mapping",
+      "stderr": "unshare: write failed /proc/self/uid_map: Operation not permitted"
+    },
+    "hosted_ci_artifact_id": 16008573526,
+    "hosted_ci_artifact_sha256": "bded78ce71af6f0893328188a441aa1c02e6054522ea0a8b200a2de2d8144b24",
+    "hosted_ci_artifact_size_bytes": 431
   },
   "clock_gate": {
     "status": "query_failed",
@@ -53,7 +70,13 @@
     "open_pull_requests": 0,
     "open_pr_source": "GitHub connector search for Acceleratorer/Autonomous-Market-OS",
     "focused_tests": "20 passed, 0 failed, 1 skipped; 48 passed",
-    "production_fail_closed": "verified by docs/evidence/btc-production-fail-closed-probe-2026-12-06.json"
+    "production_fail_closed": "verified by docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
+    "workflow_runs": {
+      "ci": 47701172924,
+      "devsecops": 47701172956,
+      "security_package": 47701172968,
+      "all_conclusion": "success"
+    }
   },
   "actions": {
     "btc_market_data_requests": 0,
