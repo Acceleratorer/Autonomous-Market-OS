@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "9892b542349da5221ee11a3ac6e0f0aba4e737da",
-  "generatedAt": "2026-12-06T11:43:10.866Z",
+  "gitCommitHash": "dece64311b5d3c90e38e95c862b0ccd8eb38d25e",
+  "generatedAt": "2026-12-06T12:40:44.967Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -230,7 +230,7 @@
     },
     "apps/desktop/electron/package.json": {
       "filePath": "apps/desktop/electron/package.json",
-      "contentHash": "b8af14b0580b63f440235dd3860ca0a5482493d1845eba705d46dee14696a088",
+      "contentHash": "ec97771f0f8760b5f2f3ba9e643ff95d7cd41ae6cdf71c57603ce4150afe3ae5",
       "functions": [],
       "classes": [],
       "imports": [],
