@@ -41292,20 +41292,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "tags": [
-        "docs",
-        "understanding",
-        "graph",
-        "evidence"
-      ],
-      "complexity": "complex",
-      "summary": "Chronological Understand graph and CI evidence log for the Market OS project."
-    },
-    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -41341,6 +41327,20 @@
       ],
       "complexity": "complex",
       "languageNotes": "JSON evidence record organized into scope, Linux target, clock, replay, Jev boundary, repository checks, actions, and gate decisions."
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "tags": [
+        "docs",
+        "understanding",
+        "graph",
+        "evidence"
+      ],
+      "complexity": "complex",
+      "summary": "Chronological Understand graph and CI evidence log for the Market OS project, including the current hosted-only Jev boundary, open Linux isolation and prospective calibration gates, replay evidence, and synchronized graph checkpoints."
     }
   ],
   "edges": [
@@ -68761,8 +68761,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-06T20:57:10.183Z",
-    "gitCommitHash": "fe33bb45dd5ac3fe0e5966c845171b37a2e73d79"
+    "analyzedAt": "2026-12-06T20:59:13.077Z",
+    "gitCommitHash": "b24e9a5085d58417775e2fac9b2f909df3134b4e"
   },
   "layers": [
     {

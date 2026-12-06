@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3519,
+      "sizeLines": 3526,
       "fileCategory": "docs"
     },
     {
@@ -6596,6 +6596,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "f70bed40e51692713f85d56e64992f609440519a7bc6e4d950a975525f6c98bb",
+  "contentDigest": "27a5c8a4748833d1f90ad795b141653023458fdb7bc8c7490cf0e6b517dbaf31",
   "filesScanned": 740
 }
