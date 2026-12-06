@@ -35382,21 +35382,6 @@
       "complexity": "complex"
     },
     {
-      "id": "config:apps/desktop/electron/package.json",
-      "type": "config",
-      "name": "package.json",
-      "filePath": "apps/desktop/electron/package.json",
-      "summary": "Defines the private Electron shell package, pinned pnpm/Electron tooling, runtime requirement, and development, packaging, installation, release, evidence, and test scripts.",
-      "tags": [
-        "configuration",
-        "electron",
-        "package-scripts",
-        "build-system",
-        "desktop"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "file:apps/desktop/electron/scripts/ci-release.cjs",
       "type": "file",
       "name": "ci-release.cjs",
@@ -41320,6 +41305,21 @@
       ],
       "complexity": "complex",
       "languageNotes": "JSON configuration/evidence manifest with seven top-level sections and nested requirement records, evidence paths, decisions, and synchronization metrics."
+    },
+    {
+      "id": "config:apps/desktop/electron/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "apps/desktop/electron/package.json",
+      "summary": "Defines the private Electron shell package, pinned pnpm/Electron tooling, runtime requirement, and development, packaging, installation, release, evidence, and test scripts.",
+      "tags": [
+        "configuration",
+        "electron",
+        "package-scripts",
+        "build-system",
+        "desktop"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -62445,41 +62445,6 @@
       "weight": 0.8
     },
     {
-      "source": "config:.github/dependabot.yml",
-      "target": "config:apps/desktop/electron/package.json",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/ci-release.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/render-ci-evidence-report.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/smoke-artifact.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
-      "source": "config:apps/desktop/electron/package.json",
-      "target": "file:apps/desktop/electron/scripts/validate-installation-contract.cjs",
-      "type": "configures",
-      "direction": "forward",
-      "weight": 0.6
-    },
-    {
       "source": "file:apps/desktop/electron/scripts/ci-release.cjs",
       "target": "file:apps/desktop/electron/scripts/smoke-artifact.cjs",
       "type": "depends_on",
@@ -64331,13 +64296,6 @@
       "source": "file:apps/desktop/electron/src/runtime.cjs",
       "target": "file:tests/market-os-u6-4-artifact.test.ts",
       "type": "tested_by",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "file:tests/market-os-u6-4-artifact.test.ts",
-      "target": "config:apps/desktop/electron/package.json",
-      "type": "related",
       "direction": "forward",
       "weight": 0.5
     },
@@ -68775,8 +68733,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-06T11:43:10.736Z",
-    "gitCommitHash": "9892b542349da5221ee11a3ac6e0f0aba4e737da"
+    "analyzedAt": "2026-12-06T12:40:44.821Z",
+    "gitCommitHash": "dece64311b5d3c90e38e95c862b0ccd8eb38d25e"
   },
   "layers": [
     {
