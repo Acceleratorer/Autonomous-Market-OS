@@ -216,10 +216,10 @@
         "synchronization_check": "CI 47701172924, DevSecOps 47701172956, and Security/package 47701172968 all passed for source checkpoint 01d8f80. The hosted Linux smoke artifact was downloaded and verified against its published SHA-256; UID mapping remained unavailable, so owner-target isolation is not claimed.",
         "open_pull_requests": 0,
         "working_tree": "clean after final evidence and Understand graph refresh",
-        "graph_checkpoint": "English Understand graph metadata is bound to source/docs checkpoint 75ecc527ed5be6e674d03b6b33729f2147d7d5c6; it contains 845 analyzed files, 2501 nodes, and 3829 edges, and symbol validation passed.",
-        "graph_files": 845,
-        "graph_nodes": 2501,
-        "graph_edges": 3829,
+        "graph_checkpoint": "English Understand graph refreshed from source/docs checkpoint b8f725edbfa193a9485a355f3b9088ca5f5babe7; 850 analyzed files, 2506 nodes, and 3827 edges; symbol validation passed.",
+        "graph_files": 850,
+        "graph_nodes": 2506,
+        "graph_edges": 3827,
         "full_suite": {
           "passed": 754,
           "skipped": 10,
@@ -251,7 +251,7 @@
         "latest_jev_probe": "one valid synthetic hosted Jev request; one request, zero retries, paper-only, replay verified with zero network/provider requests",
         "latest_full_suite_ci_run": "47009001097",
         "latest_full_suite_ci_conclusion": "success",
-        "latest_graph_publication": "pending final refresh",
+        "latest_graph_publication": "b8f725edbfa193a9485a355f3b9088ca5f5babe7 (graph refresh source checkpoint; publication commit follows)",
         "latest_target_recheck": "docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json: hosted artifact digest and member payload verified; owner-target Linux isolation remains open."
       }
     }

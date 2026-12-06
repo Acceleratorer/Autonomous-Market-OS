@@ -2135,3 +2135,24 @@ The Docker client is present at version `29.10.1`, but the selected
 and Podman/QEMU are absent. No daemon start, WSL install, package install, or
 target provisioning was attempted. Owner-target Linux isolation remains
 unverified, so the gate stays open.
+
+# 2026-12-07 — Hosted artifact verification and final graph refresh
+
+The hosted CI evidence for source checkpoint `01d8f80` is recorded in
+[`btc-ci-release-evidence-2026-12-07-01d8f80.json`](evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json)
+and [`btc-ci-security-package-2026-12-07-01d8f80.json`](evidence/btc-ci-security-package-2026-12-07-01d8f80.json).
+CI `47701172924`, DevSecOps `47701172956`, and Security/package `47701172968`
+all succeeded. The Linux isolation artifact was downloaded and verified: its
+archive SHA-256 is `bded78ce71af6f0893328188a441aa1c02e6054522ea0a8b200a2de2d8144b24`
+and its payload records unavailable UID mapping on `ubuntu26` image
+`20261129.15.1`. This remains bounded hosted capability evidence and does not
+close owner-target Linux isolation.
+
+The current completion audit is
+[`btc-goal-completion-audit-2026-12-07.json`](evidence/btc-goal-completion-audit-2026-12-07.json).
+The incremental English Understand graph refresh from source checkpoint
+`b8f725e` contains **850 analyzed files, 2,506 nodes, and 3,827 edges**;
+symbol validation passed. Linux owner-target isolation and prospective
+UTC-bounded BTC calibration remain open. Hosted Jev stays synthetic-connectivity
+only, authentic local Jev remains closed-as-unavailable, Qwen remains separate,
+BTC packet egress remains disabled, and production remains paper-only/fail-closed.
