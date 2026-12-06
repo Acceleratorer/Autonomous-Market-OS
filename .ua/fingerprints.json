@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "873f1b205fb8fd58320b9ecc164d8356cc2d9f6a",
-  "generatedAt": "2026-12-06T21:59:30.720Z",
+  "gitCommitHash": "36fb52d4725963b67605c6a4bd4a65a21e41c650",
+  "generatedAt": "2026-12-06T22:01:37.262Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,7 +5820,7 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "ed51361125c8a595493b2f7a8871e9928264e53f2002556a7619f02073c04d1e",
+      "contentHash": "1090ed4d9e0202a6e8cce9bbc178b1ce96748f206a53a35276cc17d93aacfdd7",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -43338,7 +43338,7 @@
     },
     "docs/evidence/btc-goal-completion-audit-2026-12-07.json": {
       "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-      "contentHash": "3b898a0bc32d284cedc4bdf1596d0fbfeeeda7e2eefc3d174ca1367dfbb5a146",
+      "contentHash": "27684b033c1e0bfd744427bf739c1c7c8bc4cb446658fae01d9e55c8d381128b",
       "functions": [],
       "classes": [],
       "imports": [],
