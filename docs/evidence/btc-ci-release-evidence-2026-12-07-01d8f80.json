@@ -1,0 +1,23 @@
+{
+  "schema": "market-os.btc-ci-release-evidence.v1",
+  "recorded_at": "2026-12-07T04:45:00+07:00",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "head_sha": "01d8f80d9f8349cc377bfe2cf5cbc780548cb529",
+  "runs": {
+    "ci": {"run_id": 47701172924, "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47701172924"},
+    "devsecops": {"run_id": 47701172956, "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47701172956"},
+    "security_package": {"run_id": 47701172968, "conclusion": "success", "url": "https://github.com/Acceleratorer/Autonomous-Market-OS/actions/runs/47701172968"}
+  },
+  "artifacts": [
+    {"id": 16009274565, "name": "market-os-u6-4-linux-x64", "status": "passed", "sha256": "11174b36bcba57d30083de434b9f2cd3674063aa3b2efb84a0d4dd8fa9a0e1ef"},
+    {"id": 16009593611, "name": "market-os-u6-4-windows-x64", "status": "passed", "sha256": "767fe0075ee6c8d367663709b6a152071902245b041cb4ee7389fa00cafe8f81"},
+    {"id": 16009387264, "name": "market-os-btc-assessor-runtime-linux-x64", "status": "passed", "sha256": "abe34918146dcd5eaf83678b16c5914e6f5f906630eb5592a5941a39fc7ae3cf"},
+    {"id": 16008937733, "name": "market-os-btc-assessor-runtime-windows-x64", "status": "passed", "sha256": "4a28592c472348814190a3f79021cf092cbdafa6c66c60b16d8a8c4b78ea794f"},
+    {"id": 16008573526, "name": "market-os-btc-assessor-linux-isolation", "status": "unavailable", "sha256": "bded78ce71af6f0893328188a441aa1c02e6054522ea0a8b200a2de2d8144b24", "reason": "host runner denied unprivileged user-namespace UID mapping"},
+    {"id": 16008799197, "name": "market-os-u7-release-catalog", "status": "passed", "sha256": "45d3dc0187a56b26ea7622e3554c914fd33dd551da9ceac17cf2d3ca2f2ef4e1"},
+    {"id": 16009307288, "name": "market-os-source-sbom.cdx.json", "status": "passed", "sha256": "6458a645a9252a776584776aeb0550520d2b030e7201fd0dc9b82c87eab7d4c1"}
+  ],
+  "runner": {"linux_image": "ubuntu26", "linux_image_version": "20261129.15.1", "linux_arch": "X64", "windows_runner": "windows-latest"},
+  "boundary": {"paper_only": true, "btc_packet_egress": false, "hosted_jev_connectivity_only": true, "qwen_is_jev": false, "owner_target_linux_isolation": "unverified"},
+  "interpretation": "CI, DevSecOps, and Security/package workflows passed for 01d8f80. Target-native Windows/Linux packaging, embedded assessor runtimes, U7/U8 evidence, SBOM, and security/package checks passed. Hosted Linux isolation remains unavailable because UID mapping was denied; this does not close owner-target Linux isolation."
+}

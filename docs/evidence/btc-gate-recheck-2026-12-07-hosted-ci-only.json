@@ -23,7 +23,7 @@
     "podman": "missing",
     "qemu": "missing",
     "hosted_ci_evidence": "limited_only",
-    "hosted_ci_artifact": "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+    "hosted_ci_artifact": "docs/evidence/btc-local-assessor-linux-ci-2026-12-06-47701172924.json",
     "owner_target_isolation_verified": false,
     "interpretation": "Run 47701172924 on ubuntu26 image 20261129.15.1 reproduced the bounded hosted smoke limitation: unprivileged UID mapping was denied and the smoke was skipped as unavailable. Hosted CI remains limited capability evidence and does not prove owner-target Linux isolation.",
     "hosted_ci_run_id": 47701172924,
@@ -42,7 +42,9 @@
     },
     "hosted_ci_artifact_id": 16008573526,
     "hosted_ci_artifact_sha256": "bded78ce71af6f0893328188a441aa1c02e6054522ea0a8b200a2de2d8144b24",
-    "hosted_ci_artifact_size_bytes": 431
+    "hosted_ci_artifact_size_bytes": 431,
+    "downloaded_archive_sha256_verified": true,
+    "downloaded_member_sha256": "16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd"
   },
   "clock_gate": {
     "status": "query_failed",

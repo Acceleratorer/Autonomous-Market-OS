@@ -1,0 +1,28 @@
+{
+  "schema": "market-os.btc-local-assessor-linux-ci.v1",
+  "recorded_at": "2026-12-07T04:45:00+07:00",
+  "repository": "Acceleratorer/Autonomous-Market-OS",
+  "workflow_run_id": 47701172924,
+  "head_sha": "01d8f80d9f8349cc377bfe2cf5cbc780548cb529",
+  "artifact": {
+    "id": 16008573526,
+    "name": "market-os-btc-assessor-linux-isolation",
+    "archive_sha256": "bded78ce71af6f0893328188a441aa1c02e6054522ea0a8b200a2de2d8144b24",
+    "archive_size_bytes": 431,
+    "member": "market-os-btc-assessor-isolation.json",
+    "member_sha256": "16c0f0a6da8f962f6e318793fc57d9551bde5979b8955ec287e006a4771bd9bd"
+  },
+  "runner": {
+    "RUNNER_OS": "Linux",
+    "RUNNER_ARCH": "X64",
+    "ImageOS": "ubuntu26",
+    "ImageVersion": "20261129.15.1"
+  },
+  "result": {
+    "status": "unavailable",
+    "exit_code": 1,
+    "reason": "host runner denied unprivileged user-namespace UID mapping",
+    "stderr": "unshare: write failed /proc/self/uid_map: Operation not permitted"
+  },
+  "interpretation": "The downloaded GitHub artifact matches the published archive digest and reproduces the runner payload. It is limited hosted capability evidence and does not establish owner-target Linux isolation."
+}
