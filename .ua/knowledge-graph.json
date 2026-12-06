@@ -41292,24 +41292,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Chronological living handoff for the BTC MiniRAG and hosted Jev evidence path. The latest checkpoint records owner-selected open Linux isolation, updated hosted CI unavailability evidence, unavailable UTC clock bound, verified offline replay, hosted-only Jev, local BTC packet boundaries, and paper-only fail-closed production.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "evidence",
-        "linux-isolation",
-        "calibration"
-      ],
-      "complexity": "complex",
-      "languageNotes": "Chronological Markdown checkpoint log with current and historical CI, evidence, graph, Linux-target, clock, Jev-boundary, and production-gate decisions."
-    },
-    {
       "id": "document:docs/UNDERSTANDING-LOG.md",
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
@@ -41381,26 +41363,6 @@
       "languageNotes": "JSON evidence record organized into scope, Linux target, clock, replay, Jev boundary, repository checks, actions, and gate decisions."
     },
     {
-      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-      "type": "config",
-      "name": "btc-goal-completion-audit-2026-12-07.json",
-      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-      "summary": "Audits the BTC math/probability-first goal against current hosted CI evidence, Jev availability boundary, Windows checks, open Linux isolation and prospective calibration gates, and synchronized graph evidence.",
-      "tags": [
-        "configuration",
-        "audit",
-        "evidence",
-        "btc",
-        "math",
-        "probability",
-        "jev",
-        "linux-isolation",
-        "calibration"
-      ],
-      "complexity": "complex",
-      "languageNotes": "JSON goal audit containing requirement statuses, evidence paths, observed synchronization, and next-action gates."
-    },
-    {
       "id": "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-06-47701172924.json",
       "type": "config",
       "name": "btc-local-assessor-linux-ci-2026-12-06-47701172924.json",
@@ -41416,6 +41378,42 @@
       ],
       "complexity": "moderate",
       "languageNotes": "JSON evidence record binds workflow and artifact hashes to runner identity and an unavailable isolation result."
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Chronological collaborator handoff recording hosted CI, bounded Jev connectivity, local Qwen separation, paper-only fail-closed status, open Linux target isolation, prospective BTC calibration gates, and the latest verified artifact and graph checkpoints.",
+      "tags": [
+        "documentation",
+        "handoff",
+        "btc",
+        "jev",
+        "linux-isolation",
+        "calibration",
+        "paper-only"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Markdown handoff log organized as dated operational checkpoints and linked evidence records."
+    },
+    {
+      "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
+      "type": "config",
+      "name": "btc-goal-completion-audit-2026-12-07.json",
+      "filePath": "docs/evidence/btc-goal-completion-audit-2026-12-07.json",
+      "summary": "Goal completion audit for the BTC math/probability-first Market OS, tracking Market OS authority, hosted-only Jev, local assessor and Windows gates, open Linux isolation and prospective calibration, fail-closed production, and synchronized graph evidence.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "audit",
+        "btc",
+        "jev",
+        "calibration",
+        "fail-closed"
+      ],
+      "complexity": "complex",
+      "languageNotes": "JSON audit record with requirement statuses, evidence paths, observed synchronization fields, and explicit open-gate decisions."
     }
   ],
   "edges": [
@@ -64981,111 +64979,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/ROADMAP.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PHASES.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PROJECT-CONTEXT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/GOAL-PROMPT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "file:apps/cli/__init__.py",
       "target": "file:market_os/cli.py",
       "type": "imports",
@@ -68796,6 +68689,146 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/ROADMAP.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/PHASES.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/PROJECT-CONTEXT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/GOAL-PROMPT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-06.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-security-package-2026-12-07-01d8f80.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
     }
   ],
   "version": "1.0.0",
@@ -68829,8 +68862,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-06T21:53:17.186Z",
-    "gitCommitHash": "b8f725edbfa193a9485a355f3b9088ca5f5babe7"
+    "analyzedAt": "2026-12-06T21:59:30.597Z",
+    "gitCommitHash": "873f1b205fb8fd58320b9ecc164d8356cc2d9f6a"
   },
   "layers": [
     {
