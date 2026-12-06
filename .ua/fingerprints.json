@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "a7e8e0b3f2c80b51d10cfbbe645cbb37f3685ea3",
-  "generatedAt": "2026-12-06T13:38:40.815Z",
+  "gitCommitHash": "ab89fa5dfbffa9c6965ba9b0f30e596718e7c0ff",
+  "generatedAt": "2026-12-06T14:48:05.922Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -2532,7 +2532,7 @@
     },
     "apps/web/next-operator/package.json": {
       "filePath": "apps/web/next-operator/package.json",
-      "contentHash": "9d5bf286ae4e3cd3959c6cab9a5b7eb1b59660679d4823450cb3a8f56f6fde85",
+      "contentHash": "83b4f96450e76cbf42c73b735c4faeebf627d3cae6ed1778ed230d1e6f9e1f7d",
       "functions": [],
       "classes": [],
       "imports": [],
