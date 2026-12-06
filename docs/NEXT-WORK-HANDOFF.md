@@ -1,3 +1,9 @@
+# 2026-12-06 — Production fail-closed probe reverified
+
+The bounded production startup probe on `main` exited with code `1` before opening loopback port `18787`; the deployment wrapper rejected the run because an authentic local Jev identity is unavailable. Evidence is [`btc-production-fail-closed-probe-2026-12-06.json`](evidence/btc-production-fail-closed-probe-2026-12-06.json), with the refreshed completion audit in [`btc-goal-completion-audit-2026-12-06.json`](evidence/btc-goal-completion-audit-2026-12-06.json). Hosted Jev remains synthetic-connectivity-only, Qwen remains separately named, BTC packet egress remains disabled, and production remains paper-only/fail-closed.
+
+The remaining open gates are unchanged: owner-target Linux isolation and prospective BTC calibration with a defensible UTC error bound. The probe was run from the repository root with no network, BTC market-data, Jev, or target-provisioning requests.
+
 # 2026-12-03 — Final CI/security/package checkpoint for e449af8
 
 CI `47111666520`, DevSecOps `47111666569`, and Security/package `47111666513` all completed successfully for graph commit `e449af86c8c1e43c861e6b3e7f1c42c87c649dc8`. Offline tests, target-native BTC assessor runtimes, U6.4 packaging, U7/U8 evidence, security scans, container build, and read-only dashboard packaging passed. Evidence is [`btc-ci-release-evidence-2026-12-03-e449af8.json`](evidence/btc-ci-release-evidence-2026-12-03-e449af8.json) and [`btc-ci-security-package-2026-12-03-e449af8.json`](evidence/btc-ci-security-package-2026-12-03-e449af8.json).

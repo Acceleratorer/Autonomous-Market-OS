@@ -1,0 +1,264 @@
+{
+  "schema": "market-os.btc-goal-completion-audit.v1",
+  "recorded_at": "2026-12-05T19:18:31Z",
+  "goal": "BTC math/probability-first Market OS with bounded hosted Jev evidence assessment and fail-closed production boundaries",
+  "scope": {
+    "paper_only": true,
+    "btc_packet_egress": false,
+    "market_authority": "Market OS owns math, probability, calibration, stability, risk, fusion, and paper decisions",
+    "qwen_is_jev": false
+  },
+  "requirements": [
+    {
+      "id": "market-authority",
+      "status": "pass",
+      "evidence": [
+        "docs/decisions/ADR-0015-btc-math-first-jev-experiment.md",
+        "docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md"
+      ]
+    },
+    {
+      "id": "hosted-jev-boundary",
+      "status": "pass",
+      "evidence": [
+        "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+        "docs/evidence/jev-hosted-synthetic-connectivity-2026-12-01-user-probe-18.json",
+        "docs/evidence/jev-connectivity-2026-12-02.json",
+        "docs/evidence/jev-connectivity-2026-12-02-rerun.json",
+        "docs/evidence/jev-connectivity-2026-12-03.json"
+      ]
+    },
+    {
+      "id": "authentic-local-jev",
+      "status": "closed-as-unavailable",
+      "evidence": [
+        "docs/evidence/btc-local-jev-hosted-only-closure-2026-12-01.json",
+        "docs/research/typesafe-jev-local-runtime-vendor-response-2026-11-29.md"
+      ],
+      "reopen_condition": "new written TypeSafe local/VPC/on-prem offer plus vendor-authenticated runtime/weight manifest and local-use terms"
+    },
+    {
+      "id": "windows-isolation-health-egress",
+      "status": "pass_windows",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-health-and-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-current-synthetic-assessment-rerun-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-health-pinned-runtime-2026-12-02.json"
+      ]
+    },
+    {
+      "id": "linux-target-isolation",
+      "status": "open",
+      "evidence": [
+        "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-01-main.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-main.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-final-main.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-a4dc2d9.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-ae1e5c3.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-555332b.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46756394530.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46763904132.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46770235483.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46781295914.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46789104961.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
+        "docs/evidence/btc-gate-recheck-2026-12-02.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-3255566.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e4ef8a5.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e449af8.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-86ee232.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-859b3cb.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-14b4be1.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-549091e.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-b87dbfe.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-04-fa04006.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+        "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json"
+      ],
+      "reason": "The latest read-only owner-workstation recheck confirms WSL is not installed; Docker client 29.10.1 is present but its desktop-linux daemon is unavailable; Podman and QEMU are absent. Hosted Linux smoke remains unavailable because UID mapping is denied. No owner-target Linux isolation is proven.",
+      "owner_decision": "keep gate open; use hosted Linux CI only as limited evidence; do not provision WSL, Docker, Podman, or QEMU in this work"
+    },
+    {
+      "id": "persistence-replay-resource-bounds",
+      "status": "pass_windows",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json"
+      ]
+    },
+    {
+      "id": "typed-failure-abstention",
+      "status": "pass_windows",
+      "evidence": [
+        "docs/evidence/btc-local-assessor-persistence-gates-2026-11-30.json",
+        "docs/evidence/btc-local-assessor-local-backend-gate-2026-11-30.json"
+      ]
+    },
+    {
+      "id": "production-fail-closed",
+      "status": "pass",
+      "evidence": [
+        "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json",
+        "docs/evidence/btc-deployment-local-backend-gate-guard-2026-11-30.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-06.json"
+      ]
+    },
+    {
+      "id": "prospective-packet-calibration",
+      "status": "open",
+      "evidence": [
+        "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json",
+        "docs/evidence/btc-local-backend-gate-audit-2026-12-01.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01.json",
+        "docs/evidence/btc-gate-recheck-2026-12-01-latest.json",
+        "docs/evidence/btc-clock-recheck-2026-12-01-running-unsynced.json",
+        "docs/evidence/btc-gate-recheck-2026-12-02.json",
+        "docs/evidence/btc-gate-recheck-2026-12-03.json",
+        "docs/evidence/btc-clock-recheck-2026-12-05-running-unsynced.json"
+      ],
+      "reason": "The 2026-12-05 read-only recheck confirms W32Time is running but unsynchronized to Local CMOS Clock with stratum 0 and no successful sync; clock_error_bound_ms remains null."
+    },
+    {
+      "id": "repository-synchronization",
+      "status": "pass",
+      "evidence": [
+        ".ua/knowledge-graph.json",
+        ".ua/meta.json",
+        ".ua/fingerprints.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-46797340995.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46797340995.json",
+        "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-46896977229.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46896977229.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-46909055996.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-46909055996.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-46909055996.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-dd2aca6.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-6220f90.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-6220f90.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-6220f90.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-02-7ebf9d3.json",
+        "docs/evidence/btc-ci-security-package-2026-12-02-7ebf9d3.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-02-7ebf9d3.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46957282357.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-099d702.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-bcb6495.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-bcb6495.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-46997684565.json",
+        "docs/evidence/btc-gate-recheck-2026-12-03.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-44fbd09.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-44fbd09.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-47009001097.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-3255566.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-3255566.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-e4ef8a5.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-e4ef8a5.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-0c68631.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-0c68631.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-0c68631.json",
+        ".ua/knowledge-graph.json",
+        ".ua/meta.json",
+        ".ua/fingerprints.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-e449af8.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-e449af8.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-e449af8.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-f24d956.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-f24d956.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-f24d956.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-86ee232.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-86ee232.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-86ee232.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-859b3cb.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-859b3cb.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-859b3cb.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-14b4be1.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-14b4be1.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-14b4be1.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-549091e.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-549091e.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-549091e.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-03-b87dbfe.json",
+        "docs/evidence/btc-ci-security-package-2026-12-03-b87dbfe.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-03-b87dbfe.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-04-fa04006.json",
+        "docs/evidence/btc-ci-security-package-2026-12-04-fa04006.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-04-fa04006.json",
+        "docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+        "docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+        "docs/evidence/btc-local-assessor-linux-ci-2026-12-05-5054f37.json",
+        ".ua/knowledge-graph.json",
+        ".ua/meta.json",
+        "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json"
+      ],
+      "observed": {
+        "synchronization_check": "CI 47435070383, DevSecOps 47435070312, and Security/package 47435070338 all passed for source checkpoint 5054f37d6dab993ccd786721ae6a68128ef2d953. Offline tests, target-native packaging, U7 release catalog, security scans, container/dashboard checks, and drift checks passed. Hosted Linux smoke remains unavailable due to UID-map denial; owner-target isolation is not claimed.",
+        "open_pull_requests": 0,
+        "working_tree": "clean after 003641e Understand graph publication",
+        "graph_checkpoint": "English Understand graph metadata is bound to source/docs checkpoint 34866cc660d3411a01fba0853ddcebc3e874d5eb; it contains 842 analyzed files, 2498 nodes, and 3819 edges, and the tracked graph publication is 003641e035d1d0d0a8bb3c8a2f70eb5e030d3ecb.",
+        "graph_files": 842,
+        "graph_nodes": 2498,
+        "graph_edges": 3819,
+        "full_suite": {
+          "passed": 754,
+          "skipped": 10,
+          "failed": 0,
+          "scope": "CI 47009001097 full suite on source checkpoint 44fbd095c0dc7c1623a9f5b48910243c4e13c16c"
+        },
+        "focused_btc_runtime_suite": {
+          "passed": 151,
+          "skipped": 0,
+          "failed": 0
+        },
+        "latest_gate_runtime_suite": {
+          "passed": 22,
+          "failed": 0,
+          "skipped": 1
+        },
+        "latest_linux_isolation_command": {
+          "status": "unverified",
+          "exit_code": 2
+        },
+        "latest_ci_run": "47443314059",
+        "latest_ci_head_sha": "003641e035d1d0d0a8bb3c8a2f70eb5e030d3ecb",
+        "latest_ci_conclusion": "success",
+        "latest_linux_smoke": "unavailable: hosted runner denied unprivileged user-namespace UID mapping",
+        "latest_devsecops_run": "47443314320",
+        "latest_security_package_run": "47443314352",
+        "latest_probe": "docs/evidence/jev-connectivity-2026-12-03.json",
+        "latest_terminal_runs": "CI 47443314059, DevSecOps 47443314320, and Security/package 47443314352 all succeeded for graph publication 003641e; hosted Linux smoke remains unavailable due to UID-map denial.",
+        "latest_jev_probe": "one valid synthetic hosted Jev request; one request, zero retries, paper-only, replay verified with zero network/provider requests",
+        "latest_full_suite_ci_run": "47009001097",
+        "latest_full_suite_ci_conclusion": "success",
+        "latest_graph_publication": "003641e",
+        "latest_target_recheck": "docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json: Docker client present, Linux daemon unavailable, WSL not installed, Podman/QEMU absent; no provisioning performed."
+      }
+    }
+  ],
+  "decision": {
+    "goal_complete": false,
+    "goal_status": "active",
+    "open_requirements": [
+      "linux-target-isolation",
+      "prospective-packet-calibration"
+    ],
+    "production_ready": false,
+    "production_fail_closed": true
+  },
+  "next_action": "Obtain an approved Linux target and a prospective BTC packet with a defensible UTC error bound; preserve hosted-only Jev and paper-only mode."
+}
