@@ -68710,13 +68710,6 @@
     },
     {
       "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
       "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
       "type": "documents",
       "direction": "forward",
@@ -68782,8 +68775,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-06T11:21:08.249Z",
-    "gitCommitHash": "750f04ac14f93b3a2557e3e81de7731352cc79ea"
+    "analyzedAt": "2026-12-06T11:43:10.736Z",
+    "gitCommitHash": "9892b542349da5221ee11a3ac6e0f0aba4e737da"
   },
   "layers": [
     {
