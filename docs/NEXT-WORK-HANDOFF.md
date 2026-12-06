@@ -4,6 +4,8 @@ The bounded production startup probe on `main` exited with code `1` before openi
 
 The remaining open gates are unchanged: owner-target Linux isolation and prospective BTC calibration with a defensible UTC error bound. The probe was run from the repository root with no network, BTC market-data, Jev, or target-provisioning requests.
 
+The English Understand graph was incrementally refreshed from source checkpoint `75ecc527ed5be6e674d03b6b33729f2147d7d5c6`; it now contains **845 analyzed files, 2,501 nodes, and 3,829 edges**. Symbol validation passed for the three changed evidence/document files.
+
 # 2026-12-03 — Final CI/security/package checkpoint for e449af8
 
 CI `47111666520`, DevSecOps `47111666569`, and Security/package `47111666513` all completed successfully for graph commit `e449af86c8c1e43c861e6b3e7f1c42c87c649dc8`. Offline tests, target-native BTC assessor runtimes, U6.4 packaging, U7/U8 evidence, security scans, container build, and read-only dashboard packaging passed. Evidence is [`btc-ci-release-evidence-2026-12-03-e449af8.json`](evidence/btc-ci-release-evidence-2026-12-03-e449af8.json) and [`btc-ci-security-package-2026-12-03-e449af8.json`](evidence/btc-ci-security-package-2026-12-03-e449af8.json).
