@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2109,
+      "sizeLines": 2115,
       "fileCategory": "docs"
     },
     {
@@ -2364,6 +2364,12 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/btc-goal-completion-audit-2026-12-06.json",
+      "language": "json",
+      "sizeLines": 264,
+      "fileCategory": "config"
+    },
+    {
       "path": "docs/evidence/btc-linux-target-availability-check-2026-12-01.json",
       "language": "json",
       "sizeLines": 36,
@@ -2755,6 +2761,12 @@
     },
     {
       "path": "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json",
+      "language": "json",
+      "sizeLines": 31,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
       "language": "json",
       "sizeLines": 31,
       "fileCategory": "config"
@@ -5088,7 +5100,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 843,
+  "totalFiles": 845,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5621,6 +5633,7 @@
     "docs/evidence/btc-goal-completion-audit-2026-12-02.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-03.json": [],
     "docs/evidence/btc-goal-completion-audit-2026-12-05.json": [],
+    "docs/evidence/btc-goal-completion-audit-2026-12-06.json": [],
     "docs/evidence/btc-linux-target-availability-check-2026-12-01.json": [],
     "docs/evidence/btc-local-artifact-integrity-2026-11-19.json": [],
     "docs/evidence/btc-local-assessor-current-checkout-health-2026-11-25.json": [],
@@ -5687,6 +5700,7 @@
     "docs/evidence/btc-minirag-runtime-freeze-2026-11-19.txt": [],
     "docs/evidence/btc-production-fail-closed-probe-2026-12-01.json": [],
     "docs/evidence/btc-production-fail-closed-probe-2026-12-02.json": [],
+    "docs/evidence/btc-production-fail-closed-probe-2026-12-06.json": [],
     "docs/evidence/btc-production-preflight-runtime-check-2026-12-01.json": [],
     "docs/evidence/btc-prospective-capture-preflight-2026-11-20.json": [],
     "docs/evidence/btc-realtime-diagnostic-capture-2026-12-01.json": [],
@@ -6575,6 +6589,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "58d8554bd3f903abc31da5b3c0731cf7fcb75bde8cec98e06f8ad3b2925a81ad",
+  "contentDigest": "91e78918f76f309bbb49bd0a8dd5d9fcfb3eae2399c4f451d37c89e65b73a70c",
   "filesScanned": 740
 }
