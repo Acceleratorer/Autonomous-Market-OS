@@ -29473,21 +29473,6 @@
       "complexity": "simple"
     },
     {
-      "id": "config:apps/web/next-operator/package.json",
-      "type": "config",
-      "name": "package.json",
-      "filePath": "apps/web/next-operator/package.json",
-      "summary": "Private local-operator package manifest pinned to pnpm 11.25 and Node 20.9 or newer, with Next.js/React dependencies and dev, build, start, container-start, and typecheck scripts. The dev and regular start scripts bind to loopback.",
-      "tags": [
-        "configuration",
-        "nextjs",
-        "package-manifest",
-        "runtime-versions",
-        "scripts"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "config:apps/web/next-operator/tsconfig.json",
       "type": "config",
       "name": "tsconfig.json",
@@ -41318,6 +41303,21 @@
         "package-scripts",
         "build-system",
         "desktop"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/web/next-operator/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "apps/web/next-operator/package.json",
+      "summary": "Private local-operator package manifest pinned to pnpm 11.25 and Node 20.9 or newer, with Next.js/React dependencies and dev, build, start, container-start, and typecheck scripts. The dev and regular start scripts bind to loopback.",
+      "tags": [
+        "configuration",
+        "nextjs",
+        "package-manifest",
+        "runtime-versions",
+        "scripts"
       ],
       "complexity": "simple"
     }
@@ -68733,8 +68733,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-06T13:18:42.715Z",
-    "gitCommitHash": "4759c8357707c5327d9c93a90ca3745e263e4f7f"
+    "analyzedAt": "2026-12-06T13:19:57.699Z",
+    "gitCommitHash": "06991fb1508f31380e721d15174a771a7938ab08"
   },
   "layers": [
     {
