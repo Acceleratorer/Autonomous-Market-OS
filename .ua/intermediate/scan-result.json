@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2135,
+      "sizeLines": 2137,
       "fileCategory": "docs"
     },
     {
@@ -1532,7 +1532,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3526,
+      "sizeLines": 3527,
       "fileCategory": "docs"
     },
     {
@@ -2342,7 +2342,7 @@
     {
       "path": "docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json",
       "language": "json",
-      "sizeLines": 72,
+      "sizeLines": 95,
       "fileCategory": "config"
     },
     {
@@ -6596,6 +6596,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "27a5c8a4748833d1f90ad795b141653023458fdb7bc8c7490cf0e6b517dbaf31",
+  "contentDigest": "96a7328ba3a02f362c64c5c7261086c2411109e8fadf8db10759ade72c48308e",
   "filesScanned": 740
 }
