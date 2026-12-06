@@ -1196,7 +1196,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2115,
+      "sizeLines": 2117,
       "fileCategory": "docs"
     },
     {
@@ -6589,6 +6589,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "91e78918f76f309bbb49bd0a8dd5d9fcfb3eae2399c4f451d37c89e65b73a70c",
+  "contentDigest": "3cb7f2beb7b09b6593a0f18f6a17cff8f8e9c379f496aba7a21501a2687a09e1",
   "filesScanned": 740
 }
