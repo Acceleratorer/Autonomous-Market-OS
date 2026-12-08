@@ -1,0 +1,33 @@
+{
+  "contract": "BTCUSDT-PERP",
+  "date": "2026-12-08",
+  "event_cursor": [
+    "b5-open-long",
+    "b5-long-funding",
+    "b5-flip-short",
+    "b5-short-funding",
+    "b5-close-short"
+  ],
+  "fills": 3,
+  "final_cash_usdt": "1006.80",
+  "final_equity_usdt": "1006.80",
+  "funding_records": 2,
+  "initial_cash_usdt": "1000",
+  "jev_role": "advisory-only-connectivity-boundary",
+  "liquidations": 0,
+  "live_order_submitted": false,
+  "local_report_path": ".market_os/b5-paper-demo-2026-12-08/report.json",
+  "local_report_sha256": "1b3335fe0db1009ed80b3c27c0f8f682a8cdeef16a18d1788c79a610287d3691",
+  "paper_only": true,
+  "position_at_end": null,
+  "provider_egress": false,
+  "real_funds_touched": false,
+  "realized_pnl_usdt": "7.80",
+  "recovery": {
+    "ledger_count": 8,
+    "snapshot_equal": true
+  },
+  "schema": "market-os.b5-paper-demo-evidence@v1",
+  "total_fees_usdt": "1.00",
+  "total_funding_usdt": "0.00"
+}

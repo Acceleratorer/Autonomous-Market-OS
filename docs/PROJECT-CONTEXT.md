@@ -143,7 +143,9 @@ All surfaces consume the same versioned backend contracts. UI, CLI, and app laye
 
 ## Non-negotiable boundaries
 
-- BTCUSDT Spot-only, long-only, no leverage, margin, shorting, futures, perpetuals, funding, or liquidation.
+- B3/B4 BTCUSDT Spot remains long-only with no leverage, margin, shorting,
+  futures, perpetuals, funding, or liquidation. B5 derivatives are a separate
+  synthetic paper-only contract with isolated margin and bounded leverage.
 - Market OS owns validation, calibration, fusion, signal, sizing, risk, persistence, recovery, and paper execution.
 - Jev and hosted models remain advisory or experimental typed inputs; they do not own policy or execution.
 - No Binance, Jev/TypeSafe, OpenAI, credential, real-data acquisition, shadow-study, live-trading, or production request is implied by B3.8–B3.14.

@@ -677,20 +677,20 @@ These are separate contracts and state machines:
 
 Every rejected and no-action path records a reason and remains replayable.
 
-## 13. Spot-first policy and separate perpetual requirements
+## 13. Spot-first policy and separate perpetual boundary
 
-The current experiment is Spot-only: no short inventory, margin, futures,
-perpetuals, funding, or leverage. A Spot signal can buy, hold, reduce, or sell
-owned inventory under paper risk policy.
+B3/B4 remain Spot-only: no short inventory, margin, futures, perpetuals,
+funding, or leverage are added to those contracts. A Spot signal can buy,
+hold, reduce, or sell owned inventory under paper risk policy.
 
-A future futures/perpetual simulator requires a separate contract and evidence
-gate covering at least: contract identity and multiplier; mark, index, and last
-prices; funding timestamps/rates; initial and maintenance margin; isolated or
-cross mode; liquidation and bankruptcy rules; fees/slippage; position mode;
-short inventory; oracle/index outages; ADL assumptions; leverage caps;
-margin-call timing; and a dedicated paper ledger. It must be compared with a
-Spot control and cannot inherit Spot thresholds. x50/x100 is not a promotion
-target.
+B5 now provides the separate paper-only futures/perpetual contract in
+[`docs/B5-PAPER-DERIVATIVES-CONTRACT.md`](docs/B5-PAPER-DERIVATIVES-CONTRACT.md).
+It freezes one synthetic BTCUSDT USDT-margined perpetual, isolated margin,
+one-way signed long/short positions, bounded leverage up to 5x, mark/index
+prices, funding timestamps/rates, maintenance margin, deterministic
+liquidation/bankruptcy, fees/slippage, and a dedicated ledger/replay store.
+It does not add cross margin, ADL, insurance funds, live execution, or x50/x100
+promotion assumptions. B5 thresholds and evidence remain separate from Spot.
 
 ## 14. Status, contradiction, and failure semantics
 
@@ -878,8 +878,8 @@ request, acquisition, integrated research study, or promotion.
   stays local with Qwen; no packet context is sent to TypeSafe. Further Jev
   calls and any successor study require separate approval.
 - B3.1 scope is BTCUSDT Spot-only: no short inventory, margin, leverage,
-  futures, perpetuals, funding, or x50/x100 assumptions. Derivative work needs
-  a new contract, ledger, risk gate, and human decision.
+  futures, perpetuals, funding, or x50/x100 assumptions. B5 derivative work is
+  isolated under its own contract, ledger, risk gate, and decision record.
 - A 90-day prospective shadow period is only a future proposal. It requires a
   sufficient approved dataset, preregistered power/sample and regime-coverage
   rules, frozen costs and latency assumptions, and separate approval; it is
@@ -899,8 +899,8 @@ study decision:
    policy.
 5. Whether and when to propose a prospective shadow study, plus its duration,
    acceptance criteria, frozen cost/latency assumptions, and human review.
-6. Whether derivatives are permanently excluded or merit a separate future
-   contract and simulator.
+6. Whether B5 should later add cross margin, dated expiry, ADL, or a connected
+   venue remains deferred to a separate contract and review.
 
 ## 19. Proposed contract version
 

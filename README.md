@@ -152,6 +152,25 @@ The Phase 0 slice runs a deterministic US equities/ETF workflow:
 
 Live execution is disabled in `market-os.v1`.
 
+## B5 paper derivatives
+
+The separate B5 slice adds a synthetic BTCUSDT USDT-margined perpetual with
+isolated margin, bounded leverage up to 5x, one-way signed long/short
+positions, funding, mark/index validation, liquidation, local ledger, and
+recovery. Run the reproducible 1,000 USDT paper demonstration with:
+
+```bash
+python -m scripts.run_b5_paper_demo
+```
+
+The report is written under `.market_os/b5-paper-demo-<date>/`. It never calls
+an exchange or provider and cannot submit a live order. Read the [B5 contract](docs/B5-PAPER-DERIVATIVES-CONTRACT.md)
+and [B5 decision](docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md)
+before changing derivative semantics. B4 Spot remains a separate long-only
+surface; the committed [B5 demo evidence](docs/evidence/b5-paper-demo-2026-12-08.json)
+records the latest 1,000 USDT run; Jev remains advisory and cannot set
+leverage, size, or execution.
+
 ## Checks
 
 ```text
