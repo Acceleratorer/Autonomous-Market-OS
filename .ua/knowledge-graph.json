@@ -29260,21 +29260,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:JEV_PROCESSING.md",
-      "type": "document",
-      "name": "JEV_PROCESSING.md",
-      "filePath": "JEV_PROCESSING.md",
-      "summary": "Defines Jev as a probabilistic evidence evaluator, with typed packet and response contracts, timing and provenance rules, abstention semantics, and evaluation protocols. It separates evidence-assessment probability from market-outcome probability while leaving calibration, signals, risk and paper execution under Market OS.",
-      "tags": [
-        "documentation",
-        "jev",
-        "evidence-contract",
-        "probability-separation",
-        "research-protocol"
-      ],
-      "complexity": "complex"
-    },
-    {
       "id": "document:SECURITY.md",
       "type": "document",
       "name": "SECURITY.md",
@@ -30676,21 +30661,6 @@
         "trading-research"
       ],
       "complexity": "moderate"
-    },
-    {
-      "id": "document:docs/PROJECT-CONTEXT.md",
-      "type": "document",
-      "name": "PROJECT-CONTEXT.md",
-      "filePath": "docs/PROJECT-CONTEXT.md",
-      "summary": "Summarizes the projectÃ¢â‚¬â„¢s current position, completed local synthetic stack, accepted operator surface, product-surface order and non-negotiable boundaries.",
-      "tags": [
-        "documentation",
-        "project-context",
-        "current-state",
-        "architecture",
-        "safety-boundaries"
-      ],
-      "complexity": "complex"
     },
     {
       "id": "document:docs/PROJECT-INDEX.md",
@@ -38765,23 +38735,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "README.md",
-      "summary": "Project onboarding and operations guide for the paper-only market research workspace. It states the quantitative math and probability direction, Market OS and Jev role boundary, current Jev local-runtime uncertainty, and the Git-shared contributor knowledge workflow.",
-      "tags": [
-        "documentation",
-        "entry-point",
-        "project-overview",
-        "knowledge-graph",
-        "collaboration",
-        "jev",
-        "onboarding"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "document:docs/UNDERSTAND-GRAPH.md",
       "type": "document",
       "name": "UNDERSTAND-GRAPH.md",
@@ -41414,6 +41367,664 @@
       ],
       "complexity": "complex",
       "languageNotes": "JSON audit record with requirement statuses, evidence paths, observed synchronization fields, and explicit open-gate decisions."
+    },
+    {
+      "id": "file:market_os/derivatives_paper_venue.py",
+      "type": "file",
+      "name": "derivatives_paper_venue.py",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "summary": "Implements a deterministic, synthetic-only BTCUSDT perpetual paper venue with one-way isolated margin, funding, mark/index validation, risk limits, liquidation, and tamper-evident local replay recovery.",
+      "tags": [
+        "paper-venue",
+        "derivatives",
+        "matching-engine",
+        "risk-controls",
+        "synthetic",
+        "tested"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Python dataclasses and Decimal arithmetic enforce fingerprinted, fail-closed state transitions."
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:DerivativesError",
+      "type": "class",
+      "name": "DerivativesError",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        33,
+        34
+      ],
+      "summary": "Base exception for invalid synthetic derivatives configuration, market data, and venue state.",
+      "tags": [
+        "error-type",
+        "validation",
+        "derivatives"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:InvalidMarketEvent",
+      "type": "class",
+      "name": "InvalidMarketEvent",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        37,
+        38
+      ],
+      "summary": "Typed validation error for malformed, duplicated, or out-of-order synthetic derivative market events.",
+      "tags": [
+        "error-type",
+        "market-data",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:InvalidOrder",
+      "type": "class",
+      "name": "InvalidOrder",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        41,
+        42
+      ],
+      "summary": "Typed validation error for malformed derivative orders and order identity constraints.",
+      "tags": [
+        "error-type",
+        "order-validation",
+        "derivatives"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:OrderRejected",
+      "type": "class",
+      "name": "OrderRejected",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        45,
+        46
+      ],
+      "summary": "Typed risk rejection raised when a derivative order violates venue execution or exposure policy.",
+      "tags": [
+        "error-type",
+        "risk-controls",
+        "order-validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:DerivativesVenueConfig",
+      "type": "class",
+      "name": "DerivativesVenueConfig",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        110,
+        159
+      ],
+      "summary": "Frozen validated policy for synthetic perpetual cash, fees, leverage, margins, exposure limits, and decimal precision.",
+      "tags": [
+        "data-model",
+        "configuration",
+        "risk-controls",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:SyntheticDerivativeMarketEvent",
+      "type": "class",
+      "name": "SyntheticDerivativeMarketEvent",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        163,
+        216
+      ],
+      "summary": "Immutable fingerprinted market event carrying synthetic index/mark prices, quote bounds, funding, and event timing.",
+      "tags": [
+        "data-model",
+        "market-data",
+        "fingerprinting",
+        "synthetic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:DerivativeOrder",
+      "type": "class",
+      "name": "DerivativeOrder",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        220,
+        269
+      ],
+      "summary": "Immutable fingerprinted market order for one-way long or short opening and closing with leverage and reduce-only checks.",
+      "tags": [
+        "data-model",
+        "order",
+        "risk-controls",
+        "fingerprinting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:IsolatedPosition",
+      "type": "class",
+      "name": "IsolatedPosition",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        273,
+        305
+      ],
+      "summary": "Validated signed isolated-margin position record with entry price, leverage, margin, and unrealized PnL calculations.",
+      "tags": [
+        "data-model",
+        "position",
+        "margin",
+        "derivatives"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:market_os/derivatives_paper_venue.py:DerivativesPaperVenue",
+      "type": "class",
+      "name": "DerivativesPaperVenue",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        308,
+        769
+      ],
+      "summary": "Stateful deterministic matcher that executes perpetual orders, applies fees and funding, enforces exposure limits, liquidates unsafe positions, and persists a hash-chained ledger.",
+      "tags": [
+        "matching-engine",
+        "paper-trading",
+        "liquidation",
+        "persistence",
+        "risk-controls"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:market_os/derivatives_paper_venue.py:replay_derivatives",
+      "type": "function",
+      "name": "replay_derivatives",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        772,
+        784
+      ],
+      "summary": "Replays chronologically submitted derivative orders and synthetic market events through a fresh venue and returns its deterministic snapshot.",
+      "tags": [
+        "replay",
+        "determinism",
+        "paper-venue"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/derivatives_paper_venue.py:verify_deterministic_replay",
+      "type": "function",
+      "name": "verify_deterministic_replay",
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "lineRange": [
+        787,
+        788
+      ],
+      "summary": "Compares two serialized replay results using canonicalized payloads to verify deterministic equality.",
+      "tags": [
+        "validation",
+        "determinism",
+        "replay"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "type": "file",
+      "name": "test_derivatives_paper_venue.py",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "summary": "Exercises the derivatives paper venue across opening and closing trades, funding, mark/index safety, leverage and notional limits, liquidation, deterministic replay, and tamper rejection.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls",
+        "replay"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_long_open_close_and_mark_to_market",
+      "type": "function",
+      "name": "test_long_open_close_and_mark_to_market",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        43,
+        54
+      ],
+      "summary": "Verifies long opening and closing, mark-to-market equity, and realized PnL behavior.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_short_open_close_and_positive_funding_credit",
+      "type": "function",
+      "name": "test_short_open_close_and_positive_funding_credit",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        57,
+        65
+      ],
+      "summary": "Verifies short exposure lifecycle and positive funding credit to the wallet.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_long_funding_debits_wallet",
+      "type": "function",
+      "name": "test_long_funding_debits_wallet",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        68,
+        74
+      ],
+      "summary": "Verifies positive funding rates debit a long position's wallet balance.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_duplicate_funding_timestamp_is_not_charged_twice",
+      "type": "function",
+      "name": "test_duplicate_funding_timestamp_is_not_charged_twice",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        77,
+        82
+      ],
+      "summary": "Ensures a funding timestamp is applied at most once across repeated market events.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_one_way_flip_and_reduce_only_gate",
+      "type": "function",
+      "name": "test_one_way_flip_and_reduce_only_gate",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        85,
+        94
+      ],
+      "summary": "Checks one-way position flips and rejects reduce-only orders that would increase exposure.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_leverage_margin_and_position_limits_fail_closed",
+      "type": "function",
+      "name": "test_leverage_margin_and_position_limits_fail_closed",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        97,
+        106
+      ],
+      "summary": "Checks leverage, margin, and maximum position controls reject unsafe orders.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_aggregate_notional_limit_applies_when_adding_same_side",
+      "type": "function",
+      "name": "test_aggregate_notional_limit_applies_when_adding_same_side",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        109,
+        117
+      ],
+      "summary": "Ensures aggregate same-side notional is bounded when adding to a position.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_last_result_exposes_event_risk_rejections",
+      "type": "function",
+      "name": "test_last_result_exposes_event_risk_rejections",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        120,
+        125
+      ],
+      "summary": "Ensures event results expose per-order risk rejection codes without corrupting state.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_liquidation_and_bankruptcy_are_terminal",
+      "type": "function",
+      "name": "test_liquidation_and_bankruptcy_are_terminal",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        128,
+        137
+      ],
+      "summary": "Verifies liquidation closes exposure and marks terminal bankruptcy when equity is exhausted.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_liquidation_respects_free_cash_without_marking_account_bankrupt",
+      "type": "function",
+      "name": "test_liquidation_respects_free_cash_without_marking_account_bankrupt",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        140,
+        148
+      ],
+      "summary": "Checks liquidation preserves available cash and avoids false bankruptcy when funds remain.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_mark_index_basis_and_identity_are_rejected",
+      "type": "function",
+      "name": "test_mark_index_basis_and_identity_are_rejected",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        151,
+        158
+      ],
+      "summary": "Rejects excessive mark/index basis and invalid event or order identity fields.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_replay_and_local_recovery_are_deterministic",
+      "type": "function",
+      "name": "test_replay_and_local_recovery_are_deterministic",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        161,
+        174
+      ],
+      "summary": "Verifies replay snapshots and local ledger recovery produce identical deterministic state.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_tampered_local_ledger_is_rejected",
+      "type": "function",
+      "name": "test_tampered_local_ledger_is_rejected",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        177,
+        188
+      ],
+      "summary": "Rejects recovery when a persisted ledger record is tampered with.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_invalid_ledger_schema_is_rejected_even_with_matching_fingerprint",
+      "type": "function",
+      "name": "test_invalid_ledger_schema_is_rejected_even_with_matching_fingerprint",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        191,
+        200
+      ],
+      "summary": "Rejects malformed ledger schemas even when a replacement fingerprint matches.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_tampered_checkpoint_state_is_rejected",
+      "type": "function",
+      "name": "test_tampered_checkpoint_state_is_rejected",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        203,
+        213
+      ],
+      "summary": "Rejects recovery when persisted checkpoint state is modified.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:market_os/tests/test_derivatives_paper_venue.py:test_non_monotonic_events_and_invalid_reduce_only_fail_closed",
+      "type": "function",
+      "name": "test_non_monotonic_events_and_invalid_reduce_only_fail_closed",
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "lineRange": [
+        216,
+        222
+      ],
+      "summary": "Ensures non-monotonic events and invalid reduce-only commands fail closed.",
+      "tags": [
+        "test",
+        "derivatives",
+        "risk-controls"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/run_b5_paper_demo.py",
+      "type": "file",
+      "name": "run_b5_paper_demo.py",
+      "filePath": "scripts/run_b5_paper_demo.py",
+      "summary": "Runs a local B5 derivatives paper-trading demonstration, writes a deterministic report, and verifies that persisted venue recovery matches the original snapshot.",
+      "tags": [
+        "entry-point",
+        "demo",
+        "derivatives",
+        "paper-trading"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/run_b5_paper_demo.py:event",
+      "type": "function",
+      "name": "event",
+      "filePath": "scripts/run_b5_paper_demo.py",
+      "lineRange": [
+        20,
+        32
+      ],
+      "summary": "Builds a SyntheticDerivativeMarketEvent from demo prices, funding, timestamps, and a synthetic source fingerprint.",
+      "tags": [
+        "demo",
+        "market-data",
+        "synthetic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/run_b5_paper_demo.py:order",
+      "type": "function",
+      "name": "order",
+      "filePath": "scripts/run_b5_paper_demo.py",
+      "lineRange": [
+        35,
+        45
+      ],
+      "summary": "Builds a DerivativeOrder for a demo long or short action with quantity, leverage, and reduce-only policy.",
+      "tags": [
+        "demo",
+        "order",
+        "synthetic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/run_b5_paper_demo.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/run_b5_paper_demo.py",
+      "lineRange": [
+        48,
+        104
+      ],
+      "summary": "Executes the B5 paper scenario, persists a report, recovers the local venue, and asserts snapshot equivalence.",
+      "tags": [
+        "entry-point",
+        "demo",
+        "replay",
+        "persistence"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:JEV_PROCESSING.md",
+      "type": "document",
+      "name": "JEV_PROCESSING.md",
+      "filePath": "JEV_PROCESSING.md",
+      "summary": "Design and processing contract for Jev's typed probabilistic evidence evaluator in Market OS. It defines evidence-packet and normalized assessment schemas, deterministic validation and status semantics, calibration and fusion boundaries, Spot-first/B5 separation, provenance controls, metrics, and acceptance criteria for separately approved offline work.",
+      "tags": [
+        "documentation",
+        "jev",
+        "probabilistic-evaluation",
+        "evidence-contract",
+        "paper-only"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Markdown specification organized into 32 sections spanning packet and output contracts, calibration, leakage controls, and execution boundaries."
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Top-level project guide for the Autonomous Market OS synthetic, paper-only workspace. It covers cloning and running Python and web surfaces, Electron and container workflows, repository layout, current Spot and B5 slices, checks, and shared knowledge maintenance.",
+      "tags": [
+        "documentation",
+        "entry-point",
+        "project-overview",
+        "paper-only",
+        "developer-guide"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Markdown README combines runnable commands with architecture, deployment, and knowledge-graph links."
+    },
+    {
+      "id": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "type": "document",
+      "name": "B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "filePath": "docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "summary": "Implementation contract for the local B5 synthetic BTCUSDT USDT-margined perpetual simulator. It specifies isolated margin, bounded leverage, signed positions, deterministic accounting, funding, risk and liquidation, append-only persistence and replay, Jev advisory limits, acceptance evidence, and explicit non-goals.",
+      "tags": [
+        "documentation",
+        "derivatives",
+        "paper-only",
+        "risk-controls",
+        "contract"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Markdown contract uses numbered sections and formula-style invariants for deterministic Decimal accounting and replay."
+    },
+    {
+      "id": "document:docs/PROJECT-CONTEXT.md",
+      "type": "document",
+      "name": "PROJECT-CONTEXT.md",
+      "filePath": "docs/PROJECT-CONTEXT.md",
+      "summary": "Project handoff and architecture context covering the current synthetic, paper-only Market OS position, completed milestones, verification snapshots, and deferred connected-runtime boundaries.",
+      "tags": [
+        "documentation",
+        "project-context",
+        "architecture",
+        "paper-only",
+        "handoff"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Markdown handoff organized into 18 sections with milestone, readiness, and verification checkpoints."
+    },
+    {
+      "id": "config:docs/evidence/b5-paper-demo-2026-12-08.json",
+      "type": "config",
+      "name": "b5-paper-demo-2026-12-08.json",
+      "filePath": "docs/evidence/b5-paper-demo-2026-12-08.json",
+      "summary": "Deterministic evidence record for the 2026-12-08 B5 paper derivatives demonstration, capturing the event cursor, fills, cash and equity totals, funding, recovery, and explicit no-live-funds boundary.",
+      "tags": [
+        "configuration",
+        "evidence",
+        "derivatives",
+        "paper-only",
+        "recovery"
+      ],
+      "complexity": "simple",
+      "languageNotes": "JSON evidence envelope records accounting totals and execution-boundary flags for replayable paper activity."
+    },
+    {
+      "id": "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+      "type": "document",
+      "name": "ADR-0062-b5-paper-derivatives-boundary.md",
+      "filePath": "docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+      "summary": "Accepted architecture decision defining B5 as a separate BTCUSDT USDT-margined perpetual paper simulator with isolated margin, bounded leverage, signed positions, deterministic funding, liquidation controls, and a strict local-only boundary.",
+      "tags": [
+        "documentation",
+        "architecture-decision",
+        "derivatives",
+        "paper-only",
+        "risk-controls"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Markdown ADR uses numbered decision items and references the B5 derivatives and B4 Spot contracts."
     }
   ],
   "edges": [
@@ -60600,20 +61211,6 @@
       "weight": 0.6
     },
     {
-      "source": "document:JEV_PROCESSING.md",
-      "target": "document:STACK.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:JEV_PROCESSING.md",
-      "target": "document:TECH_DOCS.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:STRUCTURE.md",
       "target": "config:pyproject.toml",
       "type": "documents",
@@ -64776,13 +65373,6 @@
       "description": "Path-based pairing (deterministic)"
     },
     {
-      "source": "document:README.md",
-      "target": "document:docs/UNDERSTAND-GRAPH.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:docs/research/typesafe-jev-local-runtime-recheck-2026-11-27.md",
       "target": "document:docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md",
       "type": "documents",
@@ -64975,6 +65565,630 @@
       "source": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
       "target": "document:docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
       "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/ROADMAP.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/PHASES.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/GOAL-PROMPT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-06.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-ci-security-package-2026-12-07-01d8f80.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/NEXT-WORK-HANDOFF.md",
+      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:InvalidMarketEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:InvalidMarketEvent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:InvalidOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:InvalidOrder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:OrderRejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:OrderRejected",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesVenueConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesVenueConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:SyntheticDerivativeMarketEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:SyntheticDerivativeMarketEvent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativeOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativeOrder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:IsolatedPosition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:IsolatedPosition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesPaperVenue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesPaperVenue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "function:market_os/derivatives_paper_venue.py:replay_derivatives",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "function:market_os/derivatives_paper_venue.py:replay_derivatives",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "function:market_os/derivatives_paper_venue.py:verify_deterministic_replay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "function:market_os/derivatives_paper_venue.py:verify_deterministic_replay",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:market_os/derivatives_paper_venue.py:InvalidMarketEvent",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesError",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:market_os/derivatives_paper_venue.py:InvalidOrder",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesError",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:market_os/derivatives_paper_venue.py:OrderRejected",
+      "target": "class:market_os/derivatives_paper_venue.py:DerivativesError",
+      "type": "inherits",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_long_open_close_and_mark_to_market",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_short_open_close_and_positive_funding_credit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_long_funding_debits_wallet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_duplicate_funding_timestamp_is_not_charged_twice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_one_way_flip_and_reduce_only_gate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_leverage_margin_and_position_limits_fail_closed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_aggregate_notional_limit_applies_when_adding_same_side",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_last_result_exposes_event_risk_rejections",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_liquidation_and_bankruptcy_are_terminal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_liquidation_respects_free_cash_without_marking_account_bankrupt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_mark_index_basis_and_identity_are_rejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_replay_and_local_recovery_are_deterministic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_tampered_local_ledger_is_rejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_invalid_ledger_schema_is_rejected_even_with_matching_fingerprint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_tampered_checkpoint_state_is_rejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "function:market_os/tests/test_derivatives_paper_venue.py:test_non_monotonic_events_and_invalid_reduce_only_fail_closed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_paper_demo.py",
+      "target": "function:scripts/run_b5_paper_demo.py:event",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_paper_demo.py",
+      "target": "function:scripts/run_b5_paper_demo.py:order",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_paper_demo.py",
+      "target": "function:scripts/run_b5_paper_demo.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_paper_demo.py",
+      "target": "function:scripts/run_b5_paper_demo.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:market_os/derivatives_paper_venue.py",
+      "target": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Path-based pairing (deterministic)"
+    },
+    {
+      "source": "document:JEV_PROCESSING.md",
+      "target": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:CONTRIBUTING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:deploy/k8s/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:deploy/u5-5/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/COLLABORATION-WORKFLOW.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/CONTRIBUTOR-START.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/DEVOPS-RUNBOOK.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "config:docs/evidence/b5-paper-demo-2026-12-08.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/GOAL-PROMPT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/JS-PACKAGE-MANAGEMENT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/KNOWLEDGE-MAINTENANCE.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/UNDERSTAND-GRAPH.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:mlops/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:observability/README.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:SECURITY.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "target": "document:JEV_PROCESSING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "target": "document:docs/decisions/ADR-0058-btc-jev-connectivity-only-local-assessor.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "target": "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "target": "document:docs/B4.1-PAPER-PORTFOLIO-VIRTUAL-BROKER-CONTRACT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "target": "document:docs/B4-LOCAL-SLICE-CLOSEOUT-REPORT.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "target": "config:docs/evidence/b5-paper-demo-2026-12-08.json",
+      "type": "documents",
       "direction": "forward",
       "weight": 0.5
     },
@@ -67147,6 +68361,14 @@
       "recoveredFromImportMap": true
     },
     {
+      "source": "file:market_os/tests/test_derivatives_paper_venue.py",
+      "target": "file:market_os/derivatives_paper_venue.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
       "source": "file:market_os/tests/test_evaluation_protocol.py",
       "target": "file:market_os/evaluation_protocol.py",
       "type": "imports",
@@ -68691,144 +69913,12 @@
       "recoveredFromImportMap": true
     },
     {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/ROADMAP.md",
-      "type": "documents",
+      "source": "file:scripts/run_b5_paper_demo.py",
+      "target": "file:market_os/derivatives_paper_venue.py",
+      "type": "imports",
       "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PHASES.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PROJECT-CONTEXT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/GOAL-PROMPT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-07-01d8f80.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
+      "weight": 0.7,
+      "recoveredFromImportMap": true
     }
   ],
   "version": "1.0.0",
@@ -68862,8 +69952,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-06T22:20:06.345Z",
-    "gitCommitHash": "e11dd0d6b2092179f6d124daade53719a65202ee"
+    "analyzedAt": "2026-12-08T17:45:17.388Z",
+    "gitCommitHash": "e9661bbbe14d5cef18996b61c6d3ea0d74f4fde9"
   },
   "layers": [
     {
@@ -68964,7 +70054,8 @@
         "file:market_os/btc_b3.py",
         "file:market_os/btc_b31.py",
         "file:market_os/evidence_pack.py",
-        "file:market_os/orchestration/__init__.py"
+        "file:market_os/orchestration/__init__.py",
+        "file:market_os/derivatives_paper_venue.py"
       ]
     },
     {
@@ -69164,7 +70255,8 @@
         "file:tests/market-os-u6-4-artifact.test.ts",
         "file:tests/market-os-u6-app-shell.test.ts",
         "file:tests/market-os-u6-electron-shell.test.ts",
-        "file:tests/market-os-u6-native-platform-selection.test.ts"
+        "file:tests/market-os-u6-native-platform-selection.test.ts",
+        "file:market_os/tests/test_derivatives_paper_venue.py"
       ]
     },
     {
@@ -69562,7 +70654,10 @@
         "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
         "config:docs/evidence/btc-ci-security-package-2026-12-07-01d8f80.json",
         "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-06-47701172924.json"
+        "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-06-47701172924.json",
+        "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+        "config:docs/evidence/b5-paper-demo-2026-12-08.json",
+        "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md"
       ]
     },
     {
@@ -69733,7 +70828,8 @@
         "file:mlops/validate_manifest.py",
         "config:mlops/experiment-manifest.example.json",
         "file:scripts/shared_knowledge_status.py",
-        "document:.github/pull_request_template.md"
+        "document:.github/pull_request_template.md",
+        "file:scripts/run_b5_paper_demo.py"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "e11dd0d6b2092179f6d124daade53719a65202ee",
-  "generatedAt": "2026-12-06T22:20:06.484Z",
+  "gitCommitHash": "e9661bbbe14d5cef18996b61c6d3ea0d74f4fde9",
+  "generatedAt": "2026-12-08T17:45:17.550Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -95,7 +95,7 @@
     },
     "JEV_PROCESSING.md": {
       "filePath": "JEV_PROCESSING.md",
-      "contentHash": "ec52db45b31f588cfdc73568de9002caca7278ccec74438a3bf73da4892228be",
+      "contentHash": "8714cb4002d0d6410e513474d332afcafa56279268e363dbd25f5888d280ae16",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "e4aec0329b2eb91d2386cc574a7c789ac18eb771708e09119c1ec0b340d6ccab",
+      "contentHash": "e9e6e7c63d0a035642a027234cd104b4f79b14d86b80f16cf74535a9ef9720c4",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 211,
+      "totalLines": 230,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5850,12 +5850,12 @@
     },
     "docs/PROJECT-CONTEXT.md": {
       "filePath": "docs/PROJECT-CONTEXT.md",
-      "contentHash": "6159b9cdd1c16bd6496bb78dafde46f758fcba5db53cda47569bf5cc651ac6bc",
+      "contentHash": "11ce702bf80f3c3615eb859d068f65e0aaca92e23a4269589fb0fba1772b1247",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 323,
+      "totalLines": 325,
       "hasStructuralAnalysis": false
     },
     "docs/PROJECT-INDEX.md": {
@@ -43355,6 +43355,690 @@
       "exports": [],
       "totalLines": 29,
       "hasStructuralAnalysis": false
+    },
+    "docs/B5-PAPER-DERIVATIVES-CONTRACT.md": {
+      "filePath": "docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "contentHash": "7ca0532cf71bc568a1854749308bf75c5c8cdc24158ca26d63f86e9326232d26",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 174,
+      "hasStructuralAnalysis": false
+    },
+    "docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md": {
+      "filePath": "docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+      "contentHash": "89c9b443a573ac45f467076fc1816a8db99ab3fee9cc13751a680166ed93b725",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 69,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/b5-paper-demo-2026-12-08.json": {
+      "filePath": "docs/evidence/b5-paper-demo-2026-12-08.json",
+      "contentHash": "b8a2a35178ab11f26d33f8400f3c3d7bdcc19f7eb7bf32b6d9d25bca876c77fc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 34,
+      "hasStructuralAnalysis": false
+    },
+    "market_os/derivatives_paper_venue.py": {
+      "filePath": "market_os/derivatives_paper_venue.py",
+      "contentHash": "8f15dd5e71f3593444e172fcdb67ce760f5ff1b4b8fc14839b568e9c419da506",
+      "functions": [
+        {
+          "name": "_decimal",
+          "params": [
+            "value",
+            "field",
+            "positive",
+            "nonnegative"
+          ],
+          "returnType": "Decimal",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "_q",
+          "params": [
+            "value",
+            "quantum"
+          ],
+          "returnType": "Decimal",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "_timestamp",
+          "params": [
+            "value",
+            "field"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "_safe_text",
+          "params": [
+            "value",
+            "field"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "_synthetic_source",
+          "params": [
+            "value",
+            "field"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_plain",
+          "params": [
+            "value"
+          ],
+          "returnType": "Any",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "_canonical",
+          "params": [
+            "value"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "_fingerprint",
+          "params": [
+            "value"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "replay_derivatives",
+          "params": [
+            "config",
+            "events",
+            "orders"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "verify_deterministic_replay",
+          "params": [
+            "first",
+            "second"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 2
+        }
+      ],
+      "classes": [
+        {
+          "name": "DerivativesError",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "InvalidMarketEvent",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "InvalidOrder",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "OrderRejected",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "DerivativesVenueConfig",
+          "methods": [
+            "__post_init__",
+            "to_dict",
+            "fingerprint"
+          ],
+          "properties": [
+            "initial_cash_usdt",
+            "fee_bps_per_side",
+            "slippage_bps_per_side",
+            "max_leverage",
+            "maintenance_margin_ratio",
+            "liquidation_fee_ratio",
+            "max_notional_usdt",
+            "max_position_quantity",
+            "max_funding_rate",
+            "max_mark_index_basis_ratio",
+            "contract_multiplier",
+            "price_quantum",
+            "quantity_step",
+            "minimum_notional_usdt",
+            "synthetic_only",
+            "policy_version"
+          ],
+          "exported": true,
+          "lineCount": 50
+        },
+        {
+          "name": "SyntheticDerivativeMarketEvent",
+          "methods": [
+            "__post_init__",
+            "to_dict"
+          ],
+          "properties": [
+            "event_id",
+            "event_time_ms",
+            "index_price",
+            "mark_price",
+            "bid",
+            "ask",
+            "funding_rate",
+            "source_fingerprint",
+            "synthetic_only",
+            "funding_time_ms",
+            "last_price",
+            "event_fingerprint"
+          ],
+          "exported": true,
+          "lineCount": 54
+        },
+        {
+          "name": "DerivativeOrder",
+          "methods": [
+            "__post_init__",
+            "to_dict"
+          ],
+          "properties": [
+            "order_id",
+            "position_side",
+            "action",
+            "quantity",
+            "leverage",
+            "submitted_at_ms",
+            "client_reference",
+            "order_type",
+            "synthetic_only",
+            "order_fingerprint",
+            "reduce_only"
+          ],
+          "exported": true,
+          "lineCount": 50
+        },
+        {
+          "name": "IsolatedPosition",
+          "methods": [
+            "__post_init__",
+            "position_side",
+            "absolute_quantity",
+            "unrealized_pnl",
+            "to_dict"
+          ],
+          "properties": [
+            "quantity",
+            "entry_price",
+            "leverage",
+            "margin_usdt",
+            "opened_at_ms"
+          ],
+          "exported": true,
+          "lineCount": 33
+        },
+        {
+          "name": "DerivativesPaperVenue",
+          "methods": [
+            "__init__",
+            "cash_usdt",
+            "positions",
+            "ledger",
+            "last_result",
+            "submit_order",
+            "process_event",
+            "snapshot",
+            "snapshot_fingerprint",
+            "storage_state",
+            "_execute",
+            "_close_quantity",
+            "_record_fill",
+            "_apply_funding",
+            "_liquidate_if_needed",
+            "_reject",
+            "_append_ledger",
+            "snapshot_without_ledger",
+            "_snapshot_fingerprint_without_ledger",
+            "_state",
+            "_persisted_state",
+            "_restore_persisted_state",
+            "_restore",
+            "_validate_restored_state",
+            "_order_from_dict",
+            "recover"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 462
+        }
+      ],
+      "imports": [
+        {
+          "source": "copy",
+          "specifiers": [
+            "deepcopy"
+          ]
+        },
+        {
+          "source": "dataclasses",
+          "specifiers": [
+            "dataclass"
+          ]
+        },
+        {
+          "source": "decimal",
+          "specifiers": [
+            "Decimal",
+            "ROUND_HALF_UP"
+          ]
+        },
+        {
+          "source": "hashlib",
+          "specifiers": [
+            "hashlib"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Any",
+            "Mapping",
+            "Sequence"
+          ]
+        }
+      ],
+      "exports": [
+        "DerivativesError",
+        "InvalidMarketEvent",
+        "InvalidOrder",
+        "OrderRejected",
+        "_decimal",
+        "_q",
+        "_timestamp",
+        "_safe_text",
+        "_synthetic_source",
+        "_plain",
+        "_canonical",
+        "_fingerprint",
+        "DerivativesVenueConfig",
+        "SyntheticDerivativeMarketEvent",
+        "DerivativeOrder",
+        "IsolatedPosition",
+        "DerivativesPaperVenue",
+        "replay_derivatives",
+        "verify_deterministic_replay"
+      ],
+      "totalLines": 797,
+      "hasStructuralAnalysis": true
+    },
+    "market_os/tests/test_derivatives_paper_venue.py": {
+      "filePath": "market_os/tests/test_derivatives_paper_venue.py",
+      "contentHash": "b7615d209e68a82c56df9420ed2b69de27a92645f3ecd436bc5ddeb8ed45f6ce",
+      "functions": [
+        {
+          "name": "config",
+          "params": [],
+          "returnType": "DerivativesVenueConfig",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "event",
+          "params": [
+            "event_id",
+            "time_ms",
+            "price",
+            "funding",
+            "funding_time_ms"
+          ],
+          "returnType": "SyntheticDerivativeMarketEvent",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "order",
+          "params": [
+            "order_id",
+            "side",
+            "action",
+            "quantity",
+            "leverage",
+            "submitted_at_ms",
+            "reduce_only"
+          ],
+          "returnType": "DerivativeOrder",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "test_long_open_close_and_mark_to_market",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "test_short_open_close_and_positive_funding_credit",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "test_long_funding_debits_wallet",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "test_duplicate_funding_timestamp_is_not_charged_twice",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "test_one_way_flip_and_reduce_only_gate",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "test_leverage_margin_and_position_limits_fail_closed",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "test_aggregate_notional_limit_applies_when_adding_same_side",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "test_last_result_exposes_event_risk_rejections",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "test_liquidation_and_bankruptcy_are_terminal",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "test_liquidation_respects_free_cash_without_marking_account_bankrupt",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "test_mark_index_basis_and_identity_are_rejected",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "test_replay_and_local_recovery_are_deterministic",
+          "params": [
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "test_tampered_local_ledger_is_rejected",
+          "params": [
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "test_invalid_ledger_schema_is_rejected_even_with_matching_fingerprint",
+          "params": [
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "test_tampered_checkpoint_state_is_rejected",
+          "params": [
+            "tmp_path"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "test_non_monotonic_events_and_invalid_reduce_only_fail_closed",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "decimal",
+          "specifiers": [
+            "Decimal"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "market_os.derivatives_paper_venue",
+          "specifiers": [
+            "CLOSE",
+            "LONG",
+            "OPEN",
+            "SHORT",
+            "DerivativeOrder",
+            "DerivativesError",
+            "DerivativesPaperVenue",
+            "DerivativesVenueConfig",
+            "InvalidMarketEvent",
+            "InvalidOrder",
+            "SyntheticDerivativeMarketEvent",
+            "replay_derivatives",
+            "verify_deterministic_replay"
+          ]
+        },
+        {
+          "source": "market_os.derivatives_paper_venue",
+          "specifiers": [
+            "_fingerprint"
+          ]
+        }
+      ],
+      "exports": [
+        "config",
+        "event",
+        "order",
+        "test_long_open_close_and_mark_to_market",
+        "test_short_open_close_and_positive_funding_credit",
+        "test_long_funding_debits_wallet",
+        "test_duplicate_funding_timestamp_is_not_charged_twice",
+        "test_one_way_flip_and_reduce_only_gate",
+        "test_leverage_margin_and_position_limits_fail_closed",
+        "test_aggregate_notional_limit_applies_when_adding_same_side",
+        "test_last_result_exposes_event_risk_rejections",
+        "test_liquidation_and_bankruptcy_are_terminal",
+        "test_liquidation_respects_free_cash_without_marking_account_bankrupt",
+        "test_mark_index_basis_and_identity_are_rejected",
+        "test_replay_and_local_recovery_are_deterministic",
+        "test_tampered_local_ledger_is_rejected",
+        "test_invalid_ledger_schema_is_rejected_even_with_matching_fingerprint",
+        "test_tampered_checkpoint_state_is_rejected",
+        "test_non_monotonic_events_and_invalid_reduce_only_fail_closed"
+      ],
+      "totalLines": 223,
+      "hasStructuralAnalysis": true
+    },
+    "scripts/run_b5_paper_demo.py": {
+      "filePath": "scripts/run_b5_paper_demo.py",
+      "contentHash": "902517051c0fc63d6cf6ba868018bb407c82150a455a8b13165f68541c67628a",
+      "functions": [
+        {
+          "name": "event",
+          "params": [
+            "event_id",
+            "time_ms",
+            "price",
+            "funding",
+            "funding_time_ms"
+          ],
+          "returnType": "SyntheticDerivativeMarketEvent",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "order",
+          "params": [
+            "order_id",
+            "side",
+            "action",
+            "submitted_at_ms",
+            "quantity",
+            "reduce_only"
+          ],
+          "returnType": "DerivativeOrder",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "main",
+          "params": [],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 57
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "decimal",
+          "specifiers": [
+            "Decimal"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "market_os.derivatives_paper_venue",
+          "specifiers": [
+            "CLOSE",
+            "LONG",
+            "OPEN",
+            "SHORT",
+            "DerivativeOrder",
+            "DerivativesPaperVenue",
+            "DerivativesVenueConfig",
+            "SyntheticDerivativeMarketEvent"
+          ]
+        }
+      ],
+      "exports": [
+        "event",
+        "order",
+        "main"
+      ],
+      "totalLines": 109,
+      "hasStructuralAnalysis": true
     }
   }
 }

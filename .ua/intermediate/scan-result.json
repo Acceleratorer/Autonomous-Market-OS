@@ -92,7 +92,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 210,
+      "sizeLines": 229,
       "fileCategory": "docs"
     },
     {
@@ -960,6 +960,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
+      "language": "markdown",
+      "sizeLines": 173,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md",
       "language": "markdown",
       "sizeLines": 541,
@@ -1214,7 +1220,7 @@
     {
       "path": "docs/PROJECT-CONTEXT.md",
       "language": "markdown",
-      "sizeLines": 322,
+      "sizeLines": 324,
       "fileCategory": "docs"
     },
     {
@@ -1926,6 +1932,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+      "language": "markdown",
+      "sizeLines": 68,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/evidence/FRONTEND-DESIGN-BRIEF.md",
       "language": "markdown",
       "sizeLines": 69,
@@ -1989,6 +2001,12 @@
       "path": "docs/evidence/b4-local-closeout.json",
       "language": "json",
       "sizeLines": 35,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/b5-paper-demo-2026-12-08.json",
+      "language": "json",
+      "sizeLines": 33,
       "fileCategory": "config"
     },
     {
@@ -4068,6 +4086,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "market_os/derivatives_paper_venue.py",
+      "language": "python",
+      "sizeLines": 796,
+      "fileCategory": "code"
+    },
+    {
       "path": "market_os/evaluation_protocol.py",
       "language": "python",
       "sizeLines": 1187,
@@ -4644,6 +4668,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "market_os/tests/test_derivatives_paper_venue.py",
+      "language": "python",
+      "sizeLines": 222,
+      "fileCategory": "code"
+    },
+    {
       "path": "market_os/tests/test_evaluation_protocol.py",
       "language": "python",
       "sizeLines": 342,
@@ -5094,6 +5124,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "scripts/run_b5_paper_demo.py",
+      "language": "python",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
       "path": "scripts/shared_knowledge_status.py",
       "language": "python",
       "sizeLines": 99,
@@ -5130,7 +5166,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 850,
+  "totalFiles": 856,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5429,6 +5465,7 @@
     "docs/B4.7-MALFORMED-SNAPSHOT-RECOVERY.md": [],
     "docs/B4.8-SNAPSHOT-SCALAR-VALIDATION.md": [],
     "docs/B4.9-RISK-AUDIT-OUTCOMES.md": [],
+    "docs/B5-PAPER-DERIVATIVES-CONTRACT.md": [],
     "docs/BTC-MINIRAG-JEV-EVIDENCE-PATH.md": [],
     "docs/BTC-PAPER-EXPERIMENT-ROADMAP.md": [],
     "docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md": [],
@@ -5590,6 +5627,7 @@
     "docs/decisions/ADR-0059-btc-assessor-runtime-bundles.md": [],
     "docs/decisions/ADR-0060-btc-local-assessment-store-quota.md": [],
     "docs/decisions/ADR-0061-btc-windows-appcontainer-cli.md": [],
+    "docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md": [],
     "docs/evidence/FRONTEND-DESIGN-BRIEF.md": [],
     "docs/evidence/FRONTEND-VERIFICATION-REPORT.md": [],
     "docs/evidence/app-surfaces.json": [],
@@ -5601,6 +5639,7 @@
     "docs/evidence/b4-19-local-mutation-capability-readiness.json": [],
     "docs/evidence/b4-20-retention-archive-preflight.json": [],
     "docs/evidence/b4-local-closeout.json": [],
+    "docs/evidence/b5-paper-demo-2026-12-08.json": [],
     "docs/evidence/btc-assessor-cpython-3.11-runtime-2026-11-20.json": [],
     "docs/evidence/btc-assessor-cpython-3.11.18-local-health-2026-11-20.json": [],
     "docs/evidence/btc-assessor-runtime-isolation-implementation-2026-11-20.json": [],
@@ -6012,6 +6051,7 @@
       "market_os/store.py",
       "market_os/workflow.py"
     ],
+    "market_os/derivatives_paper_venue.py": [],
     "market_os/evaluation_protocol.py": [],
     "market_os/evidence_pack.py": [],
     "market_os/local_mutation.py": [
@@ -6293,6 +6333,9 @@
     ],
     "market_os/tests/test_deployment_wrapper.py": [
       "market_os/deployment/wrapper.py"
+    ],
+    "market_os/tests/test_derivatives_paper_venue.py": [
+      "market_os/derivatives_paper_venue.py"
     ],
     "market_os/tests/test_evaluation_protocol.py": [
       "market_os/evaluation_protocol.py"
@@ -6617,6 +6660,9 @@
       "market_os/providers.py",
       "market_os/research.py"
     ],
+    "scripts/run_b5_paper_demo.py": [
+      "market_os/derivatives_paper_venue.py"
+    ],
     "scripts/shared_knowledge_status.py": [],
     "tests/market-os-readonly-dashboard.test.ts": [],
     "tests/market-os-u6-4-artifact.test.ts": [],
@@ -6624,6 +6670,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "4b13cdb4397548cb66e4956f1b0db0b9ff03c6eab8885999edd2ab10808800c1",
+  "contentDigest": "9ebcdc957dccb50de51111de214a6a5ce3a815047dce2c147cdf56c1fb2f56f7",
   "filesScanned": 740
 }
