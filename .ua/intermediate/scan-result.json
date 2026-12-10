@@ -92,7 +92,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 229,
+      "sizeLines": 243,
       "fileCategory": "docs"
     },
     {
@@ -2007,6 +2007,12 @@
       "path": "docs/evidence/b5-paper-demo-2026-12-08.json",
       "language": "json",
       "sizeLines": 33,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "language": "json",
+      "sizeLines": 46,
       "fileCategory": "config"
     },
     {
@@ -5130,6 +5136,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "scripts/run_b5_realtime_paper_observer.py",
+      "language": "python",
+      "sizeLines": 262,
+      "fileCategory": "code"
+    },
+    {
       "path": "scripts/shared_knowledge_status.py",
       "language": "python",
       "sizeLines": 99,
@@ -5166,7 +5178,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 856,
+  "totalFiles": 858,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5640,6 +5652,7 @@
     "docs/evidence/b4-20-retention-archive-preflight.json": [],
     "docs/evidence/b4-local-closeout.json": [],
     "docs/evidence/b5-paper-demo-2026-12-08.json": [],
+    "docs/evidence/b5-realtime-paper-2026-12-09.json": [],
     "docs/evidence/btc-assessor-cpython-3.11-runtime-2026-11-20.json": [],
     "docs/evidence/btc-assessor-cpython-3.11.18-local-health-2026-11-20.json": [],
     "docs/evidence/btc-assessor-runtime-isolation-implementation-2026-11-20.json": [],
@@ -6663,6 +6676,10 @@
     "scripts/run_b5_paper_demo.py": [
       "market_os/derivatives_paper_venue.py"
     ],
+    "scripts/run_b5_realtime_paper_observer.py": [
+      "market_os/btc_connectivity.py",
+      "market_os/derivatives_paper_venue.py"
+    ],
     "scripts/shared_knowledge_status.py": [],
     "tests/market-os-readonly-dashboard.test.ts": [],
     "tests/market-os-u6-4-artifact.test.ts": [],
@@ -6670,6 +6687,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "9ebcdc957dccb50de51111de214a6a5ce3a815047dce2c147cdf56c1fb2f56f7",
+  "contentDigest": "ed47037cf719264e9ff714d1800b538d815753546b0346dd9324b8d567127c85",
   "filesScanned": 740
 }

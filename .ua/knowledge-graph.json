@@ -41947,22 +41947,6 @@
       "languageNotes": "Markdown specification organized into 32 sections spanning packet and output contracts, calibration, leakage controls, and execution boundaries."
     },
     {
-      "id": "document:README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "README.md",
-      "summary": "Top-level project guide for the Autonomous Market OS synthetic, paper-only workspace. It covers cloning and running Python and web surfaces, Electron and container workflows, repository layout, current Spot and B5 slices, checks, and shared knowledge maintenance.",
-      "tags": [
-        "documentation",
-        "entry-point",
-        "project-overview",
-        "paper-only",
-        "developer-guide"
-      ],
-      "complexity": "moderate",
-      "languageNotes": "Markdown README combines runnable commands with architecture, deployment, and knowledge-graph links."
-    },
-    {
       "id": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
       "type": "document",
       "name": "B5-PAPER-DERIVATIVES-CONTRACT.md",
@@ -42025,6 +42009,199 @@
       ],
       "complexity": "moderate",
       "languageNotes": "Markdown ADR uses numbered decision items and references the B5 derivatives and B4 Spot contracts."
+    },
+    {
+      "id": "file:scripts/run_b5_realtime_paper_observer.py",
+      "type": "file",
+      "name": "run_b5_realtime_paper_observer.py",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "summary": "Runs a bounded realtime BTCUSDT paper observation using public Binance Spot data, a local momentum and volatility rule, synthetic B5 events, and a replayable local ledger without Jev packet egress or live execution.",
+      "tags": [
+        "btc",
+        "realtime",
+        "paper-trading",
+        "binance",
+        "momentum",
+        "volatility",
+        "jev-boundary"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Python CLI runner with bounded network polling and deterministic local derivatives accounting."
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:_utc_now",
+      "type": "function",
+      "name": "_utc_now",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        34,
+        35
+      ],
+      "summary": "Returns a millisecond precision UTC timestamp for observation and report metadata.",
+      "tags": [
+        "time",
+        "observation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:_fingerprint",
+      "type": "function",
+      "name": "_fingerprint",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        38,
+        40
+      ],
+      "summary": "Builds a stable SHA-256 fingerprint for locally bound realtime observation metadata.",
+      "tags": [
+        "sha256",
+        "provenance",
+        "integrity"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:_timestamp_ms",
+      "type": "function",
+      "name": "_timestamp_ms",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        43,
+        44
+      ],
+      "summary": "Converts an ISO UTC timestamp into the millisecond event clock used by the synthetic venue.",
+      "tags": [
+        "time",
+        "event-clock"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:_signal",
+      "type": "function",
+      "name": "_signal",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        47,
+        64
+      ],
+      "summary": "Computes a bounded momentum and volatility score from closed candles and returns a local long, short, or flat signal.",
+      "tags": [
+        "math",
+        "probability",
+        "momentum",
+        "volatility",
+        "signal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:_event",
+      "type": "function",
+      "name": "_event",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        66,
+        79
+      ],
+      "summary": "Constructs a synthetic B5 market event from a public ticker price with a bounded local spread and source fingerprint.",
+      "tags": [
+        "synthetic-event",
+        "paper-trading",
+        "risk-boundary"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:_submit_for_signal",
+      "type": "function",
+      "name": "_submit_for_signal",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        81,
+        109
+      ],
+      "summary": "Maps the local signal to a bounded synthetic open or reduce-only close order in the B5 venue.",
+      "tags": [
+        "order-routing",
+        "paper-trading",
+        "risk",
+        "reduce-only"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:run",
+      "type": "function",
+      "name": "run",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        111,
+        225
+      ],
+      "summary": "Polls public BTCUSDT ticker and closed one-minute candles for a bounded window, applies local signals, persists the B5 ledger, closes residual exposure, and verifies recovery equality.",
+      "tags": [
+        "workflow",
+        "realtime",
+        "paper-trading",
+        "recovery",
+        "binance",
+        "jev-boundary"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/run_b5_realtime_paper_observer.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "lineRange": [
+        227,
+        260
+      ],
+      "summary": "Validates bounded observer CLI arguments, selects a dated local store, and prints the final paper summary.",
+      "tags": [
+        "cli",
+        "validation",
+        "paper-only"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Top-level project guide for the Autonomous Market OS synthetic, paper-only workspace. It covers the Python and web surfaces, current Spot and B5 slices, the bounded realtime BTCUSDT observer, checks, and shared knowledge maintenance.",
+      "tags": [
+        "documentation",
+        "entry-point",
+        "project-overview",
+        "paper-only",
+        "developer-guide",
+        "realtime-observer"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Markdown README combines runnable commands with architecture, paper-trading boundaries, and evidence links."
+    },
+    {
+      "id": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "type": "config",
+      "name": "b5-realtime-paper-2026-12-09.json",
+      "filePath": "docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "summary": "Evidence summary for a 30-minute BTCUSDT public-data B5 paper observation with Jev connectivity metadata, six synthetic fills, zero network errors, no liquidation, flat recovery, and explicit no-egress/no-live-order boundaries.",
+      "tags": [
+        "evidence",
+        "btc",
+        "realtime",
+        "paper-trading",
+        "jev",
+        "recovery",
+        "risk-boundary"
+      ],
+      "complexity": "simple",
+      "languageNotes": "JSON evidence artifact records bounded run counts, accounting outputs, Jev probe identity, and paper-only boundary claims."
     }
   ],
   "edges": [
@@ -66032,125 +66209,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:README.md",
-      "target": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:CONTRIBUTING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:deploy/k8s/README.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:deploy/u5-5/README.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/COLLABORATION-WORKFLOW.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/CONTRIBUTOR-START.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/DEVOPS-RUNBOOK.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "config:docs/evidence/b5-paper-demo-2026-12-08.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/GOAL-PROMPT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/JS-PACKAGE-MANAGEMENT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/KNOWLEDGE-MAINTENANCE.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/UNDERSTAND-GRAPH.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:mlops/README.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:observability/README.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:SECURITY.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
       "target": "document:JEV_PROCESSING.md",
       "type": "documents",
@@ -66188,6 +66246,111 @@
     {
       "source": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
       "target": "config:docs/evidence/b5-paper-demo-2026-12-08.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:_utc_now",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:_fingerprint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:_timestamp_ms",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:_signal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:_event",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:_submit_for_signal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:run",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "function:scripts/run_b5_realtime_paper_observer.py:main",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "document:README.md",
+      "target": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:scripts/run_b5_realtime_paper_observer.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "target": "file:scripts/run_b5_realtime_paper_observer.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "target": "document:JEV_PROCESSING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "target": "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
@@ -69919,6 +70082,22 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "file:market_os/btc_connectivity.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:scripts/run_b5_realtime_paper_observer.py",
+      "target": "file:market_os/derivatives_paper_venue.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
     }
   ],
   "version": "1.0.0",
@@ -69952,8 +70131,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-08T17:45:17.388Z",
-    "gitCommitHash": "e9661bbbe14d5cef18996b61c6d3ea0d74f4fde9"
+    "analyzedAt": "2026-12-10T10:02:25.709Z",
+    "gitCommitHash": "1ec8f7dee3bf0c777138e3a8255c3582ddf6f4ef"
   },
   "layers": [
     {
@@ -70657,7 +70836,8 @@
         "config:docs/evidence/btc-local-assessor-linux-ci-2026-12-06-47701172924.json",
         "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
         "config:docs/evidence/b5-paper-demo-2026-12-08.json",
-        "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md"
+        "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
+        "config:docs/evidence/b5-realtime-paper-2026-12-09.json"
       ]
     },
     {
@@ -70829,7 +71009,8 @@
         "config:mlops/experiment-manifest.example.json",
         "file:scripts/shared_knowledge_status.py",
         "document:.github/pull_request_template.md",
-        "file:scripts/run_b5_paper_demo.py"
+        "file:scripts/run_b5_paper_demo.py",
+        "file:scripts/run_b5_realtime_paper_observer.py"
       ]
     },
     {

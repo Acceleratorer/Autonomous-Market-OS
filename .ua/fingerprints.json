@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "e9661bbbe14d5cef18996b61c6d3ea0d74f4fde9",
-  "generatedAt": "2026-12-08T17:45:17.550Z",
+  "gitCommitHash": "1ec8f7dee3bf0c777138e3a8255c3582ddf6f4ef",
+  "generatedAt": "2026-12-10T10:02:25.845Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "e9e6e7c63d0a035642a027234cd104b4f79b14d86b80f16cf74535a9ef9720c4",
+      "contentHash": "4d8ccd5010294899af473865d34f2928dfc4988876bd02d270968f82f02a2021",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 230,
+      "totalLines": 244,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -44038,6 +44038,188 @@
         "main"
       ],
       "totalLines": 109,
+      "hasStructuralAnalysis": true
+    },
+    "docs/evidence/b5-realtime-paper-2026-12-09.json": {
+      "filePath": "docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "contentHash": "fd69ae282b6966cb2762b11bdb833e2ec5be3208ceac154d2c64b6996a7edffe",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": false
+    },
+    "scripts/run_b5_realtime_paper_observer.py": {
+      "filePath": "scripts/run_b5_realtime_paper_observer.py",
+      "contentHash": "20b89bd7e5352604af4fb264dec4c82453850fe68d4799d7839c6c7569886dbe",
+      "functions": [
+        {
+          "name": "_utc_now",
+          "params": [],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "_fingerprint",
+          "params": [
+            "value"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "_timestamp_ms",
+          "params": [
+            "value"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "_signal",
+          "params": [
+            "closes"
+          ],
+          "returnType": "tuple[str, float, float, float]",
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "_event",
+          "params": [
+            "event_number",
+            "observed_at",
+            "price",
+            "source_fingerprint"
+          ],
+          "returnType": "SyntheticDerivativeMarketEvent",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "_submit_for_signal",
+          "params": [
+            "venue",
+            "desired",
+            "event",
+            "sequence"
+          ],
+          "returnType": "dict[str, Any] | None",
+          "exported": true,
+          "lineCount": 28
+        },
+        {
+          "name": "run",
+          "params": [
+            "duration_seconds",
+            "interval_seconds",
+            "root",
+            "jev_probe_path"
+          ],
+          "returnType": "dict[str, Any]",
+          "exported": true,
+          "lineCount": 114
+        },
+        {
+          "name": "main",
+          "params": [],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 32
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "source": "decimal",
+          "specifiers": [
+            "Decimal"
+          ]
+        },
+        {
+          "source": "hashlib",
+          "specifiers": [
+            "hashlib"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "statistics",
+          "specifiers": [
+            "statistics"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Any"
+          ]
+        },
+        {
+          "source": "market_os.btc_connectivity",
+          "specifiers": [
+            "BinancePublicAdapter"
+          ]
+        },
+        {
+          "source": "market_os.derivatives_paper_venue",
+          "specifiers": [
+            "CLOSE",
+            "LONG",
+            "OPEN",
+            "SHORT",
+            "DerivativeOrder",
+            "DerivativesPaperVenue",
+            "DerivativesVenueConfig",
+            "SyntheticDerivativeMarketEvent"
+          ]
+        }
+      ],
+      "exports": [
+        "_utc_now",
+        "_fingerprint",
+        "_timestamp_ms",
+        "_signal",
+        "_event",
+        "_submit_for_signal",
+        "run",
+        "main"
+      ],
+      "totalLines": 263,
       "hasStructuralAnalysis": true
     }
   }
