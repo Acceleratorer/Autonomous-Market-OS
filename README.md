@@ -176,14 +176,14 @@ with the local math/risk engine:
 
 ```bash
 python -m scripts.run_b5_realtime_paper_observer \
-  --duration-seconds 1800 --interval-seconds 60 \
-  --root .market_os/b5-realtime-paper-<date>
+  --duration-seconds 1800 --interval-seconds 60
 ```
 
 The observer reads a public Spot ticker and closed 1m candles, creates
 synthetic B5 events locally, and persists a replayable ledger. It never sends
 BTC data to Jev and never calls an exchange order endpoint. The latest run is
 summarized in [B5 realtime evidence](docs/evidence/b5-realtime-paper-2026-12-09.json).
+By default it writes to `.market_os/b5-realtime-paper-<UTC-date>/`.
 
 ## Checks
 
