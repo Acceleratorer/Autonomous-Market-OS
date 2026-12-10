@@ -171,6 +171,20 @@ surface; the committed [B5 demo evidence](docs/evidence/b5-paper-demo-2026-12-08
 records the latest 1,000 USDT run; Jev remains advisory and cannot set
 leverage, size, or execution.
 
+Run a bounded realtime paper observation against public BTCUSDT market data
+with the local math/risk engine:
+
+```bash
+python -m scripts.run_b5_realtime_paper_observer \
+  --duration-seconds 1800 --interval-seconds 60 \
+  --root .market_os/b5-realtime-paper-<date>
+```
+
+The observer reads a public Spot ticker and closed 1m candles, creates
+synthetic B5 events locally, and persists a replayable ledger. It never sends
+BTC data to Jev and never calls an exchange order endpoint. The latest run is
+summarized in [B5 realtime evidence](docs/evidence/b5-realtime-paper-2026-12-09.json).
+
 ## Checks
 
 ```text

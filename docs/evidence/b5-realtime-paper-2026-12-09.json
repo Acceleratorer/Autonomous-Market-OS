@@ -1,0 +1,46 @@
+{
+  "schema": "market-os.b5-realtime-paper-evidence@v1",
+  "run_started_at": "2026-12-09T22:43:38.547+07:00",
+  "run_finished_at": "2026-12-09T23:13:38.600+07:00",
+  "duration_seconds": 1800,
+  "interval_seconds": 60,
+  "source": "Binance public BTCUSDT Spot ticker plus closed 1m candles",
+  "observations": 30,
+  "network_errors": 0,
+  "signals": {
+    "long": 1,
+    "short": 8,
+    "flat": 21
+  },
+  "paper_account": {
+    "initial_cash_usdt": "1000",
+    "final_equity_usdt": "998.51",
+    "realized_pnl_usdt": "-0.71",
+    "fees_usdt": "0.78",
+    "funding_usdt": "0",
+    "fills": 6,
+    "liquidations": 0,
+    "position_flat": true
+  },
+  "recovery": {
+    "ledger_count": 36,
+    "snapshot_equal": true
+  },
+  "jev": {
+    "provider": "typesafe",
+    "model": "jev-1.14.0",
+    "probe_path": ".market_os/jev-30m-2026-12-09",
+    "request_count": 1,
+    "validation_status": "valid",
+    "btc_data_sent": false,
+    "execution_action": "none",
+    "paper_only": true
+  },
+  "boundary": {
+    "live_order_submitted": false,
+    "real_funds_touched": false,
+    "funding_rate": "0; Spot mark/index input does not provide perpetual funding",
+    "strategy": "local momentum/volatility rule; Jev advisory connectivity only"
+  },
+  "artifact": ".market_os/b5-realtime-paper-2026-12-09-retry/report.json"
+}
