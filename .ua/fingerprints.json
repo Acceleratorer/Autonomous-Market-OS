@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "gitCommitHash": "13157b79c673ca58a94d3592f55f81dda78b22b5",
-  "generatedAt": "2026-12-10T14:18:08.678Z",
+  "generatedAt": "2026-12-11T07:27:18.910Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -110,7 +110,7 @@
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 244,
+      "totalLines": 243,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
