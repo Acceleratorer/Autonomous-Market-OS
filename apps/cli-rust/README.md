@@ -7,7 +7,9 @@ Context.
 
 ## Run
 
-Install Rust, then from the repository root:
+Install Rust with Rustup first. On Windows, use the official installer at
+<https://rust-lang.org/tools/install/>, then open a new terminal. From the
+repository root:
 
 ```powershell
 cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo

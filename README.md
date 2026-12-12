@@ -225,9 +225,21 @@ crates.io flow will be:
 
 ### Fastest teammate test
 
-From the repository root on Windows PowerShell or CMD:
+Rust/Cargo is required first. On Windows, install Rustup from
+<https://rust-lang.org/tools/install/> (choose the default stable toolchain),
+then close and reopen PowerShell or CMD so `%USERPROFILE%\.cargo\bin` is added
+to `PATH`.
+
+Verify the toolchain:
 
     cargo --version
+
+Then, from any directory, install the GitHub build:
+
+    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --bin market --locked --force market-os
+
+Or, from a checkout, run:
+
     cargo install --path apps/cli-rust --force
 
 Open a new terminal and run:
