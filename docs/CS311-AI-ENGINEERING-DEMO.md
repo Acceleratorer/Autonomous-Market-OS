@@ -64,7 +64,7 @@ For the interactive presentation mode:
 
 After the repository is pushed, teammates can install it without a checkout:
 
-    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --path apps/cli-rust --bin market --locked --force
+    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --bin market --locked --force market-os
     market
 
 The package name is `market-os`, and both install paths expose the same

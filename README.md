@@ -214,7 +214,7 @@ Install the interactive command once with cargo install --path apps/cli-rust
 For a Codex-style install after cloning is unnecessary, use the pushed Git
 repository directly:
 
-    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --path apps/cli-rust --bin market --locked --force
+    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --bin market --locked --force market-os
     market
 
 `market` is the installed binary. After publishing the crate, the short
