@@ -235,6 +235,13 @@ installer, select **Desktop development with C++**. VS Code alone does not
 include `link.exe`. If a normal PowerShell still cannot find the linker, open
 **Developer PowerShell for Visual Studio** and rerun the install command.
 
+If `winget` is available, start the installer with:
+
+    winget install -e --id Microsoft.VisualStudio.BuildTools
+
+Then select **Desktop development with C++**, finish the installation, and
+open a new terminal.
+
 Verify the toolchain:
 
     cargo --version
