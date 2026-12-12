@@ -1,0 +1,18 @@
+[package]
+name = "market-os"
+version = "0.1.0"
+edition = "2021"
+description = "Rust-first AI Engineering demo CLI for Autonomous Market OS"
+license = "MIT"
+repository = "https://github.com/Acceleratorer/Autonomous-Market-OS"
+readme = "README.md"
+keywords = ["ai", "market", "mcp", "cli"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "market-os-agent"
+path = "src/main.rs"
+
+[[bin]]
+name = "market"
+path = "src/market.rs"

@@ -198,6 +198,57 @@ The current web surface is a static, read-only paper-only preview. Build it
 with `python scripts/build_web_artifact.py --output <new-directory>`; public
 deployment and authenticated access remain separate gates.
 
+## CS311 AI Engineering demo
+
+The Rust-first presentation surface demonstrates Jev, local MiniRAG-style
+evidence retrieval, a market research agent, memory, MCP stdio tools and
+versioned context around the existing deterministic paper engine. See
+[the demo guide](docs/CS311-AI-ENGINEERING-DEMO.md) and run:
+
+    cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo
+    cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo --paper-trade long
+
+Install the interactive command once with cargo install --path apps/cli-rust
+--force, then open a prompt with market.
+
+For a Codex-style install after cloning is unnecessary, use the pushed Git
+repository directly:
+
+    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --path apps/cli-rust --bin market --locked --force
+    market
+
+`market` is the installed binary. After publishing the crate, the short
+crates.io flow will be:
+
+    cargo install market-os
+    market
+
+### Fastest teammate test
+
+From the repository root on Windows PowerShell or CMD:
+
+    cargo --version
+    cargo install --path apps/cli-rust --force
+
+Open a new terminal and run:
+
+    market
+
+Try these inputs at the prompt:
+
+    Phân tích BTC phiên gần nhất và giải thích rủi ro
+    /paper long
+    /paper short
+    /tools
+    /quit
+
+The demo is local, offline and paper-only. It calls the Python BTC replay,
+shows the MCP tool trace and writes the inspectable session state to
+.market_os/ai-demo/.
+
+If Windows reports that market is not recognized, close and reopen the
+terminal so the Cargo bin directory is reloaded into PATH.
+
 ## Project guidance
 
 - [Contributing](CONTRIBUTING.md)

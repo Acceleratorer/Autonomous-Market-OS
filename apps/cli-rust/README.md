@@ -1,0 +1,60 @@
+# Rust AI demo CLI
+
+This is the Rust-first presentation surface for the CS311 AI Engineering
+project. It keeps the Python Market OS engine as the source of truth and adds a
+small offline orchestration demo for Jev, MiniRAG, Agent, Memory, MCP and
+Context.
+
+## Run
+
+Install Rust, then from the repository root:
+
+```powershell
+cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo
+cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo --paper-trade long
+cargo run --manifest-path apps/cli-rust/Cargo.toml -- tools
+```
+
+The command looks for the repository root, reads local evidence, calls the
+Python BTC replay when Python is available, and writes inspectable artifacts to
+`.market_os/ai-demo/`:
+
+- `mcp-trace.jsonl`: typed tool trace;
+- `memory.jsonl`: session memory;
+- `catalog.jsonl`: research artifact catalog;
+- `context.json`: latest versioned context snapshot;
+- `chart-events.jsonl`: paper event markers for a future UI.
+
+The default mode is offline and paper-only. Jev is represented by a recorded
+adapter; no credentials, live order, exchange mutation, or model request is
+needed for the demo.
+
+Interactive prompt install:
+
+    cargo install --path apps/cli-rust --force
+    market
+
+Codex-style install straight from the GitHub repository (after the commit is
+pushed):
+
+    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --path apps/cli-rust --bin market --locked --force
+    market
+
+The final command is always `market`. The package name is `market-os`, so the
+crates.io install will be:
+
+    cargo install market-os
+    market
+
+The prompt accepts natural-language questions. Use /paper long or /paper
+short for a local paper event, /tools to inspect MCP tools, and /quit to exit.
+The installed binary embeds the source checkout path so it can find repository
+evidence when CMD starts elsewhere.
+
+MCP stdio smoke command:
+
+    @('{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}') |
+      .\apps\cli-rust\target\debug\market-os-agent.exe mcp
+
+The server returns tool definitions from tools/list and structured JSON from
+tools/call. This is the seam for a future Jev client or web app.
