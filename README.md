@@ -66,7 +66,7 @@ current/known-good slot promotion, failed-launch restoration, and explicit
 rollback. U6.4-C runs target-native Windows/Linux CI packaging, signed smoke,
 and a two-version rollback drill. U7-G adds a deterministic quality-benchmark
 reviewer report, U7-H adds a synthetic-session accounting reviewer report, and
-U7-I adds a fail-closed local evidence pack index, U7-J adds a synthetic
+U7-I adds a fail-closed local evidence pack index. U7-J adds a synthetic
 economic observability report, U7-K adds a typed CLI tool registry audit, and
 U7-M adds a fail-closed Windows/Linux release evidence drift audit, U7-N
 joins the committed evidence pack with hosted release provenance, and U7-O
