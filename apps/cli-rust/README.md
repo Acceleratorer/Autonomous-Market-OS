@@ -9,7 +9,8 @@ Context.
 
 Install Rust with Rustup first. On Windows, use the official installer at
 <https://rust-lang.org/tools/install/>, then open a new terminal. From the
-repository root:
+repository root. The MSVC target also needs Visual Studio Build Tools with the
+**Desktop development with C++** workload; VS Code alone is not enough.
 
 ```powershell
 cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo

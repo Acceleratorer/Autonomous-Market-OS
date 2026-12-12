@@ -36,7 +36,9 @@ live order.
 ## Reproducible CLI demo
 
 Install Rustup on Windows from <https://rust-lang.org/tools/install/> and open
-a new terminal before running the commands below.
+a new terminal before running the commands below. Because Cargo compiles the
+CLI locally, install Visual Studio Build Tools with the **Desktop development
+with C++** workload as well.
 
 ```powershell
 cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo

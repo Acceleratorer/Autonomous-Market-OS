@@ -230,6 +230,11 @@ Rust/Cargo is required first. On Windows, install Rustup from
 then close and reopen PowerShell or CMD so `%USERPROFILE%\.cargo\bin` is added
 to `PATH`.
 
+The Rust MSVC build also needs the free Visual Studio Build Tools. In the
+installer, select **Desktop development with C++**. VS Code alone does not
+include `link.exe`. If a normal PowerShell still cannot find the linker, open
+**Developer PowerShell for Visual Studio** and rerun the install command.
+
 Verify the toolchain:
 
     cargo --version
