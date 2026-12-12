@@ -9,7 +9,7 @@ venv/
 node_modules/
 dist/
 build/
-apps/cli-rust/target/
+target/
 *.egg-info/
 .env
 .env.*
