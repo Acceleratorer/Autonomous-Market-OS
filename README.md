@@ -223,6 +223,28 @@ crates.io flow will be:
     cargo install market-os
     market
 
+### Publish `market-os` to crates.io (maintainer)
+
+The package is ready for its first `0.1.0` publish. Sign in to
+[crates.io](https://crates.io/), verify the account email, create an API token
+from the account settings page, and run these commands from the repository
+root. Paste the token only into the local `cargo login` prompt; never commit or
+share it.
+
+    cargo login
+    cargo publish --dry-run --package market-os
+    cargo publish --package market-os
+
+After the upload propagates, verify the public install:
+
+    cargo info market-os
+    cargo install market-os --locked
+    market
+
+Crate releases are permanent. For a later release, increment the package
+version in `apps/cli-rust/Cargo.toml`, commit and push it, then publish that new
+version.
+
 ### Fastest teammate test
 
 Rust/Cargo is required first. On Windows, install Rustup from
