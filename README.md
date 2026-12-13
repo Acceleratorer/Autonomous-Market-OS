@@ -225,7 +225,7 @@ crates.io flow will be:
 
 ### Publish `market-os` to crates.io (maintainer)
 
-The package is ready for its next `0.1.1` publish. Sign in to
+The crate is currently published as `0.1.1`. For future releases, sign in to
 [crates.io](https://crates.io/), verify the account email, create an API token
 from the account settings page, and run these commands from the repository
 root. Paste the token only into the local `cargo login` prompt; never commit or
@@ -244,6 +244,11 @@ After the upload propagates, verify the public install:
 Crate releases are permanent. For a later release, increment the package
 version in `apps/cli-rust/Cargo.toml`, commit and push it, then publish that new
 version.
+
+For the controlled CI/CD path, add the `CRATES_IO_TOKEN` repository secret and
+use the manual [release workflow](docs/RELEASING-MARKET-OS.md). It runs
+formatting, compilation, Clippy, tests and `cargo publish --dry-run` on every
+manual run; choose `publish` only when you want to upload the version.
 
 ### Fastest teammate test
 

@@ -1,0 +1,64 @@
+name: Publish market-os
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run checks only, or publish the selected crate version"
+        required: true
+        default: dry-run
+        type: choice
+        options:
+          - dry-run
+          - publish
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-market-os
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Check and publish market-os
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Check formatting
+        run: cargo fmt --all --check
+
+      - name: Check compilation
+        run: cargo check --workspace --locked
+
+      - name: Run Clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Run tests
+        run: cargo test --workspace --all --locked
+
+      - name: Validate package
+        run: cargo publish --dry-run --package market-os --locked
+
+      - name: Require crates.io token
+        if: ${{ inputs.mode == 'publish' }}
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CRATES_IO_TOKEN }}
+        run: |
+          if [ -z "$CARGO_REGISTRY_TOKEN" ]; then
+            echo "::error::Missing CRATES_IO_TOKEN repository secret"
+            exit 1
+          fi
+
+      - name: Publish to crates.io
+        if: ${{ inputs.mode == 'publish' }}
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CRATES_IO_TOKEN }}
+        run: cargo publish --package market-os --locked
