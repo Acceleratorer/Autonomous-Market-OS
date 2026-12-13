@@ -54,8 +54,9 @@ crates.io install will be:
 
 The prompt accepts natural-language questions. Use /paper long or /paper
 short for a local paper event, /tools to inspect MCP tools, and /quit to exit.
-The installed binary embeds the source checkout path so it can find repository
-evidence when CMD starts elsewhere.
+When run from a checkout it uses the repository evidence. A crates.io install
+uses bundled fallback evidence and stores state under the user data directory;
+set `MARKET_OS_ROOT` to a checkout when you want the full evidence set.
 
 MCP stdio smoke command:
 

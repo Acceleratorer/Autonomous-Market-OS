@@ -225,7 +225,7 @@ crates.io flow will be:
 
 ### Publish `market-os` to crates.io (maintainer)
 
-The package is ready for its first `0.1.0` publish. Sign in to
+The package is ready for its next `0.1.1` publish. Sign in to
 [crates.io](https://crates.io/), verify the account email, create an API token
 from the account settings page, and run these commands from the repository
 root. Paste the token only into the local `cargo login` prompt; never commit or

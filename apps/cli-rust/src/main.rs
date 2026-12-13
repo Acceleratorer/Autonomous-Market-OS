@@ -17,6 +17,21 @@ const TOOLS: [&str; 6] = [
     "replay_run",
 ];
 
+const FALLBACK_EVIDENCE: [(&str, &str); 3] = [
+    (
+        "b2-baseline-bundled",
+        "BTC baseline holdout accuracy is 53.49%; no demonstrated predictive edge.",
+    ),
+    (
+        "b5-risk-bundled",
+        "Paper derivatives use isolated margin, a leverage cap and an explicit review gate.",
+    ),
+    (
+        "b5-replay-bundled",
+        "BTCUSDT replay is deterministic, paper-only and does not submit live orders.",
+    ),
+];
+
 #[derive(Default)]
 struct Options {
     question: String,
@@ -123,10 +138,12 @@ fn run_mcp_server() -> AppResult<()> {
         let response = match method.as_str() {
             "notifications/initialized" => continue,
             "initialize" => format!(
-                "{{\"jsonrpc\":\"2.0\",\"id\":{id},\"result\":{{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{{\"tools\":{{\"listChanged\":false}}}},\"serverInfo\":{{\"name\":\"market-os-agent\",\"version\":\"0.1.0\"}}}}}}"
+                "{{\"jsonrpc\":\"2.0\",\"id\":{id},\"result\":{{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{{\"tools\":{{\"listChanged\":false}}}},\"serverInfo\":{{\"name\":\"market-os-agent\",\"version\":\"{}\"}}}}}}",
+                env!("CARGO_PKG_VERSION")
             ),
             "server/discover" => format!(
-                "{{\"jsonrpc\":\"2.0\",\"id\":{id},\"result\":{{\"protocolVersion\":\"2026-07-28\",\"capabilities\":{{\"tools\":{{\"listChanged\":false}}}},\"serverInfo\":{{\"name\":\"market-os-agent\",\"version\":\"0.1.0\"}},\"instructions\":\"Local paper-only market research tools\"}}}}"
+                "{{\"jsonrpc\":\"2.0\",\"id\":{id},\"result\":{{\"protocolVersion\":\"2026-07-28\",\"capabilities\":{{\"tools\":{{\"listChanged\":false}}}},\"serverInfo\":{{\"name\":\"market-os-agent\",\"version\":\"{}\"}},\"instructions\":\"Local paper-only market research tools\"}}}}",
+                env!("CARGO_PKG_VERSION")
             ),
             "ping" => format!("{{\"jsonrpc\":\"2.0\",\"id\":{id},\"result\":{{}}}}"),
             "tools/list" => format!(
@@ -278,7 +295,7 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
     let state_dir = options
         .state_dir
         .clone()
-        .unwrap_or_else(|| root.join(".market_os").join("ai-demo"));
+        .unwrap_or_else(|| default_state_dir(&root));
     fs::create_dir_all(&state_dir)?;
 
     let hits = retrieve(&root, &options.question);
@@ -408,7 +425,20 @@ fn find_root() -> AppResult<PathBuf> {
             return Ok(root);
         }
     }
-    Err("could not find Autonomous-Market-OS root; set MARKET_OS_ROOT".into())
+    // crates.io installs contain the CLI without the repository checkout.
+    // Use the current directory for static fallback mode in that case.
+    Ok(env::current_dir()?)
+}
+
+fn default_state_dir(root: &Path) -> PathBuf {
+    if root.join("market_os").is_dir() {
+        return root.join(".market_os").join("ai-demo");
+    }
+    env::var_os("LOCALAPPDATA")
+        .map(PathBuf::from)
+        .unwrap_or_else(env::temp_dir)
+        .join("market-os")
+        .join("ai-demo")
 }
 
 fn retrieve(root: &Path, query: &str) -> Vec<Hit> {
@@ -443,6 +473,24 @@ fn retrieve(root: &Path, query: &str) -> Vec<Hit> {
             })
         })
         .collect::<Vec<_>>();
+    if hits.is_empty() {
+        hits = FALLBACK_EVIDENCE
+            .iter()
+            .map(|(id, body)| {
+                let lower = body.to_lowercase();
+                let score = terms
+                    .iter()
+                    .filter(|term| lower.contains(term.as_str()))
+                    .count();
+                Hit {
+                    id: (*id).to_string(),
+                    path: format!("bundled://{id}"),
+                    score,
+                    snippet: snippet(body, &terms),
+                }
+            })
+            .collect();
+    }
     hits.sort_by(|left, right| right.score.cmp(&left.score).then(left.id.cmp(&right.id)));
     hits.truncate(3);
     hits
