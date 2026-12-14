@@ -62,6 +62,12 @@ paper event is local synthetic state and does not submit an exchange order.
 The UI can later consume these artifacts. The CLI is the first reliable demo
 surface because it is local, reproducible and exposes the full trace.
 
+The CLI presentation layer uses a terminal banner, semantic color states and a
+short ANSI spinner. These effects are disabled for piped output, `NO_COLOR=1`
+and CI, so captured logs stay readable. Use a GIF or screen recording in the
+slides when you want to show the interaction visually; keep the executable
+surface text-based for portability.
+
 For the interactive presentation mode:
 
     cargo install --path apps/cli-rust --force

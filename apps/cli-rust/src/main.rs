@@ -1,10 +1,11 @@
 use std::env;
 use std::error::Error;
 use std::fs::{self, OpenOptions};
-use std::io::{self, BufRead, Write};
+use std::io::{self, BufRead, IsTerminal, Write};
 use std::path::{Path, PathBuf};
 use std::process::Command;
-use std::time::{SystemTime, UNIX_EPOCH};
+use std::thread;
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 type AppResult<T> = Result<T, Box<dyn Error>>;
 
@@ -87,12 +88,75 @@ MiniRAG reads local repository evidence; MCP tools call deterministic Market OS 
     );
 }
 
+fn ansi_enabled() -> bool {
+    match env::var("MARKET_OS_COLOR").as_deref() {
+        Ok("0") | Ok("false") => false,
+        Ok("1") | Ok("true") => true,
+        _ => {
+            io::stdout().is_terminal()
+                && env::var_os("NO_COLOR").is_none()
+                && env::var("TERM").as_deref() != Ok("dumb")
+        }
+    }
+}
+
+fn paint(code: &str, text: &str) -> String {
+    if ansi_enabled() {
+        format!("\x1b[{code}m{text}\x1b[0m")
+    } else {
+        text.to_string()
+    }
+}
+
+fn print_banner() {
+    println!();
+    println!("  {}", paint("1;36", "◇  MARKET OS"));
+    println!("     {}", paint("2;37", "evidence-grounded market copilot"));
+    println!(
+        "  {}  {}  {}",
+        paint("32", "[OFFLINE]"),
+        paint("33", "[PAPER ONLY]"),
+        paint("35", "[JEV ADVISORY]")
+    );
+    println!();
+}
+
+fn show_progress() {
+    if !ansi_enabled() {
+        return;
+    }
+    for frame in ["·", "··", "···"] {
+        print!(
+            "\r  {} {}",
+            paint("36", frame),
+            paint("2;37", "running workflow")
+        );
+        let _ = io::stdout().flush();
+        thread::sleep(Duration::from_millis(45));
+    }
+    println!(
+        "\r  {} {}          ",
+        paint("32", "✓"),
+        paint("2;37", "workflow ready")
+    );
+}
+
+fn section(title: &str, code: &str) {
+    println!("\n{}", paint(code, title));
+}
+
 fn interactive_shell() -> AppResult<()> {
-    println!("Autonomous Market OS");
-    println!("Gõ câu hỏi tự nhiên. /paper long|short, /tools, /help, /quit");
+    print_banner();
+    println!(
+        "{}",
+        paint(
+            "2;37",
+            "Ask a market question, or use /paper, /tools, /help, /quit."
+        )
+    );
     let stdin = io::stdin();
     loop {
-        print!("market> ");
+        print!("{} ", paint("1;36", "market>"));
         io::stdout().flush()?;
         let mut line = String::new();
         if stdin.read_line(&mut line)? == 0 {
@@ -104,7 +168,13 @@ fn interactive_shell() -> AppResult<()> {
         }
         match line {
             "/quit" | "/exit" | "quit" | "exit" => break,
-            "/help" => println!("Nhập câu hỏi, /paper long|short, /tools hoặc /quit."),
+            "/help" => println!(
+                "{}",
+                paint(
+                    "2;37",
+                    "Ask a question, /paper long|short, /tools, /help or /quit."
+                )
+            ),
             "/tools" => {
                 for tool in TOOLS {
                     println!("{tool}");
@@ -291,6 +361,7 @@ fn json_value_field(input: &str, key: &str) -> Option<String> {
 
 fn run_demo(args: Vec<String>) -> AppResult<()> {
     let options = parse_options(args)?;
+    show_progress();
     let root = find_root()?;
     let state_dir = options
         .state_dir
@@ -327,43 +398,88 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
         &results,
     )?;
 
-    println!("\n=== Autonomous Market OS / AI Engineering Demo ===");
-    println!("run: {run_id}");
-    println!("question: {}", options.question);
-    println!("\n[LLM] Jev adapter: recorded/offline, advisory explanation only");
+    println!("\n{}", paint("1;36", "MARKET OS / AI ENGINEERING DEMO"));
+    println!("  {} {}", paint("2;37", "run"), run_id);
+    println!("  {} {}", paint("2;37", "question"), options.question);
+    section("LLM", "1;36");
     println!(
-        "[RAG] MiniRAG local retrieval: {} evidence hits",
-        hits.len()
+        "  {}",
+        paint(
+            "2;37",
+            "Jev adapter: recorded/offline, advisory explanation only"
+        )
+    );
+    section("RAG", "1;34");
+    println!(
+        "  {} {}",
+        paint("32", "✓"),
+        paint(
+            "2;37",
+            &format!("MiniRAG retrieval: {} evidence hits", hits.len())
+        )
     );
     for hit in &hits {
-        println!("  - {} (score {}): {}", hit.id, hit.score, hit.snippet);
-    }
-    println!("\n[Agent] MarketResearchAgent plan:");
-    println!(
-        "  understand -> retrieve evidence -> call MCP tools -> ground answer -> update context"
-    );
-    println!("\n[MCP] tool trace:");
-    for result in &results {
-        println!("  {} -> {}", result.name, result.summary);
-    }
-    println!("\n[Jev] grounded response:");
-    if let Some(side) = &options.paper_side {
-        println!("  Paper {side} position was recorded as a demo event after the risk gate.");
         println!(
-            "  The event is local and synthetic; no live order or provider mutation occurred."
+            "    {} {} {}",
+            paint("34", "•"),
+            hit.id,
+            paint("2;37", &format!("(score {}) {}", hit.score, hit.snippet))
+        );
+    }
+    section("AGENT", "1;35");
+    println!(
+        "  {}",
+        paint(
+            "2;37",
+            "understand → retrieve → call MCP → ground answer → update context"
+        )
+    );
+    section("MCP", "1;33");
+    for result in &results {
+        println!("  {} {}", paint("32", "✓"), result.summary);
+    }
+    section("RESPONSE", "1;32");
+    if let Some(side) = &options.paper_side {
+        println!("  Paper {side} position recorded after the risk gate.");
+        println!(
+            "  {}",
+            paint(
+                "2;37",
+                "Local synthetic event; no live order or provider mutation."
+            )
         );
     } else {
-        println!("  The baseline evidence does not demonstrate a predictive edge, so the agent recommends HOLD/REVIEW.");
-        println!("  Any paper position needs an explicit user confirmation and deterministic risk checks.");
+        println!("  Baseline evidence shows no predictive edge: HOLD/REVIEW.");
+        println!(
+            "  {}",
+            paint(
+                "2;37",
+                "Paper positions require explicit confirmation and risk checks."
+            )
+        );
     }
-    println!("\n[Context] version {context_version} updated");
+    section("CONTEXT", "1;36");
+    println!("  {} version {context_version} updated", paint("32", "✓"));
     println!(
-        "  chart events: {}",
+        "  {} {}",
+        paint("2;37", "chart events"),
         state_dir.join("chart-events.jsonl").display()
     );
-    println!("  catalog: {}", state_dir.join("catalog.jsonl").display());
-    println!("  memory: {}", state_dir.join("memory.jsonl").display());
-    println!("  snapshot: {}", state_dir.join("context.json").display());
+    println!(
+        "  {} {}",
+        paint("2;37", "catalog"),
+        state_dir.join("catalog.jsonl").display()
+    );
+    println!(
+        "  {} {}",
+        paint("2;37", "memory"),
+        state_dir.join("memory.jsonl").display()
+    );
+    println!(
+        "  {} {}",
+        paint("2;37", "snapshot"),
+        state_dir.join("context.json").display()
+    );
     Ok(())
 }
 

@@ -58,6 +58,16 @@ When run from a checkout it uses the repository evidence. A crates.io install
 uses bundled fallback evidence and stores state under the user data directory;
 set `MARKET_OS_ROOT` to a checkout when you want the full evidence set.
 
+### Terminal presentation
+
+The interactive prompt uses a small ANSI spinner, semantic colors and section
+headers for LLM, RAG, Agent, MCP and Context. It automatically falls back to
+plain text when output is piped. Set `NO_COLOR=1` or `MARKET_OS_COLOR=0` to
+disable color explicitly; set `MARKET_OS_COLOR=1` to force it in a compatible
+terminal. GIF files are better suited to the README or a presentation capture;
+the terminal UI uses ANSI frames so it stays portable across PowerShell, CMD
+and CI logs.
+
 MCP stdio smoke command:
 
     @('{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}') |
