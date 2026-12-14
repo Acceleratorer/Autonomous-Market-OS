@@ -225,7 +225,8 @@ crates.io flow will be:
 
 ### Publish `market-os` to crates.io (maintainer)
 
-The crate is currently published as `0.1.1`. For future releases, sign in to
+The crate is currently published as `0.1.1`; the next release is `0.1.2`. For
+future releases, sign in to
 [crates.io](https://crates.io/), verify the account email, create an API token
 from the account settings page, and run these commands from the repository
 root. Paste the token only into the local `cargo login` prompt; never commit or
