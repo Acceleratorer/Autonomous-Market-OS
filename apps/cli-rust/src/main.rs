@@ -110,8 +110,17 @@ fn paint(code: &str, text: &str) -> String {
 
 fn print_banner() {
     println!();
-    println!("  {}", paint("1;36", "◇  MARKET OS"));
-    println!("     {}", paint("2;37", "evidence-grounded market copilot"));
+    println!("  {}", paint("1;35", r" /\_/\\"));
+    println!(
+        "  {}  {}",
+        paint("1;35", "( o.o )"),
+        paint("1;36", "MARKET OS")
+    );
+    println!(
+        "  {}  {}",
+        paint("1;35", " > ^ <"),
+        paint("2;37", "evidence-grounded market copilot")
+    );
     println!(
         "  {}  {}  {}",
         paint("32", "[OFFLINE]"),
@@ -151,7 +160,7 @@ fn interactive_shell() -> AppResult<()> {
         "{}",
         paint(
             "2;37",
-            "Ask a market question, or use /paper, /tools, /help, /quit."
+            "Ask a market question, or use /paper, /status, /clear, /help, /quit."
         )
     );
     let stdin = io::stdin();
@@ -172,9 +181,24 @@ fn interactive_shell() -> AppResult<()> {
                 "{}",
                 paint(
                     "2;37",
-                    "Ask a question, /paper long|short, /tools, /help or /quit."
+                    "Ask a question, /paper long|short, /status, /clear, /tools, /help or /quit."
                 )
             ),
+            "/status" => println!(
+                "  {}  {}  {}",
+                paint("32", "[OFFLINE]"),
+                paint("33", "[PAPER ONLY]"),
+                paint("35", "[JEV ADVISORY]")
+            ),
+            "/clear" => {
+                if ansi_enabled() {
+                    print!("\x1b[2J\x1b[H");
+                    io::stdout().flush()?;
+                } else {
+                    println!("\n\n\n");
+                }
+                print_banner();
+            }
             "/tools" => {
                 for tool in TOOLS {
                     println!("{tool}");
