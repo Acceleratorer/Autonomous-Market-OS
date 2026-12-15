@@ -7,6 +7,8 @@ use std::process::Command;
 use std::thread;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
+use gif::{ColorOutput, DecodeOptions};
+
 type AppResult<T> = Result<T, Box<dyn Error>>;
 
 const TOOLS: [&str; 6] = [
@@ -154,7 +156,106 @@ fn section(title: &str, code: &str) {
     println!("\n{}", paint(code, title));
 }
 
+fn maybe_play_avatar_gif() {
+    let Some(path) = env::var_os("MARKET_OS_AVATAR_GIF").map(PathBuf::from) else {
+        return;
+    };
+    if !ansi_enabled() {
+        eprintln!("avatar gif skipped: ANSI output is disabled");
+        return;
+    }
+    if let Err(error) = play_avatar_gif(&path) {
+        eprintln!("avatar gif skipped ({}): {error}", path.display());
+    }
+}
+
+fn play_avatar_gif(path: &Path) -> AppResult<()> {
+    let file = fs::File::open(path)?;
+    let mut options = DecodeOptions::new();
+    options.set_color_output(ColorOutput::RGBA);
+    let mut decoder = options.read_info(file)?;
+    let width = decoder.width() as usize;
+    let height = decoder.height() as usize;
+    if width == 0 || height == 0 {
+        return Ok(());
+    }
+    let target_width = width.min(42);
+    let target_height = ((height * target_width) / width).max(2);
+
+    print!("\x1b[2J\x1b[H");
+    io::stdout().flush()?;
+    while let Some(frame) = decoder.read_next_frame()? {
+        render_avatar_frame(
+            frame.buffer.as_ref(),
+            width,
+            height,
+            target_width,
+            target_height,
+        );
+        io::stdout().flush()?;
+        let delay_ms = (frame.delay as u64 * 10).clamp(35, 120);
+        thread::sleep(Duration::from_millis(delay_ms));
+    }
+    print!("\x1b[0m\x1b[2J\x1b[H");
+    io::stdout().flush()?;
+    Ok(())
+}
+
+fn render_avatar_frame(
+    buffer: &[u8],
+    width: usize,
+    height: usize,
+    target_width: usize,
+    target_height: usize,
+) {
+    let pixel_height = target_height * 2;
+    for row in (0..pixel_height).step_by(2) {
+        for column in 0..target_width {
+            let x = column * width / target_width;
+            let upper = avatar_pixel(buffer, width, height, x, row * height / pixel_height);
+            let lower = avatar_pixel(
+                buffer,
+                width,
+                height,
+                x,
+                (row + 1).min(pixel_height - 1) * height / pixel_height,
+            );
+            match (upper, lower) {
+                (Some((ur, ug, ub)), Some((lr, lg, lb))) => {
+                    print!("\x1b[38;2;{ur};{ug};{ub}m\x1b[48;2;{lr};{lg};{lb}m▀")
+                }
+                (Some((r, g, b)), None) => print!("\x1b[38;2;{r};{g};{b}m▀"),
+                (None, Some((r, g, b))) => print!("\x1b[38;2;{r};{g};{b}m▄"),
+                (None, None) => print!(" "),
+            }
+        }
+        println!("\x1b[0m");
+    }
+}
+
+fn avatar_pixel(
+    buffer: &[u8],
+    width: usize,
+    height: usize,
+    x: usize,
+    y: usize,
+) -> Option<(u8, u8, u8)> {
+    let x = x.min(width.saturating_sub(1));
+    let y = y.min(height.saturating_sub(1));
+    let index = (y * width + x) * 4;
+    let r = *buffer.get(index)?;
+    let g = *buffer.get(index + 1)?;
+    let b = *buffer.get(index + 2)?;
+    let alpha = *buffer.get(index + 3)?;
+    if alpha < 16 || (r > 245 && g > 245 && b > 245) {
+        None
+    } else {
+        Some((r, g, b))
+    }
+}
+
 fn interactive_shell() -> AppResult<()> {
+    maybe_play_avatar_gif();
     print_banner();
     println!(
         "{}",

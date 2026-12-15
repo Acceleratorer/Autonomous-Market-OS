@@ -9,6 +9,9 @@ readme = "README.md"
 keywords = ["ai", "market", "mcp", "cli"]
 categories = ["command-line-utilities"]
 
+[dependencies]
+gif = "0.14.2"
+
 [[bin]]
 name = "market-os-agent"
 path = "src/main.rs"

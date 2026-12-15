@@ -58,6 +58,18 @@ When run from a checkout it uses the repository evidence. A crates.io install
 uses bundled fallback evidence and stores state under the user data directory;
 set `MARKET_OS_ROOT` to a checkout when you want the full evidence set.
 
+For a local presentation avatar, point `MARKET_OS_AVATAR_GIF` at a GIF before
+starting `market`:
+
+```powershell
+$env:MARKET_OS_AVATAR_GIF = "E:\SteamLibrary\steamapps\common\PUKEY_GODDESS_SHOT_TRICK\DigitalArtbook\GIF\FemmeSoule_Standby_B02.gif"
+$env:MARKET_OS_COLOR = "1"
+market
+```
+
+The CLI downsamples the GIF into ANSI truecolor frames and clears it after the
+short intro. The file stays local and is never bundled into the crate.
+
 ### Terminal presentation
 
 The interactive prompt uses a small ANSI spinner, semantic colors and section
