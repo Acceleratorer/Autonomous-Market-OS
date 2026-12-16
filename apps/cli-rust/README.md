@@ -58,8 +58,8 @@ When run from a checkout it uses the repository evidence. A crates.io install
 uses bundled fallback evidence and stores state under the user data directory;
 set `MARKET_OS_ROOT` to a checkout when you want the full evidence set.
 
-For a local presentation avatar, point `MARKET_OS_AVATAR_GIF` at a GIF before
-starting `market`:
+The demo crate includes the FemmeSoule avatar GIF, so a normal `market` install
+plays it automatically at startup. To override it with another local GIF:
 
 ```powershell
 $env:MARKET_OS_AVATAR_GIF = "E:\SteamLibrary\steamapps\common\PUKEY_GODDESS_SHOT_TRICK\DigitalArtbook\GIF\FemmeSoule_Standby_B02.gif"
@@ -68,7 +68,9 @@ market
 ```
 
 The CLI downsamples the GIF into ANSI truecolor frames and clears it after the
-short intro. The file stays local and is never bundled into the crate.
+short intro. Set `MARKET_OS_NO_AVATAR=1` to skip the animation. The bundled
+asset is part of this temporary demo release; future mascot work can replace
+it with an original project-owned asset.
 
 ### Terminal presentation
 

@@ -1,7 +1,7 @@
 use std::env;
 use std::error::Error;
 use std::fs::{self, OpenOptions};
-use std::io::{self, BufRead, IsTerminal, Write};
+use std::io::{self, BufRead, Cursor, IsTerminal, Read, Write};
 use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::thread;
@@ -34,6 +34,8 @@ const FALLBACK_EVIDENCE: [(&str, &str); 3] = [
         "BTCUSDT replay is deterministic, paper-only and does not submit live orders.",
     ),
 ];
+
+const BUNDLED_AVATAR_GIF: &[u8] = include_bytes!("../assets/FemmeSoule_Standby_B02.gif");
 
 #[derive(Default)]
 struct Options {
@@ -157,23 +159,30 @@ fn section(title: &str, code: &str) {
 }
 
 fn maybe_play_avatar_gif() {
-    let Some(path) = env::var_os("MARKET_OS_AVATAR_GIF").map(PathBuf::from) else {
-        return;
-    };
     if !ansi_enabled() {
-        eprintln!("avatar gif skipped: ANSI output is disabled");
         return;
     }
-    if let Err(error) = play_avatar_gif(&path) {
-        eprintln!("avatar gif skipped ({}): {error}", path.display());
+    if let Some(path) = env::var_os("MARKET_OS_AVATAR_GIF").map(PathBuf::from) {
+        if let Err(error) = play_avatar_gif(&path) {
+            eprintln!("avatar gif skipped ({}): {error}", path.display());
+        }
+    } else if env::var_os("MARKET_OS_NO_AVATAR").is_none() {
+        let _ = play_avatar_bytes(BUNDLED_AVATAR_GIF);
     }
 }
 
 fn play_avatar_gif(path: &Path) -> AppResult<()> {
-    let file = fs::File::open(path)?;
+    play_avatar_reader(fs::File::open(path)?)
+}
+
+fn play_avatar_bytes(bytes: &[u8]) -> AppResult<()> {
+    play_avatar_reader(Cursor::new(bytes))
+}
+
+fn play_avatar_reader<R: Read>(reader: R) -> AppResult<()> {
     let mut options = DecodeOptions::new();
     options.set_color_output(ColorOutput::RGBA);
-    let mut decoder = options.read_info(file)?;
+    let mut decoder = options.read_info(reader)?;
     let width = decoder.width() as usize;
     let height = decoder.height() as usize;
     if width == 0 || height == 0 {
