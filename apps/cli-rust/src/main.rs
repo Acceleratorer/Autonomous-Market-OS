@@ -20,20 +20,8 @@ const TOOLS: [&str; 6] = [
     "replay_run",
 ];
 
-const FALLBACK_EVIDENCE: [(&str, &str); 3] = [
-    (
-        "b2-baseline-bundled",
-        "BTC baseline holdout accuracy is 53.49%; no demonstrated predictive edge.",
-    ),
-    (
-        "b5-risk-bundled",
-        "Paper derivatives use isolated margin, a leverage cap and an explicit review gate.",
-    ),
-    (
-        "b5-replay-bundled",
-        "BTCUSDT replay is deterministic, paper-only and does not submit live orders.",
-    ),
-];
+mod chat;
+use chat::{interactive_shell, retrieve};
 
 const BUNDLED_AVATAR_GIF: &[u8] = include_bytes!("../assets/FemmeSoule_Standby_B02.gif");
 
@@ -50,6 +38,7 @@ struct Hit {
     path: String,
     score: usize,
     snippet: String,
+    excerpt: String,
 }
 
 struct ToolResult {
@@ -74,6 +63,10 @@ fn main() -> AppResult<()> {
             Ok(())
         }
         Some("mcp") => run_mcp_server(),
+        Some("--version" | "-V") => {
+            println!("market-os {}", env!("CARGO_PKG_VERSION"));
+            Ok(())
+        }
         Some("help") | Some("--help") | Some("-h") => {
             print_help();
             Ok(())
@@ -84,11 +77,14 @@ fn main() -> AppResult<()> {
 
 fn print_help() {
     println!(
-        "Autonomous Market OS AI demo\n\n\
-Usage:\n  market-os-agent demo [question words...] [options]\n  market-os-agent tools\n\n\
-Options:\n  --paper-trade long|short   append a paper-only context event\n  --state-dir PATH           write demo artifacts to PATH\n\n\
-The demo is offline by default. Jev is represented by a recorded adapter;\n\
-MiniRAG reads local repository evidence; MCP tools call deterministic Market OS views."
+        "Market OS · Trợ lý BTC ngoại tuyến\n\n\
+  market                          Trò chuyện bằng tiếng Việt\n\
+  market demo [question]           Xem chi tiết kỹ thuật\n\
+  market tools                     Liệt kê công cụ\n\
+  market mcp                       JSON-RPC qua stdin/stdout\n\
+  demo --paper-trade long|short    Ghi sự kiện mô phỏng\n\
+  demo --state-dir PATH            Chọn thư mục lưu phiên\n\n\
+Trong phiên, gõ /help để xem hướng dẫn. Không kết nối tài khoản thật."
     );
 }
 
@@ -112,61 +108,19 @@ fn paint(code: &str, text: &str) -> String {
     }
 }
 
-fn print_banner() {
-    println!();
-    println!("  {}", paint("1;35", r" /\_/\\"));
-    println!(
-        "  {}  {}",
-        paint("1;35", "( o.o )"),
-        paint("1;36", "MARKET OS")
-    );
-    println!(
-        "  {}  {}",
-        paint("1;35", " > ^ <"),
-        paint("2;37", "evidence-grounded market copilot")
-    );
-    println!(
-        "  {}  {}  {}",
-        paint("32", "[OFFLINE]"),
-        paint("33", "[PAPER ONLY]"),
-        paint("35", "[JEV ADVISORY]")
-    );
-    println!();
-}
-
-fn show_progress() {
-    if !ansi_enabled() {
-        return;
-    }
-    for frame in ["·", "··", "···"] {
-        print!(
-            "\r  {} {}",
-            paint("36", frame),
-            paint("2;37", "running workflow")
-        );
-        let _ = io::stdout().flush();
-        thread::sleep(Duration::from_millis(45));
-    }
-    println!(
-        "\r  {} {}          ",
-        paint("32", "✓"),
-        paint("2;37", "workflow ready")
-    );
-}
-
 fn section(title: &str, code: &str) {
     println!("\n{}", paint(code, title));
 }
 
 fn maybe_play_avatar_gif() {
-    if !ansi_enabled() {
+    if !ansi_enabled() || env::var_os("MARKET_OS_NO_AVATAR").is_some() {
         return;
     }
     if let Some(path) = env::var_os("MARKET_OS_AVATAR_GIF").map(PathBuf::from) {
         if let Err(error) = play_avatar_gif(&path) {
             eprintln!("avatar gif skipped ({}): {error}", path.display());
         }
-    } else if env::var_os("MARKET_OS_NO_AVATAR").is_none() {
+    } else {
         let _ = play_avatar_bytes(BUNDLED_AVATAR_GIF);
     }
 }
@@ -189,56 +143,70 @@ fn play_avatar_reader<R: Read>(reader: R) -> AppResult<()> {
         return Ok(());
     }
     let target_width = width.min(42);
-    let target_height = ((height * target_width) / width).max(2);
+    let target_height = ((height * target_width) / width / 2).clamp(1, 16);
 
-    print!("\x1b[2J\x1b[H");
-    io::stdout().flush()?;
-    while let Some(frame) = decoder.read_next_frame()? {
-        render_avatar_frame(
-            frame.buffer.as_ref(),
-            width,
-            height,
-            target_width,
-            target_height,
-        );
-        io::stdout().flush()?;
-        let delay_ms = (frame.delay as u64 * 10).clamp(35, 120);
-        thread::sleep(Duration::from_millis(delay_ms));
-    }
-    print!("\x1b[0m\x1b[2J\x1b[H");
-    io::stdout().flush()?;
-    Ok(())
-}
-
-fn render_avatar_frame(
-    buffer: &[u8],
-    width: usize,
-    height: usize,
-    target_width: usize,
-    target_height: usize,
-) {
-    let pixel_height = target_height * 2;
-    for row in (0..pixel_height).step_by(2) {
-        for column in 0..target_width {
-            let x = column * width / target_width;
-            let upper = avatar_pixel(buffer, width, height, x, row * height / pixel_height);
-            let lower = avatar_pixel(
-                buffer,
-                width,
-                height,
-                x,
-                (row + 1).min(pixel_height - 1) * height / pixel_height,
-            );
-            match (upper, lower) {
-                (Some((ur, ug, ub)), Some((lr, lg, lb))) => {
-                    print!("\x1b[38;2;{ur};{ug};{ub}m\x1b[48;2;{lr};{lg};{lb}m▀")
+    // GIF frames can be small patches. Composite only the terminal-sized grid.
+    let mut pixels = vec![None; target_width * target_height * 2];
+    let mut stdout = io::stdout().lock();
+    write!(stdout, "\x1b[?1049h\x1b[?25l")?;
+    let result = (|| -> AppResult<()> {
+        while let Some(frame) = decoder.read_next_frame()? {
+            let previous = pixels.clone();
+            composite(&mut pixels, target_width, width, height, frame, false);
+            write!(stdout, "\x1b[H")?;
+            for rows in pixels.chunks_exact(target_width * 2) {
+                for (top, bottom) in rows[..target_width].iter().zip(&rows[target_width..]) {
+                    write!(stdout, "\x1b[0m")?;
+                    if let Some((r, g, b)) = top {
+                        write!(stdout, "\x1b[38;2;{r};{g};{b}m")?;
+                    }
+                    if let Some((r, g, b)) = bottom {
+                        write!(stdout, "\x1b[48;2;{r};{g};{b}m")?;
+                    }
+                    write!(stdout, "{}", if top.is_some() { '▀' } else { ' ' })?;
                 }
-                (Some((r, g, b)), None) => print!("\x1b[38;2;{r};{g};{b}m▀"),
-                (None, Some((r, g, b))) => print!("\x1b[38;2;{r};{g};{b}m▄"),
-                (None, None) => print!(" "),
+                writeln!(stdout, "\x1b[0m")?;
+            }
+            stdout.flush()?;
+            thread::sleep(Duration::from_millis(
+                (frame.delay as u64 * 10).clamp(55, 120),
+            ));
+            match frame.dispose {
+                gif::DisposalMethod::Previous => pixels = previous,
+                gif::DisposalMethod::Background => {
+                    composite(&mut pixels, target_width, width, height, frame, true)
+                }
+                _ => {}
             }
         }
-        println!("\x1b[0m");
+        Ok(())
+    })();
+    write!(stdout, "\x1b[0m\x1b[?25h\x1b[?1049l")?;
+    stdout.flush()?;
+    result
+}
+
+fn composite(
+    pixels: &mut [Option<(u8, u8, u8)>],
+    columns: usize,
+    width: usize,
+    height: usize,
+    frame: &gif::Frame<'_>,
+    clear: bool,
+) {
+    let rows = pixels.len() / columns;
+    for (i, pixel) in pixels.iter_mut().enumerate() {
+        let x = (i % columns * width / columns).wrapping_sub(frame.left as usize);
+        let y = (i / columns * height / rows).wrapping_sub(frame.top as usize);
+        let w = frame.width as usize;
+        let h = frame.height as usize;
+        if x < w && y < h && (clear || frame.buffer[(y * w + x) * 4 + 3] != 0) {
+            *pixel = if clear {
+                None
+            } else {
+                avatar_pixel(&frame.buffer, w, h, x, y)
+            };
+        }
     }
 }
 
@@ -261,70 +229,6 @@ fn avatar_pixel(
     } else {
         Some((r, g, b))
     }
-}
-
-fn interactive_shell() -> AppResult<()> {
-    maybe_play_avatar_gif();
-    print_banner();
-    println!(
-        "{}",
-        paint(
-            "2;37",
-            "Ask a market question, or use /paper, /status, /clear, /help, /quit."
-        )
-    );
-    let stdin = io::stdin();
-    loop {
-        print!("{} ", paint("1;36", "market>"));
-        io::stdout().flush()?;
-        let mut line = String::new();
-        if stdin.read_line(&mut line)? == 0 {
-            break;
-        }
-        let line = line.trim();
-        if line.is_empty() {
-            continue;
-        }
-        match line {
-            "/quit" | "/exit" | "quit" | "exit" => break,
-            "/help" => println!(
-                "{}",
-                paint(
-                    "2;37",
-                    "Ask a question, /paper long|short, /status, /clear, /tools, /help or /quit."
-                )
-            ),
-            "/status" => println!(
-                "  {}  {}  {}",
-                paint("32", "[OFFLINE]"),
-                paint("33", "[PAPER ONLY]"),
-                paint("35", "[JEV ADVISORY]")
-            ),
-            "/clear" => {
-                if ansi_enabled() {
-                    print!("\x1b[2J\x1b[H");
-                    io::stdout().flush()?;
-                } else {
-                    println!("\n\n\n");
-                }
-                print_banner();
-            }
-            "/tools" => {
-                for tool in TOOLS {
-                    println!("{tool}");
-                }
-            }
-            command if command.starts_with("/paper ") => {
-                let side = command.trim_start_matches("/paper ").trim();
-                run_demo(vec!["--paper-trade".to_string(), side.to_string()])?;
-            }
-            question => {
-                run_demo(question.split_whitespace().map(str::to_string).collect())?;
-            }
-        }
-    }
-    println!("Market session closed.");
-    Ok(())
 }
 
 fn run_mcp_server() -> AppResult<()> {
@@ -424,7 +328,7 @@ fn mcp_tools_json() -> String {
         ),
         (
             "simulate_paper_position",
-            "Append a local synthetic paper position event.",
+            "Preview a synthetic paper event. Only the CLI stores it.",
             r#"{"type":"object","properties":{"side":{"type":"string","enum":["long","short"]}},"required":["side"]}"#,
             false,
             false,
@@ -495,7 +399,21 @@ fn json_value_field(input: &str, key: &str) -> Option<String> {
 
 fn run_demo(args: Vec<String>) -> AppResult<()> {
     let options = parse_options(args)?;
-    show_progress();
+    let turn = run_turn(options)?;
+    print_trace(&turn);
+    Ok(())
+}
+
+struct Turn {
+    options: Options,
+    hits: Vec<Hit>,
+    results: Vec<ToolResult>,
+    state_dir: PathBuf,
+    run_id: String,
+    context_version: String,
+}
+
+fn run_turn(options: Options) -> AppResult<Turn> {
     let root = find_root()?;
     let state_dir = options
         .state_dir
@@ -507,20 +425,29 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
     let mut server = McpServer { root: root.clone() };
     let mut results = Vec::new();
 
-    for name in [
-        "search_market_research",
-        "get_market_snapshot",
-        "run_baseline_evaluation",
-        "inspect_risk_and_margin",
-        "replay_run",
+    results.push(server.call("search_market_research", &options, &hits)?);
+    let cited = |path: &str| hits.iter().any(|h| h.path.contains(path));
+    for (name, required) in [
+        ("get_market_snapshot", cited("b5-realtime")),
+        ("run_baseline_evaluation", cited("B2-BTC")),
+        (
+            "inspect_risk_and_margin",
+            options.paper_side.is_some() || cited("B5-PAPER"),
+        ),
+        (
+            "replay_run",
+            cited("b5-realtime") || options.paper_side.is_some(),
+        ),
     ] {
-        results.push(server.call(name, &options, &hits)?);
+        if required {
+            results.push(server.call(name, &options, &hits)?);
+        }
     }
     if options.paper_side.is_some() {
         results.push(server.call("simulate_paper_position", &options, &hits)?);
     }
 
-    let timestamp = now_seconds();
+    let timestamp = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos();
     let run_id = format!("agent-demo-{timestamp}");
     let context_version = format!("ctx-{timestamp}");
     persist_artifacts(
@@ -532,6 +459,25 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
         &results,
     )?;
 
+    Ok(Turn {
+        options,
+        hits,
+        results,
+        state_dir,
+        run_id,
+        context_version,
+    })
+}
+
+fn print_trace(turn: &Turn) {
+    let Turn {
+        options,
+        hits,
+        results,
+        state_dir,
+        run_id,
+        context_version,
+    } = turn;
     println!("\n{}", paint("1;36", "MARKET OS / AI ENGINEERING DEMO"));
     println!("  {} {}", paint("2;37", "run"), run_id);
     println!("  {} {}", paint("2;37", "question"), options.question);
@@ -540,7 +486,7 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
         "  {}",
         paint(
             "2;37",
-            "Jev adapter: recorded/offline, advisory explanation only"
+            "Jev offline profile, template answers, no model request"
         )
     );
     section("RAG", "1;34");
@@ -552,7 +498,7 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
             &format!("MiniRAG retrieval: {} evidence hits", hits.len())
         )
     );
-    for hit in &hits {
+    for hit in hits {
         println!(
             "    {} {} {}",
             paint("34", "•"),
@@ -569,29 +515,11 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
         )
     );
     section("MCP", "1;33");
-    for result in &results {
-        println!("  {} {}", paint("32", "✓"), result.summary);
+    for result in results {
+        println!("  {} {}", result.name, result.summary);
     }
     section("RESPONSE", "1;32");
-    if let Some(side) = &options.paper_side {
-        println!("  Paper {side} position recorded after the risk gate.");
-        println!(
-            "  {}",
-            paint(
-                "2;37",
-                "Local synthetic event; no live order or provider mutation."
-            )
-        );
-    } else {
-        println!("  Baseline evidence shows no predictive edge: HOLD/REVIEW.");
-        println!(
-            "  {}",
-            paint(
-                "2;37",
-                "Paper positions require explicit confirmation and risk checks."
-            )
-        );
-    }
+    chat::print_answer(turn);
     section("CONTEXT", "1;36");
     println!("  {} version {context_version} updated", paint("32", "✓"));
     println!(
@@ -614,7 +542,6 @@ fn run_demo(args: Vec<String>) -> AppResult<()> {
         paint("2;37", "snapshot"),
         state_dir.join("context.json").display()
     );
-    Ok(())
 }
 
 fn parse_options(args: Vec<String>) -> AppResult<Options> {
@@ -666,15 +593,6 @@ fn find_root() -> AppResult<PathBuf> {
             break;
         }
     }
-    let compiled_root = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .parent()
-        .and_then(Path::parent)
-        .map(Path::to_path_buf);
-    if let Some(root) = compiled_root {
-        if root.join("README.md").is_file() && root.join("market_os").is_dir() {
-            return Ok(root);
-        }
-    }
     // crates.io installs contain the CLI without the repository checkout.
     // Use the current directory for static fallback mode in that case.
     Ok(env::current_dir()?)
@@ -689,82 +607,6 @@ fn default_state_dir(root: &Path) -> PathBuf {
         .unwrap_or_else(env::temp_dir)
         .join("market-os")
         .join("ai-demo")
-}
-
-fn retrieve(root: &Path, query: &str) -> Vec<Hit> {
-    let documents = [
-        ("jev-processing", "JEV_PROCESSING.md"),
-        ("stack", "STACK.md"),
-        ("b2-report", "docs/B2-BTC-FEATURES-BASELINES-REPORT.md"),
-        ("b5-contract", "docs/B5-PAPER-DERIVATIVES-CONTRACT.md"),
-        ("b5-demo", "docs/evidence/b5-paper-demo-2026-12-08.json"),
-        (
-            "b5-realtime",
-            "docs/evidence/b5-realtime-paper-2026-12-09.json",
-        ),
-    ];
-    let terms = tokens(query);
-    let mut hits = documents
-        .iter()
-        .filter_map(|(id, relative)| {
-            let path = root.join(relative);
-            let body = fs::read_to_string(&path).ok()?;
-            let lower = body.to_lowercase();
-            let score = terms
-                .iter()
-                .filter(|term| lower.contains(term.as_str()))
-                .count();
-            let snippet = snippet(&body, &terms);
-            Some(Hit {
-                id: (*id).to_string(),
-                path: (*relative).to_string(),
-                score,
-                snippet,
-            })
-        })
-        .collect::<Vec<_>>();
-    if hits.is_empty() {
-        hits = FALLBACK_EVIDENCE
-            .iter()
-            .map(|(id, body)| {
-                let lower = body.to_lowercase();
-                let score = terms
-                    .iter()
-                    .filter(|term| lower.contains(term.as_str()))
-                    .count();
-                Hit {
-                    id: (*id).to_string(),
-                    path: format!("bundled://{id}"),
-                    score,
-                    snippet: snippet(body, &terms),
-                }
-            })
-            .collect();
-    }
-    hits.sort_by(|left, right| right.score.cmp(&left.score).then(left.id.cmp(&right.id)));
-    hits.truncate(3);
-    hits
-}
-
-fn tokens(value: &str) -> Vec<String> {
-    value
-        .split(|ch: char| !ch.is_ascii_alphanumeric())
-        .filter(|token| token.len() > 2)
-        .map(|token| token.to_lowercase())
-        .collect()
-}
-
-fn snippet(body: &str, terms: &[String]) -> String {
-    let line = body
-        .lines()
-        .find(|line| {
-            let lower = line.to_lowercase();
-            terms.iter().any(|term| lower.contains(term.as_str()))
-        })
-        .unwrap_or_else(|| body.lines().next().unwrap_or(""))
-        .trim();
-    let compact = line.replace('"', "'");
-    compact.chars().take(220).collect()
 }
 
 struct McpServer {
@@ -791,14 +633,16 @@ impl McpServer {
             },
             "inspect_risk_and_margin" => ToolResult {
                 name: name.to_string(),
-                summary: "risk gate passed for paper-only inspection; leverage cap 5x".to_string(),
+                summary: "paper rules only, review required, leverage cap 5x".to_string(),
                 payload: "{\"paper_only\":true,\"max_leverage\":5,\"margin_mode\":\"isolated\",\"live_order_route\":false,\"decision\":\"review_required\"}".to_string(),
             },
             "simulate_paper_position" => {
-                let side = options.paper_side.as_deref().unwrap_or("long");
+                let Some(side @ ("long" | "short")) = options.paper_side.as_deref() else {
+                    return Err("side must be long or short".into());
+                };
                 ToolResult {
                     name: name.to_string(),
-                    summary: format!("paper {side} event appended; no live order submitted"),
+                    summary: format!("synthetic {side} event only, no live order submitted"),
                     payload: format!("{{\"side\":\"{side}\",\"status\":\"paper-simulated\",\"live_order_submitted\":false}}"),
                 }
             }
@@ -901,11 +745,11 @@ fn hits_json(hits: &[Hit]) -> String {
     hits.iter()
         .map(|hit| {
             format!(
-                "{{\"id\":\"{}\",\"path\":\"{}\",\"score\":{},\"snippet\":\"{}\"}}",
+                "{{\"id\":\"{}\",\"path\":\"{}\",\"score\":{},\"snippet\":\"{}\",\"excerpt\":\"{}\"}}",
                 json_escape(&hit.id),
                 json_escape(&hit.path),
                 hit.score,
-                json_escape(&hit.snippet)
+                json_escape(&hit.snippet),json_escape(&hit.excerpt)
             )
         })
         .collect::<Vec<_>>()
@@ -919,13 +763,7 @@ fn json_escape(value: &str) -> String {
         .replace('"', "\\\"")
         .replace('\n', "\\n")
         .replace('\r', "\\r")
-}
-
-fn now_seconds() -> u64 {
-    SystemTime::now()
-        .duration_since(UNIX_EPOCH)
-        .unwrap_or_default()
-        .as_secs()
+        .replace('\t', "\\t")
 }
 
 trait Pipe: Sized {
@@ -941,8 +779,28 @@ mod tests {
     use super::*;
 
     #[test]
-    fn tokens_drop_short_words_and_normalize_case() {
-        assert_eq!(tokens("BTC risk AI"), vec!["btc", "risk"]);
+    fn avatar_patches_preserve_pixels_outside_the_patch() {
+        let mut pixels = vec![Some((1, 2, 3)); 4];
+        let frame = gif::Frame {
+            left: 1,
+            top: 1,
+            width: 1,
+            height: 1,
+            buffer: vec![4, 5, 6, 255].into(),
+            ..Default::default()
+        };
+        composite(&mut pixels, 2, 2, 2, &frame, false);
+        assert_eq!(
+            pixels,
+            [
+                Some((1, 2, 3)),
+                Some((1, 2, 3)),
+                Some((1, 2, 3)),
+                Some((4, 5, 6))
+            ]
+        );
+        composite(&mut pixels, 2, 2, 2, &frame, true);
+        assert_eq!(pixels[3], None);
     }
 
     #[test]

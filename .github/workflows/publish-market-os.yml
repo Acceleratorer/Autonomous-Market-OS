@@ -47,6 +47,13 @@ jobs:
       - name: Validate package
         run: cargo publish --dry-run --package market-os --locked
 
+      - name: Test installed crate with bundled GIF and offline evidence
+        run: |
+          version=$(cargo metadata --format-version 1 --no-deps | jq -r '.packages[] | select(.name=="market-os") | .version')
+          tar -xzf "target/package/market-os-$version.crate" -C "$RUNNER_TEMP"
+          cargo install --locked --path "$RUNNER_TEMP/market-os-$version" --root "$RUNNER_TEMP/market" --bin market
+          python3 scripts/smoke_market_cli.py "$RUNNER_TEMP/market/bin/market"
+
       - name: Require crates.io token
         if: ${{ inputs.mode == 'publish' }}
         env:

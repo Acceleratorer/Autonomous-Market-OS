@@ -3525,3 +3525,12 @@ investigation is recorded in
 - CI `47300042039`, DevSecOps `47300042049`, and Security/package `47300042152` passed for `fa04006d1213d730a5c87942f7f272617aea82e7`.
 - Target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, and container/dashboard checks passed.
 - Hosted Linux isolation remains unavailable due to UID-map denial; owner-target Linux isolation remains open.
+
+## 2026-12-17 — CS311 offline CLI rehearsal
+
+The [CS311 walkthrough](CS311-AI-ENGINEERING-DEMO.md) separates Vietnamese
+answers from evidence and trace inspection. The installed CLI smoke check
+covers bundled evidence, paper-only events, MCP and GIF playback. Jev remains
+an offline profile. Live inference and trading remain outside this demo.
+Run the manual release dry run on the PR branch. Confirm demo asset rights
+before publishing. Existing data and isolation gates remain open.

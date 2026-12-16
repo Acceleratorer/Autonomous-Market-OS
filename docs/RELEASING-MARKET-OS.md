@@ -27,7 +27,11 @@ From a clean checkout:
    cargo publish --dry-run --package market-os --locked
    ```
 
-4. Commit and push the version bump.
+4. Commit and push the version bump. Select the candidate branch for the
+   dry run. The workflow unpacks the crate outside the checkout, installs
+   `market`, then checks Vietnamese chat, paper events, MCP and ANSI GIF
+   output with `scripts/smoke_market_cli.py`. Confirm distribution rights
+   for the temporary demo art before permanent publication.
 5. In GitHub, open **Actions → Publish market-os → Run workflow**.
 6. Run `dry-run` first. Run `publish` only after the dry-run is green.
 
@@ -39,7 +43,7 @@ cannot be overwritten; increment the version for the next release.
 After crates.io finishes indexing the version:
 
 ```powershell
-cargo info market-os
+cargo info market-os --registry crates-io
 cargo install market-os --locked --force
 market
 ```

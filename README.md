@@ -200,33 +200,34 @@ deployment and authenticated access remain separate gates.
 
 ## CS311 AI Engineering demo
 
-The Rust-first presentation surface demonstrates Jev, local MiniRAG-style
-evidence retrieval, a market research agent, memory, MCP stdio tools and
-versioned context around the existing deterministic paper engine. See
-[the demo guide](docs/CS311-AI-ENGINEERING-DEMO.md) and run:
+Run the Vietnamese BTC assistant with Rust and Cargo. Windows MSVC also
+requires the C++ Build Tools described below.
 
-    cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo
-    cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo --paper-trade long
-
-Install the interactive command once with cargo install --path apps/cli-rust
---force, then open a prompt with market.
-
-For a Codex-style install after cloning is unnecessary, use the pushed Git
-repository directly:
-
-    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --bin market --locked --force market-os
+    cargo install market-os --locked
+    market --version
     market
 
-`market` is the installed binary. After publishing the crate, the short
-crates.io flow will be:
+The following walkthrough requires 0.1.2 or later. To preview this checkout
+before publication, run `cargo run --locked --bin market`. The bundled
+FemmeSoule GIF plays once in a compatible color terminal. Set
+`MARKET_OS_NO_AVATAR=1` to skip it.
 
-    cargo install market-os
-    market
+    Phiên trước lời hay lỗ?
+    53,49% có ý nghĩa gì?
+    /sources
+    /paper long
+    Lệnh gần nhất là gì?
+    /trace
+    /quit
+
+[CS311 demo and limits](docs/CS311-AI-ENGINEERING-DEMO.md) covers the
+offline Jev profile, cited B2/B5 summaries, MCP and local context files.
+The assistant uses templates and historical paper evidence. It makes no
+model request and sends no orders.
 
 ### Publish `market-os` to crates.io (maintainer)
 
-The crate is currently published as `0.1.1`; the next release is `0.1.2`. For
-future releases, sign in to
+For future releases, sign in to
 [crates.io](https://crates.io/), verify the account email, create an API token
 from the account settings page, and run these commands from the repository
 root. Paste the token only into the local `cargo login` prompt; never commit or
@@ -238,7 +239,7 @@ share it.
 
 After the upload propagates, verify the public install:
 
-    cargo info market-os
+    cargo info market-os --registry crates-io
     cargo install market-os --locked
     market
 
@@ -286,17 +287,7 @@ Open a new terminal and run:
 
     market
 
-Try these inputs at the prompt:
-
-    Phân tích BTC phiên gần nhất và giải thích rủi ro
-    /paper long
-    /paper short
-    /tools
-    /quit
-
-The demo is local, offline and paper-only. It calls the Python BTC replay,
-shows the MCP tool trace and writes the inspectable session state to
-.market_os/ai-demo/.
+Use the walkthrough above. Run `market demo` for the detailed trace.
 
 If Windows reports that market is not recognized, close and reopen the
 terminal so the Cargo bin directory is reloaded into PATH.
