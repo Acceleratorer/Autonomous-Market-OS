@@ -38,7 +38,7 @@
     {
       "path": ".github/dependabot.yml",
       "language": "yaml",
-      "sizeLines": 23,
+      "sizeLines": 24,
       "fileCategory": "config"
     },
     {
@@ -66,6 +66,12 @@
       "fileCategory": "infra"
     },
     {
+      "path": ".github/workflows/publish-market-os.yml",
+      "language": "yaml",
+      "sizeLines": 73,
+      "fileCategory": "infra"
+    },
+    {
       "path": ".github/workflows/security.yml",
       "language": "yaml",
       "sizeLines": 47,
@@ -84,6 +90,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "Cargo.toml",
+      "language": "toml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
       "path": "JEV_PROCESSING.md",
       "language": "markdown",
       "sizeLines": 1000,
@@ -92,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 243,
+      "sizeLines": 337,
       "fileCategory": "docs"
     },
     {
@@ -128,6 +140,36 @@
     {
       "path": "apps/__init__.py",
       "language": "python",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "apps/cli-rust/README.md",
+      "language": "markdown",
+      "sizeLines": 75,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "apps/cli-rust/src/chat.rs",
+      "language": "rust",
+      "sizeLines": 343,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/main.rs",
+      "language": "rust",
+      "sizeLines": 822,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/market.rs",
+      "language": "rust",
       "sizeLines": 1,
       "fileCategory": "code"
     },
@@ -1002,6 +1044,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "language": "markdown",
+      "sizeLines": 48,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/DEPLOYMENT-OPTIONS-REPORT.md",
       "language": "markdown",
       "sizeLines": 429,
@@ -1202,7 +1250,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2159,
+      "sizeLines": 2168,
       "fileCategory": "docs"
     },
     {
@@ -1233,6 +1281,12 @@
       "path": "docs/README.md",
       "language": "markdown",
       "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/RELEASING-MARKET-OS.md",
+      "language": "markdown",
+      "sizeLines": 52,
       "fileCategory": "docs"
     },
     {
@@ -1538,7 +1592,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3527,
+      "sizeLines": 3536,
       "fileCategory": "docs"
     },
     {
@@ -5148,6 +5202,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "scripts/smoke_market_cli.py",
+      "language": "python",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
       "path": "tests/market-os-readonly-dashboard.test.ts",
       "language": "typescript",
       "sizeLines": 18,
@@ -5178,7 +5238,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 858,
+  "totalFiles": 868,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5188,9 +5248,11 @@
     ".github/workflows/ci.yml": [],
     ".github/workflows/deploy-market-os.yml": [],
     ".github/workflows/devsecops.yml": [],
+    ".github/workflows/publish-market-os.yml": [],
     ".github/workflows/security.yml": [],
     ".trivyignore": [],
     "CONTRIBUTING.md": [],
+    "Cargo.toml": [],
     "JEV_PROCESSING.md": [],
     "README.md": [],
     "SECURITY.md": [],
@@ -5199,6 +5261,13 @@
     "TECH_DOCS.md": [],
     "apps/README.md": [],
     "apps/__init__.py": [],
+    "apps/cli-rust/Cargo.toml": [],
+    "apps/cli-rust/README.md": [],
+    "apps/cli-rust/src/chat.rs": [],
+    "apps/cli-rust/src/main.rs": [
+      "apps/cli-rust/src/chat.rs"
+    ],
+    "apps/cli-rust/src/market.rs": [],
     "apps/cli/README.md": [],
     "apps/cli/__init__.py": [
       "market_os/cli.py"
@@ -5484,6 +5553,7 @@
     "docs/CODEBASE-AND-STACK-UNDERSTANDING-REPORT.md": [],
     "docs/COLLABORATION-WORKFLOW.md": [],
     "docs/CONTRIBUTOR-START.md": [],
+    "docs/CS311-AI-ENGINEERING-DEMO.md": [],
     "docs/DEPLOYMENT-OPTIONS-REPORT.md": [],
     "docs/DEPLOYMENT-REVIEW.md": [],
     "docs/DEVOPS-RUNBOOK.md": [],
@@ -5523,6 +5593,7 @@
     "docs/PROJECT-CONTEXT.md": [],
     "docs/PROJECT-INDEX.md": [],
     "docs/README.md": [],
+    "docs/RELEASING-MARKET-OS.md": [],
     "docs/ROADMAP.md": [],
     "docs/STACK-AND-RUNTIME-REVIEW.md": [],
     "docs/TARGET-STRUCTURE.md": [],
@@ -6681,12 +6752,13 @@
       "market_os/derivatives_paper_venue.py"
     ],
     "scripts/shared_knowledge_status.py": [],
+    "scripts/smoke_market_cli.py": [],
     "tests/market-os-readonly-dashboard.test.ts": [],
     "tests/market-os-u6-4-artifact.test.ts": [],
     "tests/market-os-u6-app-shell.test.ts": [],
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "ed47037cf719264e9ff714d1800b538d815753546b0346dd9324b8d567127c85",
+  "contentDigest": "d9f92978a0bd3d2e5c5dbd11e1679301855a0b0454472b3dd1bd72033a061816",
   "filesScanned": 740
 }
