@@ -3554,3 +3554,16 @@ side timed out once. A retry returned jev-1.14.0, BASELINE at 96% and
 MiniRAG source B2. Extended local matching for this phrasing and verified
 B2 with the installed executable and no key. A cold local run took about
 27 seconds. The prepared Python runtime was used for these checks.
+
+# 2026-12-17 — Offline presentation pack verified
+
+- Rebuilt `target/release/market.exe` with `cargo build --release --locked`.
+- Ran `cargo test -p market-os --locked` with eight tests across two suites.
+- Ran `scripts/smoke_market_cli.py` against the release binary. Vietnamese
+  answers, B2 citation, paper-only chart event, trace, MCP and Femme GIF checks
+  passed.
+- Captured the exact offline sequence in
+  `docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt`; the binary
+  digest and limits are in the companion manifest.
+- The presentation path remains offline. Jev and MiniRAG are optional follow-up
+  paths with separate runtime, network and cost requirements.

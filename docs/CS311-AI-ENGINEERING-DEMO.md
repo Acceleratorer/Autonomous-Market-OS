@@ -21,6 +21,37 @@ Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
 | Giá BTC hôm nay? | The assistant has no current quotes. |
 | /quit | End the session. |
 
+## Frozen offline rehearsal on this Windows machine
+
+The presentation path is offline by design. It does not need Python, a
+network connection, a TypeSafe key or a repository checkout at runtime.
+The release binary was rebuilt and exercised on 2026-12-17.
+
+    cargo test -p market-os --locked
+    cargo build --release --locked
+    python scripts/smoke_market_cli.py (Resolve-Path target/release/market.exe).Path
+
+The three checks passed with eight Rust tests. The smoke check covered
+Vietnamese chat, paper-only events, trace, the stdio MCP surface and the
+bundled Femme GIF. Verify the local artifact before leaving for class.
+
+    market --version
+    market
+
+Use this sequence in the prompt.
+
+    53,49% có ý nghĩa gì?
+    /sources
+    /trace
+    /paper long
+    Lệnh gần nhất là gì?
+    /quit
+
+The captured fallback is [the offline transcript](evidence/cs311-offline-demo-transcript-2026-12-17.txt).
+Its release binary hash and check results are in [the demo manifest](evidence/cs311-offline-demo-manifest-2026-12-17.json).
+Keep the shell in offline mode for the main talk. `/rag on` and `/ai on`
+are optional follow-up demonstrations after a rehearsal on the same machine.
+
 ## Real Jev and MiniRAG rehearsal
 
 The optional runtime is separate from the Rust package. From a trusted

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "binary": "target/release/market.exe",
+  "sha256": "a533b3cf9ded0b0d4159c474ce907a756c9df8a61c8db71cccf048b991101d50",
+  "version": "0.1.3",
+  "mode": "offline",
+  "checks": {
+    "cargo_test_locked": "8 passed",
+    "cargo_build_release_locked": "passed",
+    "smoke_market_cli": "passed",
+    "transcript": "cs311-offline-demo-transcript-2026-12-17.txt"
+  },
+  "limits": [
+    "No live price or exchange order is used.",
+    "The answer is prepared Rust text grounded in bundled B2/B5 evidence.",
+    "The paper event records live_order_submitted=false."
+  ]
+}

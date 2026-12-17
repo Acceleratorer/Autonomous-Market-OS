@@ -1,3 +1,16 @@
+## 2026-12-17 — Offline presentation pack frozen
+
+The required Windows presentation path was rerun from the release binary.
+`cargo test -p market-os --locked` passed eight tests, the locked release
+build passed, and the installed CLI smoke passed Vietnamese chat, paper-only
+logging, trace, MCP and GIF checks. The exact question flow and release
+SHA-256 are saved in `evidence/cs311-offline-demo-transcript-2026-12-17.txt`
+and `evidence/cs311-offline-demo-manifest-2026-12-17.json`.
+
+Use offline mode as the main talk path. Keep Jev and MiniRAG as optional
+follow-ups only after rehearsal on the presentation machine. Existing
+isolation, data and asset-rights gates remain open.
+
 ## 2026-12-17 — Femme CLI and optional Jev routing
 
 The [0.1.3 rehearsal](CS311-AI-ENGINEERING-DEMO.md) starts offline. The
