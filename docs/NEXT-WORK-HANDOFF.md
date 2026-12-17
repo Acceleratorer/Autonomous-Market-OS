@@ -1,3 +1,12 @@
+## 2026-12-17 — CS311 offline CLI rehearsal
+
+The [CS311 walkthrough](CS311-AI-ENGINEERING-DEMO.md) separates Vietnamese
+answers from evidence and trace inspection. The installed CLI smoke check
+covers bundled evidence, paper-only events, MCP and GIF playback. Jev remains
+an offline profile. Live inference and trading remain outside this demo.
+Run the manual release dry run on the PR branch. Confirm demo asset rights
+before publishing. Existing data and isolation gates remain open.
+
 # 2026-12-07 — Owner-selected Linux gate remains open
 
 The read-only gate recheck in [`btc-gate-recheck-2026-12-07-hosted-ci-only.json`](evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json) records the owner decision to keep Linux isolation open and use hosted CI only as limited capability evidence. On the current Windows workstation, the Linux isolation wrapper returned `unverified`; WSL has no installed distribution, Docker `desktop-linux` has no reachable Linux daemon, and Podman/QEMU are absent. No target provisioning or daemon start was performed. The latest hosted artifact remains bounded evidence and does not prove owner-target isolation.

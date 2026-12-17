@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "13157b79c673ca58a94d3592f55f81dda78b22b5",
-  "generatedAt": "2026-12-11T07:27:18.910Z",
+  "gitCommitHash": "b0d7f809bc353b67546acccbd1310739452aaba8",
+  "generatedAt": "2026-12-17T04:26:31.104Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -15,12 +15,12 @@
     },
     ".github/dependabot.yml": {
       "filePath": ".github/dependabot.yml",
-      "contentHash": "ac82711934b6b99d40c373e1d2f84c4de9ebc395b848bacc517213f398d6abb9",
+      "contentHash": "87219ba2bfa817c4903f98e7d5c68f942276213cd02f4d6a6a13247211b7c07b",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 24,
+      "totalLines": 25,
       "hasStructuralAnalysis": false
     },
     ".github/pull_request_template.md": {
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "da1512f6920cd04d487da08e8aff37d7fc97b5934465963d5ba28d8a69967613",
+      "contentHash": "18f2391a45c52a03a4b74ce8558da2db9898f6e6eefd529dc77e18a4679c3d4c",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 243,
+      "totalLines": 338,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "8fee66f80785f4b29e7252f8788f222302642418da9de764236aa76a333a0386",
+      "contentHash": "48ee0bb5f64aa5a37b48636a6e8d2611a3d824675155307d46671e5055cd784e",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2160,
+      "totalLines": 2169,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "94d78b0183c131aa2cfd72d1a090a0677895263d7868f75b35b9a905e61fd263",
+      "contentHash": "f2bb12d735427f3eb75307c172b1672a7c67fee891a55efda8770230736b3e24",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3528,
+      "totalLines": 3541,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44220,6 +44220,685 @@
         "main"
       ],
       "totalLines": 263,
+      "hasStructuralAnalysis": true
+    },
+    ".github/workflows/publish-market-os.yml": {
+      "filePath": ".github/workflows/publish-market-os.yml",
+      "contentHash": "a5ec3015988cb433aa6a7d8ba7b83c238d681c2197d6023e269e35779c0472f3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 74,
+      "hasStructuralAnalysis": false
+    },
+    "Cargo.toml": {
+      "filePath": "Cargo.toml",
+      "contentHash": "959c664b10c2916b57b30163ad5ed800f8e4448d7d938d1491f739d3e93ddfbc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "apps/cli-rust/Cargo.toml": {
+      "filePath": "apps/cli-rust/Cargo.toml",
+      "contentHash": "91535c0b541be3423d6cbc2c77d2b4a770c8baa1b14abff75fb4c1599bd161a4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 22,
+      "hasStructuralAnalysis": false
+    },
+    "apps/cli-rust/README.md": {
+      "filePath": "apps/cli-rust/README.md",
+      "contentHash": "c3bce8b4f5c0d47c3831fc33430c38169c4d858f33c4d24f5cc88e4c4bbaa2f4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 75,
+      "hasStructuralAnalysis": false
+    },
+    "apps/cli-rust/src/chat.rs": {
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "contentHash": "e1e9365f608d757f7366af500271706d66fa173990e8663282b6472c5da7c6d6",
+      "functions": [
+        {
+          "name": "normalize",
+          "owner": "",
+          "params": [
+            "value"
+          ],
+          "returnType": "String",
+          "exported": false,
+          "lineCount": 27
+        },
+        {
+          "name": "contains",
+          "owner": "",
+          "params": [
+            "query",
+            "phrases"
+          ],
+          "returnType": "bool",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "unsupported",
+          "owner": "",
+          "params": [
+            "query"
+          ],
+          "returnType": "bool",
+          "exported": false,
+          "lineCount": 32
+        },
+        {
+          "name": "retrieve",
+          "owner": "",
+          "params": [
+            "root",
+            "question"
+          ],
+          "returnType": "Vec<Hit>",
+          "exported": true,
+          "lineCount": 54
+        },
+        {
+          "name": "welcome",
+          "owner": "",
+          "params": [],
+          "exported": false,
+          "lineCount": 11
+        },
+        {
+          "name": "print_answer",
+          "owner": "",
+          "params": [
+            "turn"
+          ],
+          "exported": true,
+          "lineCount": 22
+        },
+        {
+          "name": "interactive_shell",
+          "owner": "",
+          "params": [],
+          "returnType": "AppResult<()>",
+          "exported": true,
+          "lineCount": 133
+        }
+      ],
+      "classes": [
+        {
+          "name": "Passage",
+          "methods": [],
+          "properties": [
+            "id",
+            "path",
+            "anchor",
+            "phrases",
+            "excerpt",
+            "text"
+          ],
+          "exported": false,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "",
+          "specifiers": [
+            "*"
+          ]
+        }
+      ],
+      "exports": [
+        "retrieve",
+        "print_answer",
+        "interactive_shell"
+      ],
+      "totalLines": 367,
+      "hasStructuralAnalysis": true
+    },
+    "apps/cli-rust/src/main.rs": {
+      "filePath": "apps/cli-rust/src/main.rs",
+      "contentHash": "aaa81781e4178770612b4dcc3ed1b9e41cf10efc86ef02895966aaa880e2534d",
+      "functions": [
+        {
+          "name": "main",
+          "owner": "",
+          "params": [],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 27
+        },
+        {
+          "name": "print_help",
+          "owner": "",
+          "params": [],
+          "exported": false,
+          "lineCount": 12
+        },
+        {
+          "name": "ansi_enabled",
+          "owner": "",
+          "params": [],
+          "returnType": "bool",
+          "exported": false,
+          "lineCount": 11
+        },
+        {
+          "name": "paint",
+          "owner": "",
+          "params": [
+            "code",
+            "text"
+          ],
+          "returnType": "String",
+          "exported": false,
+          "lineCount": 7
+        },
+        {
+          "name": "section",
+          "owner": "",
+          "params": [
+            "title",
+            "code"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "maybe_play_avatar_gif",
+          "owner": "",
+          "params": [],
+          "exported": false,
+          "lineCount": 12
+        },
+        {
+          "name": "play_avatar_gif",
+          "owner": "",
+          "params": [
+            "path"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "play_avatar_bytes",
+          "owner": "",
+          "params": [
+            "bytes"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "play_avatar_reader",
+          "owner": "",
+          "params": [
+            "reader"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 53
+        },
+        {
+          "name": "composite",
+          "owner": "",
+          "params": [
+            "pixels",
+            "columns",
+            "width",
+            "height",
+            "frame",
+            "clear"
+          ],
+          "exported": false,
+          "lineCount": 23
+        },
+        {
+          "name": "avatar_pixel",
+          "owner": "",
+          "params": [
+            "buffer",
+            "width",
+            "height",
+            "x",
+            "y"
+          ],
+          "returnType": "Option<(u8, u8, u8)>",
+          "exported": false,
+          "lineCount": 20
+        },
+        {
+          "name": "run_mcp_server",
+          "owner": "",
+          "params": [],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 60
+        },
+        {
+          "name": "mcp_tools_json",
+          "owner": "",
+          "params": [],
+          "returnType": "String",
+          "exported": false,
+          "lineCount": 64
+        },
+        {
+          "name": "json_string_field",
+          "owner": "",
+          "params": [
+            "input",
+            "key"
+          ],
+          "returnType": "Option<String>",
+          "exported": false,
+          "lineCount": 28
+        },
+        {
+          "name": "json_value_field",
+          "owner": "",
+          "params": [
+            "input",
+            "key"
+          ],
+          "returnType": "Option<String>",
+          "exported": false,
+          "lineCount": 10
+        },
+        {
+          "name": "run_demo",
+          "owner": "",
+          "params": [
+            "args"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "run_turn",
+          "owner": "",
+          "params": [
+            "options"
+          ],
+          "returnType": "AppResult<Turn>",
+          "exported": false,
+          "lineCount": 101
+        },
+        {
+          "name": "print_trace",
+          "owner": "",
+          "params": [
+            "turn"
+          ],
+          "exported": false,
+          "lineCount": 74
+        },
+        {
+          "name": "parse_options",
+          "owner": "",
+          "params": [
+            "args"
+          ],
+          "returnType": "AppResult<Options>",
+          "exported": false,
+          "lineCount": 35
+        },
+        {
+          "name": "find_root",
+          "owner": "",
+          "params": [],
+          "returnType": "AppResult<PathBuf>",
+          "exported": false,
+          "lineCount": 11
+        },
+        {
+          "name": "default_state_dir",
+          "owner": "",
+          "params": [
+            "root"
+          ],
+          "returnType": "AppResult<PathBuf>",
+          "exported": false,
+          "lineCount": 21
+        },
+        {
+          "name": "call",
+          "owner": "McpServer",
+          "params": [
+            "name",
+            "options",
+            "hits"
+          ],
+          "returnType": "AppResult<ToolResult>",
+          "exported": false,
+          "lineCount": 44
+        },
+        {
+          "name": "replay_backend",
+          "owner": "",
+          "params": [
+            "root"
+          ],
+          "returnType": "bool",
+          "exported": false,
+          "lineCount": 31
+        },
+        {
+          "name": "atomic_write",
+          "owner": "",
+          "params": [
+            "dir",
+            "name",
+            "text"
+          ],
+          "returnType": "io::Result<()>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "recover_turn",
+          "owner": "",
+          "params": [
+            "dir"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 34
+        },
+        {
+          "name": "persist_artifacts",
+          "owner": "",
+          "params": [
+            "state_dir",
+            "run_id",
+            "context_version",
+            "options",
+            "hits",
+            "results"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 61
+        },
+        {
+          "name": "append_line",
+          "owner": "",
+          "params": [
+            "path",
+            "line"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "hits_json",
+          "owner": "",
+          "params": [
+            "hits"
+          ],
+          "returnType": "String",
+          "exported": false,
+          "lineCount": 15
+        },
+        {
+          "name": "json_escape",
+          "owner": "",
+          "params": [
+            "value"
+          ],
+          "returnType": "String",
+          "exported": false,
+          "lineCount": 12
+        }
+      ],
+      "classes": [
+        {
+          "name": "Options",
+          "methods": [],
+          "properties": [
+            "question",
+            "paper_side",
+            "state_dir"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "Hit",
+          "methods": [],
+          "properties": [
+            "id",
+            "path",
+            "score",
+            "snippet",
+            "excerpt"
+          ],
+          "exported": false,
+          "lineCount": 7
+        },
+        {
+          "name": "ToolResult",
+          "methods": [],
+          "properties": [
+            "name",
+            "summary",
+            "payload"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "Turn",
+          "methods": [],
+          "properties": [
+            "options",
+            "hits",
+            "results",
+            "state_dir",
+            "run_id",
+            "context_version"
+          ],
+          "exported": false,
+          "lineCount": 8
+        },
+        {
+          "name": "McpServer",
+          "methods": [
+            "call"
+          ],
+          "properties": [
+            "root"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "Pipe",
+          "methods": [
+            "pipe"
+          ],
+          "properties": [],
+          "exported": false,
+          "lineCount": 5
+        }
+      ],
+      "imports": [
+        {
+          "source": "std",
+          "specifiers": [
+            "env"
+          ]
+        },
+        {
+          "source": "std::error",
+          "specifiers": [
+            "Error"
+          ]
+        },
+        {
+          "source": "std::fs",
+          "specifiers": [
+            "self",
+            "OpenOptions"
+          ]
+        },
+        {
+          "source": "std::io",
+          "specifiers": [
+            "self",
+            "BufRead",
+            "Cursor",
+            "IsTerminal",
+            "Read",
+            "Write"
+          ]
+        },
+        {
+          "source": "std::path",
+          "specifiers": [
+            "Path",
+            "PathBuf"
+          ]
+        },
+        {
+          "source": "std::process",
+          "specifiers": [
+            "Command"
+          ]
+        },
+        {
+          "source": "std",
+          "specifiers": [
+            "thread"
+          ]
+        },
+        {
+          "source": "std::time",
+          "specifiers": [
+            "Duration",
+            "SystemTime",
+            "UNIX_EPOCH"
+          ]
+        },
+        {
+          "source": "gif",
+          "specifiers": [
+            "ColorOutput",
+            "DecodeOptions"
+          ]
+        },
+        {
+          "source": "chat",
+          "specifiers": [
+            "interactive_shell",
+            "retrieve"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 946,
+      "hasStructuralAnalysis": true
+    },
+    "apps/cli-rust/src/market.rs": {
+      "filePath": "apps/cli-rust/src/market.rs",
+      "contentHash": "a7e65984df0b5245d33e482e47ae8fe241225b07a138d25e07e046e68a23c588",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": true
+    },
+    "docs/CS311-AI-ENGINEERING-DEMO.md": {
+      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "contentHash": "7408fc0f66b24c67cb4e89ed02a35e8b54171d87b273c0d697c9a2674386fdd2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 48,
+      "hasStructuralAnalysis": false
+    },
+    "docs/RELEASING-MARKET-OS.md": {
+      "filePath": "docs/RELEASING-MARKET-OS.md",
+      "contentHash": "73e43f3671ab36974f44123714d4dfffb14d428fecb8b4ea57174bd286da3184",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "scripts/smoke_market_cli.py": {
+      "filePath": "scripts/smoke_market_cli.py",
+      "contentHash": "da05532ed112cd35bb57eb4b5ca1feb201959a71ff652f037d65300f7aa8b5ec",
+      "functions": [
+        {
+          "name": "main",
+          "params": [
+            "binary"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 55
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "subprocess",
+          "specifiers": [
+            "subprocess"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "tempfile",
+          "specifiers": [
+            "tempfile"
+          ]
+        }
+      ],
+      "exports": [
+        "main"
+      ],
+      "totalLines": 70,
       "hasStructuralAnalysis": true
     }
   }

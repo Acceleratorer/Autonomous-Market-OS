@@ -16,13 +16,12 @@ With `winget`, start the installer using
 workload, finish installation, and open a new terminal.
 
 ```powershell
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo --paper-trade long
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- tools
+cargo run --locked --bin market -- demo
+cargo run --locked --bin market -- demo --paper-trade long
+cargo run --locked --bin market -- tools
 ```
 
-The command looks for the repository root, reads local evidence, calls the
-Python BTC replay when Python is available, and writes inspectable artifacts to
+With MARKET_OS_ROOT set to a trusted checkout, the command reads local evidence, runs Python BTC replay with an eight-second timeout and writes artifacts to
 `.market_os/ai-demo/`:
 
 - `mcp-trace.jsonl`: typed tool trace;
@@ -47,45 +46,29 @@ pushed):
     market
 
 The final command is always `market`. The package name is `market-os`, so the
-crates.io install will be:
+crates.io install is:
 
     cargo install market-os
     market
 
-The prompt accepts natural-language questions. Use /paper long or /paper
-short for a local paper event, /tools to inspect MCP tools, and /quit to exit.
-When run from a checkout it uses the repository evidence. A crates.io install
-uses bundled fallback evidence and stores state under the user data directory;
-set `MARKET_OS_ROOT` to a checkout when you want the full evidence set.
+Ask “Phiên trước lời hay lỗ?” or “Rủi ro khi dùng đòn bẩy là gì?”.
+Open `/sources` for the evidence behind the last answer and `/trace` for
+the technical breakdown. Only `/paper long` and `/paper short` create local
+chart events in chat. Ask “Lệnh gần nhất là gì?” to recall the last example
+in this session. Use `/status`, `/tools`, `/help`, `/clear` and `/quit` as needed.
 
-The demo crate includes the FemmeSoule avatar GIF, so a normal `market` install
-plays it automatically at startup. To override it with another local GIF:
+The offline Jev profile uses templates and phrase matching over four B2/B5
+summaries. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
+the CLI uses bundled excerpts and saves questions and traces to
+`%LOCALAPPDATA%/market-os/ai-demo` on Windows, or in the user state
+directory under XDG_STATE_HOME or ~/.local/state on Unix.
 
-```powershell
-$env:MARKET_OS_AVATAR_GIF = "E:\SteamLibrary\steamapps\common\PUKEY_GODDESS_SHOT_TRICK\DigitalArtbook\GIF\FemmeSoule_Standby_B02.gif"
-$env:MARKET_OS_COLOR = "1"
-market
-```
+The temporary FemmeSoule demo GIF plays once in ANSI truecolor terminals.
+Set `MARKET_OS_NO_AVATAR=1` to skip it or `MARKET_OS_AVATAR_GIF` to a local
+GIF path. Piped output is plain by default. Use `MARKET_OS_COLOR=0` or
+`NO_COLOR=1` to disable color and `MARKET_OS_COLOR=1` to force it.
 
-The CLI downsamples the GIF into ANSI truecolor frames and clears it after the
-short intro. Set `MARKET_OS_NO_AVATAR=1` to skip the animation. The bundled
-asset is part of this temporary demo release; future mascot work can replace
-it with an original project-owned asset.
+For detailed output use `market demo`. The MCP server speaks newline-delimited
+JSON-RPC. Try this in PowerShell after installation.
 
-### Terminal presentation
-
-The interactive prompt uses a small ANSI spinner, semantic colors and section
-headers for LLM, RAG, Agent, MCP and Context. It automatically falls back to
-plain text when output is piped. Set `NO_COLOR=1` or `MARKET_OS_COLOR=0` to
-disable color explicitly; set `MARKET_OS_COLOR=1` to force it in a compatible
-terminal. GIF files are better suited to the README or a presentation capture;
-the terminal UI uses ANSI frames so it stays portable across PowerShell, CMD
-and CI logs.
-
-MCP stdio smoke command:
-
-    @('{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}') |
-      .\apps\cli-rust\target\debug\market-os-agent.exe mcp
-
-The server returns tool definitions from tools/list and structured JSON from
-tools/call. This is the seam for a future Jev client or web app.
+    '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | market mcp

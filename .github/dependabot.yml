@@ -1,23 +1,24 @@
 version: 2
 updates:
+  # Maintainers open version updates manually. Keep security updates separate.
   # GitHub's npm ecosystem key also manages pnpm manifests and lockfiles.
   - package-ecosystem: npm
     directory: /apps/web/next-operator
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
   - package-ecosystem: npm
     directory: /apps/desktop/electron
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
   - package-ecosystem: pip
     directory: /
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
