@@ -152,19 +152,19 @@
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 75,
+      "sizeLines": 74,
       "fileCategory": "docs"
     },
     {
       "path": "apps/cli-rust/src/chat.rs",
       "language": "rust",
-      "sizeLines": 343,
+      "sizeLines": 366,
       "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/main.rs",
       "language": "rust",
-      "sizeLines": 822,
+      "sizeLines": 945,
       "fileCategory": "code"
     },
     {
@@ -1046,7 +1046,7 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 48,
+      "sizeLines": 47,
       "fileCategory": "docs"
     },
     {
@@ -1592,7 +1592,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3536,
+      "sizeLines": 3540,
       "fileCategory": "docs"
     },
     {
@@ -5204,7 +5204,7 @@
     {
       "path": "scripts/smoke_market_cli.py",
       "language": "python",
-      "sizeLines": 51,
+      "sizeLines": 69,
       "fileCategory": "code"
     },
     {
@@ -6759,6 +6759,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "d9f92978a0bd3d2e5c5dbd11e1679301855a0b0454472b3dd1bd72033a061816",
+  "contentDigest": "ad9a98d571ff5b85212d3df5cc7f0a578313b47329d160d58303ddf80994fc67",
   "filesScanned": 740
 }

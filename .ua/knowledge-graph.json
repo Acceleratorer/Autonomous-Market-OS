@@ -42177,18 +42177,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
-      "type": "document",
-      "name": "CS311-AI-ENGINEERING-DEMO.md",
-      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "summary": "Rehearses the Vietnamese assistant and distinguishes offline templates, tool use, evidence and session memory from live inference.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "document:docs/NEXT-WORK-HANDOFF.md",
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
@@ -42206,18 +42194,6 @@
       "name": "RELEASING-MARKET-OS.md",
       "filePath": "docs/RELEASING-MARKET-OS.md",
       "summary": "Documents version updates, manual registry validation, packaged smoke checks and the optional publication step.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronicles evidence, implementation boundaries, validation, and the CS311 offline CLI rehearsal.",
       "tags": [
         "documentation",
         "cs311"
@@ -42244,18 +42220,6 @@
       "summary": "Declares market-os, its market and market-os-agent binaries and the GIF decoder.",
       "tags": [
         "configuration",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:apps/cli-rust/README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "apps/cli-rust/README.md",
-      "summary": "Explains the Rust binaries, the offline Vietnamese prompt, GIF controls, session records and stdio tools.",
-      "tags": [
-        "documentation",
         "cs311"
       ],
       "complexity": "simple"
@@ -42353,11 +42317,71 @@
       "complexity": "moderate"
     },
     {
+      "id": "file:apps/cli-rust/src/market.rs",
+      "type": "file",
+      "name": "market.rs",
+      "filePath": "apps/cli-rust/src/market.rs",
+      "summary": "Includes the common Rust entry point under the interactive market binary name.",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/smoke_market_cli.py",
+      "type": "file",
+      "name": "smoke_market_cli.py",
+      "filePath": "scripts/smoke_market_cli.py",
+      "summary": "Runs an installed market executable in a temporary directory and verifies Vietnamese output, MCP, paper state, GIF playback and opt-out.",
+      "tags": [
+        "tests-verification",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+      "type": "document",
+      "name": "CS311-AI-ENGINEERING-DEMO.md",
+      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "summary": "Rehearses the Vietnamese assistant and distinguishes offline templates, tool use, evidence and session memory from live inference.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronicles evidence, implementation boundaries, validation, and the CS311 offline CLI rehearsal.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/cli-rust/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/cli-rust/README.md",
+      "summary": "Explains the Rust binaries, the offline Vietnamese prompt, GIF controls, session records and stdio tools.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "file:apps/cli-rust/src/main.rs",
       "type": "file",
       "name": "main.rs",
       "filePath": "apps/cli-rust/src/main.rs",
-      "summary": "Implements the Rust CLI, terminal GIF compositing, deterministic tool selection, MCP stdio, Python replay and paper context storage.",
+      "summary": "Implements the Rust CLI, terminal GIF compositing, deterministic tool selection, MCP stdio, trusted Python replay and recoverable paper context storage.",
       "tags": [
         "operator-apps",
         "cs311"
@@ -42386,8 +42410,8 @@
       "name": "composite",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        189,
-        211
+        190,
+        212
       ],
       "summary": "Apply an offset GIF patch to the sampled terminal canvas.",
       "tags": [
@@ -42402,8 +42426,8 @@
       "name": "run_mcp_server",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        234,
-        293
+        235,
+        294
       ],
       "summary": "Serve newline-delimited tool discovery and calls over stdio.",
       "tags": [
@@ -42418,8 +42442,8 @@
       "name": "run_turn",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        416,
-        470
+        417,
+        517
       ],
       "summary": "Select relevant Rust tools and persist one context revision.",
       "tags": [
@@ -42434,8 +42458,8 @@
       "name": "print_trace",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        472,
-        545
+        519,
+        592
       ],
       "summary": "Inspect the stored results of one turn without issuing new tool calls.",
       "tags": [
@@ -42450,8 +42474,8 @@
       "name": "call",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        617,
-        660
+        669,
+        712
       ],
       "summary": "Dispatch a named research or paper tool and return its structured payload.",
       "tags": [
@@ -42466,10 +42490,42 @@
       "name": "replay_backend",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        663,
-        675
+        715,
+        745
       ],
       "summary": "Run the local Python BTC replay fixture when available.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:atomic_write",
+      "type": "function",
+      "name": "atomic_write",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        754,
+        758
+      ],
+      "summary": "Publish staged session data with a rename.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:recover_turn",
+      "type": "function",
+      "name": "recover_turn",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        760,
+        793
+      ],
+      "summary": "Use the pending turn journal to undo incomplete appends under the session lock.",
       "tags": [
         "cli",
         "offline"
@@ -42482,37 +42538,13 @@
       "name": "persist_artifacts",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        677,
-        736
+        795,
+        855
       ],
       "summary": "Write context, memory, catalog, trace and optional paper chart events.",
       "tags": [
         "cli",
         "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "file:apps/cli-rust/src/market.rs",
-      "type": "file",
-      "name": "market.rs",
-      "filePath": "apps/cli-rust/src/market.rs",
-      "summary": "Includes the common Rust entry point under the interactive market binary name.",
-      "tags": [
-        "operator-apps",
-        "cs311"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "file:scripts/smoke_market_cli.py",
-      "type": "file",
-      "name": "smoke_market_cli.py",
-      "filePath": "scripts/smoke_market_cli.py",
-      "summary": "Runs an installed market executable in a temporary directory and verifies Vietnamese output, MCP, paper state, GIF playback and opt-out.",
-      "tags": [
-        "tests-verification",
-        "cs311"
       ],
       "complexity": "moderate"
     }
@@ -66711,75 +66743,11 @@
       "weight": 1
     },
     {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:main",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:composite",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:run_mcp_server",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:run_turn",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:print_trace",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:call",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:replay_backend",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:persist_artifacts",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
       "source": "file:scripts/smoke_market_cli.py",
       "target": "file:apps/cli-rust/src/market.rs",
       "type": "tests",
       "direction": "forward",
       "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "file:apps/cli-rust/src/chat.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7,
-      "recoveredFromImportMap": true
     },
     {
       "source": "file:apps/cli/__init__.py",
@@ -70524,6 +70492,84 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_mcp_server",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_turn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:print_trace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:replay_backend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:atomic_write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:recover_turn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:persist_artifacts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/chat.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
     }
   ],
   "version": "1.0.0",
@@ -70558,8 +70604,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-16T18:22:40.158Z",
-    "gitCommitHash": "4918835d6582b730f71414885ca8e1102b34c1de"
+    "analyzedAt": "2026-12-17T04:26:30.240Z",
+    "gitCommitHash": "b0d7f809bc353b67546acccbd1310739452aaba8"
   },
   "layers": [
     {

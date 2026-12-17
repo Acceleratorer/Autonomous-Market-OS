@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "4918835d6582b730f71414885ca8e1102b34c1de",
-  "generatedAt": "2026-12-16T18:22:40.878Z",
+  "gitCommitHash": "b0d7f809bc353b67546acccbd1310739452aaba8",
+  "generatedAt": "2026-12-17T04:26:31.104Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "69ab54c6dbeb04da1b2f2acf72bcf65bd7646da0d4d9c5dcb0c74c415990a84a",
+      "contentHash": "f2bb12d735427f3eb75307c172b1672a7c67fee891a55efda8770230736b3e24",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3537,
+      "totalLines": 3541,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44254,17 +44254,17 @@
     },
     "apps/cli-rust/README.md": {
       "filePath": "apps/cli-rust/README.md",
-      "contentHash": "60f42c731abf8bb2f834deddd0894022d518d00f3f9ec04606215934c1704b5b",
+      "contentHash": "c3bce8b4f5c0d47c3831fc33430c38169c4d858f33c4d24f5cc88e4c4bbaa2f4",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 76,
+      "totalLines": 75,
       "hasStructuralAnalysis": false
     },
     "apps/cli-rust/src/chat.rs": {
       "filePath": "apps/cli-rust/src/chat.rs",
-      "contentHash": "19a4209686c112664196df0d0ef0209ccb61f5c8782769ead1d6310470f1862f",
+      "contentHash": "e1e9365f608d757f7366af500271706d66fa173990e8663282b6472c5da7c6d6",
       "functions": [
         {
           "name": "normalize",
@@ -44295,7 +44295,7 @@
           ],
           "returnType": "bool",
           "exported": false,
-          "lineCount": 24
+          "lineCount": 32
         },
         {
           "name": "retrieve",
@@ -44306,7 +44306,7 @@
           ],
           "returnType": "Vec<Hit>",
           "exported": true,
-          "lineCount": 49
+          "lineCount": 54
         },
         {
           "name": "welcome",
@@ -44330,7 +44330,7 @@
           "params": [],
           "returnType": "AppResult<()>",
           "exported": true,
-          "lineCount": 125
+          "lineCount": 133
         }
       ],
       "classes": [
@@ -44362,12 +44362,12 @@
         "print_answer",
         "interactive_shell"
       ],
-      "totalLines": 344,
+      "totalLines": 367,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/main.rs": {
       "filePath": "apps/cli-rust/src/main.rs",
-      "contentHash": "ea0c15cb69ba04864af0e8c542d1f1c0b6bddbd575554f4b0c73e4bbcdf72821",
+      "contentHash": "aaa81781e4178770612b4dcc3ed1b9e41cf10efc86ef02895966aaa880e2534d",
       "functions": [
         {
           "name": "main",
@@ -44448,7 +44448,7 @@
           ],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 52
+          "lineCount": 53
         },
         {
           "name": "composite",
@@ -44534,7 +44534,7 @@
           ],
           "returnType": "AppResult<Turn>",
           "exported": false,
-          "lineCount": 55
+          "lineCount": 101
         },
         {
           "name": "print_trace",
@@ -44561,7 +44561,7 @@
           "params": [],
           "returnType": "AppResult<PathBuf>",
           "exported": false,
-          "lineCount": 17
+          "lineCount": 11
         },
         {
           "name": "default_state_dir",
@@ -44569,9 +44569,9 @@
           "params": [
             "root"
           ],
-          "returnType": "PathBuf",
+          "returnType": "AppResult<PathBuf>",
           "exported": false,
-          "lineCount": 10
+          "lineCount": 21
         },
         {
           "name": "call",
@@ -44593,7 +44593,29 @@
           ],
           "returnType": "bool",
           "exported": false,
-          "lineCount": 13
+          "lineCount": 31
+        },
+        {
+          "name": "atomic_write",
+          "owner": "",
+          "params": [
+            "dir",
+            "name",
+            "text"
+          ],
+          "returnType": "io::Result<()>",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "recover_turn",
+          "owner": "",
+          "params": [
+            "dir"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 34
         },
         {
           "name": "persist_artifacts",
@@ -44608,7 +44630,7 @@
           ],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 60
+          "lineCount": 61
         },
         {
           "name": "append_line",
@@ -44639,7 +44661,7 @@
           ],
           "returnType": "String",
           "exported": false,
-          "lineCount": 8
+          "lineCount": 12
         }
       ],
       "classes": [
@@ -44787,7 +44809,7 @@
         }
       ],
       "exports": [],
-      "totalLines": 823,
+      "totalLines": 946,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/market.rs": {
@@ -44802,12 +44824,12 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "82a2152f562426015d038c86d63d44bd7edb44f807bb245c0bbdd8147f304256",
+      "contentHash": "7408fc0f66b24c67cb4e89ed02a35e8b54171d87b273c0d697c9a2674386fdd2",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 49,
+      "totalLines": 48,
       "hasStructuralAnalysis": false
     },
     "docs/RELEASING-MARKET-OS.md": {
@@ -44822,7 +44844,7 @@
     },
     "scripts/smoke_market_cli.py": {
       "filePath": "scripts/smoke_market_cli.py",
-      "contentHash": "d256e37602b505df718045b78fe4aee0745555d9cc7a150b49d069a3f7fd16cb",
+      "contentHash": "da05532ed112cd35bb57eb4b5ca1feb201959a71ff652f037d65300f7aa8b5ec",
       "functions": [
         {
           "name": "main",
@@ -44831,7 +44853,7 @@
           ],
           "returnType": "None",
           "exported": true,
-          "lineCount": 37
+          "lineCount": 55
         }
       ],
       "classes": [],
@@ -44876,7 +44898,7 @@
       "exports": [
         "main"
       ],
-      "totalLines": 52,
+      "totalLines": 70,
       "hasStructuralAnalysis": true
     }
   }
