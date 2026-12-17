@@ -7,7 +7,7 @@ Flow: B2 explanation, /sources, /trace, /paper long, session recall.
   Market OS · Femme · BTC · Chỉ mô phỏng
   Phiên trước lời hay lỗ?    /help    /sources    /quit
 
-market> 
+market>
   ◆ Femme  Ngoại tuyến
   Hai mô hình đều đoán BTC không tăng ở mọi mẫu kiểm tra.
   Chúng đúng 53,49% vì đó là tỷ lệ mẫu không tăng trong tập này.
@@ -16,13 +16,13 @@ market>
 
 market>   B2 · bundled://docs/B2-BTC-FEATURES-BASELINES-REPORT.md
   Both therefore predict non-positive for every row.
-market> 
+market>
 MARKET OS / AI ENGINEERING DEMO
   run agent-demo-1797523657454127500
   question 53,49% có ý nghĩa gì?
 
 LLM
-  offline  
+  offline
 
 RAG
   ✓ B2/B5 · từ khóa · 1 evidence hits
@@ -49,11 +49,11 @@ CONTEXT
   catalog %TEMP%/market-cs311-demo\market-os\ai-demo\catalog.jsonl
   memory %TEMP%/market-cs311-demo\market-os\ai-demo\memory.jsonl
   snapshot %TEMP%/market-cs311-demo\market-os\ai-demo\context.json
-market> 
+market>
   ◆ Femme  Ngoại tuyến
   Đã ghi ví dụ long BTC vào nhật ký trên máy.
   Bạn đang mô phỏng kỳ vọng giá tăng. Không có lệnh thật nào được gửi.
   Thử hỏi “Rủi ro khi dùng đòn bẩy là gì?”
 
 market>   Ví dụ gần nhất trong phiên này là long BTC. Đây chỉ là dấu mốc mô phỏng.
-market> 
+market>
