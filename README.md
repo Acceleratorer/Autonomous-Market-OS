@@ -207,10 +207,11 @@ requires the C++ Build Tools described below.
     market --version
     market
 
-The following walkthrough requires 0.1.2 or later. To preview this checkout
-before publication, run `cargo run --locked --bin market`. The bundled
-FemmeSoule GIF plays once in a compatible color terminal. Set
-`MARKET_OS_NO_AVATAR=1` to skip it.
+For the 0.1.3 preview, run `cargo run --locked --bin market` from this
+checkout or install it with `cargo install --path apps/cli-rust --locked --force`.
+The bundled FemmeSoule GIF plays once and stays beside the title in a
+compatible color terminal. Set `MARKET_OS_NO_MOTION=1` for a still portrait
+or `MARKET_OS_NO_AVATAR=1` to hide it.
 
     Phiên trước lời hay lỗ?
     53,49% có ý nghĩa gì?
@@ -220,10 +221,12 @@ FemmeSoule GIF plays once in a compatible color terminal. Set
     /trace
     /quit
 
-[CS311 demo and limits](docs/CS311-AI-ENGINEERING-DEMO.md) covers the
-offline Jev profile, cited B2/B5 summaries, MCP and local context files.
-The assistant uses templates and historical paper evidence. It makes no
-model request and sends no orders.
+The default chat uses offline phrase matching. Follow the
+[CS311 setup guide](docs/CS311-AI-ENGINEERING-DEMO.md) to enable local
+MiniRAG with `/rag on`. With `TYPESAFE_API_KEY` set, `/ai on` also sends
+new questions to hosted Jev for topic selection. Use synthetic questions
+only. API usage may incur charges. Rust displays prepared answers grounded
+in four B2/B5 summaries. No mode submits orders.
 
 ### Publish `market-os` to crates.io (maintainer)
 

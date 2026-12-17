@@ -4,7 +4,7 @@
 
 Use Windows Terminal with Rust and MSVC C++ Build Tools. Run
 `cargo run --locked --bin market` in this checkout or install the candidate
-with `cargo install --path apps/cli-rust --locked --force`. Once 0.1.2 is
+with `cargo install --path apps/cli-rust --locked --force`. Once 0.1.3 is
 published, `cargo install market-os --locked --force` installs it from crates.io.
 Check `market --version` before presenting. The startup GIF is optional.
 Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
@@ -21,12 +21,53 @@ Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
 | Giá BTC hôm nay? | The assistant has no current quotes. |
 | /quit | End the session. |
 
+## Real Jev and MiniRAG rehearsal
+
+The optional runtime is separate from the Rust package. From a trusted
+checkout with Python 3.12 and Git installed, reproduce the pinned development
+environment below. If the runtime and tokenizer already exist, set `$venv`
+and skip to `market setup`. The initial install and tokenizer download
+require a network.
+
+    $venv = ".market_os/runtimes/minirag-btc-py312"
+    py -3.12 -m venv $venv
+    & "$venv/Scripts/python.exe" -m pip install --no-deps -r docs/evidence/btc-minirag-runtime-freeze-2026-11-19.txt
+    $env:TIKTOKEN_CACHE_DIR = "$((Resolve-Path $venv).Path)/tiktoken-cache"
+    & "$venv/Scripts/python.exe" -c "import tiktoken; tiktoken.encoding_for_model('gpt-4o')"
+    market setup (Resolve-Path "$venv/Scripts/python.exe").Path
+    market
+
+1. Try /rag on and ask “Phiên trước mất bao nhiêu phí?”. MiniRAG builds a
+   temporary index and reuses it for the session. A cold start took about
+   27 seconds on the demo machine. Run this first question before presenting,
+   check for the B5 session citation, then use /clear and keep the same
+   shell open. Switching from /rag on to /ai on reuses the index.
+2. With TYPESAFE_API_KEY set in the calling environment, use /ai on.
+   Only the new question and fixed routing instructions go to TypeSafe.
+   Use synthetic questions only. Usage can be billed. Local commands,
+   evidence, session history and chart events stay on the machine.
+3. Ask “Nếu cứ đoán một phía thì làm sao biết máy có giỏi không?” and
+   inspect /trace. The rehearsal returned jev-1.14.0, BASELINE and B2.
+   A different live model or question can give a different routing decision.
+4. Use /sources to inspect the passage. Use /ai off to end hosted routing.
+   A new session defaults to local keyword search.
+
+The CLI uses [Jev Choice](https://docs.typesafe.ai/primitives/choice.md)
+for read-only help topics. An OTHER decision or confidence below 0.45
+leads to abstention. This demo threshold has not been calibrated. MiniRAG
+uses the upstream mini query mode with local hashed token vectors and a
+four-topic graph. Answers use prepared Vietnamese text for returned source
+IDs. If Jev times out, the CLI uses local phrases to choose topics for
+MiniRAG. If MiniRAG fails, the CLI falls back to phrase matches. Check
+`/trace` to see which path ran. These calls never assess BTC
+packets or trigger a paper event. The separate BTC assessment gates remain.
+
 ## What the demo establishes
 
 | Concept | Implementation and limits |
 | --- | --- |
-| LLM | Jev is an offline profile. This CLI uses prepared answers and makes no inference request. |
-| RAG | Vietnamese phrase ranking over four curated summaries, with repository or bundled excerpts. No vector index or generative synthesis. |
+| LLM | Optional hosted Jev selects the question topic. Rust presents the answer. |
+| RAG | Optional MiniRAG over four B2/B5 summaries. The offline fallback ranks Vietnamese phrases. |
 | Agent | A deterministic router selects local tools from retrieved topics and explicit paper commands. |
 | Memory | In-process recall of the last turn and side. Questions are logged to memory.jsonl. Restarting clears recall. |
 | MCP | The chat uses the same Rust handlers as the standalone stdio server. The trace shows in-process calls. |

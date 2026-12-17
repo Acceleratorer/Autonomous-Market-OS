@@ -1,6 +1,7 @@
 use super::*;
 
 struct Passage {
+    topic: &'static str,
     id: &'static str,
     path: &'static str,
     anchor: &'static str,
@@ -13,14 +14,16 @@ struct Passage {
 const PASSAGES: &[Passage] = &[
     Passage {
         id: "B2",
+        topic: "BASELINE",
         path: "docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
         anchor: "The reported 53.49%",
         excerpt: "Both therefore predict non-positive for every row.",
-        phrases: &["baseline","du doan","du bao","do chinh xac","accuracy","mo hinh","53 49","loi the","ty le dung","du doan dung","dung bao nhieu","ti le dung"],
+        phrases: &["baseline","du doan","du bao","doan mot phia","doan cung mot phia","luon doan","doan dung","always predict","do chinh xac","accuracy","mo hinh","53 49","loi the","ty le dung","du doan dung","dung bao nhieu","ti le dung"],
         text: "Hai mô hình đều đoán BTC không tăng ở mọi mẫu kiểm tra.\n  Chúng đúng 53,49% vì đó là tỷ lệ mẫu không tăng trong tập này.\n  Kết quả đó chưa cho thấy mô hình phân biệt được lúc tăng và lúc giảm.",
     },
     Passage {
         id: "B5 · Ký quỹ",
+        topic: "MARGIN",
         path: "docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
         anchor: "Leverage: an explicit",
         excerpt: "Leverage: an explicit integer cap, at most 5x for the B5 baseline.",
@@ -29,6 +32,7 @@ const PASSAGES: &[Passage] = &[
     },
     Passage {
         id: "B5 · Phiên 09/12/2026",
+        topic: "SESSION",
         path: "docs/evidence/b5-realtime-paper-2026-12-09.json",
         anchor: "final_equity_usdt",
         excerpt: "final_equity_usdt = 998.51, realized_pnl_usdt = -0.71, fees_usdt = 0.78",
@@ -37,6 +41,7 @@ const PASSAGES: &[Passage] = &[
     },
     Passage {
         id: "B5 · Mô phỏng",
+        topic: "POSITION",
         path: "docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
         anchor: "Position mode:",
         excerpt: "Position mode: one-way signed position, positive quantity is long and negative quantity is short.",
@@ -111,6 +116,67 @@ fn unsupported(query: &str) -> bool {
     )
 }
 
+pub(super) fn out_of_scope(q: &str) -> bool {
+    unsupported(&normalize(q))
+}
+
+pub(super) fn documents() -> serde_json::Value {
+    PASSAGES
+        .iter()
+        .map(|p| {
+            (
+                p.topic.to_owned(),
+                serde_json::Value::String(format!("{} {}", p.excerpt, p.text)),
+            )
+        })
+        .collect::<serde_json::Map<_, _>>()
+        .into()
+}
+
+pub(super) fn topic_name(topic: &str) -> Option<&'static str> {
+    PASSAGES.iter().find(|p| p.topic == topic).map(|p| p.topic)
+}
+
+pub(super) fn topic_hit(root: &Path, topic: &str) -> Option<Hit> {
+    PASSAGES
+        .iter()
+        .find(|p| p.topic == topic)
+        .map(|p| passage_hit(root, p, 1))
+}
+
+fn passage_hit(root: &Path, passage: &Passage, score: usize) -> Hit {
+    let excerpt = (!root.as_os_str().is_empty())
+        .then(|| fs::read_to_string(root.join(passage.path)))
+        .and_then(Result::ok)
+        .and_then(|body| {
+            let start = body.find(passage.anchor)?;
+            Some(
+                body[start..]
+                    .lines()
+                    .take(3)
+                    .map(str::trim)
+                    .collect::<Vec<_>>()
+                    .join(" ")
+                    .chars()
+                    .filter(|c| !c.is_control())
+                    .take(400)
+                    .collect::<String>(),
+            )
+        });
+    Hit {
+        topic: passage.topic,
+        id: passage.id.to_string(),
+        path: if excerpt.is_some() {
+            passage.path.to_string()
+        } else {
+            format!("bundled://{}", passage.path)
+        },
+        score,
+        snippet: passage.text.to_string(),
+        excerpt: excerpt.unwrap_or_else(|| passage.excerpt.to_owned()),
+    }
+}
+
 pub(super) fn retrieve(root: &Path, question: &str) -> Vec<Hit> {
     let query = normalize(question);
     if unsupported(&query) {
@@ -128,35 +194,11 @@ pub(super) fn retrieve(root: &Path, question: &str) -> Vec<Hit> {
         if score == 0 && !overview {
             continue;
         }
-        let excerpt = (!root.as_os_str().is_empty())
-            .then(|| fs::read_to_string(root.join(passage.path)))
-            .and_then(Result::ok)
-            .and_then(|body| {
-                let start = body.find(passage.anchor)?;
-                Some(
-                    body[start..]
-                        .lines()
-                        .take(3)
-                        .map(str::trim)
-                        .collect::<Vec<_>>()
-                        .join(" ")
-                        .chars()
-                        .filter(|c| !c.is_control())
-                        .take(400)
-                        .collect::<String>(),
-                )
-            });
-        hits.push(Hit {
-            id: passage.id.to_string(),
-            path: if excerpt.is_some() {
-                passage.path.to_string()
-            } else {
-                format!("bundled://{}", passage.path)
-            },
-            score: if score == 0 { 1 } else { score * 2 },
-            snippet: passage.text.to_string(),
-            excerpt: excerpt.unwrap_or_else(|| passage.excerpt.to_owned()),
-        });
+        hits.push(passage_hit(
+            root,
+            passage,
+            if score == 0 { 1 } else { score * 2 },
+        ));
     }
     if hits.iter().any(|h| h.score > 1) {
         hits.retain(|h| h.score > 1);
@@ -164,18 +206,6 @@ pub(super) fn retrieve(root: &Path, question: &str) -> Vec<Hit> {
     hits.sort_by_key(|h| std::cmp::Reverse(h.score));
     hits.truncate(3);
     hits
-}
-
-fn welcome() {
-    println!(
-        "\n  {}   {}   {}",
-        paint("1;36", "Market OS"),
-        paint("35", "BTC · Ngoại tuyến"),
-        paint("33", "Chỉ mô phỏng")
-    );
-    println!("\n  Bạn muốn xem lại phiên BTC hay tìm hiểu rủi ro?");
-    println!("  Thử hỏi “Phiên trước lời hay lỗ?” hoặc “53,49% có ý nghĩa gì?”");
-    println!("\n  /help  Hướng dẫn     /sources  Nguồn     /quit  Thoát\n");
 }
 
 pub(super) fn print_answer(turn: &Turn) {
@@ -202,12 +232,12 @@ pub(super) fn print_answer(turn: &Turn) {
 }
 
 pub(super) fn interactive_shell() -> AppResult<()> {
-    maybe_play_avatar_gif();
-    welcome();
+    let mut assistant = ai::Assistant::default();
+    ui::welcome(true, assistant.label());
     let mut last: Option<Turn> = None;
     let mut last_side: Option<String> = None;
     loop {
-        print!("{} ", paint("1;36", "market>"));
+        ui::prompt(assistant.live);
         io::stdout().flush()?;
         let mut line = String::new();
         if io::stdin().read_line(&mut line)? == 0 {
@@ -226,7 +256,20 @@ pub(super) fn interactive_shell() -> AppResult<()> {
             "/paper short" => Some("short".to_owned()),
             cmd if cmd.starts_with('/') => {
                 match cmd {
+                    "/ai on" | "/rag on" => {
+                        match assistant.enable(cmd == "/ai on") {
+                            Err(error) => println!("  {error}"),
+                            Ok(()) if assistant.live => println!("  Jev + MiniRAG · Chỉ câu hỏi mới được gửi tới TypeSafe. /ai off để tắt."),
+                            Ok(()) => println!("  MiniRAG · Tìm nguồn trên máy. Không gửi câu hỏi đi."),
+                        }
+                    }
+                    "/ai off" | "/rag off" => {
+                        assistant = ai::Assistant::default();
+                        println!("  Ngoại tuyến · Chỉ dùng nguồn có sẵn.");
+                    }
                     "/help" => {
+                        println!("  /ai on        Gửi câu hỏi tới Jev     /ai off        Ngoại tuyến");
+                        println!("  /rag on       Chỉ dùng MiniRAG cục bộ");
                         println!("  Hỏi bằng tiếng Việt, có dấu hoặc không dấu.");
                         println!("  /paper long   Ghi ví dụ giá tăng     /paper short   Ghi ví dụ giá giảm");
                         println!(
@@ -238,7 +281,7 @@ pub(super) fn interactive_shell() -> AppResult<()> {
                         println!("  /clear        Dọn màn hình           /quit          Thoát");
                     }
                     "/status" => {
-                        println!("  BTC · Chỉ mô phỏng · Jev ngoại tuyến, trả lời theo mẫu");
+                        println!("  BTC · Chỉ mô phỏng · {}",assistant.label());
                         println!(
                             "  Ví dụ gần nhất trong phiên này · {}",
                             last_side.as_deref().unwrap_or("chưa có")
@@ -248,7 +291,7 @@ pub(super) fn interactive_shell() -> AppResult<()> {
                         if ansi_enabled() {
                             print!("\x1b[2J\x1b[H");
                         }
-                        welcome();
+                        ui::welcome(false, assistant.label());
                     }
                     "/tools" => println!("  {}", TOOLS.join("\n  ")),
                     "/sources" | "/trace" => match &last {
@@ -271,7 +314,7 @@ pub(super) fn interactive_shell() -> AppResult<()> {
                 continue;
             }
             _ if matches!(q.as_str(), "chao" | "xin chao" | "hello" | "hi") => {
-                welcome();
+                ui::welcome(false, assistant.label());
                 continue;
             }
             _ if contains(
@@ -319,12 +362,34 @@ pub(super) fn interactive_shell() -> AppResult<()> {
             paper_side,
             state_dir: None,
         };
-        match run_turn(options) {
+        let waiting = assistant.rag && options.paper_side.is_none() && ansi_enabled();
+        if waiting {
+            print!(
+                "  {}  Đang đối chiếu nguồn…",
+                paint("36", assistant.label())
+            );
+            io::stdout().flush()?;
+        }
+        let result = run_turn(options, &mut assistant);
+        if waiting {
+            print!("\r\x1b[2K");
+        }
+        match result {
             Ok(turn) => {
                 if let Some(side) = &turn.options.paper_side {
                     last_side = Some(side.clone());
                 }
-                println!("\n  {}", paint("1;35", "Market"));
+                let label = match (turn.model.as_str(), turn.source) {
+                    ("offline", "MiniRAG · mini") => "MiniRAG cục bộ",
+                    ("offline", _) => "Ngoại tuyến",
+                    (_, "MiniRAG · mini") => "Jev  ·  MiniRAG",
+                    _ => "Jev",
+                };
+                ui::speaker(label);
+                if turn.decision.contains("không khả dụng") || turn.decision.contains("quá dài")
+                {
+                    println!("  {}", turn.decision);
+                }
                 print_answer(&turn);
                 println!();
                 last = Some(turn);
@@ -346,6 +411,10 @@ mod tests {
             ("Phiên trước lời hay lỗ?", "B5 · Phiên"),
             ("53,49% có ý nghĩa gì?", "B2"),
             ("mo hinh du doan BTC", "B2"),
+            (
+                "Nếu cứ đoán một phía thì làm sao biết máy có giỏi không?",
+                "B2",
+            ),
             ("short là gì?", "B5 · Mô phỏng"),
         ] {
             let hits = retrieve(Path::new("missing"), question);

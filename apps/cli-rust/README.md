@@ -30,9 +30,9 @@ With MARKET_OS_ROOT set to a trusted checkout, the command reads local evidence,
 - `context.json`: latest versioned context snapshot;
 - `chart-events.jsonl`: paper event markers for a future UI.
 
-The default mode is offline and paper-only. Jev is represented by a recorded
-adapter; no credentials, live order, exchange mutation, or model request is
-needed for the demo.
+The default mode runs offline without credentials. It matches phrases
+against bundled passages. Hosted Jev routing is opt-in. All examples use
+paper data and never submit orders.
 
 Interactive prompt install:
 
@@ -57,13 +57,37 @@ the technical breakdown. Only `/paper long` and `/paper short` create local
 chart events in chat. Ask “Lệnh gần nhất là gì?” to recall the last example
 in this session. Use `/status`, `/tools`, `/help`, `/clear` and `/quit` as needed.
 
-The offline Jev profile uses templates and phrase matching over four B2/B5
+The default mode uses templates and phrase matching over four B2/B5
 summaries. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
 the CLI uses bundled excerpts and saves questions and traces to
 `%LOCALAPPDATA%/market-os/ai-demo` on Windows, or in the user state
 directory under XDG_STATE_HOME or ~/.local/state on Unix.
 
-The temporary FemmeSoule demo GIF plays once in ANSI truecolor terminals.
+## Femme, Jev and MiniRAG (0.1.3)
+
+The default prompt runs without Python or credentials. To opt into the
+local MiniRAG index, select a trusted Python 3.12 environment containing
+HKUDS MiniRAG and its cached tokenizer. The checkout's prepared runtime
+can be selected once in PowerShell.
+
+    market setup (Resolve-Path .market_os/runtimes/minirag-btc-py312/Scripts/python.exe).Path
+    market
+
+Setup checks local retrieval before saving the interpreter path in the
+user state directory. MARKET_OS_MINIRAG_PYTHON overrides it for a session.
+See the [CS311 guide](https://github.com/Acceleratorer/Autonomous-Market-OS/blob/feat/cs311-natural-cli/docs/CS311-AI-ENGINEERING-DEMO.md)
+for a fresh environment. Only use a trusted Python executable.
+
+- /rag on uses local MiniRAG with deterministic topic extraction.
+- /ai on also sends each new supported question to TypeSafe Jev for topic
+  selection. Requires TYPESAFE_API_KEY. API usage may incur charges. Use
+  synthetic questions. Never paste credentials, packets or personal data.
+- /ai off returns to the offline keyword mode. The next session starts offline.
+- /trace shows the actual model, topic, confidence and retrieval path.
+  Confidence describes routing, never the probability of a price move.
+
+The temporary FemmeSoule demo GIF plays once in compatible terminals and
+leaves its portrait beside the title. Set MARKET_OS_NO_MOTION=1 to show a still.
 Set `MARKET_OS_NO_AVATAR=1` to skip it or `MARKET_OS_AVATAR_GIF` to a local
 GIF path. Piped output is plain by default. Use `MARKET_OS_COLOR=0` or
 `NO_COLOR=1` to disable color and `MARKET_OS_COLOR=1` to force it.

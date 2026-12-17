@@ -3538,3 +3538,19 @@ before publishing. Existing data and isolation gates remain open.
 Review follow-up verified 20 concurrent turns against one session directory.
 The CLI serializes updates, rolls back interrupted log appends on the next
 turn and requires an explicit trusted MARKET_OS_ROOT for Python replay.
+
+## 2026-12-17 — Femme CLI and optional Jev routing
+
+The [0.1.3 rehearsal](CS311-AI-ENGINEERING-DEMO.md) starts offline. The
+packaged Windows executable now keeps Femme beside the title. Use /rag on
+for local MiniRAG or /ai on for hosted topic selection on synthetic help
+questions. Only a new question and fixed instructions go to TypeSafe.
+MiniRAG indexes four bundled passages. Rust presents prepared answers.
+Neither path authorizes real orders or hosted assessment of BTC packets.
+
+The local Windows install passed the packaged smoke check, formatting,
+unit tests and Clippy. A hosted synthetic question about predicting one
+side timed out once. A retry returned jev-1.14.0, BASELINE at 96% and
+MiniRAG source B2. Extended local matching for this phrasing and verified
+B2 with the installed executable and no key. A cold local run took about
+27 seconds. The prepared Python runtime was used for these checks.

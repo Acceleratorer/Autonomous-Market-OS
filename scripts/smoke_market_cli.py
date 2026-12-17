@@ -11,7 +11,8 @@ import tempfile
 def main(binary: Path) -> None:
     with tempfile.TemporaryDirectory() as tmp:
         env = dict(os.environ, LOCALAPPDATA=tmp, MARKET_OS_COLOR="0")
-        for key in ("MARKET_OS_ROOT", "MARKET_OS_AVATAR_GIF", "MARKET_OS_NO_AVATAR"):
+        for key in ("MARKET_OS_ROOT", "MARKET_OS_AVATAR_GIF", "MARKET_OS_NO_AVATAR",
+                    "MARKET_OS_NO_MOTION", "MARKET_OS_MINIRAG_PYTHON", "TYPESAFE_API_KEY"):
             env.pop(key, None)
 
         if binary.name not in ("market", "market.exe") or not binary.is_file():
@@ -34,6 +35,10 @@ def main(binary: Path) -> None:
         assert "998,51" in answer and "bundled://" in answer
         assert "agent-demo-" not in answer and "\x1b" not in answer
         assert not (state / "chart-events.jsonl").exists()
+        offline = run("/ai on\n/status\nGiá BTC hôm nay?\n/quit\n")
+        assert "market setup" in offline and "Ngoại tuyến" in offline
+        snapshot = json.loads((state / "context.json").read_text(encoding="utf-8"))
+        assert snapshot["llm"] == "offline" and not snapshot["rag_citations"]
         answer = run("/paper long\n/trace\nrui ro khi long BTC\nLệnh gần nhất?\n/quit\n")
         assert "5x" in answer and "simulate_paper_position" in answer
         assert "gần nhất trong phiên này là long BTC" in answer
@@ -57,11 +62,18 @@ def main(binary: Path) -> None:
         response = json.loads(run(json.dumps(request, ensure_ascii=False) + "\n", mcp=True))
         assert response["result"]["structuredContent"]["hits"][0]["id"] == "B2"
         env["MARKET_OS_COLOR"] = "1"
+        env["COLUMNS"] = "100"
         intro = run("/quit\n")
-        assert intro.count("\x1b[H") > 1 and "\x1b[38;2;" in intro
-        assert "\x1b[?1049l" in intro and "Market OS" in intro
+        assert intro.count("\x1b[16A") > 1 and "\x1b[48;2;" in intro
+        assert "\x1b[?1049" not in intro and "Market OS" in intro and "Femme" in intro
+        env["MARKET_OS_NO_MOTION"] = "1"
+        still = run("/quit\n")
+        assert "\x1b[16A" not in still and "\x1b[48;2;" in still
+        env["COLUMNS"] = "46"
+        assert "\x1b[48;2;" not in run("/quit\n")
+        env["COLUMNS"] = "100"
         env["MARKET_OS_NO_AVATAR"] = "1"
-        assert "\x1b[38;2;" not in run("/quit\n")
+        assert "\x1b[48;2;" not in run("/quit\n")
         print("Installed CLI passed Vietnamese chat, paper, trace, MCP and GIF checks.")
 
 

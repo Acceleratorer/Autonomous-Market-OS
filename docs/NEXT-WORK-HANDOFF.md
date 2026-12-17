@@ -1,3 +1,16 @@
+## 2026-12-17 — Femme CLI and optional Jev routing
+
+The [0.1.3 rehearsal](CS311-AI-ENGINEERING-DEMO.md) starts offline. The
+packaged Windows executable now keeps Femme beside the title. Use /rag on
+for local MiniRAG or /ai on for hosted topic selection on synthetic help
+questions. Only a new question and fixed instructions go to TypeSafe.
+MiniRAG indexes four bundled passages. Rust presents prepared answers.
+Neither path authorizes real orders or hosted assessment of BTC packets.
+
+Rehearse one local question before presenting and keep that shell open.
+The Python runtime and tokenizer are separate from the Rust package.
+Confirm demo asset rights before any public release. Existing isolation and data gates remain open.
+
 ## 2026-12-17 — CS311 offline CLI rehearsal
 
 The [CS311 walkthrough](CS311-AI-ENGINEERING-DEMO.md) separates Vietnamese

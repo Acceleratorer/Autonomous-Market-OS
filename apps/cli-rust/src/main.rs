@@ -1,7 +1,7 @@
 use std::env;
 use std::error::Error;
 use std::fs::{self, OpenOptions};
-use std::io::{self, BufRead, Cursor, IsTerminal, Read, Write};
+use std::io::{self, BufRead, Cursor, IsTerminal, Write};
 use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::thread;
@@ -20,7 +20,9 @@ const TOOLS: [&str; 6] = [
     "replay_run",
 ];
 
+mod ai;
 mod chat;
+mod ui;
 use chat::{interactive_shell, retrieve};
 
 const BUNDLED_AVATAR_GIF: &[u8] = include_bytes!("../assets/FemmeSoule_Standby_B02.gif");
@@ -34,6 +36,7 @@ struct Options {
 
 #[derive(Clone)]
 struct Hit {
+    topic: &'static str,
     id: String,
     path: String,
     score: usize,
@@ -56,6 +59,7 @@ fn main() -> AppResult<()> {
     match args.next().as_deref() {
         None if interactive => interactive_shell(),
         None | Some("demo") => run_demo(args.collect()),
+        Some("setup") => ai::setup(PathBuf::from(args.next().ok_or("market setup <python>")?)),
         Some("tools") => {
             for tool in TOOLS {
                 println!("{tool}");
@@ -77,9 +81,10 @@ fn main() -> AppResult<()> {
 
 fn print_help() {
     println!(
-        "Market OS · Trợ lý BTC ngoại tuyến\n\n\
+        "Market OS · Femme · Trợ lý BTC\n\n\
   market                          Trò chuyện bằng tiếng Việt\n\
   market demo [question]           Xem chi tiết kỹ thuật\n\
+  market setup <python>            Chọn runtime MiniRAG\n\
   market tools                     Liệt kê công cụ\n\
   market mcp                       JSON-RPC qua stdin/stdout\n\
   demo --paper-trade long|short    Ghi sự kiện mô phỏng\n\
@@ -112,100 +117,43 @@ fn section(title: &str, code: &str) {
     println!("\n{}", paint(code, title));
 }
 
-fn maybe_play_avatar_gif() {
-    if !ansi_enabled() || env::var_os("MARKET_OS_NO_AVATAR").is_some() {
-        return;
-    }
-    if let Some(path) = env::var_os("MARKET_OS_AVATAR_GIF").map(PathBuf::from) {
-        if let Err(error) = play_avatar_gif(&path) {
-            eprintln!("avatar gif skipped ({}): {error}", path.display());
-        }
-    } else {
-        let _ = play_avatar_bytes(BUNDLED_AVATAR_GIF);
-    }
-}
-
-fn play_avatar_gif(path: &Path) -> AppResult<()> {
-    play_avatar_reader(fs::File::open(path)?)
-}
-
-fn play_avatar_bytes(bytes: &[u8]) -> AppResult<()> {
-    play_avatar_reader(Cursor::new(bytes))
-}
-
-fn play_avatar_reader<R: Read>(reader: R) -> AppResult<()> {
-    let mut options = DecodeOptions::new();
-    options.set_color_output(ColorOutput::RGBA);
-    let mut decoder = options.read_info(reader)?;
-    let width = decoder.width() as usize;
-    let height = decoder.height() as usize;
-    if width == 0 || height == 0 {
-        return Ok(());
-    }
-    let target_width = width.min(42);
-    let target_height = ((height * target_width) / width / 2).clamp(1, 16);
-
-    // GIF frames can be small patches. Composite only the terminal-sized grid.
-    let mut pixels = vec![None; target_width * target_height * 2];
-    let mut stdout = io::stdout().lock();
-    write!(stdout, "\x1b[?1049h\x1b[?25l")?;
-    let result = (|| -> AppResult<()> {
-        while let Some(frame) = decoder.read_next_frame()? {
-            let previous = pixels.clone();
-            composite(&mut pixels, target_width, width, height, frame, false);
-            write!(stdout, "\x1b[H")?;
-            for rows in pixels.chunks_exact(target_width * 2) {
-                for (top, bottom) in rows[..target_width].iter().zip(&rows[target_width..]) {
-                    write!(stdout, "\x1b[0m")?;
-                    match (top, bottom) {
-                        (Some((r, g, b)), Some((x, y, z))) => {
-                            write!(stdout, "\x1b[38;2;{r};{g};{b}m\x1b[48;2;{x};{y};{z}m▀")?
-                        }
-                        (Some((r, g, b)), None) => write!(stdout, "\x1b[38;2;{r};{g};{b}m▀")?,
-                        (None, Some((r, g, b))) => write!(stdout, "\x1b[38;2;{r};{g};{b}m▄")?,
-                        (None, None) => write!(stdout, " ")?,
-                    }
-                }
-                writeln!(stdout, "\x1b[0m")?;
-            }
-            stdout.flush()?;
-            thread::sleep(Duration::from_millis(
-                (frame.delay as u64 * 10).clamp(55, 120),
-            ));
-            match frame.dispose {
-                gif::DisposalMethod::Previous => pixels = previous,
-                gif::DisposalMethod::Background => {
-                    composite(&mut pixels, target_width, width, height, frame, true)
-                }
-                _ => {}
-            }
-        }
-        Ok(())
-    })();
-    write!(stdout, "\x1b[0m\x1b[?25h\x1b[?1049l")?;
-    stdout.flush()?;
-    result
-}
-
 fn composite(
     pixels: &mut [Option<(u8, u8, u8)>],
     columns: usize,
-    width: usize,
-    height: usize,
+    (left, top, width, height): (usize, usize, usize, usize),
     frame: &gif::Frame<'_>,
     clear: bool,
 ) {
     let rows = pixels.len() / columns;
     for (i, pixel) in pixels.iter_mut().enumerate() {
-        let x = (i % columns * width / columns).wrapping_sub(frame.left as usize);
-        let y = (i / columns * height / rows).wrapping_sub(frame.top as usize);
+        let x = (left + i % columns * width / columns).wrapping_sub(frame.left as usize);
+        let y = (top + i / columns * height / rows).wrapping_sub(frame.top as usize);
         let w = frame.width as usize;
         let h = frame.height as usize;
         if x < w && y < h && (clear || frame.buffer[(y * w + x) * 4 + 3] != 0) {
             *pixel = if clear {
                 None
             } else {
-                avatar_pixel(&frame.buffer, w, h, x, y)
+                let radius = (width / columns / 2).min(12);
+                if radius == 0 {
+                    avatar_pixel(&frame.buffer, w, h, x, y)
+                } else {
+                    let mut rgb = [0u32; 3];
+                    let mut n = 0;
+                    for sy in y.saturating_sub(radius)..=(y + radius).min(h - 1) {
+                        for sx in x.saturating_sub(radius)..=(x + radius).min(w - 1) {
+                            if let Some((r, g, b)) = avatar_pixel(&frame.buffer, w, h, sx, sy) {
+                                rgb[0] += r as u32;
+                                rgb[1] += g as u32;
+                                rgb[2] += b as u32;
+                                n += 1;
+                            }
+                        }
+                    }
+                    let area = (2 * radius + 1).pow(2) as u32;
+                    (n > area / 4)
+                        .then(|| ((rgb[0] / n) as u8, (rgb[1] / n) as u8, (rgb[2] / n) as u8))
+                }
             };
         }
     }
@@ -400,12 +348,15 @@ fn json_value_field(input: &str, key: &str) -> Option<String> {
 
 fn run_demo(args: Vec<String>) -> AppResult<()> {
     let options = parse_options(args)?;
-    let turn = run_turn(options)?;
+    let turn = run_turn(options, &mut ai::Assistant::default())?;
     print_trace(&turn);
     Ok(())
 }
 
 struct Turn {
+    model: String,
+    source: &'static str,
+    decision: String,
     options: Options,
     hits: Vec<Hit>,
     results: Vec<ToolResult>,
@@ -414,7 +365,7 @@ struct Turn {
     context_version: String,
 }
 
-fn run_turn(options: Options) -> AppResult<Turn> {
+fn run_turn(options: Options, assistant: &mut ai::Assistant) -> AppResult<Turn> {
     let root = find_root()?;
     let state_dir = match &options.state_dir {
         Some(path) => path.clone(),
@@ -433,7 +384,12 @@ fn run_turn(options: Options) -> AppResult<Turn> {
         fs::set_permissions(&state_dir, fs::Permissions::from_mode(0o700))?;
     }
 
-    let hits = retrieve(&root, &options.question);
+    let ai::Evidence {
+        hits,
+        model,
+        source,
+        decision,
+    } = assistant.lookup(&root, &options);
     let mut server = McpServer { root: root.clone() };
     let mut results = Vec::new();
 
@@ -499,6 +455,7 @@ fn run_turn(options: Options) -> AppResult<Turn> {
         &options,
         &hits,
         &results,
+        (&model, source),
     ) {
         recover_turn(&state_dir)?;
         return Err(error);
@@ -507,6 +464,9 @@ fn run_turn(options: Options) -> AppResult<Turn> {
     let _ = fs::remove_file(state_dir.join(".pending"));
     drop(lock);
     Ok(Turn {
+        model,
+        source,
+        decision,
         options,
         hits,
         results,
@@ -518,6 +478,9 @@ fn run_turn(options: Options) -> AppResult<Turn> {
 
 fn print_trace(turn: &Turn) {
     let Turn {
+        model,
+        source,
+        decision,
         options,
         hits,
         results,
@@ -529,28 +492,19 @@ fn print_trace(turn: &Turn) {
     println!("  {} {}", paint("2;37", "run"), run_id);
     println!("  {} {}", paint("2;37", "question"), options.question);
     section("LLM", "1;36");
-    println!(
-        "  {}",
-        paint(
-            "2;37",
-            "Jev offline profile, template answers, no model request"
-        )
-    );
+    println!("  {}", paint("2;37", &format!("{model}  {decision}")));
     section("RAG", "1;34");
     println!(
         "  {} {}",
         paint("32", "✓"),
-        paint(
-            "2;37",
-            &format!("MiniRAG retrieval: {} evidence hits", hits.len())
-        )
+        paint("2;37", &format!("{source} · {} evidence hits", hits.len()))
     );
     for hit in hits {
         println!(
             "    {} {} {}",
             paint("34", "•"),
             hit.id,
-            paint("2;37", &format!("(score {}) {}", hit.score, hit.snippet))
+            paint("2;37", &hit.snippet)
         );
     }
     section("AGENT", "1;35");
@@ -719,6 +673,7 @@ fn replay_backend(root: &Path) -> bool {
     }
     let Ok(mut child) = Command::new("python")
         .current_dir(root)
+        .env_remove("TYPESAFE_API_KEY")
         .args(["-m", "market_os.cli", "btc-paper", "replay", "--fixture"])
         .arg(fixture)
         .stdin(std::process::Stdio::null())
@@ -799,6 +754,7 @@ fn persist_artifacts(
     options: &Options,
     hits: &[Hit],
     results: &[ToolResult],
+    (model, source): (&str, &str),
 ) -> AppResult<()> {
     let citations = hits
         .iter()
@@ -817,7 +773,7 @@ fn persist_artifacts(
     });
 
     let context = format!(
-        "{{\"schema\":\"market-os.ai-context@v1\",\"context_version\":\"{context_version}\",\"run_id\":\"{run_id}\",\"symbol\":\"BTCUSDT\",\"agent\":\"MarketResearchAgent\",\"llm\":\"jev-recorded\",\"rag_citations\":[{citations}],\"mcp_tools\":[{tool_names}],\"paper_only\":true,\"paper_event\":{}}}",
+        "{{\"schema\":\"market-os.ai-context@v1\",\"context_version\":\"{context_version}\",\"run_id\":\"{run_id}\",\"symbol\":\"BTCUSDT\",\"agent\":\"MarketResearchAgent\",\"llm\":\"{model}\",\"retrieval\":\"{source}\",\"rag_citations\":[{citations}],\"mcp_tools\":[{tool_names}],\"paper_only\":true,\"paper_event\":{}}}",
         paper_event.as_deref().unwrap_or("null")
     );
 
@@ -912,7 +868,7 @@ mod tests {
             buffer: vec![4, 5, 6, 255].into(),
             ..Default::default()
         };
-        composite(&mut pixels, 2, 2, 2, &frame, false);
+        composite(&mut pixels, 2, (0, 0, 2, 2), &frame, false);
         assert_eq!(
             pixels,
             [
@@ -922,7 +878,7 @@ mod tests {
                 Some((4, 5, 6))
             ]
         );
-        composite(&mut pixels, 2, 2, 2, &frame, true);
+        composite(&mut pixels, 2, (0, 0, 2, 2), &frame, true);
         assert_eq!(pixels[3], None);
     }
 
