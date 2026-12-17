@@ -104,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 337,
+      "sizeLines": 340,
       "fileCategory": "docs"
     },
     {
@@ -146,31 +146,49 @@
     {
       "path": "apps/cli-rust/Cargo.toml",
       "language": "toml",
-      "sizeLines": 21,
+      "sizeLines": 23,
       "fileCategory": "config"
     },
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 74,
+      "sizeLines": 98,
       "fileCategory": "docs"
+    },
+    {
+      "path": "apps/cli-rust/src/ai.rs",
+      "language": "rust",
+      "sizeLines": 252,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/assistant.py",
+      "language": "python",
+      "sizeLines": 141,
+      "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/chat.rs",
       "language": "rust",
-      "sizeLines": 366,
+      "sizeLines": 435,
       "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/main.rs",
       "language": "rust",
-      "sizeLines": 945,
+      "sizeLines": 901,
       "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/market.rs",
       "language": "rust",
       "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/ui.rs",
+      "language": "rust",
+      "sizeLines": 215,
       "fileCategory": "code"
     },
     {
@@ -1046,7 +1064,7 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 47,
+      "sizeLines": 88,
       "fileCategory": "docs"
     },
     {
@@ -1250,7 +1268,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2168,
+      "sizeLines": 2181,
       "fileCategory": "docs"
     },
     {
@@ -1592,7 +1610,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3540,
+      "sizeLines": 3556,
       "fileCategory": "docs"
     },
     {
@@ -5204,7 +5222,7 @@
     {
       "path": "scripts/smoke_market_cli.py",
       "language": "python",
-      "sizeLines": 69,
+      "sizeLines": 81,
       "fileCategory": "code"
     },
     {
@@ -5238,7 +5256,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 868,
+  "totalFiles": 871,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5263,11 +5281,16 @@
     "apps/__init__.py": [],
     "apps/cli-rust/Cargo.toml": [],
     "apps/cli-rust/README.md": [],
+    "apps/cli-rust/src/ai.rs": [],
+    "apps/cli-rust/src/assistant.py": [],
     "apps/cli-rust/src/chat.rs": [],
     "apps/cli-rust/src/main.rs": [
-      "apps/cli-rust/src/chat.rs"
+      "apps/cli-rust/src/ai.rs",
+      "apps/cli-rust/src/chat.rs",
+      "apps/cli-rust/src/ui.rs"
     ],
     "apps/cli-rust/src/market.rs": [],
+    "apps/cli-rust/src/ui.rs": [],
     "apps/cli/README.md": [],
     "apps/cli/__init__.py": [
       "market_os/cli.py"
@@ -6759,6 +6782,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "ad9a98d571ff5b85212d3df5cc7f0a578313b47329d160d58303ddf80994fc67",
+  "contentDigest": "7ac92d33a33d52da6c4e7a6791f61ff6c440832077193882ce6808b07337c12b",
   "filesScanned": 740
 }
