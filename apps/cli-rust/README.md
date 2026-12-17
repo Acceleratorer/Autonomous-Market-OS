@@ -21,8 +21,7 @@ cargo run --locked --bin market -- demo --paper-trade long
 cargo run --locked --bin market -- tools
 ```
 
-The command looks for the repository root, reads local evidence, calls the
-Python BTC replay when Python is available, and writes inspectable artifacts to
+With MARKET_OS_ROOT set to a trusted checkout, the command reads local evidence, runs Python BTC replay with an eight-second timeout and writes artifacts to
 `.market_os/ai-demo/`:
 
 - `mcp-trace.jsonl`: typed tool trace;
@@ -59,10 +58,10 @@ chart events in chat. Ask “Lệnh gần nhất là gì?” to recall the last 
 in this session. Use `/status`, `/tools`, `/help`, `/clear` and `/quit` as needed.
 
 The offline Jev profile uses templates and phrase matching over four B2/B5
-summaries. A checkout provides matching source excerpts. Outside a checkout,
+summaries. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
 the CLI uses bundled excerpts and saves questions and traces to
-`%LOCALAPPDATA%/market-os/ai-demo` on Windows. Set `MARKET_OS_ROOT` to a
-checkout for repository evidence and optional Python replay.
+`%LOCALAPPDATA%/market-os/ai-demo` on Windows, or in the user state
+directory under XDG_STATE_HOME or ~/.local/state on Unix.
 
 The temporary FemmeSoule demo GIF plays once in ANSI truecolor terminals.
 Set `MARKET_OS_NO_AVATAR=1` to skip it or `MARKET_OS_AVATAR_GIF` to a local

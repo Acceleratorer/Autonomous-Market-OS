@@ -33,8 +33,7 @@ Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
 | Context | Each persisted turn updates context.json, catalog.jsonl and mcp-trace.jsonl. Only explicit paper events append chart-events.jsonl. |
 
 The [B5 session](evidence/b5-realtime-paper-2026-12-09.json) is historical.
-Baseline, risk and balance tools expose recorded values. Python replay can
-run in a checkout. The standalone crate reports when replay is unavailable.
+Baseline, risk and balance tools expose recorded values. To enable Python replay and checkout evidence, run `$env:MARKET_OS_ROOT = (Get-Location).Path` from a trusted repository root. Replay times out after eight seconds. The standalone crate reports when replay is unavailable.
 The CLI produces chart data. The web preview is separate.
 
 Run `market demo --paper-trade long` for technical output. For an independent
@@ -43,6 +42,6 @@ MCP demonstration in PowerShell, run the following after installation.
     '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | market mcp
     '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"search_market_research","arguments":{"query":"baseline BTC"}}}' | market mcp
 
-State lives in `.market_os/ai-demo` in a checkout or under
+State lives in `.market_os/ai-demo` with MARKET_OS_ROOT set. Otherwise the CLI uses XDG_STATE_HOME or ~/.local/state on Unix and
 `%LOCALAPPDATA%/market-os/ai-demo` for a standalone Windows installation.
 Use synthetic questions. Avoid displaying personal paths during the talk.

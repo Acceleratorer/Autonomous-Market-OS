@@ -3534,3 +3534,7 @@ covers bundled evidence, paper-only events, MCP and GIF playback. Jev remains
 an offline profile. Live inference and trading remain outside this demo.
 Run the manual release dry run on the PR branch. Confirm demo asset rights
 before publishing. Existing data and isolation gates remain open.
+
+Review follow-up verified 20 concurrent turns against one session directory.
+The CLI serializes updates, rolls back interrupted log appends on the next
+turn and requires an explicit trusted MARKET_OS_ROOT for Python replay.

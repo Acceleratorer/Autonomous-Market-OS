@@ -32,7 +32,7 @@ const PASSAGES: &[Passage] = &[
         path: "docs/evidence/b5-realtime-paper-2026-12-09.json",
         anchor: "final_equity_usdt",
         excerpt: "final_equity_usdt = 998.51, realized_pnl_usdt = -0.71, fees_usdt = 0.78",
-        phrases: &["phien","so du","lai","lo","loi nhuan","mat bao nhieu","phi","ket qua","pnl","fee","fees","equity","snapshot","bao nhieu tien","vi tien","replay","hieu suat"],
+        phrases: &["phien","so du","lai lo","co lai","lo","loi nhuan","mat bao nhieu","phi","ket qua","pnl","fee","fees","equity","snapshot","bao nhieu tien","vi tien","replay","hieu suat"],
         text: "Phiên mô phỏng BTC ngày 09/12/2026 bắt đầu với 1.000 USDT.\n  Sau 30 lần quan sát, số dư còn 998,51 USDT, giảm 1,49 USDT.\n  Trong đó, lỗ đã ghi nhận là 0,71 USDT và phí là 0,78 USDT.",
     },
     Passage {
@@ -99,6 +99,14 @@ fn unsupported(query: &str) -> bool {
             "gia btc",
             "btc gia",
             "gia bitcoin",
+            "price",
+            "quote",
+            "current",
+            "today",
+            "now",
+            "hien tai",
+            "luc nay",
+            "bao nhieu usd",
         ],
     )
 }
@@ -120,8 +128,9 @@ pub(super) fn retrieve(root: &Path, question: &str) -> Vec<Hit> {
         if score == 0 && !overview {
             continue;
         }
-        let excerpt = fs::read_to_string(root.join(passage.path))
-            .ok()
+        let excerpt = (!root.as_os_str().is_empty())
+            .then(|| fs::read_to_string(root.join(passage.path)))
+            .and_then(Result::ok)
             .and_then(|body| {
                 let start = body.find(passage.anchor)?;
                 Some(
@@ -130,7 +139,11 @@ pub(super) fn retrieve(root: &Path, question: &str) -> Vec<Hit> {
                         .take(3)
                         .map(str::trim)
                         .collect::<Vec<_>>()
-                        .join(" "),
+                        .join(" ")
+                        .chars()
+                        .filter(|c| !c.is_control())
+                        .take(400)
+                        .collect::<String>(),
                 )
             });
         hits.push(Hit {
@@ -281,7 +294,15 @@ pub(super) fn interactive_shell() -> AppResult<()> {
             }
             _ if matches!(
                 q.as_str(),
-                "tai sao" | "vi sao" | "tai sao vay" | "giai thich them" | "nguon dau" | "nguon"
+                "sao lai the"
+                    | "sao vay"
+                    | "vi sao vay"
+                    | "tai sao"
+                    | "vi sao"
+                    | "tai sao vay"
+                    | "giai thich them"
+                    | "nguon dau"
+                    | "nguon"
             ) =>
             {
                 if let Some(hit) = last.as_ref().and_then(|turn| turn.hits.first()) {
@@ -335,6 +356,8 @@ mod tests {
             "thời tiết",
             "ETH có rủi ro gì?",
             "Giá BTC hôm nay?",
+            "What is the current price of BTC?",
+            "Sao lại thế?",
             "longan",
         ] {
             assert!(retrieve(Path::new("missing"), q).is_empty(), "{q}");

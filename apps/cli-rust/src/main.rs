@@ -157,13 +157,14 @@ fn play_avatar_reader<R: Read>(reader: R) -> AppResult<()> {
             for rows in pixels.chunks_exact(target_width * 2) {
                 for (top, bottom) in rows[..target_width].iter().zip(&rows[target_width..]) {
                     write!(stdout, "\x1b[0m")?;
-                    if let Some((r, g, b)) = top {
-                        write!(stdout, "\x1b[38;2;{r};{g};{b}m")?;
+                    match (top, bottom) {
+                        (Some((r, g, b)), Some((x, y, z))) => {
+                            write!(stdout, "\x1b[38;2;{r};{g};{b}m\x1b[48;2;{x};{y};{z}m▀")?
+                        }
+                        (Some((r, g, b)), None) => write!(stdout, "\x1b[38;2;{r};{g};{b}m▀")?,
+                        (None, Some((r, g, b))) => write!(stdout, "\x1b[38;2;{r};{g};{b}m▄")?,
+                        (None, None) => write!(stdout, " ")?,
                     }
-                    if let Some((r, g, b)) = bottom {
-                        write!(stdout, "\x1b[48;2;{r};{g};{b}m")?;
-                    }
-                    write!(stdout, "{}", if top.is_some() { '▀' } else { ' ' })?;
                 }
                 writeln!(stdout, "\x1b[0m")?;
             }
@@ -415,11 +416,22 @@ struct Turn {
 
 fn run_turn(options: Options) -> AppResult<Turn> {
     let root = find_root()?;
-    let state_dir = options
-        .state_dir
-        .clone()
-        .unwrap_or_else(|| default_state_dir(&root));
-    fs::create_dir_all(&state_dir)?;
+    let state_dir = match &options.state_dir {
+        Some(path) => path.clone(),
+        None => default_state_dir(&root)?,
+    };
+    let mut directory = fs::DirBuilder::new();
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::DirBuilderExt;
+        directory.mode(0o700);
+    }
+    directory.recursive(true).create(&state_dir)?;
+    #[cfg(unix)]
+    if options.state_dir.is_none() {
+        use std::os::unix::fs::PermissionsExt;
+        fs::set_permissions(&state_dir, fs::Permissions::from_mode(0o700))?;
+    }
 
     let hits = retrieve(&root, &options.question);
     let mut server = McpServer { root: root.clone() };
@@ -447,18 +459,53 @@ fn run_turn(options: Options) -> AppResult<Turn> {
         results.push(server.call("simulate_paper_position", &options, &hits)?);
     }
 
-    let timestamp = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos();
+    // Serialize publication. The snapshot rename commits all four logs.
+    let lock = OpenOptions::new()
+        .create(true)
+        .append(true)
+        .read(true)
+        .open(state_dir.join(".lock"))?;
+    lock.lock()?;
+    recover_turn(&state_dir)?;
+    let snapshot = state_dir.join("context.json");
+    let previous = match fs::read_to_string(&snapshot) {
+        Ok(data) => json_string_field(&data, "context_version")
+            .and_then(|v| v.strip_prefix("ctx-")?.parse::<u128>().ok())
+            .unwrap_or(0),
+        Err(e) if e.kind() == io::ErrorKind::NotFound => 0,
+        Err(e) => return Err(e.into()),
+    };
+    let timestamp = SystemTime::now()
+        .duration_since(UNIX_EPOCH)?
+        .as_nanos()
+        .max(previous.checked_add(1).ok_or("invalid context version")?);
     let run_id = format!("agent-demo-{timestamp}");
     let context_version = format!("ctx-{timestamp}");
-    persist_artifacts(
+    let mut journal = format!("{run_id}\n");
+    for name in LOGS {
+        let length = match fs::metadata(state_dir.join(name)) {
+            Ok(meta) if meta.is_file() => meta.len(),
+            Ok(_) => return Err(format!("invalid session log {name}").into()),
+            Err(e) if e.kind() == io::ErrorKind::NotFound => 0,
+            Err(e) => return Err(e.into()),
+        };
+        journal.push_str(&format!("{length}\n"));
+    }
+    atomic_write(&state_dir, ".pending", &journal)?;
+    if let Err(error) = persist_artifacts(
         &state_dir,
         &run_id,
         &context_version,
         &options,
         &hits,
         &results,
-    )?;
-
+    ) {
+        recover_turn(&state_dir)?;
+        return Err(error);
+    }
+    // A committed journal left here after interruption is safe to remove next time.
+    let _ = fs::remove_file(state_dir.join(".pending"));
+    drop(lock);
     Ok(Turn {
         options,
         hits,
@@ -581,32 +628,37 @@ fn parse_options(args: Vec<String>) -> AppResult<Options> {
 }
 
 fn find_root() -> AppResult<PathBuf> {
-    let start = env::var_os("MARKET_OS_ROOT")
-        .map(PathBuf::from)
-        .unwrap_or(env::current_dir()?);
-    let mut cursor = start;
-    loop {
-        if cursor.join("README.md").is_file() && cursor.join("market_os").is_dir() {
-            return Ok(cursor);
-        }
-        if !cursor.pop() {
-            break;
-        }
+    let Some(path) = env::var_os("MARKET_OS_ROOT") else {
+        return Ok(PathBuf::new());
+    };
+    let path = PathBuf::from(path);
+    if !path.is_absolute() || !path.join("market_os").is_dir() || !path.join("README.md").is_file()
+    {
+        return Err("MARKET_OS_ROOT must be an absolute path to a trusted checkout".into());
     }
-    // crates.io installs contain the CLI without the repository checkout.
-    // Use the current directory for static fallback mode in that case.
-    Ok(env::current_dir()?)
+    Ok(path.canonicalize()?)
 }
 
-fn default_state_dir(root: &Path) -> PathBuf {
-    if root.join("market_os").is_dir() {
-        return root.join(".market_os").join("ai-demo");
+fn default_state_dir(root: &Path) -> AppResult<PathBuf> {
+    if !root.as_os_str().is_empty() {
+        return Ok(root.join(".market_os").join("ai-demo"));
     }
-    env::var_os("LOCALAPPDATA")
+    let base = env::var_os("LOCALAPPDATA")
         .map(PathBuf::from)
-        .unwrap_or_else(env::temp_dir)
-        .join("market-os")
-        .join("ai-demo")
+        .filter(|p| p.is_absolute())
+        .or_else(|| {
+            env::var_os("XDG_STATE_HOME")
+                .map(PathBuf::from)
+                .filter(|p| p.is_absolute())
+        })
+        .or_else(|| {
+            env::var_os("HOME")
+                .map(PathBuf::from)
+                .filter(|p| p.is_absolute())
+                .map(|p| p.join(".local/state"))
+        })
+        .ok_or("no user state directory available")?;
+    Ok(base.join("market-os").join("ai-demo"))
 }
 
 struct McpServer {
@@ -662,16 +714,82 @@ impl McpServer {
 
 fn replay_backend(root: &Path) -> bool {
     let fixture = root.join("market_os/tests/fixtures/btc_paper/replay.json");
-    if !fixture.is_file() {
+    if root.as_os_str().is_empty() || !fixture.is_file() {
         return false;
     }
-    Command::new("python")
+    let Ok(mut child) = Command::new("python")
         .current_dir(root)
         .args(["-m", "market_os.cli", "btc-paper", "replay", "--fixture"])
         .arg(fixture)
-        .output()
-        .map(|output| output.status.success())
-        .unwrap_or(false)
+        .stdin(std::process::Stdio::null())
+        .stdout(std::process::Stdio::null())
+        .stderr(std::process::Stdio::null())
+        .spawn()
+    else {
+        return false;
+    };
+    let deadline = std::time::Instant::now() + Duration::from_secs(8);
+    loop {
+        match child.try_wait() {
+            Ok(Some(status)) => return status.success(),
+            Ok(None) if std::time::Instant::now() < deadline => {
+                thread::sleep(Duration::from_millis(30))
+            }
+            _ => {
+                let _ = child.kill();
+                let _ = child.wait();
+                return false;
+            }
+        }
+    }
+}
+
+const LOGS: [&str; 4] = [
+    "memory.jsonl",
+    "catalog.jsonl",
+    "mcp-trace.jsonl",
+    "chart-events.jsonl",
+];
+
+fn atomic_write(dir: &Path, name: &str, text: &str) -> io::Result<()> {
+    let staging = dir.join(format!("{name}.tmp"));
+    fs::write(&staging, text)?;
+    fs::rename(staging, dir.join(name))
+}
+
+fn recover_turn(dir: &Path) -> AppResult<()> {
+    let journal = dir.join(".pending");
+    let data = match fs::read_to_string(&journal) {
+        Ok(data) => data,
+        Err(e) if e.kind() == io::ErrorKind::NotFound => return Ok(()),
+        Err(e) => return Err(e.into()),
+    };
+    let mut lines = data.lines();
+    let run_id = lines.next().ok_or("missing pending run")?;
+    let committed = match fs::read_to_string(dir.join("context.json")) {
+        Ok(text) => json_string_field(&text, "run_id").as_deref() == Some(run_id),
+        Err(e) if e.kind() == io::ErrorKind::NotFound => false,
+        Err(e) => return Err(e.into()),
+    };
+    if !committed {
+        for name in LOGS {
+            let length = lines
+                .next()
+                .ok_or("missing pending length")?
+                .parse::<u64>()?;
+            let path = dir.join(name);
+            if !path.exists() && length == 0 {
+                continue;
+            }
+            let file = OpenOptions::new().write(true).open(path)?;
+            if file.metadata()?.len() < length {
+                return Err("truncated session log".into());
+            }
+            file.set_len(length)?;
+        }
+    }
+    fs::remove_file(journal)?;
+    Ok(())
 }
 
 fn persist_artifacts(
@@ -702,7 +820,7 @@ fn persist_artifacts(
         "{{\"schema\":\"market-os.ai-context@v1\",\"context_version\":\"{context_version}\",\"run_id\":\"{run_id}\",\"symbol\":\"BTCUSDT\",\"agent\":\"MarketResearchAgent\",\"llm\":\"jev-recorded\",\"rag_citations\":[{citations}],\"mcp_tools\":[{tool_names}],\"paper_only\":true,\"paper_event\":{}}}",
         paper_event.as_deref().unwrap_or("null")
     );
-    fs::write(state_dir.join("context.json"), context)?;
+
     append_line(&state_dir.join("memory.jsonl"), &format!(
         "{{\"run_id\":\"{run_id}\",\"question\":\"{}\",\"context_version\":\"{context_version}\",\"citations\":[{citations}],\"paper_side\":{}}}",
         json_escape(&options.question),
@@ -732,6 +850,7 @@ fn persist_artifacts(
             ),
         )?;
     }
+    atomic_write(state_dir, "context.json", &context)?;
     Ok(())
 }
 
@@ -758,12 +877,16 @@ fn hits_json(hits: &[Hit]) -> String {
 }
 
 fn json_escape(value: &str) -> String {
-    value
-        .replace('\\', "\\\\")
-        .replace('"', "\\\"")
-        .replace('\n', "\\n")
-        .replace('\r', "\\r")
-        .replace('\t', "\\t")
+    let mut escaped = String::new();
+    for ch in value.chars() {
+        match ch {
+            '"' => escaped.push_str("\\\""),
+            '\\' => escaped.push_str("\\\\"),
+            c if c.is_control() => escaped.push_str(&format!("\\u{:04x}", c as u32)),
+            c => escaped.push(c),
+        }
+    }
+    escaped
 }
 
 trait Pipe: Sized {
