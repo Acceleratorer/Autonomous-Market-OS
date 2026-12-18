@@ -42213,6 +42213,262 @@
       "complexity": "moderate"
     },
     {
+      "id": "file:apps/cli-rust/src/ai.rs",
+      "name": "ai.rs",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "file",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Configures the Python runtime, separates Jev and MiniRAG workers and falls back to local phrases on errors."
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:setup",
+      "name": "setup",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Check local MiniRAG retrieval before persisting an absolute interpreter path.",
+      "lineRange": [
+        41,
+        61
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:start",
+      "name": "start",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Launch an isolated Python worker with a restricted environment and provide the API key only to the routing process.",
+      "lineRange": [
+        69,
+        106
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:query",
+      "name": "query",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Send a JSON request and await a bounded response from the worker.",
+      "lineRange": [
+        108,
+        119
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:enable",
+      "name": "enable",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Check interpreter and credential availability for the requested session mode.",
+      "lineRange": [
+        137,
+        152
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:lookup",
+      "name": "lookup",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Route supported questions, apply the confidence threshold and resolve local passages with fallback diagnostics.",
+      "lineRange": [
+        164,
+        251
+      ]
+    },
+    {
+      "id": "file:apps/cli-rust/src/ui.rs",
+      "name": "ui.rs",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "file",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Renders a responsive terminal portrait, wordmark, mode, examples and input prompt with a plain-text fallback."
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:welcome",
+      "name": "welcome",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Select the layout and motion based on terminal capabilities and user preferences.",
+      "lineRange": [
+        88,
+        126
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:prompt",
+      "name": "prompt",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Display the question prompt and mark when hosted routing is active.",
+      "lineRange": [
+        128,
+        144
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:render",
+      "name": "render",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Sample GIF patches into colored terminal half blocks and retain the final portrait.",
+      "lineRange": [
+        150,
+        215
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:draw",
+      "name": "draw",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Align the portrait with the title, suggestions and keyboard hints.",
+      "lineRange": [
+        61,
+        86
+      ]
+    },
+    {
+      "id": "file:apps/cli-rust/src/assistant.py",
+      "name": "assistant.py",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "file",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Processes isolated JSON requests for TypeSafe Choice or local MiniRAG context retrieval using hashed embeddings."
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:route",
+      "name": "route",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Request and validate a typed Jev help topic and confidence for a single question.",
+      "lineRange": [
+        27,
+        48
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:search",
+      "name": "search",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Build a temporary four-topic MiniRAG graph and process local context queries for one session.",
+      "lineRange": [
+        51,
+        104
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:passages",
+      "name": "passages",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Extract matching reference identifiers from the MiniRAG sources section.",
+      "lineRange": [
+        107,
+        115
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:main",
+      "name": "main",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Dispatch one hosted request or a local search loop and clean up temporary state.",
+      "lineRange": [
+        122,
+        133
+      ]
+    },
+    {
+      "id": "document:docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "type": "document",
+      "name": "cs311-offline-demo-transcript-2026-12-17.txt",
+      "filePath": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "summary": "Captures the exact offline Vietnamese demo sequence with B2 citation, trace and paper-only event.",
+      "tags": [
+        "cs311",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
       "id": "file:apps/cli-rust/src/chat.rs",
       "type": "file",
       "name": "chat.rs",
@@ -42246,10 +42502,10 @@
       "name": "retrieve",
       "filePath": "apps/cli-rust/src/chat.rs",
       "lineRange": [
-        180,
-        209
+        239,
+        318
       ],
-      "summary": "Rank matching B2/B5 passages and attach checkout or packaged citations.",
+      "summary": "Implements retrieve for the CS311 CLI.",
       "tags": [
         "cli",
         "offline"
@@ -42278,10 +42534,10 @@
       "name": "interactive_shell",
       "filePath": "apps/cli-rust/src/chat.rs",
       "lineRange": [
-        234,
-        401
+        293,
+        372
       ],
-      "summary": "Dispatch commands, opt in to AI or local retrieval and keep the last response and paper side for inspection.",
+      "summary": "Implements interactive_shell for the CS311 CLI.",
       "tags": [
         "cli",
         "cs311"
@@ -42323,9 +42579,9 @@
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
         53,
-        80
+        132
       ],
-      "summary": "Dispatch the interactive shell, setup, technical demo, MCP server or help.",
+      "summary": "Implements main for the CS311 CLI.",
       "tags": [
         "cli",
         "cs311"
@@ -42338,10 +42594,10 @@
       "name": "composite",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        120,
-        160
+        121,
+        200
       ],
-      "summary": "Apply an offset GIF patch to the sampled terminal canvas.",
+      "summary": "Implements composite for the CS311 CLI.",
       "tags": [
         "cli",
         "offline"
@@ -42477,98 +42733,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "file:apps/cli-rust/src/ai.rs",
-      "name": "ai.rs",
-      "filePath": "apps/cli-rust/src/ai.rs",
-      "type": "file",
-      "tags": [
-        "operator-apps",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Configures the Python runtime, separates Jev and MiniRAG workers and falls back to local phrases on errors."
-    },
-    {
-      "id": "function:apps/cli-rust/src/ai.rs:setup",
-      "name": "setup",
-      "filePath": "apps/cli-rust/src/ai.rs",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Check local MiniRAG retrieval before persisting an absolute interpreter path.",
-      "lineRange": [
-        41,
-        61
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/ai.rs:start",
-      "name": "start",
-      "filePath": "apps/cli-rust/src/ai.rs",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Launch an isolated Python worker with a restricted environment and provide the API key only to the routing process.",
-      "lineRange": [
-        69,
-        106
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/ai.rs:query",
-      "name": "query",
-      "filePath": "apps/cli-rust/src/ai.rs",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Send a JSON request and await a bounded response from the worker.",
-      "lineRange": [
-        108,
-        119
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/ai.rs:enable",
-      "name": "enable",
-      "filePath": "apps/cli-rust/src/ai.rs",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Check interpreter and credential availability for the requested session mode.",
-      "lineRange": [
-        137,
-        152
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/ai.rs:lookup",
-      "name": "lookup",
-      "filePath": "apps/cli-rust/src/ai.rs",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Route supported questions, apply the confidence threshold and resolve local passages with fallback diagnostics.",
-      "lineRange": [
-        164,
-        251
-      ]
-    },
-    {
       "id": "function:apps/cli-rust/src/chat.rs:documents",
       "name": "documents",
       "filePath": "apps/cli-rust/src/chat.rs",
@@ -42601,79 +42765,51 @@
       ]
     },
     {
-      "id": "file:apps/cli-rust/src/ui.rs",
-      "name": "ui.rs",
-      "filePath": "apps/cli-rust/src/ui.rs",
-      "type": "file",
-      "tags": [
-        "operator-apps",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Renders a responsive terminal portrait, wordmark, mode, examples and input prompt with a plain-text fallback."
-    },
-    {
-      "id": "function:apps/cli-rust/src/ui.rs:welcome",
-      "name": "welcome",
-      "filePath": "apps/cli-rust/src/ui.rs",
+      "id": "function:apps/cli-rust/src/chat.rs:evaluation_cases",
       "type": "function",
+      "name": "evaluation_cases",
+      "filePath": "apps/cli-rust/src/chat.rs",
       "tags": [
         "cli",
         "cs311"
       ],
       "complexity": "moderate",
-      "summary": "Select the layout and motion based on terminal capabilities and user preferences.",
+      "summary": "Implements evaluation_cases for the CS311 CLI.",
       "lineRange": [
-        88,
-        126
+        129,
+        208
       ]
     },
     {
-      "id": "function:apps/cli-rust/src/ui.rs:prompt",
-      "name": "prompt",
-      "filePath": "apps/cli-rust/src/ui.rs",
+      "id": "function:apps/cli-rust/src/main.rs:run_eval",
       "type": "function",
+      "name": "run_eval",
+      "filePath": "apps/cli-rust/src/main.rs",
       "tags": [
         "cli",
         "cs311"
       ],
       "complexity": "moderate",
-      "summary": "Display the question prompt and mark when hosted routing is active.",
+      "summary": "Implements run_eval for the CS311 CLI.",
       "lineRange": [
-        128,
-        144
+        392,
+        471
       ]
     },
     {
-      "id": "function:apps/cli-rust/src/ui.rs:render",
-      "name": "render",
-      "filePath": "apps/cli-rust/src/ui.rs",
+      "id": "function:apps/cli-rust/src/main.rs:sample_avatar",
       "type": "function",
+      "name": "sample_avatar",
+      "filePath": "apps/cli-rust/src/main.rs",
       "tags": [
         "cli",
         "cs311"
       ],
       "complexity": "moderate",
-      "summary": "Sample GIF patches into colored terminal half blocks and retain the final portrait.",
+      "summary": "Implements sample_avatar for the CS311 CLI.",
       "lineRange": [
-        150,
-        215
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/ui.rs:draw",
-      "name": "draw",
-      "filePath": "apps/cli-rust/src/ui.rs",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Align the portrait with the title, suggestions and keyboard hints.",
-      "lineRange": [
-        61,
-        86
+        170,
+        249
       ]
     },
     {
@@ -42681,119 +42817,19 @@
       "type": "document",
       "name": "README.md",
       "filePath": "README.md",
-      "summary": "Describes the paper-only workspace, installing market, the 0.1.3 preview, and the consent boundary for hosted topic selection.",
+      "summary": "Describes the 0.1.4 paper-only workspace and optional CS311 Jev and MiniRAG paths.",
       "tags": [
         "documentation",
         "cs311"
       ],
       "complexity": "simple"
-    },
-    {
-      "id": "config:apps/cli-rust/Cargo.toml",
-      "type": "config",
-      "name": "Cargo.toml",
-      "filePath": "apps/cli-rust/Cargo.toml",
-      "summary": "Defines the market and market-os-agent binaries and dependencies for GIF decoding, JSON and terminal dimensions.",
-      "tags": [
-        "configuration",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:apps/cli-rust/README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "apps/cli-rust/README.md",
-      "summary": "Explains installation, Femme portrait controls, optional local MiniRAG setup and hosted Jev routing.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "file:apps/cli-rust/src/assistant.py",
-      "name": "assistant.py",
-      "filePath": "apps/cli-rust/src/assistant.py",
-      "type": "file",
-      "tags": [
-        "operator-apps",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Processes isolated JSON requests for TypeSafe Choice or local MiniRAG context retrieval using hashed embeddings."
-    },
-    {
-      "id": "function:apps/cli-rust/src/assistant.py:route",
-      "name": "route",
-      "filePath": "apps/cli-rust/src/assistant.py",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Request and validate a typed Jev help topic and confidence for a single question.",
-      "lineRange": [
-        27,
-        48
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/assistant.py:search",
-      "name": "search",
-      "filePath": "apps/cli-rust/src/assistant.py",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Build a temporary four-topic MiniRAG graph and process local context queries for one session.",
-      "lineRange": [
-        51,
-        104
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/assistant.py:passages",
-      "name": "passages",
-      "filePath": "apps/cli-rust/src/assistant.py",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Extract matching reference identifiers from the MiniRAG sources section.",
-      "lineRange": [
-        107,
-        115
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/assistant.py:main",
-      "name": "main",
-      "filePath": "apps/cli-rust/src/assistant.py",
-      "type": "function",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Dispatch one hosted request or a local search loop and clean up temporary state.",
-      "lineRange": [
-        122,
-        133
-      ]
     },
     {
       "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
       "type": "document",
       "name": "CS311-AI-ENGINEERING-DEMO.md",
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "summary": "Rehearses the frozen offline Windows presentation path and optional Jev and MiniRAG follow-ups with explicit limits.",
+      "summary": "Rehearses offline presentation, retrieval metrics and optional AI paths.",
       "tags": [
         "documentation",
         "cs311"
@@ -42805,7 +42841,7 @@
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Tracks the frozen offline presentation pack, release checks, optional AI paths and unresolved gates.",
+      "summary": "Tracks the 0.1.4 evaluation and sharper Femme renderer.",
       "tags": [
         "documentation",
         "cs311"
@@ -42817,7 +42853,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Chronicles verification evidence and presentation artifacts for the CLI and shared project knowledge.",
+      "summary": "Chronicles CS311 evaluation and mascot verification.",
       "tags": [
         "documentation",
         "cs311"
@@ -42829,7 +42865,7 @@
       "type": "config",
       "name": "cs311-offline-demo-manifest-2026-12-17.json",
       "filePath": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
-      "summary": "Records the release binary digest, checks and limits for the offline CS311 presentation.",
+      "summary": "Records the release digest, evaluation metrics and limits.",
       "tags": [
         "cs311",
         "documentation"
@@ -42837,14 +42873,26 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
-      "type": "document",
-      "name": "cs311-offline-demo-transcript-2026-12-17.txt",
-      "filePath": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
-      "summary": "Captures the exact offline Vietnamese demo sequence with B2 citation, trace and paper-only event.",
+      "id": "config:apps/cli-rust/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "apps/cli-rust/Cargo.toml",
+      "summary": "Defines market-os 0.1.4 binaries and terminal rendering dependencies.",
       "tags": [
-        "cs311",
-        "documentation"
+        "configuration",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/cli-rust/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/cli-rust/README.md",
+      "summary": "Explains retrieval evaluation, Femme, MiniRAG and opt-in Jev routing.",
+      "tags": [
+        "documentation",
+        "cs311"
       ],
       "complexity": "simple"
     }
@@ -66868,104 +66916,6 @@
       "weight": 1
     },
     {
-      "source": "file:apps/cli-rust/src/chat.rs",
-      "target": "function:apps/cli-rust/src/chat.rs:normalize",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/chat.rs",
-      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/chat.rs",
-      "target": "function:apps/cli-rust/src/chat.rs:print_answer",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/chat.rs",
-      "target": "function:apps/cli-rust/src/chat.rs:interactive_shell",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:main",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:composite",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:run_mcp_server",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:run_turn",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:print_trace",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:call",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:replay_backend",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:atomic_write",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:recover_turn",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "function:apps/cli-rust/src/main.rs:persist_artifacts",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
       "source": "file:apps/cli-rust/src/ai.rs",
       "target": "function:apps/cli-rust/src/ai.rs:setup",
       "type": "contains",
@@ -66996,20 +66946,6 @@
     {
       "source": "file:apps/cli-rust/src/ai.rs",
       "target": "function:apps/cli-rust/src/ai.rs:lookup",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/chat.rs",
-      "target": "function:apps/cli-rust/src/chat.rs:documents",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/chat.rs",
-      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
       "type": "contains",
       "direction": "forward",
       "weight": 1
@@ -67050,81 +66986,11 @@
       "weight": 0.8
     },
     {
-      "source": "function:apps/cli-rust/src/main.rs:run_turn",
-      "target": "function:apps/cli-rust/src/ai.rs:lookup",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/main.rs:main",
-      "target": "function:apps/cli-rust/src/ai.rs:setup",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/chat.rs:interactive_shell",
-      "target": "function:apps/cli-rust/src/ui.rs:welcome",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/chat.rs:interactive_shell",
-      "target": "function:apps/cli-rust/src/ui.rs:prompt",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
       "source": "function:apps/cli-rust/src/ui.rs:welcome",
       "target": "function:apps/cli-rust/src/ui.rs:render",
       "type": "calls",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/ui.rs:render",
-      "target": "function:apps/cli-rust/src/main.rs:composite",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/ai.rs:lookup",
-      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/ai.rs:lookup",
-      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/ai.rs:lookup",
-      "target": "function:apps/cli-rust/src/chat.rs:documents",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "document:README.md",
-      "target": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "file:scripts/run_b5_realtime_paper_observer.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
     },
     {
       "source": "file:apps/cli-rust/src/assistant.py",
@@ -67160,30 +67026,6 @@
       "type": "calls",
       "direction": "forward",
       "weight": 0.8
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "file:apps/cli-rust/src/ai.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7,
-      "recoveredFromImportMap": true
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "file:apps/cli-rust/src/chat.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7,
-      "recoveredFromImportMap": true
-    },
-    {
-      "source": "file:apps/cli-rust/src/main.rs",
-      "target": "file:apps/cli-rust/src/ui.rs",
-      "type": "imports",
-      "direction": "forward",
-      "weight": 0.7,
-      "recoveredFromImportMap": true
     },
     {
       "source": "file:apps/cli/__init__.py",
@@ -70928,6 +70770,233 @@
       "direction": "forward",
       "weight": 0.7,
       "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:print_answer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:interactive_shell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_mcp_server",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_turn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:print_trace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:replay_backend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:atomic_write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:recover_turn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:persist_artifacts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:documents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/main.rs:run_turn",
+      "target": "function:apps/cli-rust/src/ai.rs:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/main.rs:main",
+      "target": "function:apps/cli-rust/src/ai.rs:setup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/chat.rs:interactive_shell",
+      "target": "function:apps/cli-rust/src/ui.rs:welcome",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/chat.rs:interactive_shell",
+      "target": "function:apps/cli-rust/src/ui.rs:prompt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ui.rs:render",
+      "target": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:documents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:evaluation_cases",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_eval",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:sample_avatar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:README.md",
+      "target": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:scripts/run_b5_realtime_paper_observer.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/ai.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/chat.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/ui.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
     }
   ],
   "version": "1.0.0",
@@ -70962,8 +71031,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-18T01:37:48.312Z",
-    "gitCommitHash": "aa1c3c0ceb5f4ce1be9e70880e1831b96fb1e39a"
+    "analyzedAt": "2026-12-18T02:08:00.305Z",
+    "gitCommitHash": "dd166791a58ed677b03d7593570e2e1f27b0c9d4"
   },
   "layers": [
     {

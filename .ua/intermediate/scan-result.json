@@ -104,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 340,
+      "sizeLines": 343,
       "fileCategory": "docs"
     },
     {
@@ -152,7 +152,7 @@
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 98,
+      "sizeLines": 101,
       "fileCategory": "docs"
     },
     {
@@ -170,13 +170,13 @@
     {
       "path": "apps/cli-rust/src/chat.rs",
       "language": "rust",
-      "sizeLines": 435,
+      "sizeLines": 494,
       "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/main.rs",
       "language": "rust",
-      "sizeLines": 901,
+      "sizeLines": 1035,
       "fileCategory": "code"
     },
     {
@@ -188,7 +188,7 @@
     {
       "path": "apps/cli-rust/src/ui.rs",
       "language": "rust",
-      "sizeLines": 215,
+      "sizeLines": 217,
       "fileCategory": "code"
     },
     {
@@ -1064,7 +1064,7 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 119,
+      "sizeLines": 126,
       "fileCategory": "docs"
     },
     {
@@ -1268,7 +1268,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2194,
+      "sizeLines": 2206,
       "fileCategory": "docs"
     },
     {
@@ -1610,7 +1610,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3569,
+      "sizeLines": 3581,
       "fileCategory": "docs"
     },
     {
@@ -3026,7 +3026,7 @@
     {
       "path": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
       "language": "json",
-      "sizeLines": 18,
+      "sizeLines": 32,
       "fileCategory": "config"
     },
     {
@@ -5234,7 +5234,7 @@
     {
       "path": "scripts/smoke_market_cli.py",
       "language": "python",
-      "sizeLines": 81,
+      "sizeLines": 87,
       "fileCategory": "code"
     },
     {
@@ -6796,6 +6796,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "5b39a4abfab675379037f37ecb82dfd5c051d17bd83e65c8c7e4bb32799a4d23",
+  "contentDigest": "3db39120a0c52237ecd25eee96ca3b97c92026371170b2a201830385a2db8fc4",
   "filesScanned": 740
 }

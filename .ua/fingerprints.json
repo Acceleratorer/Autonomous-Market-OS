@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "aa1c3c0ceb5f4ce1be9e70880e1831b96fb1e39a",
-  "generatedAt": "2026-12-18T01:37:48.641Z",
+  "gitCommitHash": "dd166791a58ed677b03d7593570e2e1f27b0c9d4",
+  "generatedAt": "2026-12-18T02:08:01.718Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "79ecf5f65b80156e75ab840f645cf5ebd91eb39b87dd869f7444e218c677a03c",
+      "contentHash": "8173674ab0a3336d4e786b35d0fa13a0c1f91e56ba14fb31f37ecea0d78b85c9",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 341,
+      "totalLines": 344,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "c3474f1760df15060780369bdebfb941b81327305924c7e3b4e1afe1b4db405f",
+      "contentHash": "5f6ab2f10c640e3c4b37caa0781313fb62c9c05f1a2951b779fdd9783d0a5400",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2195,
+      "totalLines": 2207,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "5a687fa0f3f31abb794f236810e09225f8df1e615cb055a22cf75ce98e111689",
+      "contentHash": "548715035345d83185a4b8da23c945668313134954bf837c1b284a2c5145023d",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3570,
+      "totalLines": 3582,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44244,7 +44244,7 @@
     },
     "apps/cli-rust/Cargo.toml": {
       "filePath": "apps/cli-rust/Cargo.toml",
-      "contentHash": "d1bcca50bce88f6541dbeea030030dfad03f3c4421de3b7d4cff20314f96e9ab",
+      "contentHash": "d1f3c794bb5d52b453c0bb794a3df13018ff6dff3e08a1f817a1c4197c0b197b",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -44254,17 +44254,17 @@
     },
     "apps/cli-rust/README.md": {
       "filePath": "apps/cli-rust/README.md",
-      "contentHash": "671d87149b4f36370563fdb3c8898b200795a18d9e43a923d906cac1913b1d3b",
+      "contentHash": "11051377f129a06d4c9b55195b5ae08ae214ab706d7df6b910c22271cbeb9033",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 99,
+      "totalLines": 102,
       "hasStructuralAnalysis": false
     },
     "apps/cli-rust/src/chat.rs": {
       "filePath": "apps/cli-rust/src/chat.rs",
-      "contentHash": "6e2bb487fc3c3634230682728102aed63ea8b168dcb89a11a7984c86e94f1242",
+      "contentHash": "256c8fefdc1aa252432f06f333de2eda4b1ecf0e53a528cb057191ac1fbae844",
       "functions": [
         {
           "name": "normalize",
@@ -44306,6 +44306,14 @@
           "returnType": "bool",
           "exported": true,
           "lineCount": 3
+        },
+        {
+          "name": "evaluation_cases",
+          "owner": "",
+          "params": [],
+          "returnType": "&'static [EvalCase]",
+          "exported": true,
+          "lineCount": 52
         },
         {
           "name": "documents",
@@ -44392,6 +44400,16 @@
           ],
           "exported": false,
           "lineCount": 9
+        },
+        {
+          "name": "EvalCase",
+          "methods": [],
+          "properties": [
+            "question",
+            "expected"
+          ],
+          "exported": true,
+          "lineCount": 4
         }
       ],
       "imports": [
@@ -44404,6 +44422,8 @@
       ],
       "exports": [
         "out_of_scope",
+        "EvalCase",
+        "evaluation_cases",
         "documents",
         "topic_name",
         "topic_hit",
@@ -44411,12 +44431,12 @@
         "print_answer",
         "interactive_shell"
       ],
-      "totalLines": 436,
+      "totalLines": 495,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/main.rs": {
       "filePath": "apps/cli-rust/src/main.rs",
-      "contentHash": "aabdaa6139457564b10fe043ded8d764c60cf7fb05155dc738f5aa12d19a2388",
+      "contentHash": "be37b05db1e5f2ca90a5ea7d248f8dbee87a13432a1efb745410396ec88a9921",
       "functions": [
         {
           "name": "main",
@@ -44424,7 +44444,7 @@
           "params": [],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 28
+          "lineCount": 29
         },
         {
           "name": "print_help",
@@ -44473,7 +44493,23 @@
             "clear"
           ],
           "exported": false,
-          "lineCount": 41
+          "lineCount": 45
+        },
+        {
+          "name": "sample_avatar",
+          "owner": "",
+          "params": [
+            "buffer",
+            "width",
+            "height",
+            "x0",
+            "y0",
+            "x1",
+            "y1"
+          ],
+          "returnType": "Option<(u8, u8, u8)>",
+          "exported": false,
+          "lineCount": 34
         },
         {
           "name": "avatar_pixel",
@@ -44526,6 +44562,16 @@
           "returnType": "Option<String>",
           "exported": false,
           "lineCount": 10
+        },
+        {
+          "name": "run_eval",
+          "owner": "",
+          "params": [
+            "args"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 90
         },
         {
           "name": "run_demo",
@@ -44825,7 +44871,7 @@
         }
       ],
       "exports": [],
-      "totalLines": 902,
+      "totalLines": 1036,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/market.rs": {
@@ -44840,12 +44886,12 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "9df6f072ab1dcc6c58c9ce525888025b78fed176454e888152c5b483777b8ff0",
+      "contentHash": "a2b7747fea517f2e7e7e7cdefaa89ab3b93d7445f3b562d0b829272a9fadab3d",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 120,
+      "totalLines": 127,
       "hasStructuralAnalysis": false
     },
     "docs/RELEASING-MARKET-OS.md": {
@@ -44860,7 +44906,7 @@
     },
     "scripts/smoke_market_cli.py": {
       "filePath": "scripts/smoke_market_cli.py",
-      "contentHash": "2b3aee3b9224b4191041810b1e47f5f714d81681d559ed78adaed26be6a184be",
+      "contentHash": "9eae397705856fa3b455716e1a6e02ad3bacaddadade61109bf09d56a9a28925",
       "functions": [
         {
           "name": "main",
@@ -44869,7 +44915,7 @@
           ],
           "returnType": "None",
           "exported": true,
-          "lineCount": 67
+          "lineCount": 73
         }
       ],
       "classes": [],
@@ -44914,7 +44960,7 @@
       "exports": [
         "main"
       ],
-      "totalLines": 82,
+      "totalLines": 88,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/ai.rs": {
@@ -45238,7 +45284,7 @@
     },
     "apps/cli-rust/src/ui.rs": {
       "filePath": "apps/cli-rust/src/ui.rs",
-      "contentHash": "44b3280a1b6f0476aa6abeefb624f337ad150f6d59562b6308663592e3227e68",
+      "contentHash": "c2b090ced1b95347140a02dfacce1071591d9b6023e4aacae8c844b43565330d",
       "functions": [
         {
           "name": "width",
@@ -45311,7 +45357,7 @@
           ],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 66
+          "lineCount": 68
         }
       ],
       "classes": [],
@@ -45328,17 +45374,17 @@
         "prompt",
         "speaker"
       ],
-      "totalLines": 216,
+      "totalLines": 218,
       "hasStructuralAnalysis": true
     },
     "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json": {
       "filePath": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
-      "contentHash": "f21368fb13cada26481b99b26b6f4224668557246907b1a7575ae108752cfadd",
+      "contentHash": "40003e9f6e60382ed0f62a268274e8e15610db9d4b1a4ef98589b506ad65923f",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 19,
+      "totalLines": 33,
       "hasStructuralAnalysis": false
     },
     "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt": {
