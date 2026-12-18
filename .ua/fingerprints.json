@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "eea9f98172e63c93dfe9f4f9631b279347d1c6fa",
-  "generatedAt": "2026-12-17T15:53:24.105Z",
+  "gitCommitHash": "aa1c3c0ceb5f4ce1be9e70880e1831b96fb1e39a",
+  "generatedAt": "2026-12-18T01:37:48.641Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "3eebc3a1026d3dab7f212bc28dc17bd96d232c58ec94ffddcb2faf6fbe57cc59",
+      "contentHash": "c3474f1760df15060780369bdebfb941b81327305924c7e3b4e1afe1b4db405f",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2182,
+      "totalLines": 2195,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "e815116e730ea78efe6d8c63892da6afc46fe9b07b38b6177566e23ae9eb287b",
+      "contentHash": "5a687fa0f3f31abb794f236810e09225f8df1e615cb055a22cf75ce98e111689",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3557,
+      "totalLines": 3570,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44840,12 +44840,12 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "4519ae3727a52ab1c97c7235c875b71d9c20f84766ced91709eabc48fa965a65",
+      "contentHash": "9df6f072ab1dcc6c58c9ce525888025b78fed176454e888152c5b483777b8ff0",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 89,
+      "totalLines": 120,
       "hasStructuralAnalysis": false
     },
     "docs/RELEASING-MARKET-OS.md": {
@@ -45330,6 +45330,26 @@
       ],
       "totalLines": 216,
       "hasStructuralAnalysis": true
+    },
+    "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json": {
+      "filePath": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "contentHash": "f21368fb13cada26481b99b26b6f4224668557246907b1a7575ae108752cfadd",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 19,
+      "hasStructuralAnalysis": false
+    },
+    "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt": {
+      "filePath": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "contentHash": "3eccc95a5804737ad3649f217a273578e70aafe0d05cec8ff8dbaa2c9626f913",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 60,
+      "hasStructuralAnalysis": false
     }
   }
 }

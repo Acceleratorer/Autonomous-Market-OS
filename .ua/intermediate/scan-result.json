@@ -1064,7 +1064,7 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 88,
+      "sizeLines": 119,
       "fileCategory": "docs"
     },
     {
@@ -1268,7 +1268,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2181,
+      "sizeLines": 2194,
       "fileCategory": "docs"
     },
     {
@@ -1610,7 +1610,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3556,
+      "sizeLines": 3569,
       "fileCategory": "docs"
     },
     {
@@ -3022,6 +3022,18 @@
       "language": "json",
       "sizeLines": 172,
       "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "language": "json",
+      "sizeLines": 18,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "language": "txt",
+      "sizeLines": 59,
+      "fileCategory": "docs"
     },
     {
       "path": "docs/evidence/directadmin-static-preview.json",
@@ -5256,7 +5268,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 871,
+  "totalFiles": 873,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5903,6 +5915,8 @@
     "docs/evidence/btc-w32time-post-resync-observation-2026-11-25.json": [],
     "docs/evidence/btc-w32time-post-resync-retry-2026-11-25.json": [],
     "docs/evidence/codebase-stack-understanding.json": [],
+    "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json": [],
+    "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt": [],
     "docs/evidence/directadmin-static-preview.json": [],
     "docs/evidence/jev-connectivity-2026-12-02-rerun.json": [],
     "docs/evidence/jev-connectivity-2026-12-02.json": [],
@@ -6782,6 +6796,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "7ac92d33a33d52da6c4e7a6791f61ff6c440832077193882ce6808b07337c12b",
+  "contentDigest": "5b39a4abfab675379037f37ecb82dfd5c051d17bd83e65c8c7e4bb32799a4d23",
   "filesScanned": 740
 }

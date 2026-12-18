@@ -42689,42 +42689,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
-      "type": "document",
-      "name": "CS311-AI-ENGINEERING-DEMO.md",
-      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "summary": "Rehearses paper-only BTC questions, local MiniRAG, synthetic Jev requests, source inspection, MCP and trace limits.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Records the Windows CLI rehearsal, remaining release checks and BTC data and isolation gates.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Records implementation evidence including hosted routing, timeout behavior and a keyless MiniRAG check.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "config:apps/cli-rust/Cargo.toml",
       "type": "config",
       "name": "Cargo.toml",
@@ -42823,6 +42787,66 @@
         122,
         133
       ]
+    },
+    {
+      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+      "type": "document",
+      "name": "CS311-AI-ENGINEERING-DEMO.md",
+      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "summary": "Rehearses the frozen offline Windows presentation path and optional Jev and MiniRAG follow-ups with explicit limits.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Tracks the frozen offline presentation pack, release checks, optional AI paths and unresolved gates.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Chronicles verification evidence and presentation artifacts for the CLI and shared project knowledge.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "type": "config",
+      "name": "cs311-offline-demo-manifest-2026-12-17.json",
+      "filePath": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "summary": "Records the release binary digest, checks and limits for the offline CS311 presentation.",
+      "tags": [
+        "cs311",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "type": "document",
+      "name": "cs311-offline-demo-transcript-2026-12-17.txt",
+      "filePath": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "summary": "Captures the exact offline Vietnamese demo sequence with B2 citation, trace and paper-only event.",
+      "tags": [
+        "cs311",
+        "documentation"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -67103,139 +67127,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/ROADMAP.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PHASES.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/GOAL-PROMPT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-07-01d8f80.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "file:apps/cli-rust/src/assistant.py",
       "target": "function:apps/cli-rust/src/assistant.py:route",
       "type": "contains",
@@ -71071,8 +70962,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-17T15:53:22.138Z",
-    "gitCommitHash": "eea9f98172e63c93dfe9f4f9631b279347d1c6fa"
+    "analyzedAt": "2026-12-18T01:37:48.312Z",
+    "gitCommitHash": "aa1c3c0ceb5f4ce1be9e70880e1831b96fb1e39a"
   },
   "layers": [
     {
@@ -71787,7 +71678,9 @@
         "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
         "document:docs/CS311-AI-ENGINEERING-DEMO.md",
         "document:docs/RELEASING-MARKET-OS.md",
-        "document:apps/cli-rust/README.md"
+        "document:apps/cli-rust/README.md",
+        "config:docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+        "document:docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt"
       ]
     },
     {
