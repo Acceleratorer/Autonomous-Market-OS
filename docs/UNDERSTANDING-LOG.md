@@ -3567,3 +3567,15 @@ B2 with the installed executable and no key. A cold local run took about
   digest and limits are in the companion manifest.
 - The presentation path remains offline. Jev and MiniRAG are optional follow-up
   paths with separate runtime, network and cost requirements.
+# 2026-12-18 — CS311 evaluation and mascot polish
+
+- Added `market eval` with 12 frozen cases, expected source IDs and
+  out-of-scope abstention cases. Offline and MiniRAG runs each measured
+  Top-1 75%, Top-3 75% and abstention accuracy 100%.
+- Kept Jev evaluation opt-in with `--jev` and an explicit cost warning. No
+  provider request was made by the smoke test.
+- Reworked GIF downsampling from a large blur kernel to 3x3 sampling and
+  increased the wide portrait to 40x18 terminal cells. The bundled GIF remains
+  the user-provided Femme asset.
+- Bumped the package to 0.1.4, packaged it and installed it globally. Release
+  smoke passed after the animation height assertion was updated.

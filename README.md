@@ -207,7 +207,7 @@ requires the C++ Build Tools described below.
     market --version
     market
 
-For the 0.1.3 preview, run `cargo run --locked --bin market` from this
+For the 0.1.4 preview, run `cargo run --locked --bin market` from this
 checkout or install it with `cargo install --path apps/cli-rust --locked --force`.
 The bundled FemmeSoule GIF plays once and stays beside the title in a
 compatible color terminal. Set `MARKET_OS_NO_MOTION=1` for a still portrait
@@ -227,6 +227,9 @@ MiniRAG with `/rag on`. With `TYPESAFE_API_KEY` set, `/ai on` also sends
 new questions to hosted Jev for topic selection. Use synthetic questions
 only. API usage may incur charges. Rust displays prepared answers grounded
 in four B2/B5 summaries. No mode submits orders.
+
+[CS311 theory and report](docs/CS311-AI-ENGINEERING-REPORT.md) explains the
+architecture, evidence, verification, and remaining work in Vietnamese.
 
 ### Publish `market-os` to crates.io (maintainer)
 

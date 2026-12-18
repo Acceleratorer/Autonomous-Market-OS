@@ -4,7 +4,7 @@
 
 Use Windows Terminal with Rust and MSVC C++ Build Tools. Run
 `cargo run --locked --bin market` in this checkout or install the candidate
-with `cargo install --path apps/cli-rust --locked --force`. Once 0.1.3 is
+with `cargo install --path apps/cli-rust --locked --force`. Once 0.1.4 is
 published, `cargo install market-os --locked --force` installs it from crates.io.
 Check `market --version` before presenting. The startup GIF is optional.
 Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
@@ -46,6 +46,13 @@ Use this sequence in the prompt.
     /paper long
     Lệnh gần nhất là gì?
     /quit
+
+For the retrieval evaluation, run `market eval` offline. It uses 12 frozen
+questions with expected B2/B5 sources plus three out-of-scope questions. The
+current result is Top-1 75%, Top-3 75% and abstention accuracy 100%.
+`market eval --rag` runs the same set through MiniRAG locally. Do not run
+`market eval --jev` during the talk unless the provider runtime and cost have
+already been rehearsed.
 
 The captured fallback is [the offline transcript](evidence/cs311-offline-demo-transcript-2026-12-17.txt).
 Its release binary hash and check results are in [the demo manifest](evidence/cs311-offline-demo-manifest-2026-12-17.json).
@@ -98,7 +105,7 @@ packets or trigger a paper event. The separate BTC assessment gates remain.
 | Concept | Implementation and limits |
 | --- | --- |
 | LLM | Optional hosted Jev selects the question topic. Rust presents the answer. |
-| RAG | Optional MiniRAG over four B2/B5 summaries. The offline fallback ranks Vietnamese phrases. |
+| RAG | Optional MiniRAG over four B2/B5 summaries. The offline fallback ranks Vietnamese phrases. `market eval` reports retrieval and abstention metrics. |
 | Agent | A deterministic router selects local tools from retrieved topics and explicit paper commands. |
 | Memory | In-process recall of the last turn and side. Questions are logged to memory.jsonl. Restarting clears recall. |
 | MCP | The chat uses the same Rust handlers as the standalone stdio server. The trace shows in-process calls. |

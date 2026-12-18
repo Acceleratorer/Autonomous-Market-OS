@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "binary": "target/release/market.exe",
-  "sha256": "a533b3cf9ded0b0d4159c474ce907a756c9df8a61c8db71cccf048b991101d50",
-  "version": "0.1.3",
+  "sha256": "6df6dd8e72eed7dc90bc2f9bb2e8d3dd84d3e08dfb72bcb059ed9e3023a4e94e",
+  "version": "0.1.4",
   "mode": "offline",
   "checks": {
     "cargo_test_locked": "8 passed",
@@ -14,5 +14,19 @@
     "No live price or exchange order is used.",
     "The answer is prepared Rust text grounded in bundled B2/B5 evidence.",
     "The paper event records live_order_submitted=false."
-  ]
+  ],
+  "evaluation": {
+    "dataset": "12 frozen questions, 9 sourced and 3 out-of-scope",
+    "offline": {
+      "top1": "75.0%",
+      "top3": "75.0%",
+      "abstention_accuracy": "100.0%"
+    },
+    "minirag": {
+      "top1": "75.0%",
+      "top3": "75.0%",
+      "abstention_accuracy": "100.0%"
+    },
+    "jev": "manual opt-in only"
+  }
 }

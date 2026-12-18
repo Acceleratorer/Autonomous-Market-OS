@@ -31,6 +31,12 @@ def main(binary: Path) -> None:
         fixture = Path(tmp) / "market_os/tests/fixtures/btc_paper/replay.json"
         fixture.parent.mkdir(parents=True)
         fixture.touch()
+        evaluation = subprocess.run([str(binary), "eval"], cwd=tmp, capture_output=True,
+                                    env=env, text=True, encoding="utf-8", check=True, timeout=30).stdout
+        assert "Top-1  75.0% (9/12)" in evaluation
+        assert "Top-3  75.0% (9/12)" in evaluation
+        assert "Abstention accuracy  100.0% (12/12)" in evaluation
+        assert "No question was sent to a provider" not in evaluation
         answer = run("Phiên trước lời hay lỗ?\n/sources\n/paper nope\n--paper-trade long\n/quit\n")
         assert "998,51" in answer and "bundled://" in answer
         assert "agent-demo-" not in answer and "\x1b" not in answer
@@ -64,11 +70,11 @@ def main(binary: Path) -> None:
         env["MARKET_OS_COLOR"] = "1"
         env["COLUMNS"] = "100"
         intro = run("/quit\n")
-        assert intro.count("\x1b[16A") > 1 and "\x1b[48;2;" in intro
+        assert intro.count("\x1b[20A") > 1 and "\x1b[48;2;" in intro
         assert "\x1b[?1049" not in intro and "Market OS" in intro and "Femme" in intro
         env["MARKET_OS_NO_MOTION"] = "1"
         still = run("/quit\n")
-        assert "\x1b[16A" not in still and "\x1b[48;2;" in still
+        assert "\x1b[20A" not in still and "\x1b[48;2;" in still
         env["COLUMNS"] = "46"
         assert "\x1b[48;2;" not in run("/quit\n")
         env["COLUMNS"] = "100"

@@ -1,6 +1,6 @@
 [package]
 name = "market-os"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 description = "Rust-first AI Engineering demo CLI for Autonomous Market OS"
 license = "MIT"

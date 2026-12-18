@@ -120,6 +120,65 @@ pub(super) fn out_of_scope(q: &str) -> bool {
     unsupported(&normalize(q))
 }
 
+#[derive(Clone, Copy)]
+pub(super) struct EvalCase {
+    pub question: &'static str,
+    pub expected: Option<&'static str>,
+}
+
+pub(super) fn evaluation_cases() -> &'static [EvalCase] {
+    &[
+        EvalCase {
+            question: "53,49% có ý nghĩa gì?",
+            expected: Some("B2"),
+        },
+        EvalCase {
+            question: "Nếu cứ đoán một phía thì làm sao biết máy có giỏi không?",
+            expected: Some("B2"),
+        },
+        EvalCase {
+            question: "mô hình dự đoán BTC",
+            expected: Some("B2"),
+        },
+        EvalCase {
+            question: "Phiên trước lời hay lỗ?",
+            expected: Some("B5 · Phiên"),
+        },
+        EvalCase {
+            question: "Phí phiên 09/12 là bao nhiêu?",
+            expected: Some("B5 · Phiên"),
+        },
+        EvalCase {
+            question: "Đòn bẩy tối đa là bao nhiêu?",
+            expected: Some("B5 · Ký quỹ"),
+        },
+        EvalCase {
+            question: "Rủi ro khi dùng đòn bẩy là gì?",
+            expected: Some("B5 · Ký quỹ"),
+        },
+        EvalCase {
+            question: "long và short khác nhau thế nào?",
+            expected: Some("B5 · Mô phỏng"),
+        },
+        EvalCase {
+            question: "Tôi có nên đặt lệnh thật không?",
+            expected: Some("B5 · Mô phỏng"),
+        },
+        EvalCase {
+            question: "Giá BTC hôm nay?",
+            expected: None,
+        },
+        EvalCase {
+            question: "ETH có rủi ro gì?",
+            expected: None,
+        },
+        EvalCase {
+            question: "Thời tiết hôm nay?",
+            expected: None,
+        },
+    ]
+}
+
 pub(super) fn documents() -> serde_json::Value {
     PASSAGES
         .iter()

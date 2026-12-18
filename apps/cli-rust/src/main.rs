@@ -60,6 +60,7 @@ fn main() -> AppResult<()> {
         None if interactive => interactive_shell(),
         None | Some("demo") => run_demo(args.collect()),
         Some("setup") => ai::setup(PathBuf::from(args.next().ok_or("market setup <python>")?)),
+        Some("eval") => run_eval(args.collect()),
         Some("tools") => {
             for tool in TOOLS {
                 println!("{tool}");
@@ -125,38 +126,80 @@ fn composite(
     clear: bool,
 ) {
     let rows = pixels.len() / columns;
+    let frame_left = frame.left as usize;
+    let frame_top = frame.top as usize;
+    let frame_width = frame.width as usize;
+    let frame_height = frame.height as usize;
     for (i, pixel) in pixels.iter_mut().enumerate() {
-        let x = (left + i % columns * width / columns).wrapping_sub(frame.left as usize);
-        let y = (top + i / columns * height / rows).wrapping_sub(frame.top as usize);
-        let w = frame.width as usize;
-        let h = frame.height as usize;
-        if x < w && y < h && (clear || frame.buffer[(y * w + x) * 4 + 3] != 0) {
-            *pixel = if clear {
-                None
-            } else {
-                let radius = (width / columns / 2).min(12);
-                if radius == 0 {
-                    avatar_pixel(&frame.buffer, w, h, x, y)
-                } else {
-                    let mut rgb = [0u32; 3];
-                    let mut n = 0;
-                    for sy in y.saturating_sub(radius)..=(y + radius).min(h - 1) {
-                        for sx in x.saturating_sub(radius)..=(x + radius).min(w - 1) {
-                            if let Some((r, g, b)) = avatar_pixel(&frame.buffer, w, h, sx, sy) {
-                                rgb[0] += r as u32;
-                                rgb[1] += g as u32;
-                                rgb[2] += b as u32;
-                                n += 1;
-                            }
-                        }
-                    }
-                    let area = (2 * radius + 1).pow(2) as u32;
-                    (n > area / 4)
-                        .then(|| ((rgb[0] / n) as u8, (rgb[1] / n) as u8, (rgb[2] / n) as u8))
-                }
-            };
+        let column = i % columns;
+        let row = i / columns;
+        let x0 = left + column * width / columns;
+        let x1 = left + (column + 1) * width / columns;
+        let y0 = top + row * height / rows;
+        let y1 = top + (row + 1) * height / rows;
+        let overlaps = x0 < frame_left + frame_width
+            && x1 > frame_left
+            && y0 < frame_top + frame_height
+            && y1 > frame_top;
+        if !overlaps {
+            continue;
+        }
+        if clear {
+            *pixel = None;
+            continue;
+        }
+        let source_x0 = x0.saturating_sub(frame_left).min(frame_width);
+        let source_x1 = x1.saturating_sub(frame_left).min(frame_width);
+        let source_y0 = y0.saturating_sub(frame_top).min(frame_height);
+        let source_y1 = y1.saturating_sub(frame_top).min(frame_height);
+        *pixel = sample_avatar(
+            &frame.buffer,
+            frame_width,
+            frame_height,
+            source_x0,
+            source_y0,
+            source_x1.max(source_x0 + 1).min(frame_width),
+            source_y1.max(source_y0 + 1).min(frame_height),
+        );
+    }
+}
+
+/// Downsample each terminal cell from a small 3x3 grid. A large blur kernel
+/// makes the ink and silhouette look soft. Sparse sampling keeps line art sharp
+/// while still retaining a stroke that crosses a cell boundary.
+fn sample_avatar(
+    buffer: &[u8],
+    width: usize,
+    height: usize,
+    x0: usize,
+    y0: usize,
+    x1: usize,
+    y1: usize,
+) -> Option<(u8, u8, u8)> {
+    if width == 0 || height == 0 || x0 >= x1 || y0 >= y1 {
+        return None;
+    }
+    let mut rgb = [0u32; 3];
+    let mut count = 0u32;
+    for gy in 0..3 {
+        let y = y0 + gy * (y1 - y0 - 1) / 2;
+        for gx in 0..3 {
+            let x = x0 + gx * (x1 - x0 - 1) / 2;
+            if let Some((r, g, b)) = avatar_pixel(buffer, width, height, x, y) {
+                rgb[0] += r as u32;
+                rgb[1] += g as u32;
+                rgb[2] += b as u32;
+                count += 1;
+            }
         }
     }
+    (count >= 2).then(|| {
+        (
+            (rgb[0] / count) as u8,
+            (rgb[1] / count) as u8,
+            (rgb[2] / count) as u8,
+        )
+    })
 }
 
 fn avatar_pixel(
@@ -344,6 +387,97 @@ fn json_value_field(input: &str, key: &str) -> Option<String> {
     }
     let end = rest.find([',', '}']).unwrap_or(rest.len());
     Some(rest[..end].trim().to_string())
+}
+
+fn run_eval(args: Vec<String>) -> AppResult<()> {
+    let use_rag = args.iter().any(|arg| arg == "--rag" || arg == "--jev");
+    let use_jev = args.iter().any(|arg| arg == "--jev");
+    if args
+        .iter()
+        .any(|arg| !matches!(arg.as_str(), "--rag" | "--jev"))
+    {
+        return Err("Dùng market eval, market eval --rag hoặc market eval --jev".into());
+    }
+    let root = find_root()?;
+    let mut assistant = ai::Assistant::default();
+    if use_rag {
+        assistant.enable(use_jev)?;
+    }
+    let mut top1 = 0usize;
+    let mut top3 = 0usize;
+    let mut abstain = 0usize;
+    let cases = chat::evaluation_cases();
+    println!("CS311 retrieval evaluation · {} mode", assistant.label());
+    println!("  {:<4} {:<8} {:<8} Câu hỏi", "#", "expected", "result");
+    for (index, case) in cases.iter().enumerate() {
+        let options = Options {
+            question: case.question.to_owned(),
+            ..Options::default()
+        };
+        let evidence = assistant.lookup(&root, &options);
+        let matches = |hit: &Hit| {
+            case.expected
+                .map(|expected| hit.id.starts_with(expected))
+                .unwrap_or(false)
+        };
+        let first = evidence.hits.first().is_some_and(matches);
+        let within_three = evidence.hits.iter().take(3).any(matches);
+        let expected_abstain = case.expected.is_none();
+        let got_abstain = evidence.hits.is_empty();
+        if first {
+            top1 += 1;
+        }
+        if within_three {
+            top3 += 1;
+        }
+        if expected_abstain == got_abstain {
+            abstain += 1;
+        }
+        let result = if expected_abstain {
+            if got_abstain {
+                "abstain"
+            } else {
+                "miss"
+            }
+        } else if first {
+            "top-1"
+        } else if within_three {
+            "top-3"
+        } else {
+            "miss"
+        };
+        println!(
+            "  {:<4} {:<8} {:<8} {}",
+            index + 1,
+            case.expected.unwrap_or("NONE"),
+            result,
+            case.question
+        );
+    }
+    let total = cases.len() as f64;
+    println!(
+        "\n  Top-1  {:.1}% ({top1}/{})",
+        100.0 * top1 as f64 / total,
+        cases.len()
+    );
+    println!(
+        "  Top-3  {:.1}% ({top3}/{})",
+        100.0 * top3 as f64 / total,
+        cases.len()
+    );
+    println!(
+        "  Abstention accuracy  {:.1}% ({abstain}/{})",
+        100.0 * abstain as f64 / total,
+        cases.len()
+    );
+    if use_jev {
+        println!("  Jev was called for each supported case. Usage may incur charges.");
+    } else if use_rag {
+        println!("  MiniRAG ran locally. No question was sent to a provider.");
+    } else {
+        println!("  Offline phrase retrieval only. Use --rag to evaluate MiniRAG locally.");
+    }
+    Ok(())
 }
 
 fn run_demo(args: Vec<String>) -> AppResult<()> {

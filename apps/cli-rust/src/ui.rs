@@ -161,8 +161,10 @@ fn render(
     if width == 0 || height == 0 {
         return Err("empty GIF".into());
     }
-    let cols = if columns >= 85 { 32 } else { 22 };
-    let rows = if cols == 32 { 14 } else { 10 };
+    // A terminal cell is two vertical pixels when using ▀/▄. Keep enough
+    // samples for the face and ink to read as a portrait instead of a blur.
+    let cols = if columns >= 85 { 40 } else { 28 };
+    let rows = if cols == 40 { 18 } else { 14 };
     // Frame the face and upper silhouette in the 1280x720 artbook canvas.
     let crop = if bundled {
         (370, 24, 594, 520)

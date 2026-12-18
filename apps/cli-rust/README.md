@@ -58,12 +58,15 @@ chart events in chat. Ask “Lệnh gần nhất là gì?” to recall the last 
 in this session. Use `/status`, `/tools`, `/help`, `/clear` and `/quit` as needed.
 
 The default mode uses templates and phrase matching over four B2/B5
-summaries. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
+summaries. `market eval` runs the 12-case CS311 retrieval set and reports
+Top-1, Top-3 and abstention accuracy. `market eval --rag` repeats the same
+set through local MiniRAG. `--jev` is available only for a rehearsed,
+credentialed run because each supported question can incur provider usage. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
 the CLI uses bundled excerpts and saves questions and traces to
 `%LOCALAPPDATA%/market-os/ai-demo` on Windows, or in the user state
 directory under XDG_STATE_HOME or ~/.local/state on Unix.
 
-## Femme, Jev and MiniRAG (0.1.3)
+## Femme, Jev and MiniRAG (0.1.4)
 
 The default prompt runs without Python or credentials. To opt into the
 local MiniRAG index, select a trusted Python 3.12 environment containing

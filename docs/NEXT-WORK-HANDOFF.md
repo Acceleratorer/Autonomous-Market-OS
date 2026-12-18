@@ -1,3 +1,15 @@
+## 2026-12-18 — CS311 retrieval evaluation and high-detail mascot
+
+The Rust CLI is now version 0.1.4. `market eval` runs 12 frozen questions
+with expected B2/B5 sources and three out-of-scope questions. Offline and
+local MiniRAG both measured Top-1 75%, Top-3 75% and abstention accuracy
+100% on this Windows machine. `--jev` remains explicit opt-in because it can
+incur provider usage.
+
+The Femme renderer now samples each terminal cell on a 3x3 grid and uses a
+40x18 portrait at wide terminal sizes. The release package and installed
+global binary passed the CLI smoke, and the mascot preview was inspected.
+
 ## 2026-12-17 — Offline presentation pack frozen
 
 The required Windows presentation path was rerun from the release binary.
