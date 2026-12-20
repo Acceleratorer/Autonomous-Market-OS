@@ -3579,3 +3579,11 @@ B2 with the installed executable and no key. A cold local run took about
   the user-provided Femme asset.
 - Bumped the package to 0.1.4, packaged it and installed it globally. Release
   smoke passed after the animation height assertion was updated.
+
+## 2026-12-20 — CLI evaluation and CS311 presentation
+
+The CLI embeds a separate 40-question holdout. The installed smoke test checks
+the offline scores, provider counters, Vietnamese chat, paper markers, GIF and MCP.
+See [the report](CS311-AI-ENGINEERING-REPORT.md) for the recorded three-mode comparison.
+The offline rehearsal does not verify hosted availability. Recheck the release
+binary before presenting and use the bundled evidence without live orders.

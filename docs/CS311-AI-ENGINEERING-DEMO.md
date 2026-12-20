@@ -1,13 +1,25 @@
 # CS311 AI Engineering demo
 
-## Two-minute rehearsal
+## Fifteen minutes, one terminal
 
-Use Windows Terminal with Rust and MSVC C++ Build Tools. Run
-`cargo run --locked --bin market` in this checkout or install the candidate
-with `cargo install --path apps/cli-rust --locked --force`. Once 0.1.4 is
-published, `cargo install market-os --locked --force` installs it from crates.io.
-Check `market --version` before presenting. The startup GIF is optional.
-Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
+| Time | Focus | Evidence |
+| --- | --- | --- |
+| 0–3 min | Why 53.49% can be misleading | Both baselines always predict the non-positive class. |
+| 3–7 min | Follow a Vietnamese question | Scope check, local retrieval, Rust tools, cited response. |
+| 7–10:45 | Compare the B5 session and the retrieval study | Separate trading results from the [40-question evaluation](CS311-AI-ENGINEERING-REPORT.md). |
+| 10:45–13:45 | Run the offline sequence below | Show the source and trace before recording a paper example. |
+| 13:45–15 min | Discuss limits | No live quotes, no orders, small authored test set. |
+
+Build once before class with Rust and, on Windows MSVC, the Visual Studio C++ Build Tools.
+In PowerShell at the repository root, run the exact binary you rehearsed.
+
+```powershell
+cargo build --release --locked --bin market
+.\target\release\market.exe
+```
+
+The default CLI needs no Python, network, web server or credentials. Leave
+`MARKET_OS_ROOT` unset for bundled evidence. Set `MARKET_OS_NO_MOTION=1` for a still portrait.
 
 | Type in `market` | What to show |
 | --- | --- |
@@ -21,22 +33,12 @@ Set `$env:MARKET_OS_NO_AVATAR = "1"` to skip it.
 | Giá BTC hôm nay? | The assistant has no current quotes. |
 | /quit | End the session. |
 
-## Frozen offline rehearsal on this Windows machine
-
-The presentation path is offline by design. It does not need Python, a
-network connection, a TypeSafe key or a repository checkout at runtime.
-The release binary was rebuilt and exercised on 2026-12-17.
+## Rehearse the offline build
 
     cargo test -p market-os --locked
-    cargo build --release --locked
     python scripts/smoke_market_cli.py (Resolve-Path target/release/market.exe).Path
-
-The three checks passed with eight Rust tests. The smoke check covered
-Vietnamese chat, paper-only events, trace, the stdio MCP surface and the
-bundled Femme GIF. Verify the local artifact before leaving for class.
-
-    market --version
-    market
+    .\target\release\market.exe eval
+    .\target\release\market.exe eval --holdout
 
 Use this sequence in the prompt.
 
@@ -45,17 +47,14 @@ Use this sequence in the prompt.
     /trace
     /paper long
     Lệnh gần nhất là gì?
+    Giá BTC hôm nay?
     /quit
 
-For the retrieval evaluation, run `market eval` offline. It uses 12 frozen
-questions with expected B2/B5 sources plus three out-of-scope questions. The
-current result is Top-1 75%, Top-3 75% and abstention accuracy 100%.
-`market eval --rag` runs the same set through MiniRAG locally. Do not run
-`market eval --jev` during the talk unless the provider runtime and cost have
-already been rehearsed.
+Use `market eval` for 12 development questions (offline Top-1 and Top-3 9/9, rejection 3/3, answerability 12/12). Use `market eval --holdout` for 40 separate cases. Add `--rag` for local MiniRAG, or `--jev` for paid topic routing plus local MiniRAG. Use `--json` for per-case timing, actual paths, token counts and fallbacks. The [current experiment](CS311-AI-ENGINEERING-REPORT.md) separates the three modes. Keep the live demonstration offline unless rehearsed on the presentation machine.
 
-The captured fallback is [the offline transcript](evidence/cs311-offline-demo-transcript-2026-12-17.txt).
+The historical fallback is [the offline transcript](evidence/cs311-offline-demo-transcript-2026-12-17.txt).
 Its release binary hash and check results are in [the demo manifest](evidence/cs311-offline-demo-manifest-2026-12-17.json).
+That older build counted three unsupported questions in its retrieval denominator. Use 9/9 for development Top-1 and 21/28 for offline holdout Top-1.
 Keep the shell in offline mode for the main talk. `/rag on` and `/ai on`
 are optional follow-up demonstrations after a rehearsal on the same machine.
 
@@ -94,7 +93,7 @@ The CLI uses [Jev Choice](https://docs.typesafe.ai/primitives/choice.md)
 for read-only help topics. An OTHER decision or confidence below 0.45
 leads to abstention. This demo threshold has not been calibrated. MiniRAG
 uses the upstream mini query mode with local hashed token vectors and a
-four-topic graph. Answers use prepared Vietnamese text for returned source
+six-topic graph. Answers use prepared Vietnamese text for returned source
 IDs. If Jev times out, the CLI uses local phrases to choose topics for
 MiniRAG. If MiniRAG fails, the CLI falls back to phrase matches. Check
 `/trace` to see which path ran. These calls never assess BTC
@@ -105,7 +104,7 @@ packets or trigger a paper event. The separate BTC assessment gates remain.
 | Concept | Implementation and limits |
 | --- | --- |
 | LLM | Optional hosted Jev selects the question topic. Rust presents the answer. |
-| RAG | Optional MiniRAG over four B2/B5 summaries. The offline fallback ranks Vietnamese phrases. `market eval` reports retrieval and abstention metrics. |
+| RAG | Optional MiniRAG over six B2–B5 summaries. The offline fallback ranks Vietnamese phrases. `market eval` reports retrieval and abstention metrics. |
 | Agent | A deterministic router selects local tools from retrieved topics and explicit paper commands. |
 | Memory | In-process recall of the last turn and side. Questions are logged to memory.jsonl. Restarting clears recall. |
 | MCP | The chat uses the same Rust handlers as the standalone stdio server. The trace shows in-process calls. |

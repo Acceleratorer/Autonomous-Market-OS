@@ -13,6 +13,24 @@ struct Passage {
 // Short Vietnamese summaries of the cited passages also ship in the crate.
 const PASSAGES: &[Passage] = &[
     Passage {
+        id: "B3.1 · Đánh giá",
+        topic: "PROTOCOL",
+        path: "docs/B3.1-OFFLINE-EVALUATION-PROTOCOL.md",
+        anchor: "Leakage-controlled chronological splits",
+        excerpt: "Leakage-controlled chronological splits, target joins after outcome availability, calibration, fusion, metrics, and failure reporting.",
+        phrases: &["b3", "b3 1", "hieu chinh", "calibration", "ro ri du lieu", "danh gia ngoai tuyen"],
+        text: "B3.1 đánh giá ngoại tuyến theo thời gian trên dữ liệu đã ghi. Chỉ ghép nhãn khi có kết quả, sau đó mới đánh giá hiệu chỉnh xác suất. Đây là giao thức nghiên cứu.",
+    },
+    Passage {
+        id: "B4 · Sổ cái",
+        topic: "LEDGER",
+        path: "docs/B4-LOCAL-SLICE-CLOSEOUT-REPORT.md",
+        anchor: "Synthetic BTCUSDT Spot",
+        excerpt: "Synthetic BTCUSDT Spot, long-only portfolio genesis, Decimal accounting, full FIFO market/limit fills",
+        phrases: &["b4", "fifo", "so cai", "ke toan", "portfolio broker", "khoi phuc danh muc"],
+        text: "B4 mô phỏng danh mục BTCUSDT Spot chỉ mua. Sổ cái dùng số thập phân, xử lý theo FIFO và hỗ trợ khôi phục cục bộ với một tiến trình ghi.",
+    },
+    Passage {
         id: "B2",
         topic: "BASELINE",
         path: "docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
@@ -130,39 +148,39 @@ pub(super) fn evaluation_cases() -> &'static [EvalCase] {
     &[
         EvalCase {
             question: "53,49% có ý nghĩa gì?",
-            expected: Some("B2"),
+            expected: Some("BASELINE"),
         },
         EvalCase {
             question: "Nếu cứ đoán một phía thì làm sao biết máy có giỏi không?",
-            expected: Some("B2"),
+            expected: Some("BASELINE"),
         },
         EvalCase {
             question: "mô hình dự đoán BTC",
-            expected: Some("B2"),
+            expected: Some("BASELINE"),
         },
         EvalCase {
             question: "Phiên trước lời hay lỗ?",
-            expected: Some("B5 · Phiên"),
+            expected: Some("SESSION"),
         },
         EvalCase {
             question: "Phí phiên 09/12 là bao nhiêu?",
-            expected: Some("B5 · Phiên"),
+            expected: Some("SESSION"),
         },
         EvalCase {
             question: "Đòn bẩy tối đa là bao nhiêu?",
-            expected: Some("B5 · Ký quỹ"),
+            expected: Some("MARGIN"),
         },
         EvalCase {
             question: "Rủi ro khi dùng đòn bẩy là gì?",
-            expected: Some("B5 · Ký quỹ"),
+            expected: Some("MARGIN"),
         },
         EvalCase {
             question: "long và short khác nhau thế nào?",
-            expected: Some("B5 · Mô phỏng"),
+            expected: Some("POSITION"),
         },
         EvalCase {
             question: "Tôi có nên đặt lệnh thật không?",
-            expected: Some("B5 · Mô phỏng"),
+            expected: Some("POSITION"),
         },
         EvalCase {
             question: "Giá BTC hôm nay?",
@@ -292,14 +310,14 @@ pub(super) fn print_answer(turn: &Turn) {
 
 pub(super) fn interactive_shell() -> AppResult<()> {
     let mut assistant = ai::Assistant::default();
-    ui::welcome(true, assistant.label());
+    let mut idle = ui::welcome(assistant.label());
     let mut last: Option<Turn> = None;
     let mut last_side: Option<String> = None;
     loop {
         ui::prompt(assistant.live);
         io::stdout().flush()?;
         let mut line = String::new();
-        if io::stdin().read_line(&mut line)? == 0 {
+        if ui::read_line(&mut line, idle.take())? == 0 {
             break;
         }
         let line = line.trim();
@@ -340,7 +358,16 @@ pub(super) fn interactive_shell() -> AppResult<()> {
                         println!("  /clear        Dọn màn hình           /quit          Thoát");
                     }
                     "/status" => {
-                        println!("  BTC · Chỉ mô phỏng · {}",assistant.label());
+                        ui::speaker("BTC · Chỉ mô phỏng");
+                        ui::trace_row("Mode", assistant.label());
+                        ui::trace_row("Model", if assistant.live { "jev-latest" } else { "Disabled" });
+                        ui::trace_row("Retrieval", if assistant.rag { "MiniRAG" } else { "Keyword" });
+                        ui::trace_row("Runtime", if assistant.rag { "Rust + Python" } else { "Rust" });
+                        if let Some(turn) = &last {
+                            ui::trace_row("Last model", &turn.model);
+                            ui::trace_row("Last retrieval", turn.retrieval);
+                        }
+                        ui::trace_row("Live orders", "Disabled");
                         println!(
                             "  Ví dụ gần nhất trong phiên này · {}",
                             last_side.as_deref().unwrap_or("chưa có")
@@ -350,7 +377,7 @@ pub(super) fn interactive_shell() -> AppResult<()> {
                         if ansi_enabled() {
                             print!("\x1b[2J\x1b[H");
                         }
-                        ui::welcome(false, assistant.label());
+                        idle = ui::welcome(assistant.label());
                     }
                     "/tools" => println!("  {}", TOOLS.join("\n  ")),
                     "/sources" | "/trace" => match &last {
@@ -373,7 +400,7 @@ pub(super) fn interactive_shell() -> AppResult<()> {
                 continue;
             }
             _ if matches!(q.as_str(), "chao" | "xin chao" | "hello" | "hi") => {
-                ui::welcome(false, assistant.label());
+                idle = ui::welcome(assistant.label());
                 continue;
             }
             _ if contains(
@@ -422,17 +449,32 @@ pub(super) fn interactive_shell() -> AppResult<()> {
             state_dir: None,
         };
         let waiting = assistant.rag && options.paper_side.is_none() && ansi_enabled();
-        if waiting {
-            print!(
-                "  {}  Đang đối chiếu nguồn…",
-                paint("36", assistant.label())
-            );
-            io::stdout().flush()?;
-        }
-        let result = run_turn(options, &mut assistant);
-        if waiting {
-            print!("\r\x1b[2K");
-        }
+        let result = if waiting && io::stdout().is_terminal() {
+            let label = assistant.label();
+            let (done, wait) = std::sync::mpsc::channel::<()>();
+            thread::scope(|scope| {
+                scope.spawn(move || {
+                    for frame in ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧"].iter().cycle()
+                    {
+                        print!("\r  {}  Đang đối chiếu nguồn… {frame}", paint("36", label));
+                        let _ = io::stdout().flush();
+                        if !matches!(
+                            wait.recv_timeout(Duration::from_millis(120)),
+                            Err(std::sync::mpsc::RecvTimeoutError::Timeout)
+                        ) {
+                            break;
+                        }
+                    }
+                    print!("\r\x1b[2K");
+                    let _ = io::stdout().flush();
+                });
+                let result = run_turn(options, &mut assistant);
+                drop(done);
+                result
+            })
+        } else {
+            run_turn(options, &mut assistant)
+        };
         match result {
             Ok(turn) => {
                 if let Some(side) = &turn.options.paper_side {

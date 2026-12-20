@@ -22,10 +22,11 @@ const TOOLS: [&str; 6] = [
 
 mod ai;
 mod chat;
+mod evaluation;
 mod ui;
 use chat::{interactive_shell, retrieve};
 
-const BUNDLED_AVATAR_GIF: &[u8] = include_bytes!("../assets/FemmeSoule_Standby_B02.gif");
+const BUNDLED_AVATAR_GIF: &[u8] = include_bytes!("../assets/FemmeSoule_Standby_C011.gif");
 
 #[derive(Default)]
 struct Options {
@@ -60,7 +61,7 @@ fn main() -> AppResult<()> {
         None if interactive => interactive_shell(),
         None | Some("demo") => run_demo(args.collect()),
         Some("setup") => ai::setup(PathBuf::from(args.next().ok_or("market setup <python>")?)),
-        Some("eval") => run_eval(args.collect()),
+        Some("eval") => evaluation::run(args.collect()),
         Some("tools") => {
             for tool in TOOLS {
                 println!("{tool}");
@@ -86,6 +87,7 @@ fn print_help() {
   market                          Trò chuyện bằng tiếng Việt\n\
   market demo [question]           Xem chi tiết kỹ thuật\n\
   market setup <python>            Chọn runtime MiniRAG\n\
+  market eval [--rag | --jev] [--holdout] [--json]    Đánh giá truy hồi\n\
   market tools                     Liệt kê công cụ\n\
   market mcp                       JSON-RPC qua stdin/stdout\n\
   demo --paper-trade long|short    Ghi sự kiện mô phỏng\n\
@@ -164,9 +166,8 @@ fn composite(
     }
 }
 
-/// Downsample each terminal cell from a small 3x3 grid. A large blur kernel
-/// makes the ink and silhouette look soft. Sparse sampling keeps line art sharp
-/// while still retaining a stroke that crosses a cell boundary.
+/// Pick the source pixel nearest the cell centre. Averaging the GIF's ink,
+/// hair, and transparent background turns the portrait muddy at terminal size.
 fn sample_avatar(
     buffer: &[u8],
     width: usize,
@@ -179,27 +180,22 @@ fn sample_avatar(
     if width == 0 || height == 0 || x0 >= x1 || y0 >= y1 {
         return None;
     }
-    let mut rgb = [0u32; 3];
-    let mut count = 0u32;
-    for gy in 0..3 {
-        let y = y0 + gy * (y1 - y0 - 1) / 2;
-        for gx in 0..3 {
-            let x = x0 + gx * (x1 - x0 - 1) / 2;
-            if let Some((r, g, b)) = avatar_pixel(buffer, width, height, x, y) {
-                rgb[0] += r as u32;
-                rgb[1] += g as u32;
-                rgb[2] += b as u32;
-                count += 1;
+    let center_x = (x0 + x1 - 1) / 2;
+    let center_y = (y0 + y1 - 1) / 2;
+    let mut best = None;
+    let mut best_distance = usize::MAX;
+    for y in y0..y1 {
+        for x in x0..x1 {
+            if let Some(rgb) = avatar_pixel(buffer, width, height, x, y) {
+                let distance = x.abs_diff(center_x) + y.abs_diff(center_y);
+                if distance < best_distance {
+                    best = Some(rgb);
+                    best_distance = distance;
+                }
             }
         }
     }
-    (count >= 2).then(|| {
-        (
-            (rgb[0] / count) as u8,
-            (rgb[1] / count) as u8,
-            (rgb[2] / count) as u8,
-        )
-    })
+    best
 }
 
 fn avatar_pixel(
@@ -216,7 +212,11 @@ fn avatar_pixel(
     let g = *buffer.get(index + 1)?;
     let b = *buffer.get(index + 2)?;
     let alpha = *buffer.get(index + 3)?;
-    if alpha < 16 || (r > 245 && g > 245 && b > 245) {
+    let brightest = r.max(g).max(b);
+    let darkest = r.min(g).min(b);
+    // The bundled art is opaque white, so remove only near-neutral paper.
+    // Keep pale pink highlights whose channels are visibly warmer.
+    if alpha < 16 || (brightest > 228 && brightest - darkest < 12) {
         None
     } else {
         Some((r, g, b))
@@ -389,105 +389,18 @@ fn json_value_field(input: &str, key: &str) -> Option<String> {
     Some(rest[..end].trim().to_string())
 }
 
-fn run_eval(args: Vec<String>) -> AppResult<()> {
-    let use_rag = args.iter().any(|arg| arg == "--rag" || arg == "--jev");
-    let use_jev = args.iter().any(|arg| arg == "--jev");
-    if args
-        .iter()
-        .any(|arg| !matches!(arg.as_str(), "--rag" | "--jev"))
-    {
-        return Err("Dùng market eval, market eval --rag hoặc market eval --jev".into());
-    }
-    let root = find_root()?;
-    let mut assistant = ai::Assistant::default();
-    if use_rag {
-        assistant.enable(use_jev)?;
-    }
-    let mut top1 = 0usize;
-    let mut top3 = 0usize;
-    let mut abstain = 0usize;
-    let cases = chat::evaluation_cases();
-    println!("CS311 retrieval evaluation · {} mode", assistant.label());
-    println!("  {:<4} {:<8} {:<8} Câu hỏi", "#", "expected", "result");
-    for (index, case) in cases.iter().enumerate() {
-        let options = Options {
-            question: case.question.to_owned(),
-            ..Options::default()
-        };
-        let evidence = assistant.lookup(&root, &options);
-        let matches = |hit: &Hit| {
-            case.expected
-                .map(|expected| hit.id.starts_with(expected))
-                .unwrap_or(false)
-        };
-        let first = evidence.hits.first().is_some_and(matches);
-        let within_three = evidence.hits.iter().take(3).any(matches);
-        let expected_abstain = case.expected.is_none();
-        let got_abstain = evidence.hits.is_empty();
-        if first {
-            top1 += 1;
-        }
-        if within_three {
-            top3 += 1;
-        }
-        if expected_abstain == got_abstain {
-            abstain += 1;
-        }
-        let result = if expected_abstain {
-            if got_abstain {
-                "abstain"
-            } else {
-                "miss"
-            }
-        } else if first {
-            "top-1"
-        } else if within_three {
-            "top-3"
-        } else {
-            "miss"
-        };
-        println!(
-            "  {:<4} {:<8} {:<8} {}",
-            index + 1,
-            case.expected.unwrap_or("NONE"),
-            result,
-            case.question
-        );
-    }
-    let total = cases.len() as f64;
-    println!(
-        "\n  Top-1  {:.1}% ({top1}/{})",
-        100.0 * top1 as f64 / total,
-        cases.len()
-    );
-    println!(
-        "  Top-3  {:.1}% ({top3}/{})",
-        100.0 * top3 as f64 / total,
-        cases.len()
-    );
-    println!(
-        "  Abstention accuracy  {:.1}% ({abstain}/{})",
-        100.0 * abstain as f64 / total,
-        cases.len()
-    );
-    if use_jev {
-        println!("  Jev was called for each supported case. Usage may incur charges.");
-    } else if use_rag {
-        println!("  MiniRAG ran locally. No question was sent to a provider.");
-    } else {
-        println!("  Offline phrase retrieval only. Use --rag to evaluate MiniRAG locally.");
-    }
-    Ok(())
-}
-
 fn run_demo(args: Vec<String>) -> AppResult<()> {
     let options = parse_options(args)?;
     let turn = run_turn(options, &mut ai::Assistant::default())?;
-    print_trace(&turn);
+    print_demo(&turn);
     Ok(())
 }
 
 struct Turn {
+    router: &'static str,
+    retrieval: &'static str,
+    fallback: bool,
+    elapsed: Duration,
     model: String,
     source: &'static str,
     decision: String,
@@ -500,6 +413,7 @@ struct Turn {
 }
 
 fn run_turn(options: Options, assistant: &mut ai::Assistant) -> AppResult<Turn> {
+    let started = std::time::Instant::now();
     let root = find_root()?;
     let state_dir = match &options.state_dir {
         Some(path) => path.clone(),
@@ -523,6 +437,10 @@ fn run_turn(options: Options, assistant: &mut ai::Assistant) -> AppResult<Turn> 
         model,
         source,
         decision,
+        router,
+        retrieval,
+        fallback,
+        ..
     } = assistant.lookup(&root, &options);
     let mut server = McpServer { root: root.clone() };
     let mut results = Vec::new();
@@ -598,6 +516,10 @@ fn run_turn(options: Options, assistant: &mut ai::Assistant) -> AppResult<Turn> 
     let _ = fs::remove_file(state_dir.join(".pending"));
     drop(lock);
     Ok(Turn {
+        router,
+        retrieval,
+        fallback,
+        elapsed: started.elapsed(),
         model,
         source,
         decision,
@@ -611,6 +533,52 @@ fn run_turn(options: Options, assistant: &mut ai::Assistant) -> AppResult<Turn> 
 }
 
 fn print_trace(turn: &Turn) {
+    // Inspect the last committed turn. Never rerun a tool or publish an event.
+    let (intent, response) = match (&turn.options.paper_side, turn.hits.first()) {
+        (Some(side), _) => (format!("Paper {side}"), "Local paper event"),
+        (None, Some(hit)) => (hit.topic.to_owned(), "Grounded template"),
+        (None, None) => ("No supported source".into(), "Abstain"),
+    };
+    ui::speaker("Execution trace");
+    ui::trace_row("01  Intent", &intent);
+    ui::trace_row("02  Router", turn.router);
+    if turn.model != "offline" {
+        ui::trace_row("    Model", &turn.model);
+    }
+    if !turn.decision.trim().is_empty() {
+        ui::trace_row(
+            if turn.fallback {
+                "    Fallback"
+            } else {
+                "    Decision"
+            },
+            turn.decision.trim(),
+        );
+    }
+    ui::trace_row("03  Retrieval", turn.retrieval);
+    if turn.hits.is_empty() {
+        ui::trace_row("04  Evidence", "None");
+    }
+    for (i, hit) in turn.hits.iter().enumerate() {
+        ui::trace_row(if i == 0 { "04  Evidence" } else { "" }, &hit.id);
+    }
+    for (i, tool) in turn.results.iter().enumerate() {
+        ui::trace_row(if i == 0 { "05  Rust tools" } else { "" }, &tool.name);
+        if tool.name == "replay_run" {
+            ui::trace_row("", &tool.summary);
+        }
+    }
+    ui::trace_row("06  Response", response);
+    ui::trace_row("07  Context", &format!("Saved · {}", turn.context_version));
+    println!();
+    ui::trace_row(
+        "    Latency",
+        &format!("{:.2} ms", turn.elapsed.as_secs_f64() * 1000.0),
+    );
+    ui::trace_row("    Live orders", "Disabled");
+}
+
+fn print_demo(turn: &Turn) {
     let Turn {
         model,
         source,
@@ -621,6 +589,7 @@ fn print_trace(turn: &Turn) {
         state_dir,
         run_id,
         context_version,
+        ..
     } = turn;
     println!("\n{}", paint("1;36", "MARKET OS / AI ENGINEERING DEMO"));
     println!("  {} {}", paint("2;37", "run"), run_id);
@@ -646,7 +615,7 @@ fn print_trace(turn: &Turn) {
         "  {}",
         paint(
             "2;37",
-            "understand → retrieve → call MCP → ground answer → update context"
+            "Deterministic routing · in-process Rust handlers shared with MCP"
         )
     );
     section("MCP", "1;33");

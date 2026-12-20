@@ -13,6 +13,11 @@ pub(super) struct Assistant {
 }
 
 pub(super) struct Evidence {
+    pub router: &'static str,
+    pub retrieval: &'static str,
+    pub fallback: bool,
+    pub api_attempted: bool,
+    pub input_tokens: Option<u64>,
     pub hits: Vec<Hit>,
     pub model: String,
     pub source: &'static str,
@@ -110,7 +115,7 @@ impl Worker {
             self.child.stdin.as_mut().ok_or("worker closed")?,
             "{request}"
         )?;
-        let reply = self.lines.recv_timeout(Duration::from_secs(35))?;
+        let reply = self.lines.recv_timeout(Duration::from_secs(65))?;
         let data: Value = serde_json::from_str(&reply)?;
         if let Some(err) = data["error"].as_str() {
             return Err(err.to_string().into());
@@ -164,24 +169,38 @@ impl Assistant {
     pub fn lookup(&mut self, root: &Path, options: &Options) -> Evidence {
         let q = &options.question;
         let mut evidence = Evidence {
+            router: "Local",
+            retrieval: "Keyword",
+            fallback: false,
+            api_attempted: false,
+            input_tokens: None,
             hits: retrieve(root, q),
             model: "offline".into(),
-            source: "B2/B5 · từ khóa",
+            source: "Từ khóa cục bộ",
             decision: String::new(),
         };
-        if !self.rag || options.paper_side.is_some() || chat::out_of_scope(q) {
+        if chat::out_of_scope(q) {
+            evidence.router = "Scope guard";
+            evidence.retrieval = "Skipped";
+            evidence.source = "Ngoài phạm vi";
+            return evidence;
+        }
+        if !self.rag || options.paper_side.is_some() {
             return evidence;
         }
         if q.len() > 2048 {
+            evidence.fallback = true;
             evidence.decision = "Câu hỏi quá dài, chỉ tìm cục bộ.".into();
             return evidence;
         }
         let Ok(path) = python() else {
+            evidence.fallback = true;
             evidence.decision = "MiniRAG không khả dụng. Kiểm tra market setup.".into();
             return evidence;
         };
         let mut topics: Vec<&str> = evidence.hits.iter().map(|hit| hit.topic).collect();
         if self.live {
+            evidence.api_attempted = true;
             let result = Worker::start(&path, true)
                 .and_then(|mut w| w.query(&json!({"action":"route","question":q})));
             match result {
@@ -190,10 +209,13 @@ impl Assistant {
                         m.starts_with("jev-")
                             && m[4..].chars().all(|c| c.is_ascii_digit() || c == '.')
                     }) else {
+                        evidence.fallback = true;
                         evidence.decision = "Jev không khả dụng (model).".into();
                         return evidence;
                     };
                     evidence.model = model.to_owned();
+                    evidence.router = "Jev";
+                    evidence.input_tokens = data["input_tokens"].as_u64();
                     let topic = data["topic"].as_str().unwrap_or("OTHER");
                     let confidence = data["confidence"].as_f64().unwrap_or_default();
                     evidence.decision = format!(
@@ -201,6 +223,8 @@ impl Assistant {
                         confidence = 100.0 * confidence
                     );
                     if topic == "OTHER" || confidence < 0.45 {
+                        evidence.retrieval = "Skipped";
+                        evidence.source = "Ngoài phạm vi";
                         evidence.hits.clear();
                         evidence.source = "Không đủ cơ sở để chọn nguồn";
                         return evidence;
@@ -211,12 +235,15 @@ impl Assistant {
                     }
                 }
                 Err(err) => {
+                    evidence.fallback = true;
                     evidence.decision =
                         format!("Jev không khả dụng ({err}). Dùng tìm kiếm cục bộ.");
                 }
             }
         }
         if topics.is_empty() {
+            evidence.retrieval = "Skipped";
+            evidence.source = "Ngoài phạm vi";
             return evidence;
         }
         let response = (|| -> AppResult<Value> {
@@ -232,6 +259,7 @@ impl Assistant {
         })();
         match response {
             Ok(data) => {
+                evidence.retrieval = "MiniRAG";
                 evidence.source = "MiniRAG · mini";
                 evidence.hits = data["hits"]
                     .as_array()
@@ -241,6 +269,7 @@ impl Assistant {
                     .collect();
             }
             Err(err) => {
+                evidence.fallback = true;
                 self.worker = None;
                 evidence
                     .decision

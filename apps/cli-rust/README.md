@@ -36,7 +36,7 @@ paper data and never submit orders.
 
 Interactive prompt install:
 
-    cargo install --path apps/cli-rust --force
+    cargo install --path apps/cli-rust --locked --bin market --force
     market
 
 Codex-style install straight from the GitHub repository (after the commit is
@@ -57,9 +57,9 @@ the technical breakdown. Only `/paper long` and `/paper short` create local
 chart events in chat. Ask “Lệnh gần nhất là gì?” to recall the last example
 in this session. Use `/status`, `/tools`, `/help`, `/clear` and `/quit` as needed.
 
-The default mode uses templates and phrase matching over four B2/B5
+The default mode uses templates and phrase matching over six B2–B5
 summaries. `market eval` runs the 12-case CS311 retrieval set and reports
-Top-1, Top-3 and abstention accuracy. `market eval --rag` repeats the same
+Top-1, Top-3, rejection and answerability accuracy. `market eval --rag` repeats the same
 set through local MiniRAG. `--jev` is available only for a rehearsed,
 credentialed run because each supported question can incur provider usage. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
 the CLI uses bundled excerpts and saves questions and traces to
@@ -78,7 +78,7 @@ can be selected once in PowerShell.
 
 Setup checks local retrieval before saving the interpreter path in the
 user state directory. MARKET_OS_MINIRAG_PYTHON overrides it for a session.
-See the [CS311 guide](https://github.com/Acceleratorer/Autonomous-Market-OS/blob/feat/cs311-natural-cli/docs/CS311-AI-ENGINEERING-DEMO.md)
+See the [CS311 guide](https://github.com/Acceleratorer/Autonomous-Market-OS/blob/main/docs/CS311-AI-ENGINEERING-DEMO.md)
 for a fresh environment. Only use a trusted Python executable.
 
 - /rag on uses local MiniRAG with deterministic topic extraction.
@@ -89,8 +89,8 @@ for a fresh environment. Only use a trusted Python executable.
 - /trace shows the actual model, topic, confidence and retrieval path.
   Confidence describes routing, never the probability of a price move.
 
-The temporary FemmeSoule demo GIF plays once in compatible terminals and
-leaves its portrait beside the title. Set MARKET_OS_NO_MOTION=1 to show a still.
+The temporary FemmeSoule demo GIF loops while the interactive welcome prompt waits for input.
+Submitting a line or resizing stops playback. Use /clear to restart it. Set MARKET_OS_NO_MOTION=1 to show a still.
 Set `MARKET_OS_NO_AVATAR=1` to skip it or `MARKET_OS_AVATAR_GIF` to a local
 GIF path. Piped output is plain by default. Use `MARKET_OS_COLOR=0` or
 `NO_COLOR=1` to disable color and `MARKET_OS_COLOR=1` to force it.
@@ -99,3 +99,11 @@ For detailed output use `market demo`. The MCP server speaks newline-delimited
 JSON-RPC. Try this in PowerShell after installation.
 
     '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | market mcp
+
+## Retrieval evaluation
+
+Run `market eval` for 12 development cases or `market eval --holdout` for
+40 separate Vietnamese questions. Add `--json` for actual routes and latency.
+Optional `--rag` checks local MiniRAG. Optional `--jev` sends supported synthetic
+questions to TypeSafe and may incur charges. Top-k uses only answerable cases.
+Rejection uses unsupported cases. Fallbacks receive no credit.

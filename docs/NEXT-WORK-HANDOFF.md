@@ -1,3 +1,11 @@
+## 2026-12-20 — CS311 CLI rehearsal
+
+Use the [15-minute guide](CS311-AI-ENGINEERING-DEMO.md) and [evaluation report](CS311-AI-ENGINEERING-REPORT.md).
+The 12 development cases yield 9/9 retrieval hits and 3/3 rejections. This supersedes the earlier 9/12 denominator.
+The separate 40-case offline run gives 21/28 first hits and 34/40 answerability decisions.
+Next, rehearse the locked release binary on the presentation machine with no provider credentials.
+Keep hosted routing optional and private BTC evidence local.
+
 ## 2026-12-18 — CS311 retrieval evaluation and high-detail mascot
 
 The Rust CLI is now version 0.1.4. `market eval` runs 12 frozen questions

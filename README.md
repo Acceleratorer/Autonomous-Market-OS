@@ -1,12 +1,85 @@
 # Autonomous Market OS
 
-Synthetic, paper-only market research and portfolio inspection workspace.
-The default product boundary is read-only and paper-only. The repository does
-not store provider credentials or expose exchange-account access. Public
-Binance market-data and hosted Jev requests are available only through bounded,
-explicit opt-in flows; BTC evidence packets remain local. The Python gateway
-is private/loopback-only, and there is no public HTTP/CLI mutation route or live
-trading path.
+**Ask a BTC research question in Vietnamese, inspect the source and replay a paper scenario from one terminal.**
+
+[15-minute walkthrough](docs/CS311-AI-ENGINEERING-DEMO.md) · [Báo cáo CS311](docs/CS311-AI-ENGINEERING-REPORT.md) · [40 test questions](apps/cli-rust/src/holdout.csv) · [CLI reference](apps/cli-rust/README.md)
+
+<img align="right" width="112" src="apps/cli-rust/assets/FemmeSoule_Standby_C011.gif" alt="Femme, the CLI welcome animation">
+
+## Try the offline assistant
+
+The Rust CLI ships with six research summaries. It runs offline by default, requires no API key and cannot place live orders. For the CS311 demo, use the binary built from this checkout. No web server is needed.
+
+```sh
+git clone https://github.com/Acceleratorer/Autonomous-Market-OS.git
+cd Autonomous-Market-OS
+cargo run --release --locked --bin market
+```
+
+Install [Rust](https://rustup.rs/) first. Windows MSVC also needs **Desktop development with C++** in Visual Studio Build Tools. Build before class, then launch `.\target\release\market.exe` directly in PowerShell. Set `MARKET_OS_NO_MOTION=1` for a still portrait.
+
+## Three minutes in the terminal
+
+```text
+market> 53,49% có ý nghĩa gì?
+  Hai mô hình đều đoán BTC không tăng ở mọi mẫu kiểm tra.
+  Chúng đúng 53,49% vì đó là tỷ lệ mẫu không tăng trong tập này.
+  Kết quả đó chưa cho thấy mô hình phân biệt được lúc tăng và lúc giảm.
+  Nguồn · B2
+```
+
+| Type next | What to look for |
+| --- | --- |
+| `/sources` | Read the passage behind the [B2 baseline](docs/B2-BTC-FEATURES-BASELINES-REPORT.md). |
+| `/trace` | Follow the local router, keyword retrieval and Rust tools. Live orders stay disabled. |
+| `/paper long` | Record a simulated long example in the local session. |
+| `Lệnh gần nhất là gì?` | Recall the example without creating another event. |
+| `Giá BTC hôm nay?` | The assistant explains that it has no live quote. |
+| `/quit` | Return to the shell for evaluation. |
+
+## How a question becomes an answer
+
+```mermaid
+flowchart LR
+    Q["Vietnamese question"] --> G{"In scope?"}
+    G -->|Yes| K["Local phrase matching"]
+    K --> E{"Evidence found?"}
+    E -->|Yes| T["Rust tools"]
+    T --> A["Cited answer"]
+    G -->|No| R["Decline"]
+    E -->|No| R
+    A --> S["/sources and /trace"]
+```
+
+The default path uses prepared answers. Optional local MiniRAG checks candidate passages. Hosted Jev can select a topic when explicitly enabled. It receives new questions and routing instructions and may incur charges. Use synthetic questions only. Local evidence, history and paper events stay on the machine.
+
+## Which questions should the assistant answer?
+
+The [holdout](apps/cli-rust/src/holdout.csv) contains 28 questions with a source and 12 outside scope. In the [recorded comparison](docs/CS311-AI-ENGINEERING-REPORT.md), Jev rejected three more unsupported questions than keyword matching. It also rejected three more questions that had a source.
+
+| Measure | Offline keywords | Local MiniRAG | Jev + MiniRAG |
+| :--- | ---: | ---: | ---: |
+| Correct first source | 21/28 | 22/28 | 23/28 |
+| Correct source in top three | 23/28 | 22/28 | 23/28 |
+| Correct rejection | 8/12 | 8/12 | 11/12 |
+| Incorrect rejection | 2/28 | 2/28 | 5/28 |
+| Correct answer or reject decision | 34/40 | 34/40 | 34/40 |
+| Median lookup time (ms) | 0.048 | 1.743 | 784.312 |
+
+Answerability measures whether to answer, regardless of which source was selected. These are single-run retrieval results on a small authored set. They do not measure trading returns. The separate 12 development questions yielded 9/9 first-source hits and 3/3 correct rejections offline.
+
+```sh
+cargo run --release --locked --bin market -- eval
+cargo run --release --locked --bin market -- eval --holdout
+cargo run --release --locked --bin market -- eval --holdout --json
+```
+
+## Beyond the CLI
+
+The Python research engine supports reproducible backtests, risk checks and synthetic portfolios. The gateway stays on loopback. Public market-data requests require explicit opt-in. Private BTC evidence stays local.
+
+<details>
+<summary>Python, web, desktop and container setup</summary>
 
 ## Clone and run
 
@@ -99,43 +172,10 @@ the private Linux host. Optional local observability is documented in
 [`observability/README.md`](observability/README.md); optional offline MLOps
 tracking is documented in [`mlops/README.md`](mlops/README.md).
 
-## Workspace layout
+</details>
 
-This repository is the separate fusion project. The original HKUDS repositories live under `company-projects/` and remain independent Git repositories with their own histories, branches, dependencies, and working changes.
-
-```text
-HKUDS/
-├── company-projects/        # Original repositories; do not merge into this Git history
-│   ├── AI-Trader/
-│   ├── ClawWork/
-│   ├── CLI-Anything/
-│   ├── DeepCode/
-│   ├── DeepTutor/
-│   ├── LightRAG/
-│   ├── MiniRAG/
-│   ├── nanobot/
-│   ├── OpenHarness/
-│   ├── Paper2Slides/
-│   ├── RAG-Anything/
-│   ├── Vibe-Trading/
-│   └── ViMax/
-├── market_os/               # Fusion product implementation; see STRUCTURE.md
-├── apps/                    # thin web, CLI, and gateway surfaces
-├── docs/                    # Fusion plans, decisions, and evidence
-└── pyproject.toml
-```
-
-The fusion project consumes the original repositories through adapters and documented contracts. It does not own their source trees.
-
-This is a personal project for market research, reproducible backtesting, paper trading, and later controlled execution.
-
-This repository owns the shared contracts, workflow orchestration boundary, persistence model, CLI, and service API. The source projects remain independent repositories and are connected through narrow adapters:
-
-- `Vibe-Trading`: research and backtesting
-- `LightRAG` / `RAG-Anything`: retrieval and document understanding
-- `AI-Trader`: signals and paper execution
-- `OpenHarness`: proposed orchestration runtime
-- `nanobot` / `DeepCode`: future runtime and channel adapters
+<details>
+<summary>Research engine, B5 paper derivatives and validation</summary>
 
 ## Current Slice
 
@@ -198,38 +238,10 @@ The current web surface is a static, read-only paper-only preview. Build it
 with `python scripts/build_web_artifact.py --output <new-directory>`; public
 deployment and authenticated access remain separate gates.
 
-## CS311 AI Engineering demo
+</details>
 
-Run the Vietnamese BTC assistant with Rust and Cargo. Windows MSVC also
-requires the C++ Build Tools described below.
-
-    cargo install market-os --locked
-    market --version
-    market
-
-For the 0.1.4 preview, run `cargo run --locked --bin market` from this
-checkout or install it with `cargo install --path apps/cli-rust --locked --force`.
-The bundled FemmeSoule GIF plays once and stays beside the title in a
-compatible color terminal. Set `MARKET_OS_NO_MOTION=1` for a still portrait
-or `MARKET_OS_NO_AVATAR=1` to hide it.
-
-    Phiên trước lời hay lỗ?
-    53,49% có ý nghĩa gì?
-    /sources
-    /paper long
-    Lệnh gần nhất là gì?
-    /trace
-    /quit
-
-The default chat uses offline phrase matching. Follow the
-[CS311 setup guide](docs/CS311-AI-ENGINEERING-DEMO.md) to enable local
-MiniRAG with `/rag on`. With `TYPESAFE_API_KEY` set, `/ai on` also sends
-new questions to hosted Jev for topic selection. Use synthetic questions
-only. API usage may incur charges. Rust displays prepared answers grounded
-in four B2/B5 summaries. No mode submits orders.
-
-[CS311 theory and report](docs/CS311-AI-ENGINEERING-REPORT.md) explains the
-architecture, evidence, verification, and remaining work in Vietnamese.
+<details>
+<summary>Maintainer release instructions</summary>
 
 ### Publish `market-os` to crates.io (maintainer)
 
@@ -258,45 +270,7 @@ use the manual [release workflow](docs/RELEASING-MARKET-OS.md). It runs
 formatting, compilation, Clippy, tests and `cargo publish --dry-run` on every
 manual run; choose `publish` only when you want to upload the version.
 
-### Fastest teammate test
-
-Rust/Cargo is required first. On Windows, install Rustup from
-<https://rust-lang.org/tools/install/> (choose the default stable toolchain),
-then close and reopen PowerShell or CMD so `%USERPROFILE%\.cargo\bin` is added
-to `PATH`.
-
-The Rust MSVC build also needs the free Visual Studio Build Tools. In the
-installer, select **Desktop development with C++**. VS Code alone does not
-include `link.exe`. If a normal PowerShell still cannot find the linker, open
-**Developer PowerShell for Visual Studio** and rerun the install command.
-
-If `winget` is available, start the installer with:
-
-    winget install -e --id Microsoft.VisualStudio.BuildTools
-
-Then select **Desktop development with C++**, finish the installation, and
-open a new terminal.
-
-Verify the toolchain:
-
-    cargo --version
-
-Then, from any directory, install the GitHub build:
-
-    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --bin market --locked --force market-os
-
-Or, from a checkout, run:
-
-    cargo install --path apps/cli-rust --force
-
-Open a new terminal and run:
-
-    market
-
-Use the walkthrough above. Run `market demo` for the detailed trace.
-
-If Windows reports that market is not recognized, close and reopen the
-terminal so the Cargo bin directory is reloaded into PATH.
+</details>
 
 ## Project guidance
 
@@ -305,6 +279,9 @@ terminal so the Cargo bin directory is reloaded into PATH.
 - [Security policy](SECURITY.md)
 - [MIT License](LICENSE)
 - [DevOps runbook](docs/DEVOPS-RUNBOOK.md)
+
+<details>
+<summary>Shared project knowledge</summary>
 
 ## Shared project knowledge
 
@@ -341,3 +318,5 @@ The status command reports the graph checkpoint, source drift, inventory, and
 the exact next maintenance action. Run it before editing and include its result
 in the PR handoff when the graph or canonical knowledge changed. The repository
 PR template carries the same knowledge and graph checklist into every review.
+
+</details>

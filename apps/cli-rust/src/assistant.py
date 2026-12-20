@@ -20,6 +20,8 @@ LABELS = {
     "MARGIN": "Leverage, collateral, liquidation or risk limits.",
     "SESSION": "Historical paper session, portfolio results, fees or profit and loss.",
     "POSITION": "What long, short or simulated positions mean.",
+    "PROTOCOL": "B3.1 offline evaluation protocol, calibration or leakage controls.",
+    "LEDGER": "B4 local paper portfolio ledger, accounting, FIFO or recovery.",
     "OTHER": "Unrelated, insufficient context, current quote, real trade, or non-BTC asset.",
 }
 
@@ -45,7 +47,9 @@ def route(question):
             not re.fullmatch(r"jev-[0-9.]+", data["model"]) or
             type(confidence) not in (float, int) or not 0 <= confidence <= 1):
         raise ValueError("invalid classification")
-    return {"model": data["model"], "topic": choice, "confidence": confidence}
+    usage = data.get("usage") or {}
+    return {"model": data["model"], "topic": choice, "confidence": confidence,
+            "input_tokens": usage.get("input_tokens", usage.get("inputTokens"))}
 
 
 async def search(request, directory):
