@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18",
+  "binary": "target/release/market.exe",
+  "sha256": "6df6dd8e72eed7dc90bc2f9bb2e8d3dd84d3e08dfb72bcb059ed9e3023a4e94e",
+  "version": "0.1.4",
+  "mode": "offline",
+  "checks": {
+    "cargo_test_locked": "8 passed",
+    "cargo_build_release_locked": "passed",
+    "smoke_market_cli": "passed",
+    "transcript": "cs311-offline-demo-transcript-2026-12-17.txt"
+  },
+  "limits": [
+    "No live price or exchange order is used.",
+    "The answer is prepared Rust text grounded in bundled B2/B5 evidence.",
+    "The paper event records live_order_submitted=false."
+  ],
+  "evaluation": {
+    "dataset": "12 frozen questions, 9 sourced and 3 out-of-scope",
+    "offline": {
+      "top1": "75.0%",
+      "top3": "75.0%",
+      "abstention_accuracy": "100.0%"
+    },
+    "minirag": {
+      "top1": "75.0%",
+      "top3": "75.0%",
+      "abstention_accuracy": "100.0%"
+    },
+    "jev": "manual opt-in only"
+  }
+}

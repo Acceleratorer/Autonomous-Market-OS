@@ -1,3 +1,58 @@
+## 2026-12-20 — CS311 CLI rehearsal
+
+Use the [15-minute guide](CS311-AI-ENGINEERING-DEMO.md) and [evaluation report](CS311-AI-ENGINEERING-REPORT.md).
+The 12 development cases yield 9/9 retrieval hits and 3/3 rejections. This supersedes the earlier 9/12 denominator.
+The separate 40-case offline run gives 21/28 first hits and 34/40 answerability decisions.
+Next, rehearse the locked release binary on the presentation machine with no provider credentials.
+Keep hosted routing optional and private BTC evidence local.
+
+## 2026-12-18 — CS311 retrieval evaluation and high-detail mascot
+
+The Rust CLI is now version 0.1.4. `market eval` runs 12 frozen questions
+with expected B2/B5 sources and three out-of-scope questions. Offline and
+local MiniRAG both measured Top-1 75%, Top-3 75% and abstention accuracy
+100% on this Windows machine. `--jev` remains explicit opt-in because it can
+incur provider usage.
+
+The Femme renderer now samples each terminal cell on a 3x3 grid and uses a
+40x18 portrait at wide terminal sizes. The release package and installed
+global binary passed the CLI smoke, and the mascot preview was inspected.
+
+## 2026-12-17 — Offline presentation pack frozen
+
+The required Windows presentation path was rerun from the release binary.
+`cargo test -p market-os --locked` passed eight tests, the locked release
+build passed, and the installed CLI smoke passed Vietnamese chat, paper-only
+logging, trace, MCP and GIF checks. The exact question flow and release
+SHA-256 are saved in `evidence/cs311-offline-demo-transcript-2026-12-17.txt`
+and `evidence/cs311-offline-demo-manifest-2026-12-17.json`.
+
+Use offline mode as the main talk path. Keep Jev and MiniRAG as optional
+follow-ups only after rehearsal on the presentation machine. Existing
+isolation, data and asset-rights gates remain open.
+
+## 2026-12-17 — Femme CLI and optional Jev routing
+
+The [0.1.3 rehearsal](CS311-AI-ENGINEERING-DEMO.md) starts offline. The
+packaged Windows executable now keeps Femme beside the title. Use /rag on
+for local MiniRAG or /ai on for hosted topic selection on synthetic help
+questions. Only a new question and fixed instructions go to TypeSafe.
+MiniRAG indexes four bundled passages. Rust presents prepared answers.
+Neither path authorizes real orders or hosted assessment of BTC packets.
+
+Rehearse one local question before presenting and keep that shell open.
+The Python runtime and tokenizer are separate from the Rust package.
+Confirm demo asset rights before any public release. Existing isolation and data gates remain open.
+
+## 2026-12-17 — CS311 offline CLI rehearsal
+
+The [CS311 walkthrough](CS311-AI-ENGINEERING-DEMO.md) separates Vietnamese
+answers from evidence and trace inspection. The installed CLI smoke check
+covers bundled evidence, paper-only events, MCP and GIF playback. Jev remains
+an offline profile. Live inference and trading remain outside this demo.
+Run the manual release dry run on the PR branch. Confirm demo asset rights
+before publishing. Existing data and isolation gates remain open.
+
 # 2026-12-07 — Owner-selected Linux gate remains open
 
 The read-only gate recheck in [`btc-gate-recheck-2026-12-07-hosted-ci-only.json`](evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json) records the owner decision to keep Linux isolation open and use hosted CI only as limited capability evidence. On the current Windows workstation, the Linux isolation wrapper returned `unverified`; WSL has no installed distribution, Docker `desktop-linux` has no reachable Linux daemon, and Podman/QEMU are absent. No target provisioning or daemon start was performed. The latest hosted artifact remains bounded evidence and does not prove owner-target isolation.

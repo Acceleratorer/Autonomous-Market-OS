@@ -16,13 +16,12 @@ With `winget`, start the installer using
 workload, finish installation, and open a new terminal.
 
 ```powershell
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo --paper-trade long
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- tools
+cargo run --locked --bin market -- demo
+cargo run --locked --bin market -- demo --paper-trade long
+cargo run --locked --bin market -- tools
 ```
 
-The command looks for the repository root, reads local evidence, calls the
-Python BTC replay when Python is available, and writes inspectable artifacts to
+With MARKET_OS_ROOT set to a trusted checkout, the command reads local evidence, runs Python BTC replay with an eight-second timeout and writes artifacts to
 `.market_os/ai-demo/`:
 
 - `mcp-trace.jsonl`: typed tool trace;
@@ -31,13 +30,13 @@ Python BTC replay when Python is available, and writes inspectable artifacts to
 - `context.json`: latest versioned context snapshot;
 - `chart-events.jsonl`: paper event markers for a future UI.
 
-The default mode is offline and paper-only. Jev is represented by a recorded
-adapter; no credentials, live order, exchange mutation, or model request is
-needed for the demo.
+The default mode runs offline without credentials. It matches phrases
+against bundled passages. Hosted Jev routing is opt-in. All examples use
+paper data and never submit orders.
 
 Interactive prompt install:
 
-    cargo install --path apps/cli-rust --force
+    cargo install --path apps/cli-rust --locked --bin market --force
     market
 
 Codex-style install straight from the GitHub repository (after the commit is
@@ -47,45 +46,64 @@ pushed):
     market
 
 The final command is always `market`. The package name is `market-os`, so the
-crates.io install will be:
+crates.io install is:
 
     cargo install market-os
     market
 
-The prompt accepts natural-language questions. Use /paper long or /paper
-short for a local paper event, /tools to inspect MCP tools, and /quit to exit.
-When run from a checkout it uses the repository evidence. A crates.io install
-uses bundled fallback evidence and stores state under the user data directory;
-set `MARKET_OS_ROOT` to a checkout when you want the full evidence set.
+Ask “Phiên trước lời hay lỗ?” or “Rủi ro khi dùng đòn bẩy là gì?”.
+Open `/sources` for the evidence behind the last answer and `/trace` for
+the technical breakdown. Only `/paper long` and `/paper short` create local
+chart events in chat. Ask “Lệnh gần nhất là gì?” to recall the last example
+in this session. Use `/status`, `/tools`, `/help`, `/clear` and `/quit` as needed.
 
-The demo crate includes the FemmeSoule avatar GIF, so a normal `market` install
-plays it automatically at startup. To override it with another local GIF:
+The default mode uses templates and phrase matching over six B2–B5
+summaries. `market eval` runs the 12-case CS311 retrieval set and reports
+Top-1, Top-3, rejection and answerability accuracy. `market eval --rag` repeats the same
+set through local MiniRAG. `--jev` is available only for a rehearsed,
+credentialed run because each supported question can incur provider usage. Set `$env:MARKET_OS_ROOT = (Get-Location).Path` in a trusted checkout for source excerpts and Python replay. By default,
+the CLI uses bundled excerpts and saves questions and traces to
+`%LOCALAPPDATA%/market-os/ai-demo` on Windows, or in the user state
+directory under XDG_STATE_HOME or ~/.local/state on Unix.
 
-```powershell
-$env:MARKET_OS_AVATAR_GIF = "E:\SteamLibrary\steamapps\common\PUKEY_GODDESS_SHOT_TRICK\DigitalArtbook\GIF\FemmeSoule_Standby_B02.gif"
-$env:MARKET_OS_COLOR = "1"
-market
-```
+## Femme, Jev and MiniRAG (0.1.4)
 
-The CLI downsamples the GIF into ANSI truecolor frames and clears it after the
-short intro. Set `MARKET_OS_NO_AVATAR=1` to skip the animation. The bundled
-asset is part of this temporary demo release; future mascot work can replace
-it with an original project-owned asset.
+The default prompt runs without Python or credentials. To opt into the
+local MiniRAG index, select a trusted Python 3.12 environment containing
+HKUDS MiniRAG and its cached tokenizer. The checkout's prepared runtime
+can be selected once in PowerShell.
 
-### Terminal presentation
+    market setup (Resolve-Path .market_os/runtimes/minirag-btc-py312/Scripts/python.exe).Path
+    market
 
-The interactive prompt uses a small ANSI spinner, semantic colors and section
-headers for LLM, RAG, Agent, MCP and Context. It automatically falls back to
-plain text when output is piped. Set `NO_COLOR=1` or `MARKET_OS_COLOR=0` to
-disable color explicitly; set `MARKET_OS_COLOR=1` to force it in a compatible
-terminal. GIF files are better suited to the README or a presentation capture;
-the terminal UI uses ANSI frames so it stays portable across PowerShell, CMD
-and CI logs.
+Setup checks local retrieval before saving the interpreter path in the
+user state directory. MARKET_OS_MINIRAG_PYTHON overrides it for a session.
+See the [CS311 guide](https://github.com/Acceleratorer/Autonomous-Market-OS/blob/main/docs/CS311-AI-ENGINEERING-DEMO.md)
+for a fresh environment. Only use a trusted Python executable.
 
-MCP stdio smoke command:
+- /rag on uses local MiniRAG with deterministic topic extraction.
+- /ai on also sends each new supported question to TypeSafe Jev for topic
+  selection. Requires TYPESAFE_API_KEY. API usage may incur charges. Use
+  synthetic questions. Never paste credentials, packets or personal data.
+- /ai off returns to the offline keyword mode. The next session starts offline.
+- /trace shows the actual model, topic, confidence and retrieval path.
+  Confidence describes routing, never the probability of a price move.
 
-    @('{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}') |
-      .\apps\cli-rust\target\debug\market-os-agent.exe mcp
+The temporary FemmeSoule demo GIF loops while the interactive welcome prompt waits for input.
+Submitting a line or resizing stops playback. Use /clear to restart it. Set MARKET_OS_NO_MOTION=1 to show a still.
+Set `MARKET_OS_NO_AVATAR=1` to skip it or `MARKET_OS_AVATAR_GIF` to a local
+GIF path. Piped output is plain by default. Use `MARKET_OS_COLOR=0` or
+`NO_COLOR=1` to disable color and `MARKET_OS_COLOR=1` to force it.
 
-The server returns tool definitions from tools/list and structured JSON from
-tools/call. This is the seam for a future Jev client or web app.
+For detailed output use `market demo`. The MCP server speaks newline-delimited
+JSON-RPC. Try this in PowerShell after installation.
+
+    '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | market mcp
+
+## Retrieval evaluation
+
+Run `market eval` for 12 development cases or `market eval --holdout` for
+40 separate Vietnamese questions. Add `--json` for actual routes and latency.
+Optional `--rag` checks local MiniRAG. Optional `--jev` sends supported synthetic
+questions to TypeSafe and may incur charges. Top-k uses only answerable cases.
+Rejection uses unsupported cases. Fallbacks receive no credit.

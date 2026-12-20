@@ -35252,20 +35252,6 @@
       "complexity": "simple"
     },
     {
-      "id": "config:.github/dependabot.yml",
-      "type": "config",
-      "name": "dependabot.yml",
-      "filePath": ".github/dependabot.yml",
-      "summary": "Schedules weekly npm ecosystem dependency updates for the Next.js and Electron application packages and limits open Dependabot pull requests. Its configuration covers the package manifests and lockfiles managed in those directories.",
-      "tags": [
-        "configuration",
-        "dependabot",
-        "dependency-updates",
-        "npm"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "file:.trivyignore",
       "type": "file",
       "name": ".trivyignore",
@@ -41245,20 +41231,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "tags": [
-        "docs",
-        "understanding",
-        "graph",
-        "evidence"
-      ],
-      "complexity": "complex",
-      "summary": "Chronological Understand graph and CI evidence log for the Market OS project, including current hosted Linux capability limits, open UTC calibration, replay, Jev boundary, and synchronized graph checkpoints."
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
       "type": "config",
       "name": "btc-ci-release-evidence-2026-12-07-01d8f80.json",
@@ -41331,24 +41303,6 @@
       ],
       "complexity": "moderate",
       "languageNotes": "JSON evidence record binds workflow and artifact hashes to runner identity and an unavailable isolation result."
-    },
-    {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Chronological collaborator handoff recording hosted CI, bounded Jev connectivity, local Qwen separation, paper-only fail-closed status, open Linux target isolation, prospective BTC calibration gates, and the latest verified artifact and graph checkpoints.",
-      "tags": [
-        "documentation",
-        "handoff",
-        "btc",
-        "jev",
-        "linux-isolation",
-        "calibration",
-        "paper-only"
-      ],
-      "complexity": "complex",
-      "languageNotes": "Markdown handoff log organized as dated operational checkpoints and linked evidence records."
     },
     {
       "id": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
@@ -42169,23 +42123,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "document:README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "README.md",
-      "summary": "Top-level project guide for the Autonomous Market OS synthetic, paper-only workspace. It covers the Python and web surfaces, current Spot and B5 slices, the bounded realtime BTCUSDT observer, checks, and shared knowledge maintenance.",
-      "tags": [
-        "documentation",
-        "entry-point",
-        "project-overview",
-        "paper-only",
-        "developer-guide",
-        "realtime-observer"
-      ],
-      "complexity": "moderate",
-      "languageNotes": "Markdown README combines runnable commands with architecture, paper-trading boundaries, and evidence links."
-    },
-    {
       "id": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
       "type": "config",
       "name": "b5-realtime-paper-2026-12-09.json",
@@ -42202,6 +42139,890 @@
       ],
       "complexity": "simple",
       "languageNotes": "JSON evidence artifact records bounded run counts, accounting outputs, Jev probe identity, and paper-only boundary claims."
+    },
+    {
+      "id": "pipeline:.github/workflows/publish-market-os.yml",
+      "type": "pipeline",
+      "name": "publish-market-os.yml",
+      "filePath": ".github/workflows/publish-market-os.yml",
+      "summary": "Manually checks the Rust workspace, tests the installed archive against the selected SHA, and gates crates.io upload on publish mode.",
+      "tags": [
+        "delivery-automation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "Cargo.toml",
+      "summary": "Defines the Rust workspace containing the market-os command line crate.",
+      "tags": [
+        "configuration",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/RELEASING-MARKET-OS.md",
+      "type": "document",
+      "name": "RELEASING-MARKET-OS.md",
+      "filePath": "docs/RELEASING-MARKET-OS.md",
+      "summary": "Documents version updates, manual registry validation, packaged smoke checks and the optional publication step.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.github/dependabot.yml",
+      "type": "config",
+      "name": "dependabot.yml",
+      "filePath": ".github/dependabot.yml",
+      "summary": "Sets the scheduled version PR limits to zero across npm, pip and Actions for maintainer-managed updates.",
+      "tags": [
+        "configuration",
+        "dependencies"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/cli-rust/src/market.rs",
+      "type": "file",
+      "name": "market.rs",
+      "filePath": "apps/cli-rust/src/market.rs",
+      "summary": "Includes the common Rust entry point under the interactive market binary name.",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:apps/cli-rust/src/assistant.py",
+      "name": "assistant.py",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "file",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Processes isolated JSON requests for TypeSafe Choice or local MiniRAG context retrieval using hashed embeddings."
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:route",
+      "name": "route",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Request and validate a typed Jev help topic and confidence for a single question.",
+      "lineRange": [
+        27,
+        48
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:search",
+      "name": "search",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Build a temporary four-topic MiniRAG graph and process local context queries for one session.",
+      "lineRange": [
+        51,
+        104
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:passages",
+      "name": "passages",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Extract matching reference identifiers from the MiniRAG sources section.",
+      "lineRange": [
+        107,
+        115
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/assistant.py:main",
+      "name": "main",
+      "filePath": "apps/cli-rust/src/assistant.py",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Dispatch one hosted request or a local search loop and clean up temporary state.",
+      "lineRange": [
+        122,
+        133
+      ]
+    },
+    {
+      "id": "document:docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "type": "document",
+      "name": "cs311-offline-demo-transcript-2026-12-17.txt",
+      "filePath": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "summary": "Captures the exact offline Vietnamese demo sequence with B2 citation, trace and paper-only event.",
+      "tags": [
+        "cs311",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/cli-rust/src/chat.rs",
+      "type": "file",
+      "name": "chat.rs",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "summary": "Routes Vietnamese questions and commands, tracks per-session state and displays cited answers from four B2/B5 passages.",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:normalize",
+      "type": "function",
+      "name": "normalize",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "lineRange": [
+        53,
+        79
+      ],
+      "summary": "Fold Vietnamese accents and punctuation for word matching.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:retrieve",
+      "type": "function",
+      "name": "retrieve",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "lineRange": [
+        239,
+        318
+      ],
+      "summary": "Implements retrieve for the CS311 CLI.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:print_answer",
+      "type": "function",
+      "name": "print_answer",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "lineRange": [
+        211,
+        232
+      ],
+      "summary": "Present short cited answers, paper acknowledgments or an evidence limitation.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:interactive_shell",
+      "type": "function",
+      "name": "interactive_shell",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "lineRange": [
+        293,
+        372
+      ],
+      "summary": "Implements interactive_shell for the CS311 CLI.",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:ranked_passages_cover_vietnamese_and_abstain",
+      "type": "function",
+      "name": "ranked_passages_cover_vietnamese_and_abstain",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "lineRange": [
+        321,
+        342
+      ],
+      "summary": "Exercise accented queries and abstention on unsupported topics.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:documents",
+      "name": "documents",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Provide bundled excerpts and summaries for the temporary topic index.",
+      "lineRange": [
+        123,
+        134
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:topic_hit",
+      "name": "topic_hit",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Resolve a retrieved source key to a local or bundled citation.",
+      "lineRange": [
+        140,
+        145
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/chat.rs:evaluation_cases",
+      "type": "function",
+      "name": "evaluation_cases",
+      "filePath": "apps/cli-rust/src/chat.rs",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Implements evaluation_cases for the CS311 CLI.",
+      "lineRange": [
+        129,
+        208
+      ]
+    },
+    {
+      "id": "config:docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "type": "config",
+      "name": "cs311-offline-demo-manifest-2026-12-17.json",
+      "filePath": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "summary": "Records the release digest, evaluation metrics and limits.",
+      "tags": [
+        "cs311",
+        "documentation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/cli-rust/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "apps/cli-rust/Cargo.toml",
+      "summary": "Defines market-os 0.1.4 binaries and terminal rendering dependencies.",
+      "tags": [
+        "configuration",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/cli-rust/src/ai.rs",
+      "name": "ai.rs",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "file",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Separates local and hosted routing workers and tracks fallback paths and API attempts."
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:setup",
+      "name": "setup",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Check local MiniRAG retrieval before persisting an absolute interpreter path.",
+      "lineRange": [
+        46,
+        66
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:start",
+      "name": "start",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Launch an isolated Python worker with a restricted environment and provide the API key only to the routing process.",
+      "lineRange": [
+        74,
+        111
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:query",
+      "name": "query",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Send a JSON request and await a bounded response from the worker.",
+      "lineRange": [
+        113,
+        124
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:enable",
+      "name": "enable",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Check interpreter and credential availability for the requested session mode.",
+      "lineRange": [
+        142,
+        157
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ai.rs:lookup",
+      "name": "lookup",
+      "filePath": "apps/cli-rust/src/ai.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Route supported questions, apply the confidence threshold and resolve local passages with fallback diagnostics.",
+      "lineRange": [
+        169,
+        280
+      ]
+    },
+    {
+      "id": "file:apps/cli-rust/src/evaluation.rs",
+      "type": "file",
+      "name": "evaluation.rs",
+      "filePath": "apps/cli-rust/src/evaluation.rs",
+      "tags": [
+        "cs311",
+        "evaluation"
+      ],
+      "complexity": "moderate",
+      "summary": "Evaluates development and holdout questions with conditional retrieval, rejection and answerability metrics."
+    },
+    {
+      "id": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "name": "holdout",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/evaluation.rs",
+      "summary": "Read labeled questions embedded from the CSV fixture.",
+      "tags": [
+        "cs311",
+        "cli"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        5,
+        20
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/evaluation.rs:record",
+      "name": "record",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/evaluation.rs",
+      "summary": "Count retrieval hits only on supported cases and deny credit on fallback.",
+      "tags": [
+        "cs311",
+        "cli"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        33,
+        47
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/evaluation.rs:run",
+      "name": "run",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/evaluation.rs",
+      "summary": "Evaluate each question and emit human-readable scores or structured timing and routing evidence.",
+      "tags": [
+        "cs311",
+        "cli"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        50,
+        150
+      ]
+    },
+    {
+      "id": "file:apps/cli-rust/src/main.rs",
+      "type": "file",
+      "name": "main.rs",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "summary": "Dispatches chat, demo, MCP and evaluation commands and journals local paper-only actions.",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        54,
+        82
+      ],
+      "summary": "Select interactive chat, evaluation, setup or an explicit demo or MCP command.",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "function",
+      "name": "composite",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        123,
+        167
+      ],
+      "summary": "Composite the current GIF frame onto the retained canvas.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:run_mcp_server",
+      "type": "function",
+      "name": "run_mcp_server",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        226,
+        285
+      ],
+      "summary": "Serve newline-delimited tool discovery and calls over stdio.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:run_turn",
+      "type": "function",
+      "name": "run_turn",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        432,
+        550
+      ],
+      "summary": "Collect evidence through the selected assistant, call paper tools and persist a context revision.",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:print_trace",
+      "type": "function",
+      "name": "print_trace",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        552,
+        596
+      ],
+      "summary": "Inspect the stored results of one turn without issuing new tool calls.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:call",
+      "type": "function",
+      "name": "call",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        743,
+        786
+      ],
+      "summary": "Dispatch a named research or paper tool and return its structured payload.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:replay_backend",
+      "type": "function",
+      "name": "replay_backend",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        789,
+        820
+      ],
+      "summary": "Run the local Python BTC replay fixture when available.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:atomic_write",
+      "type": "function",
+      "name": "atomic_write",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        829,
+        833
+      ],
+      "summary": "Publish staged session data with a rename.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:recover_turn",
+      "type": "function",
+      "name": "recover_turn",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        835,
+        868
+      ],
+      "summary": "Use the pending turn journal to undo incomplete appends under the session lock.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:persist_artifacts",
+      "type": "function",
+      "name": "persist_artifacts",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        870,
+        931
+      ],
+      "summary": "Write context, memory, catalog, trace and optional paper chart events.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:run_eval",
+      "type": "function",
+      "name": "run_eval",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Validate evaluation mode and options and dispatch the requested assessment.",
+      "lineRange": [
+        392,
+        407
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:sample_avatar",
+      "type": "function",
+      "name": "sample_avatar",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Downsample the GIF canvas into terminal portrait pixels.",
+      "lineRange": [
+        171,
+        199
+      ]
+    },
+    {
+      "id": "file:apps/cli-rust/src/ui.rs",
+      "name": "ui.rs",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "file",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Renders the responsive CLI and animated portrait until input arrives or the terminal changes size."
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:welcome",
+      "name": "welcome",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Select the layout and motion based on terminal capabilities and user preferences.",
+      "lineRange": [
+        88,
+        127
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:prompt",
+      "name": "prompt",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Display the question prompt and mark when hosted routing is active.",
+      "lineRange": [
+        129,
+        145
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:render",
+      "name": "render",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Sample GIF patches into colored terminal half blocks and retain the final portrait.",
+      "lineRange": [
+        201,
+        248
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:draw",
+      "name": "draw",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "type": "function",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Align the portrait with the title, suggestions and keyboard hints.",
+      "lineRange": [
+        61,
+        86
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:updates",
+      "name": "updates",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "summary": "Build timed terminal patches for the idle animation.",
+      "tags": [
+        "cs311",
+        "cli"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        158,
+        172
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/ui.rs:read_line",
+      "name": "read_line",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/ui.rs",
+      "summary": "Wait for terminal input while cycling portrait frames.",
+      "tags": [
+        "cs311",
+        "cli"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        174,
+        199
+      ]
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Introduces the offline Vietnamese CLI, paper-only constraints, retrieval flow and three-mode evaluation.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+      "type": "document",
+      "name": "CS311-AI-ENGINEERING-DEMO.md",
+      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "summary": "Guides a fifteen-minute CLI-only demo, offline build checks and optional retrieval setup.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "type": "document",
+      "name": "CS311-AI-ENGINEERING-REPORT.md",
+      "filePath": "docs/CS311-AI-ENGINEERING-REPORT.md",
+      "tags": [
+        "cs311",
+        "evaluation"
+      ],
+      "complexity": "simple",
+      "summary": "Reports CS311 retrieval accuracy, answerability, false rejections and measured latency across three modes."
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Records current demo readiness and corrected retrieval denominators, next rehearsal and unresolved research gates.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Preserves dated engineering decisions, checks and known limits including the CS311 holdout.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/research/cs311-ai-theory-primary-sources.md",
+      "type": "document",
+      "name": "cs311-ai-theory-primary-sources.md",
+      "filePath": "docs/research/cs311-ai-theory-primary-sources.md",
+      "tags": [
+        "cs311",
+        "evaluation"
+      ],
+      "complexity": "simple",
+      "summary": "Connects CS311 defense questions to primary sources for retrieval, routing and evaluation."
+    },
+    {
+      "id": "document:apps/cli-rust/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/cli-rust/README.md",
+      "summary": "Covers setup, six offline passages, optional Jev and MiniRAG retrieval, evaluation modes and MCP.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "resource:apps/cli-rust/src/holdout.csv",
+      "type": "resource",
+      "name": "holdout.csv",
+      "filePath": "apps/cli-rust/src/holdout.csv",
+      "tags": [
+        "cs311",
+        "evaluation"
+      ],
+      "complexity": "simple",
+      "summary": "Forty labeled Vietnamese questions spanning four evidence topics and unsupported requests."
+    },
+    {
+      "id": "file:scripts/smoke_market_cli.py",
+      "type": "file",
+      "name": "smoke_market_cli.py",
+      "filePath": "scripts/smoke_market_cli.py",
+      "summary": "Checks the installed assistant, both offline evaluation sets, Vietnamese chat, paper markers, MCP and GIF handling.",
+      "tags": [
+        "tests-verification",
+        "cs311"
+      ],
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -65746,139 +66567,6 @@
       "weight": 0.5
     },
     {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/ROADMAP.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/PHASES.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-D-INSTALLER-PREFLIGHT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-E-OFFLINE-INSTALL-SIMULATION.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U6.4-F-INSTALLER-AND-PYTHON-RUNTIME-PLANNING.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/U8-C-PERMANENT-PAPER-ONLY.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/BTC-PROSPECTIVE-CAPTURE-PROPOSAL.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/GOAL-PROMPT.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "document:docs/decisions/ADR-0055-u6-4-f-installer-planning.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-production-fail-closed-probe-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-05-5054f37.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-05.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-05-docker-client-daemon-unavailable.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-gate-recheck-2026-12-07-hosted-ci-only.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-06.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-ci-security-package-2026-12-07-01d8f80.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/NEXT-WORK-HANDOFF.md",
-      "target": "config:docs/evidence/btc-goal-completion-audit-2026-12-07.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "file:market_os/derivatives_paper_venue.py",
       "target": "class:market_os/derivatives_paper_venue.py:DerivativesError",
       "type": "contains",
@@ -66321,20 +67009,6 @@
       "weight": 0.8
     },
     {
-      "source": "document:README.md",
-      "target": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "file:scripts/run_b5_realtime_paper_observer.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
       "target": "file:scripts/run_b5_realtime_paper_observer.py",
       "type": "documents",
@@ -66354,6 +67028,479 @@
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
+    },
+    {
+      "source": "file:apps/cli-rust/src/assistant.py",
+      "target": "function:apps/cli-rust/src/assistant.py:route",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/assistant.py",
+      "target": "function:apps/cli-rust/src/assistant.py:search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/assistant.py",
+      "target": "function:apps/cli-rust/src/assistant.py:passages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/assistant.py",
+      "target": "function:apps/cli-rust/src/assistant.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/assistant.py:search",
+      "target": "function:apps/cli-rust/src/assistant.py:passages",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:normalize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:print_answer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:interactive_shell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:documents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/chat.rs",
+      "target": "function:apps/cli-rust/src/chat.rs:evaluation_cases",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ai.rs",
+      "target": "function:apps/cli-rust/src/ai.rs:setup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ai.rs",
+      "target": "function:apps/cli-rust/src/ai.rs:start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ai.rs",
+      "target": "function:apps/cli-rust/src/ai.rs:query",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ai.rs",
+      "target": "function:apps/cli-rust/src/ai.rs:enable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ai.rs",
+      "target": "function:apps/cli-rust/src/ai.rs:lookup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:welcome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:prompt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:draw",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ai.rs",
+      "target": "file:apps/cli-rust/src/assistant.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ui.rs:welcome",
+      "target": "function:apps/cli-rust/src/ui.rs:render",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_mcp_server",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_turn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:print_trace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:replay_backend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:atomic_write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:recover_turn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:persist_artifacts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/main.rs:run_turn",
+      "target": "function:apps/cli-rust/src/ai.rs:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/main.rs:main",
+      "target": "function:apps/cli-rust/src/ai.rs:setup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ui.rs:render",
+      "target": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:documents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:run_eval",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:sample_avatar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/evaluation.rs",
+      "target": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/evaluation.rs",
+      "target": "function:apps/cli-rust/src/evaluation.rs:record",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/evaluation.rs",
+      "target": "function:apps/cli-rust/src/evaluation.rs:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:updates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:read_line",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/main.rs:main",
+      "target": "function:apps/cli-rust/src/main.rs:run_eval",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/main.rs:run_eval",
+      "target": "function:apps/cli-rust/src/evaluation.rs:run",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:run",
+      "target": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:run",
+      "target": "function:apps/cli-rust/src/evaluation.rs:record",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:run",
+      "target": "function:apps/cli-rust/src/ai.rs:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "target": "resource:apps/cli-rust/src/holdout.csv",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/ui.rs:read_line",
+      "target": "function:apps/cli-rust/src/ui.rs:updates",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:README.md",
+      "target": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:scripts/run_b5_realtime_paper_observer.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+      "target": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "target": "file:apps/cli-rust/src/evaluation.rs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "target": "resource:apps/cli-rust/src/holdout.csv",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/research/cs311-ai-theory-primary-sources.md",
+      "target": "file:apps/cli-rust/src/ai.rs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/smoke_market_cli.py",
+      "target": "file:apps/cli-rust/src/market.rs",
+      "type": "tests",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/smoke_market_cli.py",
+      "target": "file:apps/cli-rust/src/evaluation.rs",
+      "type": "tests",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/ai.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/chat.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/evaluation.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/ui.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
     },
     {
       "source": "file:apps/cli/__init__.py",
@@ -70106,6 +71253,7 @@
     "languages": [
       "config",
       "css",
+      "csv",
       "dockerfile",
       "example",
       "html",
@@ -70115,6 +71263,7 @@
       "markdown",
       "powershell",
       "python",
+      "rust",
       "service",
       "shell",
       "terraform",
@@ -70131,8 +71280,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-10T10:02:25.709Z",
-    "gitCommitHash": "1ec8f7dee3bf0c777138e3a8255c3582ddf6f4ef"
+    "analyzedAt": "2026-12-20T09:38:25.181Z",
+    "gitCommitHash": "6caef6d3d40d579261f15c5bf1d7f992b6a7e69a"
   },
   "layers": [
     {
@@ -70240,7 +71389,7 @@
     {
       "id": "layer:operator-apps",
       "name": "Operator and Desktop Applications",
-      "description": "The Next.js operator and Electron shell present the local research and portfolio workflows and depend on the Python market core through explicit adapters.",
+      "description": "The Rust CLI handles offline chat, MCP and evaluation, with opt-in Jev routing and local MiniRAG. Web and desktop clients are separate operator surfaces.",
       "nodeIds": [
         "file:apps/desktop/electron/scripts/archive-artifact.cjs",
         "file:apps/desktop/electron/scripts/audit-release-drift.cjs",
@@ -70304,7 +71453,15 @@
         "file:apps/web/operator/operator.css",
         "file:apps/web/operator/operator.js",
         "file:apps/web/public/.htaccess",
-        "file:apps/web/public/index.html"
+        "file:apps/web/public/index.html",
+        "file:apps/cli-rust/src/chat.rs",
+        "file:apps/cli-rust/src/main.rs",
+        "file:apps/cli-rust/src/market.rs",
+        "file:apps/cli-rust/src/ui.rs",
+        "file:apps/cli-rust/src/ai.rs",
+        "file:apps/cli-rust/src/assistant.py",
+        "file:apps/cli-rust/src/evaluation.rs",
+        "resource:apps/cli-rust/src/holdout.csv"
       ]
     },
     {
@@ -70435,7 +71592,8 @@
         "file:tests/market-os-u6-app-shell.test.ts",
         "file:tests/market-os-u6-electron-shell.test.ts",
         "file:tests/market-os-u6-native-platform-selection.test.ts",
-        "file:market_os/tests/test_derivatives_paper_venue.py"
+        "file:market_os/tests/test_derivatives_paper_venue.py",
+        "file:scripts/smoke_market_cli.py"
       ]
     },
     {
@@ -70837,7 +71995,14 @@
         "document:docs/B5-PAPER-DERIVATIVES-CONTRACT.md",
         "config:docs/evidence/b5-paper-demo-2026-12-08.json",
         "document:docs/decisions/ADR-0062-b5-paper-derivatives-boundary.md",
-        "config:docs/evidence/b5-realtime-paper-2026-12-09.json"
+        "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
+        "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+        "document:docs/RELEASING-MARKET-OS.md",
+        "document:apps/cli-rust/README.md",
+        "config:docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+        "document:docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+        "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+        "document:docs/research/cs311-ai-theory-primary-sources.md"
       ]
     },
     {
@@ -70985,7 +72150,10 @@
         "file:docs/hosting/market-os/.htaccess",
         "file:docs/hosting/market-os/index.html",
         "config:market_os/models/btc_assessor_python_runtime.lock.json",
-        "config:market_os/models/btc_local_assessor_runtime.lock.json"
+        "config:market_os/models/btc_local_assessor_runtime.lock.json",
+        "config:Cargo.toml",
+        "config:.github/dependabot.yml",
+        "config:apps/cli-rust/Cargo.toml"
       ]
     },
     {
@@ -70998,7 +72166,6 @@
         "pipeline:.github/workflows/deploy-market-os.yml",
         "pipeline:.github/workflows/devsecops.yml",
         "pipeline:.github/workflows/security.yml",
-        "config:.github/dependabot.yml",
         "file:.trivyignore",
         "file:scripts/deploy_market_os_directadmin.sh",
         "file:scripts/bootstrap_btc_local_assessor.py",
@@ -71010,7 +72177,8 @@
         "file:scripts/shared_knowledge_status.py",
         "document:.github/pull_request_template.md",
         "file:scripts/run_b5_paper_demo.py",
-        "file:scripts/run_b5_realtime_paper_observer.py"
+        "file:scripts/run_b5_realtime_paper_observer.py",
+        "pipeline:.github/workflows/publish-market-os.yml"
       ]
     },
     {
@@ -71184,6 +72352,32 @@
         "file:market_os/tests/test_btc_features.py",
         "file:market_os/tests/test_btc_question_evaluation.py",
         "file:market_os/tests/test_btc_local_assessor.py"
+      ]
+    },
+    {
+      "order": 15,
+      "title": "Vietnamese BTC assistant",
+      "description": "Open the Femme prompt and follow a Vietnamese question through offline matching or optional Jev topic selection and local MiniRAG. Inspect citations, paper tools and the packaged smoke test.",
+      "nodeIds": [
+        "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+        "file:apps/cli-rust/src/market.rs",
+        "file:apps/cli-rust/src/chat.rs",
+        "file:apps/cli-rust/src/main.rs",
+        "file:scripts/smoke_market_cli.py",
+        "file:apps/cli-rust/src/ui.rs",
+        "file:apps/cli-rust/src/ai.rs",
+        "file:apps/cli-rust/src/assistant.py"
+      ]
+    },
+    {
+      "order": 16,
+      "title": "CS311 retrieval evaluation",
+      "description": "Run market eval and then market eval --holdout. Distinguish the nine supported development questions from 28 supported holdout questions and inspect the 12 out-of-scope decisions separately.",
+      "nodeIds": [
+        "file:apps/cli-rust/src/evaluation.rs",
+        "resource:apps/cli-rust/src/holdout.csv",
+        "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+        "document:docs/research/cs311-ai-theory-primary-sources.md"
       ]
     }
   ]

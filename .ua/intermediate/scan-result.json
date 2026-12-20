@@ -38,7 +38,7 @@
     {
       "path": ".github/dependabot.yml",
       "language": "yaml",
-      "sizeLines": 23,
+      "sizeLines": 24,
       "fileCategory": "config"
     },
     {
@@ -66,6 +66,12 @@
       "fileCategory": "infra"
     },
     {
+      "path": ".github/workflows/publish-market-os.yml",
+      "language": "yaml",
+      "sizeLines": 73,
+      "fileCategory": "infra"
+    },
+    {
       "path": ".github/workflows/security.yml",
       "language": "yaml",
       "sizeLines": 47,
@@ -84,6 +90,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "Cargo.toml",
+      "language": "toml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
       "path": "JEV_PROCESSING.md",
       "language": "markdown",
       "sizeLines": 1000,
@@ -92,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 243,
+      "sizeLines": 322,
       "fileCategory": "docs"
     },
     {
@@ -129,6 +141,66 @@
       "path": "apps/__init__.py",
       "language": "python",
       "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "apps/cli-rust/README.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "apps/cli-rust/src/ai.rs",
+      "language": "rust",
+      "sizeLines": 281,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/assistant.py",
+      "language": "python",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/chat.rs",
+      "language": "rust",
+      "sizeLines": 536,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/evaluation.rs",
+      "language": "rust",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/holdout.csv",
+      "language": "csv",
+      "sizeLines": 41,
+      "fileCategory": "data"
+    },
+    {
+      "path": "apps/cli-rust/src/main.rs",
+      "language": "rust",
+      "sizeLines": 1021,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/market.rs",
+      "language": "rust",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/ui.rs",
+      "language": "rust",
+      "sizeLines": 265,
       "fileCategory": "code"
     },
     {
@@ -1002,6 +1074,18 @@
       "fileCategory": "docs"
     },
     {
+      "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "language": "markdown",
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/CS311-AI-ENGINEERING-REPORT.md",
+      "language": "markdown",
+      "sizeLines": 32,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/DEPLOYMENT-OPTIONS-REPORT.md",
       "language": "markdown",
       "sizeLines": 429,
@@ -1202,7 +1286,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2159,
+      "sizeLines": 2214,
       "fileCategory": "docs"
     },
     {
@@ -1233,6 +1317,12 @@
       "path": "docs/README.md",
       "language": "markdown",
       "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/RELEASING-MARKET-OS.md",
+      "language": "markdown",
+      "sizeLines": 52,
       "fileCategory": "docs"
     },
     {
@@ -1538,7 +1628,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3527,
+      "sizeLines": 3589,
       "fileCategory": "docs"
     },
     {
@@ -2952,6 +3042,18 @@
       "fileCategory": "config"
     },
     {
+      "path": "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt",
+      "language": "txt",
+      "sizeLines": 59,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/evidence/directadmin-static-preview.json",
       "language": "json",
       "sizeLines": 88,
@@ -3735,6 +3837,12 @@
       "path": "docs/research/btc-utc-clock-source-qualification-2026-11-27.md",
       "language": "markdown",
       "sizeLines": 101,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/research/cs311-ai-theory-primary-sources.md",
+      "language": "markdown",
+      "sizeLines": 15,
       "fileCategory": "docs"
     },
     {
@@ -5148,6 +5256,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "scripts/smoke_market_cli.py",
+      "language": "python",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
       "path": "tests/market-os-readonly-dashboard.test.ts",
       "language": "typescript",
       "sizeLines": 18,
@@ -5178,7 +5292,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 858,
+  "totalFiles": 877,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5188,9 +5302,11 @@
     ".github/workflows/ci.yml": [],
     ".github/workflows/deploy-market-os.yml": [],
     ".github/workflows/devsecops.yml": [],
+    ".github/workflows/publish-market-os.yml": [],
     ".github/workflows/security.yml": [],
     ".trivyignore": [],
     "CONTRIBUTING.md": [],
+    "Cargo.toml": [],
     "JEV_PROCESSING.md": [],
     "README.md": [],
     "SECURITY.md": [],
@@ -5199,6 +5315,21 @@
     "TECH_DOCS.md": [],
     "apps/README.md": [],
     "apps/__init__.py": [],
+    "apps/cli-rust/Cargo.toml": [],
+    "apps/cli-rust/README.md": [],
+    "apps/cli-rust/src/ai.rs": [],
+    "apps/cli-rust/src/assistant.py": [],
+    "apps/cli-rust/src/chat.rs": [],
+    "apps/cli-rust/src/evaluation.rs": [],
+    "apps/cli-rust/src/holdout.csv": [],
+    "apps/cli-rust/src/main.rs": [
+      "apps/cli-rust/src/ai.rs",
+      "apps/cli-rust/src/chat.rs",
+      "apps/cli-rust/src/evaluation.rs",
+      "apps/cli-rust/src/ui.rs"
+    ],
+    "apps/cli-rust/src/market.rs": [],
+    "apps/cli-rust/src/ui.rs": [],
     "apps/cli/README.md": [],
     "apps/cli/__init__.py": [
       "market_os/cli.py"
@@ -5484,6 +5615,8 @@
     "docs/CODEBASE-AND-STACK-UNDERSTANDING-REPORT.md": [],
     "docs/COLLABORATION-WORKFLOW.md": [],
     "docs/CONTRIBUTOR-START.md": [],
+    "docs/CS311-AI-ENGINEERING-DEMO.md": [],
+    "docs/CS311-AI-ENGINEERING-REPORT.md": [],
     "docs/DEPLOYMENT-OPTIONS-REPORT.md": [],
     "docs/DEPLOYMENT-REVIEW.md": [],
     "docs/DEVOPS-RUNBOOK.md": [],
@@ -5523,6 +5656,7 @@
     "docs/PROJECT-CONTEXT.md": [],
     "docs/PROJECT-INDEX.md": [],
     "docs/README.md": [],
+    "docs/RELEASING-MARKET-OS.md": [],
     "docs/ROADMAP.md": [],
     "docs/STACK-AND-RUNTIME-REVIEW.md": [],
     "docs/TARGET-STRUCTURE.md": [],
@@ -5809,6 +5943,8 @@
     "docs/evidence/btc-w32time-post-resync-observation-2026-11-25.json": [],
     "docs/evidence/btc-w32time-post-resync-retry-2026-11-25.json": [],
     "docs/evidence/codebase-stack-understanding.json": [],
+    "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json": [],
+    "docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt": [],
     "docs/evidence/directadmin-static-preview.json": [],
     "docs/evidence/jev-connectivity-2026-12-02-rerun.json": [],
     "docs/evidence/jev-connectivity-2026-12-02.json": [],
@@ -5940,6 +6076,7 @@
     "docs/research/btc-local-assessor-windows-egress-2026-11-27.md": [],
     "docs/research/btc-utc-clock-error-bound.md": [],
     "docs/research/btc-utc-clock-source-qualification-2026-11-27.md": [],
+    "docs/research/cs311-ai-theory-primary-sources.md": [],
     "docs/research/jev-local-runtime-availability-2026-11-25.md": [],
     "docs/research/typesafe-jev-local-deployment-primary-source-check-2026-11-26.md": [],
     "docs/research/typesafe-jev-local-runtime-2026-11-20.md": [],
@@ -6681,12 +6818,13 @@
       "market_os/derivatives_paper_venue.py"
     ],
     "scripts/shared_knowledge_status.py": [],
+    "scripts/smoke_market_cli.py": [],
     "tests/market-os-readonly-dashboard.test.ts": [],
     "tests/market-os-u6-4-artifact.test.ts": [],
     "tests/market-os-u6-app-shell.test.ts": [],
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "ed47037cf719264e9ff714d1800b538d815753546b0346dd9324b8d567127c85",
+  "contentDigest": "6707b6397fb0bb6c0d055a0df85a2ceaa19bcc0dc98788d3a88f427198f1763a",
   "filesScanned": 740
 }

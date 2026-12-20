@@ -1,94 +1,125 @@
-# CS311 AI Engineering Demo
+# CS311 AI Engineering demo
 
-## Project direction
+## Fifteen minutes, one terminal
 
-**Autonomous Market OS: an evidence-grounded AI assistant for BTC market
-research and safe paper simulation.**
+| Time | Focus | Evidence |
+| --- | --- | --- |
+| 0–3 min | Why 53.49% can be misleading | Both baselines always predict the non-positive class. |
+| 3–7 min | Follow a Vietnamese question | Scope check, local retrieval, Rust tools, cited response. |
+| 7–10:45 | Compare the B5 session and the retrieval study | Separate trading results from the [40-question evaluation](CS311-AI-ENGINEERING-REPORT.md). |
+| 10:45–13:45 | Run the offline sequence below | Show the source and trace before recording a paper example. |
+| 13:45–15 min | Discuss limits | No live quotes, no orders, small authored test set. |
 
-The complete project is demonstrated through one user flow:
-
-```text
-user question
-  -> Jev-backed MarketResearchAgent
-  -> MiniRAG local evidence retrieval
-  -> MCP tool calls into Market OS
-  -> deterministic baseline, risk and replay results
-  -> grounded explanation with citations
-  -> versioned context, memory, catalog and chart events
-```
-
-The deterministic Python engine remains authoritative for market math, PnL,
-margin, risk, paper execution and replay. Jev interprets intent, plans tool
-calls and explains evidence. It never chooses leverage, size, execution or a
-live order.
-
-## Concepts shown in the demo
-
-| AI Engineering concept | Demo implementation |
-| --- | --- |
-| LLM | Jev recorded adapter (`jev-recorded` in offline mode) |
-| RAG | local MiniRAG-style lexical retrieval over reports and evidence |
-| Agent | one `MarketResearchAgent` with a crypto profile |
-| Memory | append-only session records in `memory.jsonl` |
-| MCP | typed tool registry and trace in `mcp-trace.jsonl` |
-| Context | versioned `context.json`, catalog entries and chart events |
-
-## Reproducible CLI demo
-
-Install Rustup on Windows from <https://rust-lang.org/tools/install/> and open
-a new terminal before running the commands below. Because Cargo compiles the
-CLI locally, install Visual Studio Build Tools with the **Desktop development
-with C++** workload as well.
+Build once before class with Rust and, on Windows MSVC, the Visual Studio C++ Build Tools.
+In PowerShell at the repository root, run the exact binary you rehearsed.
 
 ```powershell
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo
-cargo run --manifest-path apps/cli-rust/Cargo.toml -- demo --paper-trade long
+cargo build --release --locked --bin market
+.\target\release\market.exe
 ```
 
-The second command demonstrates the context loop. It appends a paper-only
-event, updates the chart event stream and records the event in memory. The
-paper event is local synthetic state and does not submit an exchange order.
+The default CLI needs no Python, network, web server or credentials. Leave
+`MARKET_OS_ROOT` unset for bundled evidence. Set `MARKET_OS_NO_MOTION=1` for a still portrait.
 
-## Presentation story
+| Type in `market` | What to show |
+| --- | --- |
+| Phiên trước lời hay lỗ? | The 9 December 2026 B5 fixture ended at 998.51 USDT after 0.71 loss and 0.78 fees. |
+| 53,49% có ý nghĩa gì? | Both B2 models predicted the non-positive class every time. Accuracy reflects its frequency. |
+| /sources | Compare the retrieved excerpt with the [B2 report](B2-BTC-FEATURES-BASELINES-REPORT.md). |
+| rui ro khi long BTC | Accent-insensitive retrieval points to the [B5 contract](B5-PAPER-DERIVATIVES-CONTRACT.md). |
+| /paper long | Append one synthetic chart marker. No exchange or ledger fill occurs. |
+| Lệnh gần nhất là gì? | Recall the side from this session. |
+| /trace | Inspect the previous turn without replaying it or writing a second event. |
+| Giá BTC hôm nay? | The assistant has no current quotes. |
+| /quit | End the session. |
 
-1. Ask for a BTC analysis in natural language.
-2. Show MiniRAG citations from B2/B5 evidence.
-3. Show MCP tools and their structured results.
-4. Explain why the baseline leads to HOLD/REVIEW.
-5. Confirm a paper-only long or short event.
-6. Open `context.json`, `memory.jsonl`, `catalog.jsonl` and
-   `chart-events.jsonl` to show the state update.
+## Rehearse the offline build
 
-The UI can later consume these artifacts. The CLI is the first reliable demo
-surface because it is local, reproducible and exposes the full trace.
+    cargo test -p market-os --locked
+    python scripts/smoke_market_cli.py (Resolve-Path target/release/market.exe).Path
+    .\target\release\market.exe eval
+    .\target\release\market.exe eval --holdout
 
-The CLI presentation layer uses a terminal banner, semantic color states and a
-short ANSI spinner. These effects are disabled for piped output, `NO_COLOR=1`
-and CI, so captured logs stay readable. Use a GIF or screen recording in the
-slides when you want to show the interaction visually; keep the executable
-surface text-based for portability.
+Use this sequence in the prompt.
 
-For the interactive presentation mode:
+    53,49% có ý nghĩa gì?
+    /sources
+    /trace
+    /paper long
+    Lệnh gần nhất là gì?
+    Giá BTC hôm nay?
+    /quit
 
-    cargo install --path apps/cli-rust --force
+Use `market eval` for 12 development questions (offline Top-1 and Top-3 9/9, rejection 3/3, answerability 12/12). Use `market eval --holdout` for 40 separate cases. Add `--rag` for local MiniRAG, or `--jev` for paid topic routing plus local MiniRAG. Use `--json` for per-case timing, actual paths, token counts and fallbacks. The [current experiment](CS311-AI-ENGINEERING-REPORT.md) separates the three modes. Keep the live demonstration offline unless rehearsed on the presentation machine.
+
+The historical fallback is [the offline transcript](evidence/cs311-offline-demo-transcript-2026-12-17.txt).
+Its release binary hash and check results are in [the demo manifest](evidence/cs311-offline-demo-manifest-2026-12-17.json).
+That older build counted three unsupported questions in its retrieval denominator. Use 9/9 for development Top-1 and 21/28 for offline holdout Top-1.
+Keep the shell in offline mode for the main talk. `/rag on` and `/ai on`
+are optional follow-up demonstrations after a rehearsal on the same machine.
+
+## Real Jev and MiniRAG rehearsal
+
+The optional runtime is separate from the Rust package. From a trusted
+checkout with Python 3.12 and Git installed, reproduce the pinned development
+environment below. If the runtime and tokenizer already exist, set `$venv`
+and skip to `market setup`. The initial install and tokenizer download
+require a network.
+
+    $venv = ".market_os/runtimes/minirag-btc-py312"
+    py -3.12 -m venv $venv
+    & "$venv/Scripts/python.exe" -m pip install --no-deps -r docs/evidence/btc-minirag-runtime-freeze-2026-11-19.txt
+    $env:TIKTOKEN_CACHE_DIR = "$((Resolve-Path $venv).Path)/tiktoken-cache"
+    & "$venv/Scripts/python.exe" -c "import tiktoken; tiktoken.encoding_for_model('gpt-4o')"
+    market setup (Resolve-Path "$venv/Scripts/python.exe").Path
     market
 
-After the repository is pushed, teammates can install it without a checkout:
+1. Try /rag on and ask “Phiên trước mất bao nhiêu phí?”. MiniRAG builds a
+   temporary index and reuses it for the session. A cold start took about
+   27 seconds on the demo machine. Run this first question before presenting,
+   check for the B5 session citation, then use /clear and keep the same
+   shell open. Switching from /rag on to /ai on reuses the index.
+2. With TYPESAFE_API_KEY set in the calling environment, use /ai on.
+   Only the new question and fixed routing instructions go to TypeSafe.
+   Use synthetic questions only. Usage can be billed. Local commands,
+   evidence, session history and chart events stay on the machine.
+3. Ask “Nếu cứ đoán một phía thì làm sao biết máy có giỏi không?” and
+   inspect /trace. The rehearsal returned jev-1.14.0, BASELINE and B2.
+   A different live model or question can give a different routing decision.
+4. Use /sources to inspect the passage. Use /ai off to end hosted routing.
+   A new session defaults to local keyword search.
 
-    cargo install --git https://github.com/Acceleratorer/Autonomous-Market-OS.git --bin market --locked --force market-os
-    market
+The CLI uses [Jev Choice](https://docs.typesafe.ai/primitives/choice.md)
+for read-only help topics. An OTHER decision or confidence below 0.45
+leads to abstention. This demo threshold has not been calibrated. MiniRAG
+uses the upstream mini query mode with local hashed token vectors and a
+six-topic graph. Answers use prepared Vietnamese text for returned source
+IDs. If Jev times out, the CLI uses local phrases to choose topics for
+MiniRAG. If MiniRAG fails, the CLI falls back to phrase matches. Check
+`/trace` to see which path ran. These calls never assess BTC
+packets or trigger a paper event. The separate BTC assessment gates remain.
 
-The package name is `market-os`, and both install paths expose the same
-`market` binary. After publishing, the short crates.io flow is:
+## What the demo establishes
 
-    cargo install market-os
-    market
+| Concept | Implementation and limits |
+| --- | --- |
+| LLM | Optional hosted Jev selects the question topic. Rust presents the answer. |
+| RAG | Optional MiniRAG over six B2–B5 summaries. The offline fallback ranks Vietnamese phrases. `market eval` reports retrieval and abstention metrics. |
+| Agent | A deterministic router selects local tools from retrieved topics and explicit paper commands. |
+| Memory | In-process recall of the last turn and side. Questions are logged to memory.jsonl. Restarting clears recall. |
+| MCP | The chat uses the same Rust handlers as the standalone stdio server. The trace shows in-process calls. |
+| Context | Each persisted turn updates context.json, catalog.jsonl and mcp-trace.jsonl. Only explicit paper events append chart-events.jsonl. |
 
-The prompt accepts natural-language questions plus /paper long, /paper short,
-/tools, /help and /quit.
+The [B5 session](evidence/b5-realtime-paper-2026-12-09.json) is historical.
+Baseline, risk and balance tools expose recorded values. To enable Python replay and checkout evidence, run `$env:MARKET_OS_ROOT = (Get-Location).Path` from a trusted repository root. Replay times out after eight seconds. The standalone crate reports when replay is unavailable.
+The CLI produces chart data. The web preview is separate.
 
-The binary also serves the MCP surface over newline-delimited stdio JSON-RPC.
-For a quick tool discovery check:
+Run `market demo --paper-trade long` for technical output. For an independent
+MCP demonstration in PowerShell, run the following after installation.
 
-    @('{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}') |
-      .\apps\cli-rust\target\debug\market-os-agent.exe mcp
+    '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | market mcp
+    '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"search_market_research","arguments":{"query":"baseline BTC"}}}' | market mcp
+
+State lives in `.market_os/ai-demo` with MARKET_OS_ROOT set. Otherwise the CLI uses XDG_STATE_HOME or ~/.local/state on Unix and
+`%LOCALAPPDATA%/market-os/ai-demo` for a standalone Windows installation.
+Use synthetic questions. Avoid displaying personal paths during the talk.

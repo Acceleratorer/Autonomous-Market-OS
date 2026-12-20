@@ -3525,3 +3525,65 @@ investigation is recorded in
 - CI `47300042039`, DevSecOps `47300042049`, and Security/package `47300042152` passed for `fa04006d1213d730a5c87942f7f272617aea82e7`.
 - Target-native runtimes, U6.4 packaging, U7/U8 evidence, security scans, and container/dashboard checks passed.
 - Hosted Linux isolation remains unavailable due to UID-map denial; owner-target Linux isolation remains open.
+
+## 2026-12-17 — CS311 offline CLI rehearsal
+
+The [CS311 walkthrough](CS311-AI-ENGINEERING-DEMO.md) separates Vietnamese
+answers from evidence and trace inspection. The installed CLI smoke check
+covers bundled evidence, paper-only events, MCP and GIF playback. Jev remains
+an offline profile. Live inference and trading remain outside this demo.
+Run the manual release dry run on the PR branch. Confirm demo asset rights
+before publishing. Existing data and isolation gates remain open.
+
+Review follow-up verified 20 concurrent turns against one session directory.
+The CLI serializes updates, rolls back interrupted log appends on the next
+turn and requires an explicit trusted MARKET_OS_ROOT for Python replay.
+
+## 2026-12-17 — Femme CLI and optional Jev routing
+
+The [0.1.3 rehearsal](CS311-AI-ENGINEERING-DEMO.md) starts offline. The
+packaged Windows executable now keeps Femme beside the title. Use /rag on
+for local MiniRAG or /ai on for hosted topic selection on synthetic help
+questions. Only a new question and fixed instructions go to TypeSafe.
+MiniRAG indexes four bundled passages. Rust presents prepared answers.
+Neither path authorizes real orders or hosted assessment of BTC packets.
+
+The local Windows install passed the packaged smoke check, formatting,
+unit tests and Clippy. A hosted synthetic question about predicting one
+side timed out once. A retry returned jev-1.14.0, BASELINE at 96% and
+MiniRAG source B2. Extended local matching for this phrasing and verified
+B2 with the installed executable and no key. A cold local run took about
+27 seconds. The prepared Python runtime was used for these checks.
+
+# 2026-12-17 — Offline presentation pack verified
+
+- Rebuilt `target/release/market.exe` with `cargo build --release --locked`.
+- Ran `cargo test -p market-os --locked` with eight tests across two suites.
+- Ran `scripts/smoke_market_cli.py` against the release binary. Vietnamese
+  answers, B2 citation, paper-only chart event, trace, MCP and Femme GIF checks
+  passed.
+- Captured the exact offline sequence in
+  `docs/evidence/cs311-offline-demo-transcript-2026-12-17.txt`; the binary
+  digest and limits are in the companion manifest.
+- The presentation path remains offline. Jev and MiniRAG are optional follow-up
+  paths with separate runtime, network and cost requirements.
+# 2026-12-18 — CS311 evaluation and mascot polish
+
+- Added `market eval` with 12 frozen cases, expected source IDs and
+  out-of-scope abstention cases. Offline and MiniRAG runs each measured
+  Top-1 75%, Top-3 75% and abstention accuracy 100%.
+- Kept Jev evaluation opt-in with `--jev` and an explicit cost warning. No
+  provider request was made by the smoke test.
+- Reworked GIF downsampling from a large blur kernel to 3x3 sampling and
+  increased the wide portrait to 40x18 terminal cells. The bundled GIF remains
+  the user-provided Femme asset.
+- Bumped the package to 0.1.4, packaged it and installed it globally. Release
+  smoke passed after the animation height assertion was updated.
+
+## 2026-12-20 — CLI evaluation and CS311 presentation
+
+The CLI embeds a separate 40-question holdout. The installed smoke test checks
+the offline scores, provider counters, Vietnamese chat, paper markers, GIF and MCP.
+See [the report](CS311-AI-ENGINEERING-REPORT.md) for the recorded three-mode comparison.
+The offline rehearsal does not verify hosted availability. Recheck the release
+binary before presenting and use the bundled evidence without live orders.
