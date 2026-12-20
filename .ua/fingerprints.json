@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "5b382d23460ea063cec5f233c6ddfec79c33f2be",
-  "generatedAt": "2026-12-20T09:40:45.122Z",
+  "gitCommitHash": "e5a835334319addfe11bb706d94ef3fa3b0001ca",
+  "generatedAt": "2026-12-20T15:59:25.230Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -85,7 +85,7 @@
     },
     "CONTRIBUTING.md": {
       "filePath": "CONTRIBUTING.md",
-      "contentHash": "67e6a5cbbd6f29cc474d162acfa24e76beb2637bdccde76a18db57bd9dd44ba1",
+      "contentHash": "085fc161a2b25045145693f54e1bf5ec8c88a8570d8376cb91a34fb1da581670",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "a4e8c5983e4a8af74786f418df361c6dd01d33e2be7528623aff58e79fcaaa2f",
+      "contentHash": "a483c0e7692bc54965e59c82cf314dd31991e17fc222ce3bf1237735f147cd25",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 323,
+      "totalLines": 355,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "53528b9cf0c5bfc444baed4a0ada6ec68f9435fd7d9481ecd6ef6624051c54ab",
+      "contentHash": "9b3c09fe2294ad93659659f88173c8bd3d1db47a141862d24050f26855d2e6f2",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2215,
+      "totalLines": 2219,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "a887900d07de6a63220739da023335945dec5702991c0b956b75168b77b86a34",
+      "contentHash": "28aeaad577fd72be39f21b60f10a9f745a13755052639598a1169319738d8ed3",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3590,
+      "totalLines": 3594,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44254,12 +44254,12 @@
     },
     "apps/cli-rust/README.md": {
       "filePath": "apps/cli-rust/README.md",
-      "contentHash": "7ff3af377e5e12c4eb5ec5bb58093c2f8860203e1d1b89aa18a023f4621ea36e",
+      "contentHash": "65bafe914c50095b888671183fb7cf435fcb94035af6fc7e2de9dfc9d5d443a7",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 110,
+      "totalLines": 203,
       "hasStructuralAnalysis": false
     },
     "apps/cli-rust/src/chat.rs": {
@@ -44436,22 +44436,32 @@
     },
     "apps/cli-rust/src/main.rs": {
       "filePath": "apps/cli-rust/src/main.rs",
-      "contentHash": "1a11a4a065addc03a06ae5aab368a3f8c127e1fb951d94c97c18e754209dd300",
+      "contentHash": "61504f52d4af44a27dab08577a6201878fcbaf1c2290c9944e9f87c1f257bdda",
       "functions": [
+        {
+          "name": "conversation",
+          "owner": "",
+          "params": [
+            "required"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": false,
+          "lineCount": 38
+        },
         {
           "name": "main",
           "owner": "",
           "params": [],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 29
+          "lineCount": 31
         },
         {
           "name": "print_help",
           "owner": "",
           "params": [],
           "exported": false,
-          "lineCount": 14
+          "lineCount": 15
         },
         {
           "name": "ansi_enabled",
@@ -44528,10 +44538,12 @@
         {
           "name": "run_mcp_server",
           "owner": "",
-          "params": [],
+          "params": [
+            "mode"
+          ],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 60
+          "lineCount": 79
         },
         {
           "name": "mcp_tools_json",
@@ -44884,7 +44896,7 @@
         }
       ],
       "exports": [],
-      "totalLines": 1022,
+      "totalLines": 1083,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/market.rs": {
@@ -44899,12 +44911,12 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "fa4cc23920a7662eb4c799a047e0b1903077d5c5489ae14c642d0e6dd7fd9da9",
+      "contentHash": "1973d4b55e17103af82a1589c29203f7531be012e8276337064b8845d05f4d2c",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 126,
+      "totalLines": 139,
       "hasStructuralAnalysis": false
     },
     "docs/RELEASING-MARKET-OS.md": {
@@ -45563,6 +45575,688 @@
       "exports": [],
       "totalLines": 16,
       "hasStructuralAnalysis": false
+    },
+    "apps/cli-rust/src/conversation.py": {
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "contentHash": "242bf12988d5fedda08fa040f068135af7cf0e2515ddf3e9bfa9fad716a537c5",
+      "functions": [
+        {
+          "name": "fold",
+          "params": [
+            "text"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "classify",
+          "params": [
+            "q"
+          ],
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "research",
+          "params": [
+            "tools",
+            "question",
+            "kind",
+            "side"
+          ],
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "replay_text",
+          "params": [
+            "stats"
+          ],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "answer",
+          "params": [
+            "request",
+            "history",
+            "q",
+            "facts"
+          ],
+          "exported": true,
+          "lineCount": 75
+        },
+        {
+          "name": "save",
+          "params": [
+            "path",
+            "rows"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "live_action",
+          "params": [
+            "q",
+            "kind",
+            "side"
+          ],
+          "exported": true,
+          "lineCount": 45
+        },
+        {
+          "name": "explain_live",
+          "params": [
+            "request",
+            "tools",
+            "trace"
+          ],
+          "exported": true,
+          "lineCount": 45
+        },
+        {
+          "name": "talk",
+          "params": [
+            "request",
+            "tools",
+            "home"
+          ],
+          "exported": true,
+          "lineCount": 367
+        },
+        {
+          "name": "main",
+          "params": [],
+          "exported": true,
+          "lineCount": 89
+        }
+      ],
+      "classes": [
+        {
+          "name": "Tools",
+          "methods": [
+            "__init__",
+            "close",
+            "rpc",
+            "call"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 52
+        }
+      ],
+      "imports": [
+        {
+          "source": "contextlib",
+          "specifiers": [
+            "contextlib"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime"
+          ]
+        },
+        {
+          "source": "http.client",
+          "specifiers": [
+            "http.client"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "secrets",
+          "specifiers": [
+            "secrets"
+          ]
+        },
+        {
+          "source": "socket",
+          "specifiers": [
+            "socket"
+          ]
+        },
+        {
+          "source": "subprocess",
+          "specifiers": [
+            "subprocess"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "unicodedata",
+          "specifiers": [
+            "unicodedata"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        }
+      ],
+      "exports": [
+        "fold",
+        "classify",
+        "Tools",
+        "research",
+        "replay_text",
+        "answer",
+        "save",
+        "live_action",
+        "explain_live",
+        "talk",
+        "main"
+      ],
+      "totalLines": 812,
+      "hasStructuralAnalysis": true
+    },
+    "market_os/cli_live.py": {
+      "filePath": "market_os/cli_live.py",
+      "contentHash": "e3d1fe488d441450814ba756b784e7c4381d9c0fa3e787041adc7a0be2b43589",
+      "functions": [
+        {
+          "name": "now",
+          "params": [],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "feed",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "quote",
+          "params": [
+            "adapter"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "forecast",
+          "params": [
+            "candles",
+            "model",
+            "stamp"
+          ],
+          "exported": true,
+          "lineCount": 48
+        },
+        {
+          "name": "chart",
+          "params": [
+            "stats"
+          ],
+          "exported": true,
+          "lineCount": 37
+        },
+        {
+          "name": "describe",
+          "params": [
+            "stats"
+          ],
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "calculate",
+          "params": [
+            "position",
+            "price"
+          ],
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "write",
+          "params": [
+            "path",
+            "data"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "run",
+          "params": [
+            "home",
+            "chat",
+            "action",
+            "side",
+            "preview",
+            "adapter"
+          ],
+          "exported": true,
+          "lineCount": 72
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "math",
+          "specifiers": [
+            "math"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "secrets",
+          "specifiers": [
+            "secrets"
+          ]
+        },
+        {
+          "source": "shutil",
+          "specifiers": [
+            "shutil"
+          ]
+        },
+        {
+          "source": "statistics",
+          "specifiers": [
+            "statistics"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "UTC",
+            "datetime",
+            "timedelta"
+          ]
+        },
+        {
+          "source": "itertools",
+          "specifiers": [
+            "pairwise"
+          ]
+        },
+        {
+          "source": ".btc_connectivity",
+          "specifiers": [
+            "BinancePublicAdapter",
+            "TimeoutConfig"
+          ]
+        }
+      ],
+      "exports": [
+        "now",
+        "feed",
+        "quote",
+        "forecast",
+        "chart",
+        "describe",
+        "calculate",
+        "write",
+        "run"
+      ],
+      "totalLines": 239,
+      "hasStructuralAnalysis": true
+    },
+    "market_os/tests/test_cli_live.py": {
+      "filePath": "market_os/tests/test_cli_live.py",
+      "contentHash": "12e2a50ab2bac8c9a0f46a69f450d4610b503b626107a23dc0e5d16818b80c34",
+      "functions": [
+        {
+          "name": "bars",
+          "params": [
+            "end"
+          ],
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "test_forecast_uses_closed_anchor",
+          "params": [],
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "test_round_trip",
+          "params": [
+            "tmp_path",
+            "side",
+            "price"
+          ],
+          "exported": true,
+          "lineCount": 20
+        }
+      ],
+      "classes": [
+        {
+          "name": "FakeFeed",
+          "methods": [
+            "ticker"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "imports": [
+        {
+          "source": "datetime",
+          "specifiers": [
+            "UTC",
+            "datetime",
+            "timedelta"
+          ]
+        },
+        {
+          "source": "types",
+          "specifiers": [
+            "SimpleNamespace"
+          ]
+        },
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "market_os",
+          "specifiers": [
+            "live"
+          ]
+        }
+      ],
+      "exports": [
+        "bars",
+        "test_forecast_uses_closed_anchor",
+        "FakeFeed",
+        "test_round_trip"
+      ],
+      "totalLines": 81,
+      "hasStructuralAnalysis": true
+    },
+    "market_os/tests/test_conversation.py": {
+      "filePath": "market_os/tests/test_conversation.py",
+      "contentHash": "0fff2f95f259a43bb62b15c6a854d5ef2c762ce6607ef7d3786af248e63cc558",
+      "functions": [
+        {
+          "name": "samples",
+          "params": [],
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "test_future_does_not_change_estimate",
+          "params": [],
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "test_routes_and_context",
+          "params": [
+            "tmp_path"
+          ],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "test_replay_does_not_prompt_with_future_prices",
+          "params": [],
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "test_live_route",
+          "params": [
+            "q",
+            "expected"
+          ],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "test_live_jev_abstention_preserves_trace",
+          "params": [
+            "monkeypatch"
+          ],
+          "exported": true,
+          "lineCount": 33
+        },
+        {
+          "name": "test_live_preview_follow_up",
+          "params": [
+            "tmp_path",
+            "monkeypatch",
+            "capsys"
+          ],
+          "exported": true,
+          "lineCount": 20
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "importlib.util",
+          "specifiers": [
+            "importlib.util"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "scripts.prepare_chat_replay",
+          "specifiers": [
+            "replay"
+          ]
+        }
+      ],
+      "exports": [
+        "samples",
+        "test_future_does_not_change_estimate",
+        "test_routes_and_context",
+        "test_replay_does_not_prompt_with_future_prices",
+        "test_live_route",
+        "test_live_jev_abstention_preserves_trace",
+        "test_live_preview_follow_up"
+      ],
+      "totalLines": 150,
+      "hasStructuralAnalysis": true
+    },
+    "scripts/fit_live_btc.py": {
+      "filePath": "scripts/fit_live_btc.py",
+      "contentHash": "4c66f84eb4b1038eeaf6c531272221a6494043bfe3a98f476fe9ec256dd1553c",
+      "functions": [
+        {
+          "name": "fit",
+          "params": [
+            "run"
+          ],
+          "exported": true,
+          "lineCount": 54
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "statistics",
+          "specifiers": [
+            "quantiles"
+          ]
+        },
+        {
+          "source": "market_os.btc_features",
+          "specifiers": [
+            "_conditional_rate"
+          ]
+        }
+      ],
+      "exports": [
+        "fit"
+      ],
+      "totalLines": 73,
+      "hasStructuralAnalysis": true
+    },
+    "scripts/prepare_chat_replay.py": {
+      "filePath": "scripts/prepare_chat_replay.py",
+      "contentHash": "9d937bd9bc2a6ce008d3a17dac57275a769f5087ce800f49d4341e5f0ab6d698",
+      "functions": [
+        {
+          "name": "replay",
+          "params": [
+            "rows",
+            "train"
+          ],
+          "exported": true,
+          "lineCount": 50
+        },
+        {
+          "name": "prepare",
+          "params": [
+            "run",
+            "candles"
+          ],
+          "exported": true,
+          "lineCount": 30
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
+        {
+          "source": "itertools",
+          "specifiers": [
+            "itertools"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "math",
+          "specifiers": [
+            "math"
+          ]
+        },
+        {
+          "source": "statistics",
+          "specifiers": [
+            "statistics"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "UTC",
+            "datetime"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "market_os.btc_features",
+          "specifiers": [
+            "_conditional_rate"
+          ]
+        },
+        {
+          "source": "market_os.cli_live",
+          "specifiers": [
+            "calculate"
+          ]
+        }
+      ],
+      "exports": [
+        "replay",
+        "prepare"
+      ],
+      "totalLines": 108,
+      "hasStructuralAnalysis": true
     }
   }
 }

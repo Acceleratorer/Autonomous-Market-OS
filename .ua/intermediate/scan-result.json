@@ -104,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 322,
+      "sizeLines": 354,
       "fileCategory": "docs"
     },
     {
@@ -152,7 +152,7 @@
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 109,
+      "sizeLines": 202,
       "fileCategory": "docs"
     },
     {
@@ -174,6 +174,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "apps/cli-rust/src/conversation.py",
+      "language": "python",
+      "sizeLines": 811,
+      "fileCategory": "code"
+    },
+    {
       "path": "apps/cli-rust/src/evaluation.rs",
       "language": "rust",
       "sizeLines": 192,
@@ -188,7 +194,7 @@
     {
       "path": "apps/cli-rust/src/main.rs",
       "language": "rust",
-      "sizeLines": 1021,
+      "sizeLines": 1082,
       "fileCategory": "code"
     },
     {
@@ -1076,7 +1082,7 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 125,
+      "sizeLines": 138,
       "fileCategory": "docs"
     },
     {
@@ -1286,7 +1292,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2214,
+      "sizeLines": 2218,
       "fileCategory": "docs"
     },
     {
@@ -1628,7 +1634,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3589,
+      "sizeLines": 3593,
       "fileCategory": "docs"
     },
     {
@@ -4176,6 +4182,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "market_os/cli_live.py",
+      "language": "python",
+      "sizeLines": 238,
+      "fileCategory": "code"
+    },
+    {
       "path": "market_os/contracts.py",
       "language": "python",
       "sizeLines": 565,
@@ -4764,9 +4776,21 @@
       "fileCategory": "code"
     },
     {
+      "path": "market_os/tests/test_cli_live.py",
+      "language": "python",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
       "path": "market_os/tests/test_contracts.py",
       "language": "python",
       "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "market_os/tests/test_conversation.py",
+      "language": "python",
+      "sizeLines": 149,
       "fileCategory": "code"
     },
     {
@@ -5232,9 +5256,21 @@
       "fileCategory": "script"
     },
     {
+      "path": "scripts/fit_live_btc.py",
+      "language": "python",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
       "path": "scripts/m2_8_live_smoke.py",
       "language": "python",
       "sizeLines": 301,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/prepare_chat_replay.py",
+      "language": "python",
+      "sizeLines": 107,
       "fileCategory": "code"
     },
     {
@@ -5292,7 +5328,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 877,
+  "totalFiles": 883,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5320,6 +5356,7 @@
     "apps/cli-rust/src/ai.rs": [],
     "apps/cli-rust/src/assistant.py": [],
     "apps/cli-rust/src/chat.rs": [],
+    "apps/cli-rust/src/conversation.py": [],
     "apps/cli-rust/src/evaluation.rs": [],
     "apps/cli-rust/src/holdout.csv": [],
     "apps/cli-rust/src/main.rs": [
@@ -6189,6 +6226,9 @@
       "market_os/u55_access.py",
       "market_os/workflow.py"
     ],
+    "market_os/cli_live.py": [
+      "market_os/btc_connectivity.py"
+    ],
     "market_os/contracts.py": [],
     "market_os/deployment/__init__.py": [
       "market_os/deployment/wrapper.py"
@@ -6475,8 +6515,14 @@
       "market_os/store.py",
       "market_os/workflow.py"
     ],
+    "market_os/tests/test_cli_live.py": [
+      "market_os/__init__.py"
+    ],
     "market_os/tests/test_contracts.py": [
       "market_os/contracts.py"
+    ],
+    "market_os/tests/test_conversation.py": [
+      "scripts/prepare_chat_replay.py"
     ],
     "market_os/tests/test_deployment_probe.py": [
       "market_os/deployment_probe.py"
@@ -6804,11 +6850,18 @@
     "scripts/build_web_artifact.py": [],
     "scripts/ci_checks.py": [],
     "scripts/deploy_market_os_directadmin.sh": [],
+    "scripts/fit_live_btc.py": [
+      "market_os/btc_features.py"
+    ],
     "scripts/m2_8_live_smoke.py": [
       "market_os/adapters/openai_summary.py",
       "market_os/model_summary.py",
       "market_os/providers.py",
       "market_os/research.py"
+    ],
+    "scripts/prepare_chat_replay.py": [
+      "market_os/btc_features.py",
+      "market_os/cli_live.py"
     ],
     "scripts/run_b5_paper_demo.py": [
       "market_os/derivatives_paper_venue.py"
@@ -6825,6 +6878,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "aa8d51e8429214f3e0450450a5bff811cb3ede85197984a7ed266dbf9c6aa397",
+  "contentDigest": "132aeb0a50c626692c6ada87f299c80b3868cf534cf9100a1ad65888aad7a7e8",
   "filesScanned": 740
 }

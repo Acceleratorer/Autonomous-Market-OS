@@ -29244,22 +29244,6 @@
       "complexity": "simple"
     },
     {
-      "id": "document:CONTRIBUTING.md",
-      "type": "document",
-      "name": "CONTRIBUTING.md",
-      "filePath": "CONTRIBUTING.md",
-      "summary": "Defines the paper-only contribution boundary, local setup and pre-PR checks, and the shared contributor start packet, knowledge-maintenance, and graph-refresh workflow.",
-      "tags": [
-        "documentation",
-        "development",
-        "contribution",
-        "knowledge-workflow",
-        "pull-requests",
-        "onboarding"
-      ],
-      "complexity": "moderate"
-    },
-    {
       "id": "document:SECURITY.md",
       "type": "document",
       "name": "SECURITY.md",
@@ -42575,210 +42559,6 @@
       ]
     },
     {
-      "id": "file:apps/cli-rust/src/main.rs",
-      "type": "file",
-      "name": "main.rs",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "summary": "Dispatches chat, demo, MCP and evaluation commands and journals local paper-only actions.",
-      "tags": [
-        "operator-apps",
-        "cs311"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:main",
-      "type": "function",
-      "name": "main",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        54,
-        82
-      ],
-      "summary": "Select interactive chat, evaluation, setup or an explicit demo or MCP command.",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:composite",
-      "type": "function",
-      "name": "composite",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        123,
-        167
-      ],
-      "summary": "Composite the current GIF frame onto the retained canvas.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:run_mcp_server",
-      "type": "function",
-      "name": "run_mcp_server",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        226,
-        285
-      ],
-      "summary": "Serve newline-delimited tool discovery and calls over stdio.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:run_turn",
-      "type": "function",
-      "name": "run_turn",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        432,
-        550
-      ],
-      "summary": "Collect evidence through the selected assistant, call paper tools and persist a context revision.",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:print_trace",
-      "type": "function",
-      "name": "print_trace",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        552,
-        596
-      ],
-      "summary": "Inspect the stored results of one turn without issuing new tool calls.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:call",
-      "type": "function",
-      "name": "call",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        743,
-        786
-      ],
-      "summary": "Dispatch a named research or paper tool and return its structured payload.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:replay_backend",
-      "type": "function",
-      "name": "replay_backend",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        789,
-        820
-      ],
-      "summary": "Run the local Python BTC replay fixture when available.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:atomic_write",
-      "type": "function",
-      "name": "atomic_write",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        829,
-        833
-      ],
-      "summary": "Publish staged session data with a rename.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:recover_turn",
-      "type": "function",
-      "name": "recover_turn",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        835,
-        868
-      ],
-      "summary": "Use the pending turn journal to undo incomplete appends under the session lock.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:persist_artifacts",
-      "type": "function",
-      "name": "persist_artifacts",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "lineRange": [
-        870,
-        931
-      ],
-      "summary": "Write context, memory, catalog, trace and optional paper chart events.",
-      "tags": [
-        "cli",
-        "offline"
-      ],
-      "complexity": "moderate"
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:run_eval",
-      "type": "function",
-      "name": "run_eval",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Validate evaluation mode and options and dispatch the requested assessment.",
-      "lineRange": [
-        392,
-        407
-      ]
-    },
-    {
-      "id": "function:apps/cli-rust/src/main.rs:sample_avatar",
-      "type": "function",
-      "name": "sample_avatar",
-      "filePath": "apps/cli-rust/src/main.rs",
-      "tags": [
-        "cli",
-        "cs311"
-      ],
-      "complexity": "moderate",
-      "summary": "Downsample the GIF canvas into terminal portrait pixels.",
-      "lineRange": [
-        171,
-        199
-      ]
-    },
-    {
       "id": "file:apps/cli-rust/src/ui.rs",
       "name": "ui.rs",
       "filePath": "apps/cli-rust/src/ui.rs",
@@ -42887,30 +42667,6 @@
       ]
     },
     {
-      "id": "document:README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "README.md",
-      "summary": "Introduces the offline Vietnamese CLI, paper-only constraints, retrieval flow and three-mode evaluation.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
-      "type": "document",
-      "name": "CS311-AI-ENGINEERING-DEMO.md",
-      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "summary": "Guides a fifteen-minute CLI-only demo, offline build checks and optional retrieval setup.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
       "type": "document",
       "name": "CS311-AI-ENGINEERING-REPORT.md",
@@ -42923,30 +42679,6 @@
       "summary": "Reports CS311 retrieval accuracy, answerability, false rejections and measured latency across three modes."
     },
     {
-      "id": "document:docs/NEXT-WORK-HANDOFF.md",
-      "type": "document",
-      "name": "NEXT-WORK-HANDOFF.md",
-      "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Records current demo readiness and corrected retrieval denominators, next rehearsal and unresolved research gates.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:docs/UNDERSTANDING-LOG.md",
-      "type": "document",
-      "name": "UNDERSTANDING-LOG.md",
-      "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Preserves dated engineering decisions, checks and known limits including the CS311 holdout.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "document:docs/research/cs311-ai-theory-primary-sources.md",
       "type": "document",
       "name": "cs311-ai-theory-primary-sources.md",
@@ -42957,18 +42689,6 @@
       ],
       "complexity": "simple",
       "summary": "Connects CS311 defense questions to primary sources for retrieval, routing and evaluation."
-    },
-    {
-      "id": "document:apps/cli-rust/README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "apps/cli-rust/README.md",
-      "summary": "Covers setup, six offline passages, optional Jev and MiniRAG retrieval, evaluation modes and MCP.",
-      "tags": [
-        "documentation",
-        "cs311"
-      ],
-      "complexity": "simple"
     },
     {
       "id": "resource:apps/cli-rust/src/holdout.csv",
@@ -43023,6 +42743,631 @@
         "desktop"
       ],
       "complexity": "simple"
+    },
+    {
+      "id": "file:market_os/cli_live.py",
+      "type": "file",
+      "filePath": "market_os/cli_live.py",
+      "name": "cli_live.py",
+      "tags": [
+        "cs311",
+        "paper-only",
+        "tested"
+      ],
+      "complexity": "moderate",
+      "summary": "Reads public BTC quotes, estimates five-minute outcomes and records per-chat simulated trades."
+    },
+    {
+      "id": "function:market_os/cli_live.py:quote",
+      "name": "quote",
+      "filePath": "market_os/cli_live.py",
+      "type": "function",
+      "lineRange": [
+        25,
+        36
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Check symbol, freshness and price validity for a public Binance ticker.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/cli_live.py:forecast",
+      "name": "forecast",
+      "filePath": "market_os/cli_live.py",
+      "type": "function",
+      "lineRange": [
+        39,
+        86
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Validate closed candles and project the training quantiles from the last close.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/cli_live.py:chart",
+      "name": "chart",
+      "filePath": "market_os/cli_live.py",
+      "type": "function",
+      "lineRange": [
+        89,
+        125
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Draw recent closes and projected quantiles on a common terminal scale.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/cli_live.py:calculate",
+      "name": "calculate",
+      "filePath": "market_os/cli_live.py",
+      "type": "function",
+      "lineRange": [
+        149,
+        158
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Compute paper fees and net profit after directional slippage.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:market_os/cli_live.py:run",
+      "name": "run",
+      "filePath": "market_os/cli_live.py",
+      "type": "function",
+      "lineRange": [
+        167,
+        238
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Dispatch quote, forecast and local position actions for a named chat.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:market_os/tests/test_conversation.py",
+      "type": "file",
+      "filePath": "market_os/tests/test_conversation.py",
+      "name": "test_conversation.py",
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Exercises Vietnamese routing, preview fees, local evidence fallback and replay leakage guards."
+    },
+    {
+      "id": "file:scripts/fit_live_btc.py",
+      "type": "file",
+      "filePath": "scripts/fit_live_btc.py",
+      "name": "fit_live_btc.py",
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Fits conditional frequencies and empirical quantiles on the training split of a historical B2 run."
+    },
+    {
+      "id": "function:scripts/fit_live_btc.py:fit",
+      "name": "fit",
+      "filePath": "scripts/fit_live_btc.py",
+      "type": "function",
+      "lineRange": [
+        11,
+        64
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Group B2 train rows by return sign and estimate conditional rates and quantiles.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/prepare_chat_replay.py",
+      "type": "file",
+      "filePath": "scripts/prepare_chat_replay.py",
+      "name": "prepare_chat_replay.py",
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Prepares chronological replay frames with five held-out candles and local fee-adjusted outcomes."
+    },
+    {
+      "id": "function:scripts/prepare_chat_replay.py:replay",
+      "name": "replay",
+      "filePath": "scripts/prepare_chat_replay.py",
+      "type": "function",
+      "lineRange": [
+        15,
+        64
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Use closed history for statistics and reserve later closes for paper outcomes.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/prepare_chat_replay.py:prepare",
+      "name": "prepare",
+      "filePath": "scripts/prepare_chat_replay.py",
+      "type": "function",
+      "lineRange": [
+        67,
+        96
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Build timestamped replay frames from the historical BTC run and kline archive.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:market_os/tests/test_cli_live.py",
+      "type": "file",
+      "filePath": "market_os/tests/test_cli_live.py",
+      "name": "test_cli_live.py",
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Checks candle validity, forecast horizons and fake-feed paper round trips."
+    },
+    {
+      "id": "file:apps/cli-rust/src/main.rs",
+      "type": "file",
+      "name": "main.rs",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "summary": "Dispatches classic chat, embedded Python conversation, MCP, evaluation and offline demo commands.",
+      "tags": [
+        "operator-apps",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        93,
+        123
+      ],
+      "summary": "Select configured Qwen chat, classic mode, demo, evaluation, setup or MCP.",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:composite",
+      "type": "function",
+      "name": "composite",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        165,
+        209
+      ],
+      "summary": "Composite the current GIF frame onto the retained canvas.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:run_mcp_server",
+      "type": "function",
+      "name": "run_mcp_server",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        268,
+        346
+      ],
+      "summary": "Serve JSON-RPC tools with optional Jev or local MiniRAG search.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:run_turn",
+      "type": "function",
+      "name": "run_turn",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        493,
+        611
+      ],
+      "summary": "Collect evidence through the selected assistant, call paper tools and persist a context revision.",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:print_trace",
+      "type": "function",
+      "name": "print_trace",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        613,
+        657
+      ],
+      "summary": "Inspect the stored results of one turn without issuing new tool calls.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:call",
+      "type": "function",
+      "name": "call",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        804,
+        847
+      ],
+      "summary": "Dispatch a named research or paper tool and return its structured payload.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:replay_backend",
+      "type": "function",
+      "name": "replay_backend",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        850,
+        881
+      ],
+      "summary": "Run the local Python BTC replay fixture when available.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:atomic_write",
+      "type": "function",
+      "name": "atomic_write",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        890,
+        894
+      ],
+      "summary": "Publish staged session data with a rename.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:recover_turn",
+      "type": "function",
+      "name": "recover_turn",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        896,
+        929
+      ],
+      "summary": "Use the pending turn journal to undo incomplete appends under the session lock.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:persist_artifacts",
+      "type": "function",
+      "name": "persist_artifacts",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "lineRange": [
+        931,
+        992
+      ],
+      "summary": "Write context, memory, catalog, trace and optional paper chart events.",
+      "tags": [
+        "cli",
+        "offline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:run_eval",
+      "type": "function",
+      "name": "run_eval",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Validate evaluation mode and options and dispatch the requested assessment.",
+      "lineRange": [
+        453,
+        468
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:sample_avatar",
+      "type": "function",
+      "name": "sample_avatar",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "tags": [
+        "cli",
+        "cs311"
+      ],
+      "complexity": "moderate",
+      "summary": "Downsample the GIF canvas into terminal portrait pixels.",
+      "lineRange": [
+        213,
+        241
+      ]
+    },
+    {
+      "id": "function:apps/cli-rust/src/main.rs:conversation",
+      "name": "conversation",
+      "filePath": "apps/cli-rust/src/main.rs",
+      "type": "function",
+      "lineRange": [
+        54,
+        91
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Launch embedded Python in isolated mode from a temporary user-state script and clean it up.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:CONTRIBUTING.md",
+      "type": "document",
+      "name": "CONTRIBUTING.md",
+      "filePath": "CONTRIBUTING.md",
+      "summary": "Defines paper-only contribution rules including local state persistence, validation and shared knowledge maintenance.",
+      "tags": [
+        "documentation",
+        "development",
+        "contribution",
+        "knowledge-workflow",
+        "pull-requests",
+        "onboarding"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Introduces classic, replay and live BTC modes, the B2 forecast, paper trading and retrieval evaluation.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
+      "type": "document",
+      "name": "CS311-AI-ENGINEERING-DEMO.md",
+      "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
+      "summary": "Guides the CS311 live demonstration, including fallback to the offline evidence pack.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/NEXT-WORK-HANDOFF.md",
+      "type": "document",
+      "name": "NEXT-WORK-HANDOFF.md",
+      "filePath": "docs/NEXT-WORK-HANDOFF.md",
+      "summary": "Tracks upcoming forecast calibration work and the evidence needed for the CLI rehearsal.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/UNDERSTANDING-LOG.md",
+      "type": "document",
+      "name": "UNDERSTANDING-LOG.md",
+      "filePath": "docs/UNDERSTANDING-LOG.md",
+      "summary": "Records implementation choices for separating price estimation, retrieval and local language generation.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:apps/cli-rust/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "apps/cli-rust/README.md",
+      "summary": "Documents Rust commands, Windows Qwen and MiniRAG setup, optional Jev routing and paper data modes.",
+      "tags": [
+        "documentation",
+        "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:apps/cli-rust/src/conversation.py",
+      "type": "file",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "name": "conversation.py",
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Hosts the Windows Qwen conversation and routes Vietnamese questions to research tools, replay or public BTC data."
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:classify",
+      "name": "classify",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        37,
+        62
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Classify normalized Vietnamese requests and reject unsupported trading intents.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:apps/cli-rust/src/conversation.py:Tools",
+      "name": "Tools",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "class",
+      "lineRange": [
+        65,
+        116
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Maintain a stdio connection to the Rust research tool server.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:research",
+      "name": "research",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        119,
+        149
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Select the research query and request matching evidence and tools.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:answer",
+      "name": "answer",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        168,
+        242
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Ask the loopback model to explain filtered evidence and guard numeric claims.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:live_action",
+      "name": "live_action",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        253,
+        297
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Distinguish price, paper, valuation and five-minute forecast requests.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:explain_live",
+      "name": "explain_live",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        300,
+        344
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Recover missing B2 evidence and generate a local interpretation.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:talk",
+      "name": "talk",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        347,
+        713
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Handle slash commands, local chat history, replay and live questions.",
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:apps/cli-rust/src/conversation.py:main",
+      "name": "main",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "type": "function",
+      "lineRange": [
+        716,
+        804
+      ],
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "summary": "Start the isolated model process and wait for loopback readiness.",
+      "complexity": "moderate"
     }
   ],
   "edges": [
@@ -67191,6 +67536,188 @@
       "weight": 0.8
     },
     {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:apps/cli-rust/src/ai.rs:lookup",
+      "target": "function:apps/cli-rust/src/chat.rs:documents",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/cli-rust/src/evaluation.rs",
+      "target": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/evaluation.rs",
+      "target": "function:apps/cli-rust/src/evaluation.rs:record",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/evaluation.rs",
+      "target": "function:apps/cli-rust/src/evaluation.rs:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:updates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/ui.rs",
+      "target": "function:apps/cli-rust/src/ui.rs:read_line",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:run",
+      "target": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:run",
+      "target": "function:apps/cli-rust/src/evaluation.rs:record",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:run",
+      "target": "function:apps/cli-rust/src/ai.rs:lookup",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/evaluation.rs:holdout",
+      "target": "resource:apps/cli-rust/src/holdout.csv",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:apps/cli-rust/src/ui.rs:read_line",
+      "target": "function:apps/cli-rust/src/ui.rs:updates",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "target": "file:apps/cli-rust/src/evaluation.rs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
+      "target": "resource:apps/cli-rust/src/holdout.csv",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "document:docs/research/cs311-ai-theory-primary-sources.md",
+      "target": "file:apps/cli-rust/src/ai.rs",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/smoke_market_cli.py",
+      "target": "file:apps/cli-rust/src/market.rs",
+      "type": "tests",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/smoke_market_cli.py",
+      "target": "file:apps/cli-rust/src/evaluation.rs",
+      "type": "tests",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "function:market_os/cli_live.py:quote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "function:market_os/cli_live.py:forecast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "function:market_os/cli_live.py:chart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "function:market_os/cli_live.py:calculate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "function:market_os/cli_live.py:run",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/fit_live_btc.py",
+      "target": "function:scripts/fit_live_btc.py:fit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/prepare_chat_replay.py",
+      "target": "function:scripts/prepare_chat_replay.py:replay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/prepare_chat_replay.py",
+      "target": "function:scripts/prepare_chat_replay.py:prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
       "source": "file:apps/cli-rust/src/main.rs",
       "target": "function:apps/cli-rust/src/main.rs:main",
       "type": "contains",
@@ -67282,27 +67809,6 @@
       "weight": 0.8
     },
     {
-      "source": "function:apps/cli-rust/src/ai.rs:lookup",
-      "target": "function:apps/cli-rust/src/chat.rs:retrieve",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/ai.rs:lookup",
-      "target": "function:apps/cli-rust/src/chat.rs:topic_hit",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
-      "source": "function:apps/cli-rust/src/ai.rs:lookup",
-      "target": "function:apps/cli-rust/src/chat.rs:documents",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 0.8
-    },
-    {
       "source": "file:apps/cli-rust/src/main.rs",
       "target": "function:apps/cli-rust/src/main.rs:run_eval",
       "type": "contains",
@@ -67312,41 +67818,6 @@
     {
       "source": "file:apps/cli-rust/src/main.rs",
       "target": "function:apps/cli-rust/src/main.rs:sample_avatar",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/evaluation.rs",
-      "target": "function:apps/cli-rust/src/evaluation.rs:holdout",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/evaluation.rs",
-      "target": "function:apps/cli-rust/src/evaluation.rs:record",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/evaluation.rs",
-      "target": "function:apps/cli-rust/src/evaluation.rs:run",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/ui.rs",
-      "target": "function:apps/cli-rust/src/ui.rs:updates",
-      "type": "contains",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "file:apps/cli-rust/src/ui.rs",
-      "target": "function:apps/cli-rust/src/ui.rs:read_line",
       "type": "contains",
       "direction": "forward",
       "weight": 1
@@ -67366,37 +67837,9 @@
       "weight": 1
     },
     {
-      "source": "function:apps/cli-rust/src/evaluation.rs:run",
-      "target": "function:apps/cli-rust/src/evaluation.rs:holdout",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "function:apps/cli-rust/src/evaluation.rs:run",
-      "target": "function:apps/cli-rust/src/evaluation.rs:record",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "function:apps/cli-rust/src/evaluation.rs:run",
-      "target": "function:apps/cli-rust/src/ai.rs:lookup",
-      "type": "calls",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "function:apps/cli-rust/src/evaluation.rs:holdout",
-      "target": "resource:apps/cli-rust/src/holdout.csv",
-      "type": "depends_on",
-      "direction": "forward",
-      "weight": 1
-    },
-    {
-      "source": "function:apps/cli-rust/src/ui.rs:read_line",
-      "target": "function:apps/cli-rust/src/ui.rs:updates",
-      "type": "calls",
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "function:apps/cli-rust/src/main.rs:conversation",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
@@ -67436,39 +67879,68 @@
       "weight": 1
     },
     {
-      "source": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
-      "target": "file:apps/cli-rust/src/evaluation.rs",
-      "type": "documents",
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:classify",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
     {
-      "source": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
-      "target": "resource:apps/cli-rust/src/holdout.csv",
-      "type": "documents",
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "class:apps/cli-rust/src/conversation.py:Tools",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
     {
-      "source": "document:docs/research/cs311-ai-theory-primary-sources.md",
-      "target": "file:apps/cli-rust/src/ai.rs",
-      "type": "documents",
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:research",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
     {
-      "source": "file:scripts/smoke_market_cli.py",
-      "target": "file:apps/cli-rust/src/market.rs",
-      "type": "tests",
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:answer",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
     {
-      "source": "file:scripts/smoke_market_cli.py",
-      "target": "file:apps/cli-rust/src/evaluation.rs",
-      "type": "tests",
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:live_action",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:explain_live",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:talk",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "file:market_os/tests/test_cli_live.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Path-based pairing (deterministic)"
     },
     {
       "source": "file:apps/cli-rust/src/main.rs",
@@ -68529,6 +69001,14 @@
     {
       "source": "file:market_os/cli.py",
       "target": "file:market_os/workflow.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:market_os/cli_live.py",
+      "target": "file:market_os/btc_connectivity.py",
       "type": "imports",
       "direction": "forward",
       "weight": 0.7,
@@ -69647,8 +70127,24 @@
       "recoveredFromImportMap": true
     },
     {
+      "source": "file:market_os/tests/test_cli_live.py",
+      "target": "file:market_os/__init__.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
       "source": "file:market_os/tests/test_contracts.py",
       "target": "file:market_os/contracts.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:market_os/tests/test_conversation.py",
+      "target": "file:scripts/prepare_chat_replay.py",
       "type": "imports",
       "direction": "forward",
       "weight": 0.7,
@@ -71191,6 +71687,14 @@
       "recoveredFromImportMap": true
     },
     {
+      "source": "file:scripts/fit_live_btc.py",
+      "target": "file:market_os/btc_features.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
       "source": "file:scripts/m2_8_live_smoke.py",
       "target": "file:market_os/adapters/openai_summary.py",
       "type": "imports",
@@ -71217,6 +71721,22 @@
     {
       "source": "file:scripts/m2_8_live_smoke.py",
       "target": "file:market_os/research.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:scripts/prepare_chat_replay.py",
+      "target": "file:market_os/btc_features.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:scripts/prepare_chat_replay.py",
+      "target": "file:market_os/cli_live.py",
       "type": "imports",
       "direction": "forward",
       "weight": 0.7,
@@ -71280,8 +71800,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-20T09:40:44.780Z",
-    "gitCommitHash": "5b382d23460ea063cec5f233c6ddfec79c33f2be"
+    "analyzedAt": "2026-12-20T15:59:24.166Z",
+    "gitCommitHash": "e5a835334319addfe11bb706d94ef3fa3b0001ca"
   },
   "layers": [
     {
@@ -71383,7 +71903,8 @@
         "file:market_os/btc_b31.py",
         "file:market_os/evidence_pack.py",
         "file:market_os/orchestration/__init__.py",
-        "file:market_os/derivatives_paper_venue.py"
+        "file:market_os/derivatives_paper_venue.py",
+        "file:market_os/cli_live.py"
       ]
     },
     {
@@ -71461,7 +71982,8 @@
         "file:apps/cli-rust/src/ai.rs",
         "file:apps/cli-rust/src/assistant.py",
         "file:apps/cli-rust/src/evaluation.rs",
-        "resource:apps/cli-rust/src/holdout.csv"
+        "resource:apps/cli-rust/src/holdout.csv",
+        "file:apps/cli-rust/src/conversation.py"
       ]
     },
     {
@@ -71593,7 +72115,9 @@
         "file:tests/market-os-u6-electron-shell.test.ts",
         "file:tests/market-os-u6-native-platform-selection.test.ts",
         "file:market_os/tests/test_derivatives_paper_venue.py",
-        "file:scripts/smoke_market_cli.py"
+        "file:scripts/smoke_market_cli.py",
+        "file:market_os/tests/test_conversation.py",
+        "file:market_os/tests/test_cli_live.py"
       ]
     },
     {
@@ -72178,7 +72702,9 @@
         "document:.github/pull_request_template.md",
         "file:scripts/run_b5_paper_demo.py",
         "file:scripts/run_b5_realtime_paper_observer.py",
-        "pipeline:.github/workflows/publish-market-os.yml"
+        "pipeline:.github/workflows/publish-market-os.yml",
+        "file:scripts/fit_live_btc.py",
+        "file:scripts/prepare_chat_replay.py"
       ]
     },
     {
@@ -72221,52 +72747,50 @@
   "tour": [
     {
       "order": 1,
-      "title": "Project Overview",
-      "description": "Start with the README to see how the repository is run and which application surfaces it currently ships. It frames the system as a local, synthetic and paper-only market research workspace, so that scope guides the rest of the tour.",
+      "title": "Project Overview and Architecture",
+      "description": "Start with the README and compare the offline Rust assistant with configured local chat. Both keep trading simulated, even when the backend reads public Binance prices. Use the structure map and technical design to locate the research engine, gateway, desktop and web clients.",
       "nodeIds": [
-        "document:README.md"
-      ]
-    },
-    {
-      "order": 2,
-      "title": "Architecture and Scope",
-      "description": "The structure map explains how the repository divides the domain package, gateway, web operator, desktop shell, deployment files and supporting evidence. The technical design then connects those surfaces to BTC data, quantitative research, Jev assessment, calibration and paper-risk controls.",
-      "nodeIds": [
+        "document:README.md",
         "document:STRUCTURE.md",
         "document:TECH_DOCS.md"
       ]
     },
     {
-      "order": 3,
-      "title": "CLI and Contracts",
-      "description": "The Python module entry point hands command-line execution to the shared Market OS dispatcher. That dispatcher exposes inspection and research workflows over versioned contracts, whose validators make requests, evidence, results and risk decisions explicit before later layers act.",
+      "order": 2,
+      "title": "Rust and Python Entry Points",
+      "description": "Follow market from main.rs into the classic prompt, configured Python conversation or MCP server. The Python research CLI also has its own dispatcher. Inspect the versioned contracts it uses to validate research inputs and outputs.",
       "nodeIds": [
+        "file:apps/cli-rust/src/main.rs",
         "file:apps/cli/__main__.py",
         "file:market_os/cli.py",
         "file:market_os/contracts.py"
       ]
     },
     {
-      "order": 4,
+      "order": 3,
       "title": "Market Data Timing",
-      "description": "Historical ingestion checks approved BTC archive inputs, closed candles, checksums and bounded local storage, while the realtime capture path records one-minute observations for later local inspection and replay. Clock diagnostics are kept read-only; timestamp quality remains an eligibility condition for future research rather than an assumption made by the ingest path.",
+      "description": "Historical ingestion checks approved BTC archive inputs, closed candles, checksums and bounded local storage, while the realtime capture path records one-minute observations for later local inspection and replay. Clock diagnostics are kept read-only; timestamp quality remains an eligibility condition for future research rather than an assumption made by the ingest path. In cli_live.py, compare the on-demand BTCUSDT ticker used for paper positions with the last closed minute candle that anchors a forecast.",
       "nodeIds": [
         "file:market_os/btc_history.py",
         "file:market_os/btc_realtime_capture.py",
-        "file:market_os/btc_clock.py"
+        "file:market_os/btc_clock.py",
+        "file:market_os/cli_live.py",
+        "file:market_os/btc_connectivity.py"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Quantitative BTC Baselines",
+      "description": "B2 turns hash-checked candle history into deterministic features and labels, then evaluates numerical baselines with chronological splits and calibration separated from test predictions. The report records the resulting persistence, replay and holdout analyses, making this the quantitative path that remains distinct from evidence assessment. Follow the training split into fit_live_btc.py. The last return sign selects historical frequencies and quartiles for the next five minutes. Compare the replay script, which withholds five observed candles for a later paper outcome.",
+      "nodeIds": [
+        "file:market_os/btc_features.py",
+        "document:docs/B2-BTC-FEATURES-BASELINES-REPORT.md",
+        "file:scripts/fit_live_btc.py",
+        "file:scripts/prepare_chat_replay.py"
       ]
     },
     {
       "order": 5,
-      "title": "Quantitative BTC Baselines",
-      "description": "B2 turns hash-checked candle history into deterministic features and labels, then evaluates numerical baselines with chronological splits and calibration separated from test predictions. The report records the resulting persistence, replay and holdout analyses, making this the quantitative path that remains distinct from evidence assessment.",
-      "nodeIds": [
-        "file:market_os/btc_features.py",
-        "document:docs/B2-BTC-FEATURES-BASELINES-REPORT.md"
-      ]
-    },
-    {
-      "order": 6,
       "title": "Local Evidence Retrieval",
       "description": "MiniRAG retrieves from caller-owned local documents using deterministic local embedding and extraction functions, with no hosted-model configuration passed to its child runtime. The research synthesizer keeps exact quotes and source references, and the brief renderer carries those citations and hash-bound lineage into a readable evidence artifact.",
       "nodeIds": [
@@ -72276,7 +72800,7 @@
       ]
     },
     {
-      "order": 7,
+      "order": 6,
       "title": "Jev Assessment Semantics",
       "description": "The Jev processing guide defines evidence support, contradiction, provenance, timestamps and abstention separately from a market-outcome forecast. B3.1 question contracts enforce those rules, while the offline Jev-shaped benchmark measures incremental value from recorded responses and fails closed on timing or response problems.",
       "nodeIds": [
@@ -72286,7 +72810,7 @@
       ]
     },
     {
-      "order": 8,
+      "order": 7,
       "title": "Runtime Identity Boundaries",
       "description": "The connectivity module contains the hosted Jev API adapter, while the separate local assessor runs a pinned Qwen model for evidence support, contradiction and abstention. The accepted runtime decision explicitly says Qwen is not Jev and leaves market prediction, calibration, risk and paper execution with Market OS; keep these identities distinct when interpreting local results.",
       "nodeIds": [
@@ -72296,17 +72820,18 @@
       ]
     },
     {
-      "order": 9,
+      "order": 8,
       "title": "Paper Decision Flow",
-      "description": "After numerical signals are normalized, the strategy applies deterministic buy, sell, hold or abstain behavior and rejects inputs that fail status, timing or fingerprint checks. The synthetic venue models fills, fees, spread and slippage, while the portfolio broker persists paper-only ledger state from approved policy and recorded market events.",
+      "description": "After numerical signals are normalized, the strategy applies deterministic buy, sell, hold or abstain behavior and rejects inputs that fail status, timing or fingerprint checks. The synthetic venue models fills, fees, spread and slippage, while the portfolio broker persists paper-only ledger state from approved policy and recorded market events. Compare this workflow with the simpler chat ledger. Its tests check preview, position isolation and closing costs when the ticker stays flat.",
       "nodeIds": [
         "file:market_os/strategy.py",
         "file:market_os/paper_venue.py",
-        "file:market_os/portfolio_broker.py"
+        "file:market_os/portfolio_broker.py",
+        "file:market_os/tests/test_cli_live.py"
       ]
     },
     {
-      "order": 10,
+      "order": 9,
       "title": "Persisted Research Evidence",
       "description": "The local store writes restart-safe events, immutable content-addressed artifacts and recovery metadata so runs can be reconstructed without rewriting prior artifacts. BTC inspection reads persisted B2 and B3 manifests and results, checks their lineage and integrity, and exposes bounded pages without starting new research or ingestion.",
       "nodeIds": [
@@ -72315,7 +72840,7 @@
       ]
     },
     {
-      "order": 11,
+      "order": 10,
       "title": "Local API Gateway",
       "description": "The gateway entry point starts the existing Market OS application API, which provides bounded inspection routes and validates paths, query limits and local storage access. The web adapter calls that Python surface on loopback and converts its responses into typed access to BTC candles, manifests, realtime captures and research runs.",
       "nodeIds": [
@@ -72325,7 +72850,7 @@
       ]
     },
     {
-      "order": 12,
+      "order": 11,
       "title": "Research Desk",
       "description": "The desk combines local realtime BTC data, historical fallback, recent B2/B3 runs and portfolio inspection while preserving independent error states for each resource. Its chart refreshes the latest local capture every three minutes and can display historical or synthetic fixture views, giving the operator a read-oriented window over the pipeline built in earlier steps.",
       "nodeIds": [
@@ -72334,7 +72859,7 @@
       ]
     },
     {
-      "order": 13,
+      "order": 12,
       "title": "Operations and Delivery",
       "description": "Compose describes the loopback-oriented gateway and operator topology, with optional observability and MLflow services connected through explicit health and storage dependencies. The CI workflow checks offline and integration paths, release evidence, containers and the read-only dashboard packaging so local capabilities remain tied to repeatable delivery evidence.",
       "nodeIds": [
@@ -72344,7 +72869,7 @@
       "languageLesson": "Compose health checks and service dependencies make readiness order explicit, while named volumes keep selected local state separate from container lifecycles."
     },
     {
-      "order": 14,
+      "order": 13,
       "title": "Evaluation and Gates",
       "description": "The B3.1 protocol defines leakage-safe folds, calibration and fusion, stability, abstention metrics and promotion gates using recorded fixtures rather than authorizing a provider call. Focused tests exercise quantitative feature timing and calibration, evidence-response precedence, local Qwen identity, egress preflight and deterministic replay; read them against the protocol before treating a local smoke as model or market validation.",
       "nodeIds": [
@@ -72355,24 +72880,22 @@
       ]
     },
     {
-      "order": 15,
+      "order": 14,
       "title": "Vietnamese BTC assistant",
-      "description": "Open the Femme prompt and follow a Vietnamese question through offline matching or optional Jev topic selection and local MiniRAG. Inspect citations, paper tools and the packaged smoke test.",
+      "description": "Ask for a five-minute BTC forecast. The Python backend computes the chart before the chat calls Rust tools over MCP. Optional Jev selects a research topic, MiniRAG retrieves local evidence and Qwen explains the signals. Compare /sources and /trace with the classic offline path. The Jev confidence describes topic selection, while the price estimate comes from the historical baseline.",
       "nodeIds": [
-        "document:docs/CS311-AI-ENGINEERING-DEMO.md",
-        "file:apps/cli-rust/src/market.rs",
-        "file:apps/cli-rust/src/chat.rs",
-        "file:apps/cli-rust/src/main.rs",
-        "file:scripts/smoke_market_cli.py",
-        "file:apps/cli-rust/src/ui.rs",
+        "document:apps/cli-rust/README.md",
+        "file:apps/cli-rust/src/conversation.py",
         "file:apps/cli-rust/src/ai.rs",
-        "file:apps/cli-rust/src/assistant.py"
+        "file:apps/cli-rust/src/assistant.py",
+        "file:apps/cli-rust/src/chat.rs",
+        "file:market_os/tests/test_conversation.py"
       ]
     },
     {
-      "order": 16,
+      "order": 15,
       "title": "CS311 retrieval evaluation",
-      "description": "Run market eval and then market eval --holdout. Distinguish the nine supported development questions from 28 supported holdout questions and inspect the 12 out-of-scope decisions separately.",
+      "description": "Run market eval and then market eval --holdout. Distinguish the nine supported development questions from 28 supported holdout questions and inspect the 12 out-of-scope decisions separately. These checks measure retrieval and refusals. Forecast accuracy and paper returns require separate evaluations.",
       "nodeIds": [
         "file:apps/cli-rust/src/evaluation.rs",
         "resource:apps/cli-rust/src/holdout.csv",
