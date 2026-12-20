@@ -51,6 +51,45 @@ struct ToolResult {
     payload: String,
 }
 
+fn conversation(required: bool) -> AppResult<()> {
+    let home = default_state_dir(Path::new(""))?.with_file_name("conversation");
+    let config = home.join("config.json");
+    if !config.is_file() && !required {
+        return interactive_shell();
+    }
+    let settings: serde_json::Value = serde_json::from_str(
+        &fs::read_to_string(config).map_err(|_| "Chưa cấu hình Qwen. Dùng market classic.")?,
+    )?;
+    let python = PathBuf::from(settings["python"].as_str().ok_or("missing python")?);
+    if !python.is_absolute() || !python.is_file() {
+        return Err("Cần đường dẫn Python tuyệt đối".into());
+    }
+    // Keep stdin interactive and stay below the Windows command-line limit.
+    let stamp = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos();
+    let script = home.join(format!("chat-{}-{stamp}.py", std::process::id()));
+    let mut file = OpenOptions::new()
+        .write(true)
+        .create_new(true)
+        .open(&script)?;
+    let written = file.write_all(include_bytes!("conversation.py"));
+    drop(file);
+    let result = written.and_then(|_| {
+        Command::new(python)
+            .args(["-I", "-X", "utf8"])
+            .arg(&script)
+            .arg(env::current_exe()?)
+            .arg(home)
+            .env_remove("MARKET_OS_ROOT")
+            .status()
+    });
+    fs::remove_file(script)?;
+    let status = result?;
+    if !status.success() {
+        return Err("Qwen chưa sẵn sàng. Dùng market classic.".into());
+    }
+    Ok(())
+}
+
 fn main() -> AppResult<()> {
     let mut args = env::args().skip(1);
     let interactive = env::current_exe()
@@ -58,7 +97,9 @@ fn main() -> AppResult<()> {
         .and_then(|path| path.file_stem().map(|name| name == "market"))
         .unwrap_or(false);
     match args.next().as_deref() {
-        None if interactive => interactive_shell(),
+        None if interactive => conversation(false),
+        Some("classic") => interactive_shell(),
+        Some("chat") => conversation(true),
         None | Some("demo") => run_demo(args.collect()),
         Some("setup") => ai::setup(PathBuf::from(args.next().ok_or("market setup <python>")?)),
         Some("eval") => run_eval(args.collect()),
@@ -68,7 +109,7 @@ fn main() -> AppResult<()> {
             }
             Ok(())
         }
-        Some("mcp") => run_mcp_server(),
+        Some("mcp") => run_mcp_server(args.next()),
         Some("--version" | "-V") => {
             println!("market-os {}", env!("CARGO_PKG_VERSION"));
             Ok(())
@@ -85,6 +126,7 @@ fn print_help() {
     println!(
         "Market OS · Femme · Trợ lý BTC\n\n\
   market                          Trò chuyện bằng tiếng Việt\n\
+  market chat | classic           Qwen hoặc giao diện CS311 cũ\n\
   market demo [question]           Xem chi tiết kỹ thuật\n\
   market setup <python>            Chọn runtime MiniRAG\n\
   market eval [--rag | --jev] [--holdout] [--json]    Đánh giá truy hồi\n\
@@ -223,7 +265,14 @@ fn avatar_pixel(
     }
 }
 
-fn run_mcp_server() -> AppResult<()> {
+fn run_mcp_server(mode: Option<String>) -> AppResult<()> {
+    let mut assistant = ai::Assistant::default();
+    match mode.as_deref() {
+        Some("--jev") => assistant.enable(true)?,
+        Some("--mini") => assistant.enable(false)?,
+        None => (),
+        _ => return Err("market mcp [--mini | --jev]".into()),
+    }
     let root = find_root()?;
     let mut server = McpServer { root: root.clone() };
     let stdin = io::stdin();
@@ -261,6 +310,18 @@ fn run_mcp_server() -> AppResult<()> {
                     paper_side: side,
                     state_dir: None,
                 };
+                if name == "search_market_research" && mode.is_some() {
+                    let evidence = assistant.lookup(&root, &options);
+                    let hits: serde_json::Value = serde_json::from_str(&hits_json(&evidence.hits))?;
+                    let data=serde_json::json!({"hits":hits,"router":evidence.router,
+                        "model":evidence.model,"decision":evidence.decision,"retrieval":evidence.retrieval,
+                        "fallback":evidence.fallback,"api_attempted":evidence.api_attempted});
+                    let reply=serde_json::json!({"jsonrpc":"2.0","id":serde_json::from_str::<serde_json::Value>(&id)?,
+                        "result":{"structuredContent":data,"content":[{"type":"text","text":data.to_string()}]}});
+                    writeln!(stdout,"{reply}")?;
+                    stdout.flush()?;
+                    continue;
+                }
                 let hits = retrieve(&root, &query);
                 match server.call(&name, &options, &hits) {
                     Ok(result) => format!(

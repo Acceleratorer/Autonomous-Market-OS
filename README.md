@@ -1,24 +1,27 @@
 # Autonomous Market OS
 
-**Ask a BTC research question in Vietnamese, inspect the source and replay a paper scenario from one terminal.**
-
-[15-minute walkthrough](docs/CS311-AI-ENGINEERING-DEMO.md) · [Báo cáo CS311](docs/CS311-AI-ENGINEERING-REPORT.md) · [40 test questions](apps/cli-rust/src/holdout.csv) · [CLI reference](apps/cli-rust/README.md)
-
 <img align="right" width="112" src="apps/cli-rust/assets/FemmeSoule_Standby_C011.gif" alt="Femme, the CLI welcome animation">
 
-## Try the offline assistant
+**Ask about Bitcoin in Vietnamese, inspect the evidence and simulate a trade from one terminal.**
 
-The Rust CLI ships with six research summaries. It runs offline by default, requires no API key and cannot place live orders. For the CS311 demo, use the binary built from this checkout. No web server is needed.
+[![CI](https://github.com/Acceleratorer/Autonomous-Market-OS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Acceleratorer/Autonomous-Market-OS/actions/workflows/ci.yml)
+[![License MIT](https://img.shields.io/badge/license-MIT-236959)](LICENSE)
+
+[Quick start](#quick-start) · [Live demo](#live-demo) · [CLI setup](apps/cli-rust/README.md) · [CS311 walkthrough](docs/CS311-AI-ENGINEERING-DEMO.md) · [Evaluation report](docs/CS311-AI-ENGINEERING-REPORT.md)
+
+> **Paper trading only.** The live demo reads public BTCUSDT prices on demand. It has no exchange account access and cannot submit orders.
+
+## Quick start
+
+Install [Rust](https://rustup.rs/). On Windows MSVC, install the Visual Studio **Desktop development with C++** workload.
 
 ```sh
 git clone https://github.com/Acceleratorer/Autonomous-Market-OS.git
 cd Autonomous-Market-OS
-cargo run --release --locked --bin market
+cargo run --release --locked --bin market -- classic
 ```
 
-Install [Rust](https://rustup.rs/) first. Windows MSVC also needs **Desktop development with C++** in Visual Studio Build Tools. Build before class, then launch `.\target\release\market.exe` directly in PowerShell. Set `MARKET_OS_NO_MOTION=1` for a still portrait.
-
-## Three minutes in the terminal
+The classic prompt includes six research summaries. Try this without Python, a network connection or API keys.
 
 ```text
 market> 53,49% có ý nghĩa gì?
@@ -28,30 +31,59 @@ market> 53,49% có ý nghĩa gì?
   Nguồn · B2
 ```
 
-| Type next | What to look for |
-| --- | --- |
-| `/sources` | Read the passage behind the [B2 baseline](docs/B2-BTC-FEATURES-BASELINES-REPORT.md). |
-| `/trace` | Follow the local router, keyword retrieval and Rust tools. Live orders stay disabled. |
-| `/paper long` | Record a simulated long example in the local session. |
-| `Lệnh gần nhất là gì?` | Recall the example without creating another event. |
-| `Giá BTC hôm nay?` | The assistant explains that it has no live quote. |
-| `/quit` | Return to the shell for evaluation. |
+Use `/sources` to check the [B2 report](docs/B2-BTC-FEATURES-BASELINES-REPORT.md), `/trace` to inspect the tools and `/quit` to exit.
 
-## How a question becomes an answer
+| Mode | Start | What happens |
+| --- | --- | --- |
+| Classic | `market classic` | Search bundled reports and record local paper markers. |
+| Replay | `market chat` → `/at HH:MM` | Replay a prepared historical window and inspect a five-minute paper outcome. |
+| Live data | `market chat` → `/live on` | Read Binance Spot, forecast from closed candles and manage a simulated position per chat. |
+
+Running `market` alone opens classic unless a local conversation configuration exists. The two chat modes require [Windows setup and local model files](apps/cli-rust/README.md#local-qwen-conversation-on-windows).
+
+## Live demo
+
+After [preparing the B2 model](apps/cli-rust/README.md#on-demand-binance-spot-and-paper-positions), enter these lines one at a time. Use at least 86 terminal columns for side-by-side charts.
+
+```text
+/chat btc-demo
+/live on
+Giá BTC hiện tại?
+Dự đoán 5 phút tiếp theo
+/sources
+Thử long
+/paper long
+/pnl
+/close
+```
+
+**Read the chart from left to right.** The left panel shows 20 one-minute closes. The right panel shows the historical median and middle 50% of outcomes for each of the next five minutes. The forecast starts at the last closed candle. The ticker can already have moved by the time you ask.
+
+“Thử long” previews the scenario. Only `/paper long` or `/paper short` opens a simulated 100 USDT position. At an unchanged price, closing costs roughly 0.22 USDT across both legs under the assumed fees and slippage. Positions stay open until `/close`.
+
+## Where the numbers come from
 
 ```mermaid
 flowchart LR
-    Q["Vietnamese question"] --> G{"In scope?"}
-    G -->|Yes| K["Local phrase matching"]
-    K --> E{"Evidence found?"}
-    E -->|Yes| T["Rust tools"]
-    T --> A["Cited answer"]
-    G -->|No| R["Decline"]
-    E -->|No| R
-    A --> S["/sources and /trace"]
+    B["Binance Spot"] -->|Closed candles| P["Python · B2 baseline"]
+    B -->|Ticker| L["Local paper ledger"]
+    P --> C["Probability and charts"]
+    P -->|Research question| M["Rust MCP tools"]
+    M -->|Optional| J["Jev topic selection"]
+    J --> R["MiniRAG evidence"]
+    M --> R
+    R --> Q["Local Qwen explanation"]
+    P -->|Indicator summary| Q
 ```
 
-The default path uses prepared answers. Optional local MiniRAG checks candidate passages. Hosted Jev can select a topic when explicitly enabled. It receives new questions and routing instructions and may incur charges. Use synthetic questions only. Local evidence, history and paper events stay on the machine.
+| Component | What you can verify |
+| --- | --- |
+| Python | The fraction of training windows where BTC rose after five minutes, grouped by the last one-minute return sign. Three time blocks show how that rate varies. |
+| Jev | Confidence in a **research topic** such as BASELINE. This percentage does not estimate the chance of a price increase. |
+| MiniRAG and Rust MCP | Source paths and tool calls in `/sources` and `/trace`. A missing B2 reference can trigger a second local lookup for a forecast. |
+| Qwen | A short Vietnamese explanation. Charts, fees and profit or loss come from deterministic calculations. |
+
+Hosted Jev is optional and may incur charges. With `/ai on`, general research questions can go to TypeSafe. Forecasts use a fixed research query. Keep questions free of personal information. `/ai off` disables Jev. Live prices still require Binance connectivity.
 
 ## Which questions should the assistant answer?
 
@@ -63,7 +95,7 @@ The [holdout](apps/cli-rust/src/holdout.csv) contains 28 questions with a source
 | Correct source in top three | 23/28 | 22/28 | 23/28 |
 | Correct rejection | 8/12 | 8/12 | 11/12 |
 | Incorrect rejection | 2/28 | 2/28 | 5/28 |
-| Correct answer or reject decision | 34/40 | 34/40 | 34/40 |
+| Correct decision to answer or decline | 34/40 | 34/40 | 34/40 |
 | Median lookup time (ms) | 0.048 | 1.743 | 784.312 |
 
 Answerability measures whether to answer, regardless of which source was selected. These are single-run retrieval results on a small authored set. They do not measure trading returns. The separate 12 development questions yielded 9/9 first-source hits and 3/3 correct rejections offline.

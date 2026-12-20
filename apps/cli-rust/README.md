@@ -1,15 +1,13 @@
-# Rust AI demo CLI
+# Market CLI
 
-This is the Rust-first presentation surface for the CS311 AI Engineering
-project. It keeps the Python Market OS engine as the source of truth and adds a
-small offline orchestration demo for Jev, MiniRAG, Agent, Memory, MCP and
-Context.
+[Classic](#run) · [MiniRAG and Jev](#femme-jev-and-minirag-014) · [Qwen chat](#local-qwen-conversation-on-windows) · [Binance paper mode](#on-demand-binance-spot-and-paper-positions)
+
+The Rust CLI bundles an offline research assistant and an MCP server. A configured Windows installation adds local Qwen chat, historical replay and on-demand BTCUSDT quotes. All trading examples are simulated.
 
 ## Run
 
 Install Rust with Rustup first. On Windows, use the official installer at
-<https://rust-lang.org/tools/install/>, then open a new terminal. From the
-repository root. The MSVC target also needs Visual Studio Build Tools with the
+<https://rust-lang.org/tools/install/>, then open a new terminal. The MSVC target also needs Visual Studio Build Tools with the
 **Desktop development with C++** workload; VS Code alone is not enough.
 With `winget`, start the installer using
 `winget install -e --id Microsoft.VisualStudio.BuildTools`, select that
@@ -68,7 +66,7 @@ directory under XDG_STATE_HOME or ~/.local/state on Unix.
 
 ## Femme, Jev and MiniRAG (0.1.4)
 
-The default prompt runs without Python or credentials. To opt into the
+The classic prompt runs without Python or credentials. To opt into the
 local MiniRAG index, select a trusted Python 3.12 environment containing
 HKUDS MiniRAG and its cached tokenizer. The checkout's prepared runtime
 can be selected once in PowerShell.
@@ -107,3 +105,98 @@ Run `market eval` for 12 development cases or `market eval --holdout` for
 Optional `--rag` checks local MiniRAG. Optional `--jev` sends supported synthetic
 questions to TypeSafe and may incur charges. Top-k uses only answerable cases.
 Rejection uses unsupported cases. Fallbacks receive no credit.
+
+## Local Qwen conversation on Windows
+
+A configured installation opens Qwen with `market` or `market chat`. Use
+`market classic` for the original CS311 prompt. Unconfigured installations
+keep the classic default. Keep the standalone presentation executable separate.
+
+The local Python 3.12 chat client starts the packaged Rust MCP server over
+stdio and a loopback-only llama.cpp server with a new session key. Run
+`market setup <absolute-minirag-python>` for the local MiniRAG environment.
+Set up a trusted runtime in `%LOCALAPPDATA%\market-os\conversation\config.json`
+with two absolute paths, `python` (python.exe) and `runtime` (containing
+`engine/llama-server.exe` and `models/Qwen3-4B-Q4_K_M.gguf`). The package
+does not ship weights, Python, candle archives or a TypeSafe key.
+
+For example, adapt these absolute paths to your own installation. Keep
+this configuration outside the repository. Only point `backend` at code
+you trust. Start with `market chat`, then select a data mode below.
+
+```json
+{
+  "python": "C:/Market/venv/Scripts/python.exe",
+  "runtime": "C:/Market/qwen",
+  "backend": "C:/Market/Autonomous-Market-OS",
+  "live": false
+}
+```
+
+### Historical replay
+
+Build the replay from a completed chronological B2 training run and a JSON
+array of 36–1440 consecutive BTCUSDT minute klines in Binance column order.
+Use a separate output outside the checkout. The analysis is computed locally
+at preparation time. Rebuild it to change the underlying dataset.
+
+```powershell
+python -m scripts.prepare_chat_replay <b2-run-dir> <klines.json> "$env:LOCALAPPDATA\market-os\conversation\replay.json"
+```
+
+Use `/at HH:MM` in UTC, then ask “Dự đoán giá BTC”. Each frame withholds the
+last five closes. The conditional frequency and median five-minute return
+use training samples with the same previous one-minute return sign.
+Three chronological blocks describe variability, not a significance test.
+SMA and volatility are descriptive. The price estimate is an experimental
+baseline with no claim of live predictive performance.
+
+“Thử long” and “thử short” preview five-minute scenarios. `/paper long`
+or `/paper short` records a scenario in this chat only. Each uses 100 USDT
+notional, 10 bp fee and 1 bp adverse slippage per fill. No order, funding,
+liquidation or exchange account is involved.
+
+`/ai on` opts into paid Jev topic routing for research queries. Normal
+research sends the current question, while replay and paper send a standard
+intent query. No chat history or candles go to Jev. Its confidence concerns
+topic selection only. `/ai off` returns to local MiniRAG. `/rag off` uses
+keywords. Inspect `/trace` and `/sources`. Local model text can be wrong.
+
+`/chat name` opens an isolated conversation, `/chats` lists them and
+`/history` prints recent turns. Each chat retains up to 100 turns in a
+plain JSON file under the conversation directory in `chats`. The model
+uses up to five recent turns for ordinary replies. Replay explanations omit
+older prompts to avoid revealing future prices. `/clear` only clears the
+screen. `/forget` empties the selected chat. Avoid entering credentials.
+
+### On-demand Binance Spot and paper positions
+
+Use Python 3.11+ with the project dependencies. From the configured checkout,
+fit the local model once from a completed B2 run containing `features.json`,
+`labels.json` and `splits.json`. Only the training split contributes outcomes.
+Replay data is optional in this mode.
+
+```powershell
+python -m scripts.fit_live_btc <b2-run-dir> "$env:LOCALAPPDATA\market-os\conversation\btc-model.json"
+```
+
+Use /live on or set the JSON boolean live to true to start in this mode.
+MARKET_CHAT_LIVE=1 also enables it. MARKET_CHAT_JEV=1 opts into paid Jev
+routing when a TypeSafe key is available. A fixed BTC forecast query can
+retry a missing B2 reference via local MiniRAG, recorded in /trace. The
+forecast is computed before retrieval. /live off or a valid /at HH:MM
+switches back to replay. The following commands apply to live mode only.
+
+- /price reads the public spot price when requested. The timestamp is local
+  receipt time in UTC. No continuous subscription or exchange keys.
+- /forecast compares 20 closed one-minute candles with the fitted Q25,
+  median and Q75 at +1 through +5 minutes. Use 86 or more terminal columns.
+  Each horizon is relative to the last close. The intervals are marginal
+  empirical quantiles, with no out-of-sample coverage guarantee.
+- /paper long or /paper short opens one simulated 100 USDT position per
+  named chat. /pnl marks it to a new ticker and /close realizes the result.
+  Both legs assume 10 bps fees and 1 bp adverse slippage. No leverage,
+  funding, actual fills or automatic exit. A natural-language preview does
+  not open a position. Use one writer per chat. The separate paper-live
+  JSON log persists across restarts and /forget. Network failure does not
+  substitute historical prices.

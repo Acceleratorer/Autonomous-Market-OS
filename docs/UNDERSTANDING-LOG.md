@@ -3587,3 +3587,7 @@ the offline scores, provider counters, Vietnamese chat, paper markers, GIF and M
 See [the report](CS311-AI-ENGINEERING-REPORT.md) for the recorded three-mode comparison.
 The offline rehearsal does not verify hosted availability. Recheck the release
 binary before presenting and use the bundled evidence without live orders.
+
+## 2026-12-20 — Separate research retrieval from BTC price estimation
+
+The configured Windows chat uses public Binance data on demand. Python estimates five-minute movement from the B2 training split and computes simulated fills. Rust MCP serves research tools, Jev can route a fixed forecast query, MiniRAG retrieves sources and local Qwen explains indicators. Classic mode remains available without credentials. Check the [CLI setup](../apps/cli-rust/README.md) and run the conversation and live tests under `market_os/tests` with fake data before a network rehearsal.

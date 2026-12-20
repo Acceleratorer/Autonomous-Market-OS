@@ -7,15 +7,28 @@
 | 0–3 min | Why 53.49% can be misleading | Both baselines always predict the non-positive class. |
 | 3–7 min | Follow a Vietnamese question | Scope check, local retrieval, Rust tools, cited response. |
 | 7–10:45 | Compare the B5 session and the retrieval study | Separate trading results from the [40-question evaluation](CS311-AI-ENGINEERING-REPORT.md). |
-| 10:45–13:45 | Run the offline sequence below | Show the source and trace before recording a paper example. |
-| 13:45–15 min | Discuss limits | No live quotes, no orders, small authored test set. |
+| 10:45–13:45 | Choose the live sequence or offline fallback | Show the source and trace before recording a paper example. |
+| 13:45–15 min | Discuss limits | Public quotes only in live mode, simulated fills, small authored test set. |
+
+## Live sequence on the configured Windows machine
+
+Follow the [chat setup](../apps/cli-rust/README.md#local-qwen-conversation-on-windows) before class. Start `market chat`, choose a fresh `/chat` name and enter `/live on`. Enable `/ai on` only for an approved, potentially paid Jev demonstration.
+
+1. Ask “Giá BTC hiện tại?” and read the UTC receipt time.
+2. Ask “Dự đoán 5 phút tiếp theo”. Point to the last closed candle, then compare the 20 observations with the five projected medians.
+3. Explain why B2 computes the historical frequency before the language model responds. Jev selects a topic, MiniRAG retrieves evidence and Qwen explains the indicators. Check `/sources` and `/trace`.
+4. Preview “Thử long”, then run `/paper long`, `/pnl` and `/close`. Repeat with `/paper short` if time allows. Closing early tests the ledger. Evaluate a forecast only against its target candle.
+
+If the network fails, announce the switch to bundled evidence. The classic example below never changes the live paper ledger.
+
+## Offline fallback
 
 Build once before class with Rust and, on Windows MSVC, the Visual Studio C++ Build Tools.
 In PowerShell at the repository root, run the exact binary you rehearsed.
 
 ```powershell
 cargo build --release --locked --bin market
-.\target\release\market.exe
+.\target\release\market.exe classic
 ```
 
 The default CLI needs no Python, network, web server or credentials. Leave

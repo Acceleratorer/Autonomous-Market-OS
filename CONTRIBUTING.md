@@ -24,8 +24,8 @@ validator are in [KNOWLEDGE-MAINTENANCE.md](docs/KNOWLEDGE-MAINTENANCE.md).
 Keep changes aligned with the repository boundary:
 
 - synthetic and paper-only by default;
-- read-only HTTP/CLI inspection, with one scoped exception for explicit local
-  BTC B3.1 assessment persistence and replay through
+- read-only HTTP inspection. The CLI may persist local chat history and simulated positions in the user state directory. Keep explicit local
+  BTC B3.1 assessment persistence and replay in
   `market_os.btc_local_assessor_store`. That write-once JSON store uses a
   caller-selected local path; it does not add a public mutation route, provider
   egress, credentials, or trading;

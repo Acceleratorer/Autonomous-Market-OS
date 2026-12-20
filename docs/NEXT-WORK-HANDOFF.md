@@ -1,3 +1,7 @@
+## 2026-12-20 — BTCUSDT chat and paper demo
+
+Use the [live or classic walkthrough](CS311-AI-ENGINEERING-DEMO.md). Keep model files, paper ledgers, chats and provider keys outside version control. The next evaluation should record forecasts before the target candle closes and measure calibration across multiple periods. Retrieval scores below address a separate task.
+
 ## 2026-12-20 — CS311 CLI rehearsal
 
 Use the [15-minute guide](CS311-AI-ENGINEERING-DEMO.md) and [evaluation report](CS311-AI-ENGINEERING-REPORT.md).
