@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "dd166791a58ed677b03d7593570e2e1f27b0c9d4",
-  "generatedAt": "2026-12-18T02:08:01.718Z",
+  "gitCommitHash": "6caef6d3d40d579261f15c5bf1d7f992b6a7e69a",
+  "generatedAt": "2026-12-20T09:38:26.496Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "8173674ab0a3336d4e786b35d0fa13a0c1f91e56ba14fb31f37ecea0d78b85c9",
+      "contentHash": "a4e8c5983e4a8af74786f418df361c6dd01d33e2be7528623aff58e79fcaaa2f",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 344,
+      "totalLines": 323,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "5f6ab2f10c640e3c4b37caa0781313fb62c9c05f1a2951b779fdd9783d0a5400",
+      "contentHash": "53528b9cf0c5bfc444baed4a0ada6ec68f9435fd7d9481ecd6ef6624051c54ab",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2207,
+      "totalLines": 2215,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "548715035345d83185a4b8da23c945668313134954bf837c1b284a2c5145023d",
+      "contentHash": "a887900d07de6a63220739da023335945dec5702991c0b956b75168b77b86a34",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3582,
+      "totalLines": 3590,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44254,17 +44254,17 @@
     },
     "apps/cli-rust/README.md": {
       "filePath": "apps/cli-rust/README.md",
-      "contentHash": "11051377f129a06d4c9b55195b5ae08ae214ab706d7df6b910c22271cbeb9033",
+      "contentHash": "7ff3af377e5e12c4eb5ec5bb58093c2f8860203e1d1b89aa18a023f4621ea36e",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 102,
+      "totalLines": 110,
       "hasStructuralAnalysis": false
     },
     "apps/cli-rust/src/chat.rs": {
       "filePath": "apps/cli-rust/src/chat.rs",
-      "contentHash": "256c8fefdc1aa252432f06f333de2eda4b1ecf0e53a528cb057191ac1fbae844",
+      "contentHash": "46ad4ad80487adc17a17f35361bbbfabb88d4c004e7f9b503c445a40322ff4a7",
       "functions": [
         {
           "name": "normalize",
@@ -44382,7 +44382,7 @@
           "params": [],
           "returnType": "AppResult<()>",
           "exported": true,
-          "lineCount": 168
+          "lineCount": 192
         }
       ],
       "classes": [
@@ -44431,12 +44431,12 @@
         "print_answer",
         "interactive_shell"
       ],
-      "totalLines": 495,
+      "totalLines": 537,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/main.rs": {
       "filePath": "apps/cli-rust/src/main.rs",
-      "contentHash": "be37b05db1e5f2ca90a5ea7d248f8dbee87a13432a1efb745410396ec88a9921",
+      "contentHash": "1a11a4a065addc03a06ae5aab368a3f8c127e1fb951d94c97c18e754209dd300",
       "functions": [
         {
           "name": "main",
@@ -44451,7 +44451,7 @@
           "owner": "",
           "params": [],
           "exported": false,
-          "lineCount": 13
+          "lineCount": 14
         },
         {
           "name": "ansi_enabled",
@@ -44509,7 +44509,7 @@
           ],
           "returnType": "Option<(u8, u8, u8)>",
           "exported": false,
-          "lineCount": 34
+          "lineCount": 29
         },
         {
           "name": "avatar_pixel",
@@ -44523,7 +44523,7 @@
           ],
           "returnType": "Option<(u8, u8, u8)>",
           "exported": false,
-          "lineCount": 20
+          "lineCount": 24
         },
         {
           "name": "run_mcp_server",
@@ -44571,7 +44571,7 @@
           ],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 90
+          "lineCount": 16
         },
         {
           "name": "run_demo",
@@ -44592,7 +44592,7 @@
           ],
           "returnType": "AppResult<Turn>",
           "exported": false,
-          "lineCount": 110
+          "lineCount": 119
         },
         {
           "name": "print_trace",
@@ -44601,7 +44601,16 @@
             "turn"
           ],
           "exported": false,
-          "lineCount": 68
+          "lineCount": 45
+        },
+        {
+          "name": "print_demo",
+          "owner": "",
+          "params": [
+            "turn"
+          ],
+          "exported": false,
+          "lineCount": 69
         },
         {
           "name": "parse_options",
@@ -44764,6 +44773,10 @@
           "name": "Turn",
           "methods": [],
           "properties": [
+            "router",
+            "retrieval",
+            "fallback",
+            "elapsed",
             "model",
             "source",
             "decision",
@@ -44775,7 +44788,7 @@
             "context_version"
           ],
           "exported": false,
-          "lineCount": 11
+          "lineCount": 15
         },
         {
           "name": "McpServer",
@@ -44871,7 +44884,7 @@
         }
       ],
       "exports": [],
-      "totalLines": 1036,
+      "totalLines": 1022,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/market.rs": {
@@ -44886,12 +44899,12 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "a2b7747fea517f2e7e7e7cdefaa89ab3b93d7445f3b562d0b829272a9fadab3d",
+      "contentHash": "fa4cc23920a7662eb4c799a047e0b1903077d5c5489ae14c642d0e6dd7fd9da9",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 127,
+      "totalLines": 126,
       "hasStructuralAnalysis": false
     },
     "docs/RELEASING-MARKET-OS.md": {
@@ -44906,7 +44919,7 @@
     },
     "scripts/smoke_market_cli.py": {
       "filePath": "scripts/smoke_market_cli.py",
-      "contentHash": "9eae397705856fa3b455716e1a6e02ad3bacaddadade61109bf09d56a9a28925",
+      "contentHash": "4897ba6da38fd08c8b57ec3e34c746ad068d01d03bc4105a6084f31023ac41bc",
       "functions": [
         {
           "name": "main",
@@ -44915,7 +44928,7 @@
           ],
           "returnType": "None",
           "exported": true,
-          "lineCount": 73
+          "lineCount": 103
         }
       ],
       "classes": [],
@@ -44936,6 +44949,12 @@
           "source": "pathlib",
           "specifiers": [
             "Path"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
           ]
         },
         {
@@ -44960,12 +44979,12 @@
       "exports": [
         "main"
       ],
-      "totalLines": 88,
+      "totalLines": 119,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/ai.rs": {
       "filePath": "apps/cli-rust/src/ai.rs",
-      "contentHash": "02c000b78ca5a9a5c3179e02ba6eec867b8abbc2ecd1a53d50cc56c2fafec6f2",
+      "contentHash": "a9e3873aec9df74386191b42636d9e3fd149b1c5860c4a0fe3b69877bb309d89",
       "functions": [
         {
           "name": "config_path",
@@ -45048,7 +45067,7 @@
           ],
           "returnType": "Evidence",
           "exported": true,
-          "lineCount": 88
+          "lineCount": 112
         }
       ],
       "classes": [
@@ -45071,13 +45090,18 @@
           "name": "Evidence",
           "methods": [],
           "properties": [
+            "router",
+            "retrieval",
+            "fallback",
+            "api_attempted",
+            "input_tokens",
             "hits",
             "model",
             "source",
             "decision"
           ],
           "exported": true,
-          "lineCount": 6
+          "lineCount": 11
         },
         {
           "name": "Worker",
@@ -45131,12 +45155,12 @@
         "label",
         "lookup"
       ],
-      "totalLines": 253,
+      "totalLines": 282,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/assistant.py": {
       "filePath": "apps/cli-rust/src/assistant.py",
-      "contentHash": "06a4dd3a2a03df28c3d64c5482b9b98f43511b95371b07a1a70a49b44bcb030c",
+      "contentHash": "7ae240d79bce39c6cf4eda9a636a1ca548526464fdd9ec97bf8b521b9b56e1dc",
       "functions": [
         {
           "name": "route",
@@ -45144,7 +45168,7 @@
             "question"
           ],
           "exported": true,
-          "lineCount": 22
+          "lineCount": 24
         },
         {
           "name": "search",
@@ -45279,12 +45303,12 @@
         "send",
         "main"
       ],
-      "totalLines": 142,
+      "totalLines": 146,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/ui.rs": {
       "filePath": "apps/cli-rust/src/ui.rs",
-      "contentHash": "c2b090ced1b95347140a02dfacce1071591d9b6023e4aacae8c844b43565330d",
+      "contentHash": "f7355858c34ead0a5c9c24c40ef33689a9e124ea099eec07e4cb6e446f92f426",
       "functions": [
         {
           "name": "width",
@@ -45321,11 +45345,11 @@
           "name": "welcome",
           "owner": "",
           "params": [
-            "animate",
             "mode"
           ],
+          "returnType": "Option<Frames>",
           "exported": true,
-          "lineCount": 39
+          "lineCount": 40
         },
         {
           "name": "prompt",
@@ -45346,18 +45370,48 @@
           "lineCount": 3
         },
         {
+          "name": "trace_row",
+          "owner": "",
+          "params": [
+            "label",
+            "value"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "updates",
+          "owner": "",
+          "params": [
+            "frames"
+          ],
+          "returnType": "Vec<(Duration, Vec<u8>)>",
+          "exported": false,
+          "lineCount": 15
+        },
+        {
+          "name": "read_line",
+          "owner": "",
+          "params": [
+            "line",
+            "idle"
+          ],
+          "returnType": "io::Result<usize>",
+          "exported": true,
+          "lineCount": 26
+        },
+        {
           "name": "render",
           "owner": "",
           "params": [
             "bytes",
-            "bundled",
             "animate",
-            "lines",
-            "columns"
+            "max_cols",
+            "max_rows"
           ],
-          "returnType": "AppResult<()>",
+          "returnType": "AppResult<Frames>",
           "exported": false,
-          "lineCount": 68
+          "lineCount": 48
         }
       ],
       "classes": [],
@@ -45372,9 +45426,11 @@
       "exports": [
         "welcome",
         "prompt",
-        "speaker"
+        "speaker",
+        "trace_row",
+        "read_line"
       ],
-      "totalLines": 218,
+      "totalLines": 266,
       "hasStructuralAnalysis": true
     },
     "docs/evidence/cs311-offline-demo-manifest-2026-12-17.json": {
@@ -45395,6 +45451,117 @@
       "imports": [],
       "exports": [],
       "totalLines": 60,
+      "hasStructuralAnalysis": false
+    },
+    "apps/cli-rust/src/evaluation.rs": {
+      "filePath": "apps/cli-rust/src/evaluation.rs",
+      "contentHash": "512fec3834b624fe64640460049cedab71a43ec8586e32009c8be4c1f7a611b2",
+      "functions": [
+        {
+          "name": "holdout",
+          "owner": "",
+          "params": [],
+          "returnType": "Vec<chat::EvalCase>",
+          "exported": false,
+          "lineCount": 16
+        },
+        {
+          "name": "record",
+          "owner": "Scores",
+          "params": [
+            "expected",
+            "topics",
+            "fallback"
+          ],
+          "exported": false,
+          "lineCount": 15
+        },
+        {
+          "name": "run",
+          "owner": "",
+          "params": [
+            "assistant",
+            "hosted",
+            "use_holdout",
+            "as_json"
+          ],
+          "returnType": "AppResult<()>",
+          "exported": true,
+          "lineCount": 101
+        }
+      ],
+      "classes": [
+        {
+          "name": "Scores",
+          "methods": [
+            "record"
+          ],
+          "properties": [
+            "total",
+            "supported",
+            "first",
+            "three",
+            "rejected",
+            "answerable"
+          ],
+          "exported": false,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "serde_json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "std::time",
+          "specifiers": [
+            "Instant"
+          ]
+        }
+      ],
+      "exports": [
+        "run"
+      ],
+      "totalLines": 193,
+      "hasStructuralAnalysis": true
+    },
+    "apps/cli-rust/src/holdout.csv": {
+      "filePath": "apps/cli-rust/src/holdout.csv",
+      "contentHash": "363ed49e3ba139f862002a7d5e985acdeeb60bb40feef78027cec05d2c583cd9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 42,
+      "hasStructuralAnalysis": false
+    },
+    "docs/CS311-AI-ENGINEERING-REPORT.md": {
+      "filePath": "docs/CS311-AI-ENGINEERING-REPORT.md",
+      "contentHash": "c82f4034704a40b8ab0132d6e7c92fdf975d4a51d349f13c30ffdc4616a40ce5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 33,
+      "hasStructuralAnalysis": false
+    },
+    "docs/research/cs311-ai-theory-primary-sources.md": {
+      "filePath": "docs/research/cs311-ai-theory-primary-sources.md",
+      "contentHash": "56627f8e379b06a9265094c9b58a20cdd0506579ab1444b4401c531ee9a57cff",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 16,
       "hasStructuralAnalysis": false
     }
   }

@@ -104,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 343,
+      "sizeLines": 322,
       "fileCategory": "docs"
     },
     {
@@ -152,31 +152,43 @@
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 101,
+      "sizeLines": 109,
       "fileCategory": "docs"
     },
     {
       "path": "apps/cli-rust/src/ai.rs",
       "language": "rust",
-      "sizeLines": 252,
+      "sizeLines": 281,
       "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/assistant.py",
       "language": "python",
-      "sizeLines": 141,
+      "sizeLines": 145,
       "fileCategory": "code"
     },
     {
       "path": "apps/cli-rust/src/chat.rs",
       "language": "rust",
-      "sizeLines": 494,
+      "sizeLines": 536,
       "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/evaluation.rs",
+      "language": "rust",
+      "sizeLines": 192,
+      "fileCategory": "code"
+    },
+    {
+      "path": "apps/cli-rust/src/holdout.csv",
+      "language": "csv",
+      "sizeLines": 41,
+      "fileCategory": "data"
     },
     {
       "path": "apps/cli-rust/src/main.rs",
       "language": "rust",
-      "sizeLines": 1035,
+      "sizeLines": 1021,
       "fileCategory": "code"
     },
     {
@@ -188,7 +200,7 @@
     {
       "path": "apps/cli-rust/src/ui.rs",
       "language": "rust",
-      "sizeLines": 217,
+      "sizeLines": 265,
       "fileCategory": "code"
     },
     {
@@ -1064,7 +1076,13 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 126,
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/CS311-AI-ENGINEERING-REPORT.md",
+      "language": "markdown",
+      "sizeLines": 32,
       "fileCategory": "docs"
     },
     {
@@ -1268,7 +1286,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2206,
+      "sizeLines": 2214,
       "fileCategory": "docs"
     },
     {
@@ -1610,7 +1628,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3581,
+      "sizeLines": 3589,
       "fileCategory": "docs"
     },
     {
@@ -3822,6 +3840,12 @@
       "fileCategory": "docs"
     },
     {
+      "path": "docs/research/cs311-ai-theory-primary-sources.md",
+      "language": "markdown",
+      "sizeLines": 15,
+      "fileCategory": "docs"
+    },
+    {
       "path": "docs/research/jev-local-runtime-availability-2026-11-25.md",
       "language": "markdown",
       "sizeLines": 37,
@@ -5234,7 +5258,7 @@
     {
       "path": "scripts/smoke_market_cli.py",
       "language": "python",
-      "sizeLines": 87,
+      "sizeLines": 118,
       "fileCategory": "code"
     },
     {
@@ -5268,7 +5292,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 873,
+  "totalFiles": 877,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5296,9 +5320,12 @@
     "apps/cli-rust/src/ai.rs": [],
     "apps/cli-rust/src/assistant.py": [],
     "apps/cli-rust/src/chat.rs": [],
+    "apps/cli-rust/src/evaluation.rs": [],
+    "apps/cli-rust/src/holdout.csv": [],
     "apps/cli-rust/src/main.rs": [
       "apps/cli-rust/src/ai.rs",
       "apps/cli-rust/src/chat.rs",
+      "apps/cli-rust/src/evaluation.rs",
       "apps/cli-rust/src/ui.rs"
     ],
     "apps/cli-rust/src/market.rs": [],
@@ -5589,6 +5616,7 @@
     "docs/COLLABORATION-WORKFLOW.md": [],
     "docs/CONTRIBUTOR-START.md": [],
     "docs/CS311-AI-ENGINEERING-DEMO.md": [],
+    "docs/CS311-AI-ENGINEERING-REPORT.md": [],
     "docs/DEPLOYMENT-OPTIONS-REPORT.md": [],
     "docs/DEPLOYMENT-REVIEW.md": [],
     "docs/DEVOPS-RUNBOOK.md": [],
@@ -6048,6 +6076,7 @@
     "docs/research/btc-local-assessor-windows-egress-2026-11-27.md": [],
     "docs/research/btc-utc-clock-error-bound.md": [],
     "docs/research/btc-utc-clock-source-qualification-2026-11-27.md": [],
+    "docs/research/cs311-ai-theory-primary-sources.md": [],
     "docs/research/jev-local-runtime-availability-2026-11-25.md": [],
     "docs/research/typesafe-jev-local-deployment-primary-source-check-2026-11-26.md": [],
     "docs/research/typesafe-jev-local-runtime-2026-11-20.md": [],
@@ -6796,6 +6825,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "3db39120a0c52237ecd25eee96ca3b97c92026371170b2a201830385a2db8fc4",
+  "contentDigest": "6707b6397fb0bb6c0d055a0df85a2ceaa19bcc0dc98788d3a88f427198f1763a",
   "filesScanned": 740
 }
