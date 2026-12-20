@@ -47,22 +47,14 @@ impl Scores {
     }
 }
 
-pub(super) fn run(args: Vec<String>) -> AppResult<()> {
-    let flag = |s: &str| args.iter().any(|x| x == s);
-    let hosted = flag("--jev");
-    if (hosted && flag("--rag"))
-        || args
-            .iter()
-            .any(|x| !matches!(x.as_str(), "--json" | "--holdout" | "--rag" | "--jev"))
-    {
-        return Err("market eval [--rag | --jev] [--holdout] [--json]".into());
-    }
+pub(super) fn run(
+    mut assistant: ai::Assistant,
+    hosted: bool,
+    use_holdout: bool,
+    as_json: bool,
+) -> AppResult<()> {
     let root = find_root()?;
-    let mut assistant = ai::Assistant::default();
-    if hosted || flag("--rag") {
-        assistant.enable(hosted)?;
-    }
-    let cases = if flag("--holdout") {
+    let cases = if use_holdout {
         holdout()
     } else {
         chat::evaluation_cases().to_vec()
@@ -72,7 +64,7 @@ pub(super) fn run(args: Vec<String>) -> AppResult<()> {
     let mut failures = 0;
     let mut calls = 0;
     let mut rag = 0;
-    if !flag("--json") {
+    if !as_json {
         println!(
             "CS311 retrieval evaluation · {} · expected / retrieved",
             assistant.label()
@@ -94,7 +86,7 @@ pub(super) fn run(args: Vec<String>) -> AppResult<()> {
         calls += usize::from(e.api_attempted);
         rag += usize::from(e.retrieval == "MiniRAG");
         let expected = case.expected.unwrap_or("NONE");
-        if !flag("--json") {
+        if !as_json {
             println!(
                 "{:>2} {:<9} / {:<18} {:>9.3} ms  {}{}",
                 i + 1,
@@ -121,10 +113,10 @@ pub(super) fn run(args: Vec<String>) -> AppResult<()> {
         ("Out-of-scope rejection", scores.rejected, n - m),
         ("Answerability accuracy", scores.answerable, n),
     ];
-    if flag("--json") {
+    if as_json {
         println!(
             "{}",
-            json!({"mode":assistant.label(),"holdout":flag("--holdout"),"metrics":metrics,"fallbacks":failures,"api_attempts":calls,"rag_queries":rag,"rows":rows})
+            json!({"mode":assistant.label(),"holdout":use_holdout,"metrics":metrics,"fallbacks":failures,"api_attempts":calls,"rag_queries":rag,"rows":rows})
         );
     } else {
         for (name, x, y) in metrics {

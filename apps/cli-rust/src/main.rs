@@ -61,7 +61,7 @@ fn main() -> AppResult<()> {
         None if interactive => interactive_shell(),
         None | Some("demo") => run_demo(args.collect()),
         Some("setup") => ai::setup(PathBuf::from(args.next().ok_or("market setup <python>")?)),
-        Some("eval") => evaluation::run(args.collect()),
+        Some("eval") => run_eval(args.collect()),
         Some("tools") => {
             for tool in TOOLS {
                 println!("{tool}");
@@ -387,6 +387,23 @@ fn json_value_field(input: &str, key: &str) -> Option<String> {
     }
     let end = rest.find([',', '}']).unwrap_or(rest.len());
     Some(rest[..end].trim().to_string())
+}
+
+fn run_eval(args: Vec<String>) -> AppResult<()> {
+    let flag = |s: &str| args.iter().any(|x| x == s);
+    let hosted = flag("--jev");
+    if (hosted && flag("--rag"))
+        || args
+            .iter()
+            .any(|x| !matches!(x.as_str(), "--json" | "--holdout" | "--rag" | "--jev"))
+    {
+        return Err("market eval [--rag | --jev] [--holdout] [--json]".into());
+    }
+    let mut assistant = ai::Assistant::default();
+    if hosted || flag("--rag") {
+        assistant.enable(hosted)?;
+    }
+    evaluation::run(assistant, hosted, flag("--holdout"), flag("--json"))
 }
 
 fn run_demo(args: Vec<String>) -> AppResult<()> {
