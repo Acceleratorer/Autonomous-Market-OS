@@ -41201,36 +41201,6 @@
       "languageNotes": "JSON configuration/evidence manifest with seven top-level sections and nested requirement records, evidence paths, decisions, and synchronization metrics."
     },
     {
-      "id": "config:apps/desktop/electron/package.json",
-      "type": "config",
-      "name": "package.json",
-      "filePath": "apps/desktop/electron/package.json",
-      "summary": "Defines the private Electron shell package, pinned pnpm/Electron tooling, runtime requirement, and development, packaging, installation, release, evidence, and test scripts.",
-      "tags": [
-        "configuration",
-        "electron",
-        "package-scripts",
-        "build-system",
-        "desktop"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "config:apps/web/next-operator/package.json",
-      "type": "config",
-      "name": "package.json",
-      "filePath": "apps/web/next-operator/package.json",
-      "summary": "Private local-operator package manifest pinned to pnpm 11.25 and Node 20.9 or newer, with Next.js/React dependencies and dev, build, start, container-start, and typecheck scripts. The dev and regular start scripts bind to loopback.",
-      "tags": [
-        "configuration",
-        "nextjs",
-        "package-manifest",
-        "runtime-versions",
-        "scripts"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "config:docs/evidence/btc-ci-release-evidence-2026-12-07-01d8f80.json",
       "type": "config",
       "name": "btc-ci-release-evidence-2026-12-07-01d8f80.json",
@@ -43023,6 +42993,36 @@
         "cs311"
       ],
       "complexity": "moderate"
+    },
+    {
+      "id": "config:apps/web/next-operator/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "apps/web/next-operator/package.json",
+      "summary": "Pins Next.js 16.5.2, React, PostCSS 8.5.35 and Node and React type declarations for the private operator. Provides loopback development and start commands, container startup, builds and type checking.",
+      "tags": [
+        "configuration",
+        "nextjs",
+        "package-manifest",
+        "runtime-versions",
+        "scripts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:apps/desktop/electron/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "apps/desktop/electron/package.json",
+      "summary": "Defines the private shell with Electron 45.8.0, pinned pnpm tooling, runtime requirements and desktop development, packaging, release, evidence and test scripts.",
+      "tags": [
+        "configuration",
+        "electron",
+        "package-scripts",
+        "build-system",
+        "desktop"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -71280,8 +71280,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-20T09:38:25.181Z",
-    "gitCommitHash": "6caef6d3d40d579261f15c5bf1d7f992b6a7e69a"
+    "analyzedAt": "2026-12-20T09:40:44.780Z",
+    "gitCommitHash": "5b382d23460ea063cec5f233c6ddfec79c33f2be"
   },
   "layers": [
     {
