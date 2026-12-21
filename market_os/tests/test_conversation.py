@@ -76,8 +76,8 @@ def test_replay_does_not_prompt_with_future_prices():
         ("dự đoán 5 phút tiếp theo", "forecast"),
         ("lệnh vừa rồi", "pnl"),
         ("vừa trade gì", "pnl"),
-        ("dự đoán BTC 1 giờ", "unsupported_horizon"),
-        ("dự báo BTC 15p", "unsupported_horizon"),
+        ("dự đoán BTC 1 giờ", "forecast"),
+        ("dự báo BTC 15p", "forecast"),
         ("dự đoán thời tiết", None),
         ("5p nữa", "forecast"),
         ("long hay short", "forecast"),
@@ -128,7 +128,19 @@ def test_live_jev_abstention_preserves_trace(monkeypatch):
 
 
 def test_live_preview_follow_up(tmp_path, monkeypatch, capsys):
-    (tmp_path / "config.json").write_text('{"live":true}')
+    from lab import desk
+
+    (tmp_path / "config.json").write_text(
+        json.dumps({"live": True, "backend": str(src.parents[3])})
+    )
+    calls = []
+
+    def predict(tools, minutes):
+        calls.append(minutes)
+        return "chart", "B3", {"sources": []}
+
+    monkeypatch.setattr(desk, "predict", predict)
+    monkeypatch.setattr(desk, "explain", lambda *args: "local")
     chats = tmp_path / "chats"
     chats.mkdir()
     chat.save(
@@ -142,8 +154,36 @@ def test_live_preview_follow_up(tmp_path, monkeypatch, capsys):
             }
         ],
     )
-    prompts = iter(["phí bao nhiêu", "dự báo BTC 1 giờ", "/quit"])
+    prompts = iter(
+        [
+            "phí bao nhiêu",
+            "dự báo BTC 1 giờ",
+            "/forecast 15",
+            "/forcast 1",
+            "/forecast",
+            "/forecast 0",
+            "/forecast 1441",
+            "/forecast -1",
+            "/live off",
+            "dự báo BTC 1 giờ",
+            "/quit",
+        ]
+    )
     monkeypatch.setattr("builtins.input", lambda _: next(prompts))
     chat.talk(None, chat.Tools("market"), tmp_path)
     out = capsys.readouterr().out
-    assert "0,1%" in out and "5 phút" in out
+    assert "0,1%" in out and "Phát lại B2 chỉ hỗ trợ 5 phút" in out
+    assert calls == [60, 15, 1, 5]
+    assert out.count("Chọn từ 1 đến 1440") == 2
+
+
+def test_replay_without_live_backend(tmp_path, monkeypatch, capsys):
+    prompts = iter(
+        ["dự đoán BTC ngày mai", "dự đoán BTC 1 giờ", "dự đoán BTC 5 phút", "/quit"]
+    )
+    monkeypatch.setattr("builtins.input", lambda _: next(prompts))
+    monkeypatch.delenv("MARKET_CHAT_LIVE", raising=False)
+    chat.talk(None, chat.Tools("market"), tmp_path)
+    out = capsys.readouterr().out
+    assert out.count("Phát lại B2 chỉ hỗ trợ 5 phút") == 2
+    assert "Chưa có dữ liệu phát lại" in out

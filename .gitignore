@@ -41,3 +41,15 @@ site/
 mlruns/
 mlflow.db
 observability/data/
+
+# B3 inputs, generated comparisons and machine-local demo state
+/lab/*.csv
+/lab/*.json
+/lab/*.log
+/lab/*.tmp
+/lab/state/
+/lab/pages/
+/lab/release-*/
+/lab/verified/
+/lab/work/
+/lab/check*/

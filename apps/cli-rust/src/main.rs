@@ -11,7 +11,10 @@ use gif::{ColorOutput, DecodeOptions};
 
 type AppResult<T> = Result<T, Box<dyn Error>>;
 
-const TOOLS: [&str; 6] = [
+mod binance;
+
+const TOOLS: [&str; 7] = [
+    "btc_candles",
     "search_market_research",
     "get_market_snapshot",
     "run_baseline_evaluation",
@@ -124,7 +127,7 @@ fn main() -> AppResult<()> {
 
 fn print_help() {
     println!(
-        "Market OS · Femme · Trợ lý BTC\n\n\
+        "Market OS · Femme B3 · BTCUSDT · chỉ mô phỏng\n\n\
   market                          Trò chuyện bằng tiếng Việt\n\
   market chat | classic           Qwen hoặc giao diện CS311 cũ\n\
   market demo [question]           Xem chi tiết kỹ thuật\n\
@@ -134,7 +137,10 @@ fn print_help() {
   market mcp                       JSON-RPC qua stdin/stdout\n\
   demo --paper-trade long|short    Ghi sự kiện mô phỏng\n\
   demo --state-dir PATH            Chọn thư mục lưu phiên\n\n\
-Trong phiên, gõ /help để xem hướng dẫn. Không kết nối tài khoản thật."
+Trong phiên · /help để xem tất cả lệnh\n\
+/livetrade 3   Nến Binance MCP và PnL paper, nhấn Q để trở về\n\
+/forecast 5    Dự báo B3 theo phút (1–1440)\n\
+/paper long    Mở LONG mô phỏng · /pnl xem lãi lỗ · /close đóng vị thế"
     );
 }
 
@@ -301,6 +307,13 @@ fn run_mcp_server(mode: Option<String>) -> AppResult<()> {
             ),
             "tools/call" => {
                 let name = json_string_field(&line, "name").unwrap_or_default();
+                if name == "btc_candles" {
+                    let reply = serde_json::json!({"jsonrpc":"2.0","id":serde_json::from_str::<serde_json::Value>(&id)?,
+                        "result":binance::call(&line)});
+                    writeln!(stdout,"{reply}")?;
+                    stdout.flush()?;
+                    continue;
+                }
                 let query = json_string_field(&line, "query")
                     .or_else(|| json_string_field(&line, "q"))
                     .unwrap_or_else(|| "BTC market research risk paper position".to_string());
@@ -347,6 +360,14 @@ fn run_mcp_server(mode: Option<String>) -> AppResult<()> {
 
 fn mcp_tools_json() -> String {
     let descriptions = [
+        (
+            "btc_candles",
+            "Read Binance Spot BTCUSDT ticker and closed one-minute candles [open_ms,open,high,low,close,volume], oldest first. Public data only.",
+            r#"{"type":"object","properties":{"limit":{"type":"integer","minimum":1,"maximum":1000,"default":60}},"additionalProperties":false}"#,
+            true,
+            false,
+            true,
+        ),
         (
             "search_market_research",
             "Retrieve cited local market research evidence.",
@@ -777,6 +798,13 @@ fn find_root() -> AppResult<PathBuf> {
 fn default_state_dir(root: &Path) -> AppResult<PathBuf> {
     if !root.as_os_str().is_empty() {
         return Ok(root.join(".market_os").join("ai-demo"));
+    }
+    if let Some(home) = env::var_os("MARKET_B3_HOME") {
+        let base = PathBuf::from(home);
+        if !base.is_absolute() {
+            return Err("MARKET_B3_HOME must be absolute".into());
+        }
+        return Ok(base.join("ai-demo"));
     }
     let base = env::var_os("LOCALAPPDATA")
         .map(PathBuf::from)

@@ -1,3 +1,7 @@
+## 2026-12-21 — B3 and Binance MCP
+
+See the [B3 walkthrough](../README.md#live-demo) and [setup](../apps/cli-rust/README.md#on-demand-binance-spot-and-paper-positions). The new tool reads public quotes and closed candles. B2 remains the historical replay. Keep observation logs, downloaded bars, chats and ledgers local. Next, freeze the model and collect forecasts prospectively across multiple sessions before revisiting any threshold.
+
 ## 2026-12-20 — BTCUSDT chat and paper demo
 
 Use the [live or classic walkthrough](CS311-AI-ENGINEERING-DEMO.md). Keep model files, paper ledgers, chats and provider keys outside version control. The next evaluation should record forecasts before the target candle closes and measure calibration across multiple periods. Retrieval scores below address a separate task.

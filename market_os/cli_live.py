@@ -30,7 +30,8 @@ def quote(adapter):
         ticker.symbol != "BTCUSDT"
         or not math.isfinite(price)
         or price <= 0
-        or not 0 <= age < 10
+        # Windows datetime.now can lag Rust SystemTime by a clock tick.
+        or not -0.020 <= age < 10
     ):
         raise ValueError("Invalid ticker")
     return price, ticker.received_at
@@ -175,8 +176,12 @@ def run(home, chat, action, side=None, preview=False, adapter=None):
         else {"open": None, "closed": []}
     )
     current = state["open"]
+    closed = state["closed"]
+    realized = sum(t["pnl"] for t in closed)
+    ledger = f"Đã đóng {len(closed)} lệnh · ròng {realized:+.4f} USDT"
     if action in ("pnl", "close") and not current:
-        return "Chat này chưa có vị thế LIVE mô phỏng.", {}
+        return (ledger + "\nChưa mở vị thế paper. /paper long hoặc /paper short để mở 100 USDT."
+                " Hỏi “Thử long nhé” chỉ xem trước."), {}
     if side and current and not preview:
         return (
             "Đã có vị thế mô phỏng. Xem /pnl hoặc /close trước khi mở vị thế khác.",
@@ -235,4 +240,8 @@ def run(home, chat, action, side=None, preview=False, adapter=None):
             ("Đã đóng" if action == "close" else "Nếu đóng ngay")
             + f" · {current['side'].upper()} từ {current['price']:,.2f} · phí hai chiều {result['fees']:.4f} · ròng {result['pnl']:+.4f} USDT"
         )
+    if action == "pnl":
+        lines.append(ledger + f" · tổng nếu đóng ngay {realized + result['pnl']:+.4f} USDT")
+    if action == "close":
+        lines.append(f"Tổng đã đóng {len(closed)} lệnh · ròng {realized + result['pnl']:+.4f} USDT")
     return "\n".join(lines), trace

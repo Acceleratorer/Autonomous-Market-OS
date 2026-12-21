@@ -2,12 +2,12 @@
 
 <img align="right" width="112" src="apps/cli-rust/assets/FemmeSoule_Standby_C011.gif" alt="Femme, the CLI welcome animation">
 
-**Ask about Bitcoin in Vietnamese, inspect the evidence and simulate a trade from one terminal.**
+**Watch BTCUSDT candles, ask questions in Vietnamese and inspect a paper position from one terminal.**
 
 [![CI](https://github.com/Acceleratorer/Autonomous-Market-OS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Acceleratorer/Autonomous-Market-OS/actions/workflows/ci.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-236959)](LICENSE)
 
-[Quick start](#quick-start) · [Live demo](#live-demo) · [CLI setup](apps/cli-rust/README.md) · [CS311 walkthrough](docs/CS311-AI-ENGINEERING-DEMO.md) · [Evaluation report](docs/CS311-AI-ENGINEERING-REPORT.md)
+[Quick start](#quick-start) · [Live demo](#live-demo) · [B2 vs B3](#b2-vs-b3) · [CLI setup](apps/cli-rust/README.md) · [CS311 walkthrough](docs/CS311-AI-ENGINEERING-DEMO.md) · [Evaluation report](docs/CS311-AI-ENGINEERING-REPORT.md)
 
 > **Paper trading only.** The live demo reads public BTCUSDT prices on demand. It has no exchange account access and cannot submit orders.
 
@@ -43,45 +43,55 @@ Running `market` alone opens classic unless a local conversation configuration e
 
 ## Live demo
 
-After [preparing the B2 model](apps/cli-rust/README.md#on-demand-binance-spot-and-paper-positions), enter these lines one at a time. Use at least 86 terminal columns for side-by-side charts.
+Start with the [Windows chat setup](apps/cli-rust/README.md#local-qwen-conversation-on-windows) and [prepare B3](apps/cli-rust/README.md#on-demand-binance-spot-and-paper-positions). Run `market`, then try these in order.
 
-```text
-/chat btc-demo
-/live on
-Giá BTC hiện tại?
-Dự đoán 5 phút tiếp theo
-/sources
-Thử long
-/paper long
-/pnl
-/close
-```
+| In chat | What to check |
+| --- | --- |
+| `/help` · `/chat btc-demo` · `/live on` | Start a separate paper ledger and enable public quotes. |
+| `/livetrade 3` | Watch green and red one-minute candles. Press **Q** on Windows to return. |
+| `Dự đoán BTC 5 phút tiếp theo đi` | Read the closing time, model probability and projected price. |
+| `/sources` · `/trace` | Inspect data sources, topic routing and MCP tool calls. |
+| `Thử long nhé` · `Phí bao nhiêu?` | Preview the costs without opening a position. |
+| `/paper long` · `/livetrade 3` | Mark a simulated 100 USDT position to the latest ticker. Press **Q** again. |
+| `/pnl` · `/close` · `/pnl` | Compare the estimate with the realized result after fees and slippage. |
 
-**Read the chart from left to right.** The left panel shows 20 one-minute closes. The right panel shows the historical median and middle 50% of outcomes for each of the next five minutes. The forecast starts at the last closed candle. The ticker can already have moved by the time you ask.
+**Reading the chart.** A candle appears when its minute closes. The ticker can move in the meantime. The forecast starts at the last close, while paper PnL uses the quoted entry price. Try `/forecast 15` for another horizon. The comparison below covers five minutes only.
 
-“Thử long” previews the scenario. Only `/paper long` or `/paper short` opens a simulated 100 USDT position. At an unchanged price, closing costs roughly 0.22 USDT across both legs under the assumed fees and slippage. Positions stay open until `/close`.
+## B2 vs B3
+
+[B2](docs/B2-BTC-FEATURES-BASELINES-REPORT.md) counts historical increases by the sign of the previous minute’s return. [B3](lab/b3.py) fits two ridge regressions on momentum, moving averages, volatility, RSI and volume. One estimates the probability of an increase and the other estimates the return.
+
+The five-minute fit used **149,659 training windows** and 10,000 later validation windows. The retrospective comparison used the same entry and exit prices for both models on 21 December 2026, 13:30–17:00 in Vietnam. Each row assumes a 100 USDT paper position every five minutes, long at 50% or above and short otherwise.
+
+| Price source | Model | Direction correct | Brier ↓ | Profitable after costs | Net USDT |
+| --- | --- | ---: | ---: | ---: | ---: |
+| LIVE · recorded quotes | B2 | 20/34 | 0.248360 | 4/34 | −6.3494 |
+| LIVE · recorded quotes | B3 | 18/34 | 0.250012 | 1/34 | −7.6084 |
+| REPLAY · candle closes | B2 | 4/8 | 0.251570 | 1/8 | −1.7081 |
+| REPLAY · candle closes | B3 | 5/8 | 0.243467 | 1/8 | −1.4289 |
+
+**What changed when the models could wait?** At 10 basis points in fees and 1 basis point of slippage per fill, both models skipped all 42 windows. With zero trades, the win rate is undefined. B3 underperformed B2 on recorded quotes. Eight replay windows give little evidence about performance elsewhere. See the [paired evaluation](lab/backtest.py) and [data requirements](apps/cli-rust/README.md#reproducing-the-comparison).
 
 ## Where the numbers come from
 
 ```mermaid
 flowchart LR
-    B["Binance Spot"] -->|Closed candles| P["Python · B2 baseline"]
-    B -->|Ticker| L["Local paper ledger"]
-    P --> C["Probability and charts"]
-    P -->|Research question| M["Rust MCP tools"]
-    M -->|Optional| J["Jev topic selection"]
-    J --> R["MiniRAG evidence"]
-    M --> R
-    R --> Q["Local Qwen explanation"]
-    P -->|Indicator summary| Q
+    B[Binance Spot] --> M[Rust MCP · btc_candles]
+    M -->|Closed candles| P[Python · B3]
+    M -->|Ticker| L[Paper ledger]
+    P --> C[Forecast and cost filter]
+    L --> T[Terminal]
+    C --> T
+    U[Research question] --> R[Rust MCP search]
+    R -->|Optional| J[Jev topic selection]
+    J --> E[MiniRAG evidence]
+    R --> E
+    E --> Q[Local Qwen explanation]
+    C --> Q
+    Q --> T
 ```
 
-| Component | What you can verify |
-| --- | --- |
-| Python | The fraction of training windows where BTC rose after five minutes, grouped by the last one-minute return sign. Three time blocks show how that rate varies. |
-| Jev | Confidence in a **research topic** such as BASELINE. This percentage does not estimate the chance of a price increase. |
-| MiniRAG and Rust MCP | Source paths and tool calls in `/sources` and `/trace`. A missing B2 reference can trigger a second local lookup for a forecast. |
-| Qwen | A short Vietnamese explanation. Charts, fees and profit or loss come from deterministic calculations. |
+Jev confidence describes a research topic. B3 estimates price direction. The terminal displays the numerical forecast before asking Qwen for a short explanation.
 
 Hosted Jev is optional and may incur charges. With `/ai on`, general research questions can go to TypeSafe. Forecasts use a fixed research query. Keep questions free of personal information. `/ai off` disables Jev. Live prices still require Binance connectivity.
 

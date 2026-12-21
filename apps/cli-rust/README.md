@@ -171,32 +171,31 @@ screen. `/forget` empties the selected chat. Avoid entering credentials.
 
 ### On-demand Binance Spot and paper positions
 
-Use Python 3.11+ with the project dependencies. From the configured checkout,
-fit the local model once from a completed B2 run containing `features.json`,
-`labels.json` and `splits.json`. Only the training split contributes outcomes.
-Replay data is optional in this mode.
+From the trusted checkout named by `backend`, use the Python environment configured for chat. Build the Rust CLI from the same revision. The optional B3 extra installs NumPy. The download contacts Binance public endpoints and saves 160,000 one-minute BTCUSDT bars to `lab/bars.csv`. It refuses to overwrite an existing file.
 
 ```powershell
-python -m scripts.fit_live_btc <b2-run-dir> "$env:LOCALAPPDATA\market-os\conversation\btc-model.json"
+python -m pip install -e ".[b3]"
+python -m lab.download
+cargo run --locked --release --bin market -- chat
 ```
 
-Use /live on or set the JSON boolean live to true to start in this mode.
-MARKET_CHAT_LIVE=1 also enables it. MARKET_CHAT_JEV=1 opts into paid Jev
-routing when a TypeSafe key is available. A fixed BTC forecast query can
-retry a missing B2 reference via local MiniRAG, recorded in /trace. The
-forecast is computed before retrieval. /live off or a valid /at HH:MM
-switches back to replay. The following commands apply to live mode only.
+The chat uses isolated Python (`-I`). Install dependencies in that environment, not the per-user site. For a separate setup, set `MARKET_B3_HOME` to an absolute state directory containing `conversation/config.json` and the MiniRAG runtime pointer. Otherwise the existing per-user directory is used. Keep data and credentials out of Git.
 
-- /price reads the public spot price when requested. The timestamp is local
-  receipt time in UTC. No continuous subscription or exchange keys.
-- /forecast compares 20 closed one-minute candles with the fitted Q25,
-  median and Q75 at +1 through +5 minutes. Use 86 or more terminal columns.
-  Each horizon is relative to the last close. The intervals are marginal
-  empirical quantiles, with no out-of-sample coverage guarantee.
-- /paper long or /paper short opens one simulated 100 USDT position per
-  named chat. /pnl marks it to a new ticker and /close realizes the result.
-  Both legs assume 10 bps fees and 1 bp adverse slippage. No leverage,
-  funding, actual fills or automatic exit. A natural-language preview does
-  not open a position. Use one writer per chat. The separate paper-live
-  JSON log persists across restarts and /forget. Network failure does not
-  substitute historical prices.
+Enter `/live on` to enable public data, or set the JSON boolean `live` to true. `/live off` or a valid `/at HH:MM` switches to B2 replay. Use `/help` for controls.
+
+- `/price` reads the latest BTCUSDT quote. `/chart 3` displays closed one-minute candles. `/livetrade 3` also marks any open paper position. The number is the delay between requests in seconds (1–300). Press Q or Esc in Windows Terminal. Redirected output prints one frame.
+- `/forecast 5` accepts a whole number of minutes from 1 to 1440. B3 fits each horizon separately on the frozen training period. The estimated probability is a clipped linear prediction. The band adds training residual quartiles to the projected return. Coverage on new data is uncertain.
+- `WAIT` means the projected return in the selected direction does not cover costs. Forecasts never modify the ledger. `/sources` and `/trace` reveal the actual tool path. Jev can be enabled with `/ai on` and a key. A hosted call can incur charges.
+- `/paper long` or `/paper short` opens one simulated 100 USDT position per chat. `/pnl` marks it to a new ticker and `/close` realizes the result. Both legs assume 10 bps fees and 1 bp adverse slippage. No leverage, funding or automatic exit. Use one writer per chat. The separate paper ledger survives `/forget`.
+
+The Rust tool `btc_candles` uses system curl for public HTTPS GET requests. It accepts only a candle count and returns the ticker, receive time and closed OHLCV rows in chronological order. Try it without Qwen from PowerShell.
+
+```powershell
+'{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"btc_candles","arguments":{"limit":3}}}' | market mcp
+```
+
+### Reproducing the comparison
+
+Run `python -m pytest -q lab` from the project root with pytest and the B3 extra. The tests synthesize candles and quotes locally. The benchmark itself uses a private observation log. With the original `lab/session.json` and public bars available, `python -m lab.backtest` writes `lab/comparison.csv` and `lab/summary.csv`. Exact LIVE results require the recorded ticker prices.
+
+The session contains 42 consecutive five-minute rows beginning 2026-12-21 13:30 UTC+7. Each row records offset-aware start and target times, mode, anchor and target closes, entry and exit prices, B2 up_pct and three price quartiles. LIVE rows include quote, forecast and exit timestamps. REPLAY rows use the candle closes. The filter compares the B2 median or B3 expected price with entry after costs. The two training histories differ and consecutive training windows overlap.

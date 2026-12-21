@@ -250,6 +250,14 @@ def save(path, rows):
     tmp.replace(path)
 
 
+def forecast_minutes(text):
+    found = re.search(r"\b([0-9]+|nam|mot)\s*(phut|min|p|m|gio|h|ngay|tuan)\b", text)
+    if not found:
+        return 5
+    n = int({"nam": "5", "mot": "1"}.get(found[1], found[1]))
+    return n * {"gio": 60, "h": 60, "ngay": 1440, "tuan": 10080}.get(found[2], 1)
+
+
 def live_action(q, kind, side):
     if side:
         return "paper"
@@ -274,13 +282,6 @@ def live_action(q, kind, side):
     intent = re.search(r"\b(du doan|du bao|forecast|xac suat|long hay short)\b", text)
     horizon = re.search(r"\b(\d+|nam|mot)\s*(phut|p|m|min|gio|h|ngay|tuan)\b", text)
     if horizon and (intent or kind == "forecast" or horizon.start() == 0):
-        if horizon[1] not in ("5", "nam") or horizon[2] not in (
-            "p",
-            "phut",
-            "m",
-            "min",
-        ):
-            return "unsupported_horizon"
         return "forecast"
     if intent and re.search(r"\b(mai|hom sau|tuan sau)\b", text):
         return "unsupported_horizon"
@@ -378,10 +379,10 @@ def talk(request, tools, home):
         )
 
     minute = selected()
-    print("Femme  ·  Qwen3-4B  ·  MiniRAG cục bộ  ·  BTC mô phỏng")
+    print("Femme B3  ·  Qwen3-4B  ·  MiniRAG  ·  BTCUSDT  ·  PAPER ONLY")
     print("Lưu JSON trên máy · /chat tên · /forget · /help · /quit")
     print(
-        "Binance · giá theo yêu cầu · chỉ paper · /price · /forecast · /pnl · /close"
+        "Binance MCP · /livetrade 3 · /forecast 5 · /paper long · /pnl · /close"
         if live
         else "Phát lại · /live on để dùng Binance"
     )
@@ -407,16 +408,28 @@ def talk(request, tools, home):
                 else "Phát lại lịch sử · vị thế Binance vẫn giữ riêng."
             )
             continue
-        if q == "/help":
-            print(
-                "/live on | off · /price · /forecast · /pnl · /close · /at chuyển sang phát lại"
-            )
-            print(
-                "Hỏi tự nhiên, ví dụ: dự đoán giá BTC, rủi ro khi short, trade thử.\n"
-                "/at HH:MM · /paper long | /paper short · /sources · /trace · /tools · /status\n"
-                "/ai on (gửi câu tra cứu tới Jev, có thể tính phí) · /ai off · /rag off · /rag on\n"
-                "/chat tên · /chats · /history · /forget · /quit"
-            )
+        if q in ("/help", "/?"):
+            print("""FEMME B3    BTCUSDT    Mô phỏng, không gửi lệnh lên sàn
+
+THỊ TRƯỜNG    Rust MCP · Binance Spot
+  /price           Giá BTC hiện tại
+  /livetrade 3     Nến 1 phút và PnL paper · Q hoặc Esc trên Windows, Ctrl+C trên Unix
+  /chart 3         Chỉ xem nến · nghỉ 1–300 giây, mặc định 5 giây
+  /forecast 15     B3 dự báo 1–1440 phút, mặc định 5 · hỗ trợ /forcast
+  /live on         Dùng Binance · /at 10:14 phát lại B2 theo giờ UTC
+
+GIAO DỊCH GIẢ LẬP    100 USDT mỗi vị thế LIVE
+  Thử long nhé     Xem trước, chưa mở lệnh
+  /paper long      Mở LONG · /paper short mở SHORT khi đang ở LIVE
+  /pnl             Ước tính sau phí và trượt giá · /close để đóng
+  /live off        Phát lại riêng, giữ nguyên vị thế LIVE
+
+NGUỒN VÀ HỘI THOẠI
+  /sources         Tài liệu gần nhất · /trace chi tiết · /tools công cụ
+  /ai on           Gửi câu tra cứu đến Jev, có thể tính phí · /ai off
+  /rag on          MiniRAG cục bộ · /rag off tìm theo từ khóa
+  /chat tên        Đổi sổ · /chats · /history · /forget xóa nội dung chat
+  /status          Xem chế độ · /clear dọn màn hình · /quit thoát""")
             continue
         if q in ("/ai on", "/ai off", "/rag off", "/rag on"):
             if q == "/ai on" and not os.getenv("TYPESAFE_API_KEY"):
@@ -490,7 +503,7 @@ def talk(request, tools, home):
             continue
         if q == "/tools":
             print(
-                "MCP Rust · search_market_research, run_baseline_evaluation, get_market_snapshot, inspect_risk_and_margin, simulate_paper_position, replay_run (classic)."
+                "MCP Rust · btc_candles, search_market_research, run_baseline_evaluation, get_market_snapshot, inspect_risk_and_margin, simulate_paper_position, replay_run (classic)."
             )
             continue
         if q in ("/trace", "/sources"):
@@ -505,6 +518,37 @@ def talk(request, tools, home):
                     *trace["sources"] or ["Lượt này không tra cứu tài liệu."], sep="\n"
                 )
             continue
+        minutes = 5
+        command = q.lower().split()
+        if command[0] in ("/chart", "/livetrade", "/forecast", "/forcast"):
+            if not live:
+                print("Dùng /live on cho B3. Phát lại B2 chỉ hỗ trợ 5 phút.")
+                continue
+            if len(command) > 2 or (
+                len(command) == 2 and not re.fullmatch("[0-9]{1,4}", command[1])
+            ):
+                print(
+                    "Dùng /forecast 15, /livetrade 3 hoặc /chart 5. Nhập số nguyên dương."
+                )
+                continue
+            minutes = int(command[1]) if len(command) == 2 else 5
+            if command[0] in ("/chart", "/livetrade"):
+                if not 1 <= minutes <= 300:
+                    print("Chọn thời gian làm mới từ 1 đến 300 giây.")
+                    continue
+                try:
+                    from lab import desk
+
+                    overlay = None
+                    if command[0] == "/livetrade":
+                        overlay = desk.paper_view(home, path.stem)
+                    desk.chart.live(
+                        lambda count: desk.fetch(tools, count), minutes, overlay
+                    )
+                except (ValueError, ImportError, OSError, RuntimeError):
+                    print("MCP Binance chưa sẵn sàng. /live off để phát lại.")
+                continue
+            q = "/forecast"
         side = {"/paper long": "long", "/paper short": "short"}.get(q)
         if (
             not side
@@ -521,23 +565,62 @@ def talk(request, tools, home):
         if preview:
             side = preview[1]
         kind = "forecast" if side else classify(q)
-        action = live_action(q, kind, side) if live else None
-        if action == "unsupported_horizon":
-            print("Hiện mình chỉ dự báo BTC sau 5 phút tính từ nến gần nhất đã đóng.")
-            continue
+        intent = live_action(q, kind, side)
+        action = intent if live else None
+        if intent in ("forecast", "unsupported_horizon"):
+            if not q.startswith("/"):
+                if re.search(r"\b(mai|hom sau|tuan sau)\b", fold(q)):
+                    print(
+                        "Nhập thời lượng cụ thể, ví dụ /forecast 60."
+                        if live
+                        else "Phát lại B2 chỉ hỗ trợ 5 phút."
+                    )
+                    continue
+                minutes = forecast_minutes(fold(q))
+            if not live and minutes != 5:
+                print("Phát lại B2 chỉ hỗ trợ 5 phút. /live on để dùng B3.")
+                continue
+            if not 1 <= minutes <= 1440:
+                print("Chọn từ 1 đến 1440 phút. Ví dụ /forecast 15.")
+                continue
         if action:
             try:
                 if not backend or not Path(backend).is_absolute():
-                    raise ValueError("backend")
+                    print(
+                        "Cần đặt backend trong config.json trỏ tới thư mục mã nguồn B3."
+                    )
+                    continue
                 from market_os import cli_live
 
-                full, trace = cli_live.run(home, path.stem, action, side, bool(preview))
+                from lab import desk
+
+                if action == "forecast":
+                    display, full, trace = desk.predict(tools, minutes)
+                    print(display)
+                else:
+                    full, trace = cli_live.run(
+                        home,
+                        path.stem,
+                        action,
+                        side,
+                        bool(preview),
+                        adapter=desk.Quote(tools),
+                    )
+                    if trace:
+                        trace["mcp"] = ["btc_candles"]
+            except ImportError:
+                print("Kiểm tra backend B3 và cài NumPy cho Python chạy chat.")
+                continue
+            except FileNotFoundError:
+                print(
+                    "Thiếu tệp B3. Chạy python -m lab.download từ thư mục mã nguồn để tải nến."
+                )
+                continue
             except (
                 ValueError,
                 TypeError,
                 KeyError,
                 IndexError,
-                ImportError,
                 OSError,
                 RuntimeError,
                 ArithmeticError,
@@ -565,14 +648,14 @@ def talk(request, tools, home):
                 continue
             trace["kind"] = "live_" + action
             if action == "forecast":
-                extra = explain_live(request, tools, trace)
+                extra = desk.explain(request, tools, trace, answer)
                 print("Femme ›", extra)
                 full += "\n" + extra
             rows = load()
             rows.append(
                 {
                     "time": datetime.datetime.now(datetime.UTC).isoformat(),
-                    "question": q,
+                    "question": f"/forecast {minutes}" if q == "/forecast" else q,
                     "answer": full,
                     "trace": trace,
                 }

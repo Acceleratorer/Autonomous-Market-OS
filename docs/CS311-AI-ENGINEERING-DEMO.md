@@ -14,12 +14,12 @@
 
 Follow the [chat setup](../apps/cli-rust/README.md#local-qwen-conversation-on-windows) before class. Start `market chat`, choose a fresh `/chat` name and enter `/live on`. Enable `/ai on` only for an approved, potentially paid Jev demonstration.
 
-1. Ask “Giá BTC hiện tại?” and read the UTC receipt time.
-2. Ask “Dự đoán 5 phút tiếp theo”. Point to the last closed candle, then compare the 20 observations with the five projected medians.
-3. Explain why B2 computes the historical frequency before the language model responds. Jev selects a topic, MiniRAG retrieves evidence and Qwen explains the indicators. Check `/sources` and `/trace`.
-4. Preview “Thử long”, then run `/paper long`, `/pnl` and `/close`. Repeat with `/paper short` if time allows. Closing early tests the ledger. Evaluate a forecast only against its target candle.
+1. Type `/help` and `/livetrade 3`. Compare the ticker with the last closed BTCUSDT candle. Press Q on Windows.
+2. Ask “Dự đoán BTC 5 phút tiếp theo đi”. Point out the B3 probability, projected price and estimate after costs. Explain why WAIT is possible.
+3. Check `/sources` and `/trace`. Rust fetches candles, Python computes the projection and Qwen explains costs. Jev is optional.
+4. Preview “Thử long nhé”, then type `/paper long` and `/livetrade 3`. Press Q, run `/pnl`, `/close` and `/pnl`. This manual experiment checks accounting even when the model would wait.
 
-If the network fails, announce the switch to bundled evidence. The classic example below never changes the live paper ledger.
+Compare [recorded quotes and replay separately](../README.md#b2-vs-b3). If Binance is unavailable, use a configured B2 replay or the classic example below. Label historical data explicitly.
 
 ## Offline fallback
 

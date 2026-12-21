@@ -3591,3 +3591,7 @@ binary before presenting and use the bundled evidence without live orders.
 ## 2026-12-20 — Separate research retrieval from BTC price estimation
 
 The configured Windows chat uses public Binance data on demand. Python estimates five-minute movement from the B2 training split and computes simulated fills. Rust MCP serves research tools, Jev can route a fixed forecast query, MiniRAG retrieves sources and local Qwen explains indicators. Classic mode remains available without credentials. Check the [CLI setup](../apps/cli-rust/README.md) and run the conversation and live tests under `market_os/tests` with fake data before a network rehearsal.
+
+## 2026-12-21 — B3 paper trading and public quotes
+
+The Rust MCP server adds btc_candles. The chat routes live projections through lab/b3.py and displays the current paper position in /livetrade. The README separates 34 recorded quote windows from eight replay windows. Both cost filters waited throughout the retrospective comparison. The synthetic Python tests exercise causal features, accounting and time boundaries without the private capture. Rust tests check tool arguments and closed candles. Next, evaluate a frozen model on multiple prospective sessions. No private account or order API is involved.
