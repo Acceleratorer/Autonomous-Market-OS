@@ -29315,21 +29315,6 @@
       "complexity": "moderate"
     },
     {
-      "id": "config:pyproject.toml",
-      "type": "config",
-      "name": "pyproject.toml",
-      "filePath": "pyproject.toml",
-      "summary": "Configures Python package metadata, Python 3.11+, DuckDB and PyArrow dependencies, the `market-os` CLI entry point, package data and pytest paths.",
-      "tags": [
-        "configuration",
-        "python-packaging",
-        "dependencies",
-        "test-runner",
-        "cli-entrypoint"
-      ],
-      "complexity": "simple"
-    },
-    {
       "id": "service:docker-compose.yml:gateway",
       "type": "service",
       "name": "gateway",
@@ -42755,7 +42740,7 @@
         "tested"
       ],
       "complexity": "moderate",
-      "summary": "Reads public BTC quotes, estimates five-minute outcomes and records per-chat simulated trades."
+      "summary": "Validates ticker freshness and B2 inputs, values simulated positions and tracks per-chat profit after costs."
     },
     {
       "id": "function:market_os/cli_live.py:quote",
@@ -42764,7 +42749,7 @@
       "type": "function",
       "lineRange": [
         25,
-        36
+        37
       ],
       "tags": [
         "cs311",
@@ -42779,8 +42764,8 @@
       "filePath": "market_os/cli_live.py",
       "type": "function",
       "lineRange": [
-        39,
-        86
+        40,
+        87
       ],
       "tags": [
         "cs311",
@@ -42795,8 +42780,8 @@
       "filePath": "market_os/cli_live.py",
       "type": "function",
       "lineRange": [
-        89,
-        125
+        90,
+        126
       ],
       "tags": [
         "cs311",
@@ -42811,8 +42796,8 @@
       "filePath": "market_os/cli_live.py",
       "type": "function",
       "lineRange": [
-        149,
-        158
+        150,
+        159
       ],
       "tags": [
         "cs311",
@@ -42827,8 +42812,8 @@
       "filePath": "market_os/cli_live.py",
       "type": "function",
       "lineRange": [
-        167,
-        238
+        168,
+        247
       ],
       "tags": [
         "cs311",
@@ -42836,18 +42821,6 @@
       ],
       "summary": "Dispatch quote, forecast and local position actions for a named chat.",
       "complexity": "moderate"
-    },
-    {
-      "id": "file:market_os/tests/test_conversation.py",
-      "type": "file",
-      "filePath": "market_os/tests/test_conversation.py",
-      "name": "test_conversation.py",
-      "tags": [
-        "cs311",
-        "paper-only"
-      ],
-      "complexity": "moderate",
-      "summary": "Exercises Vietnamese routing, preview fees, local evidence fallback and replay leakage guards."
     },
     {
       "id": "file:scripts/fit_live_btc.py",
@@ -42938,7 +42911,7 @@
       "type": "file",
       "name": "main.rs",
       "filePath": "apps/cli-rust/src/main.rs",
-      "summary": "Dispatches classic chat, embedded Python conversation, MCP, evaluation and offline demo commands.",
+      "summary": "Dispatches offline research, configured B3 chat and the Rust MCP tools including Binance market data.",
       "tags": [
         "operator-apps",
         "cs311"
@@ -42951,8 +42924,8 @@
       "name": "main",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        93,
-        123
+        96,
+        126
       ],
       "summary": "Select configured Qwen chat, classic mode, demo, evaluation, setup or MCP.",
       "tags": [
@@ -42967,8 +42940,8 @@
       "name": "composite",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        165,
-        209
+        171,
+        215
       ],
       "summary": "Composite the current GIF frame onto the retained canvas.",
       "tags": [
@@ -42983,8 +42956,8 @@
       "name": "run_mcp_server",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        268,
-        346
+        274,
+        359
       ],
       "summary": "Serve JSON-RPC tools with optional Jev or local MiniRAG search.",
       "tags": [
@@ -42999,8 +42972,8 @@
       "name": "run_turn",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        493,
-        611
+        514,
+        632
       ],
       "summary": "Collect evidence through the selected assistant, call paper tools and persist a context revision.",
       "tags": [
@@ -43015,8 +42988,8 @@
       "name": "print_trace",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        613,
-        657
+        634,
+        678
       ],
       "summary": "Inspect the stored results of one turn without issuing new tool calls.",
       "tags": [
@@ -43031,8 +43004,8 @@
       "name": "call",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        804,
-        847
+        832,
+        875
       ],
       "summary": "Dispatch a named research or paper tool and return its structured payload.",
       "tags": [
@@ -43047,8 +43020,8 @@
       "name": "replay_backend",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        850,
-        881
+        878,
+        909
       ],
       "summary": "Run the local Python BTC replay fixture when available.",
       "tags": [
@@ -43063,8 +43036,8 @@
       "name": "atomic_write",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        890,
-        894
+        918,
+        922
       ],
       "summary": "Publish staged session data with a rename.",
       "tags": [
@@ -43079,8 +43052,8 @@
       "name": "recover_turn",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        896,
-        929
+        924,
+        957
       ],
       "summary": "Use the pending turn journal to undo incomplete appends under the session lock.",
       "tags": [
@@ -43095,8 +43068,8 @@
       "name": "persist_artifacts",
       "filePath": "apps/cli-rust/src/main.rs",
       "lineRange": [
-        931,
-        992
+        959,
+        1020
       ],
       "summary": "Write context, memory, catalog, trace and optional paper chart events.",
       "tags": [
@@ -43117,8 +43090,8 @@
       "complexity": "moderate",
       "summary": "Validate evaluation mode and options and dispatch the requested assessment.",
       "lineRange": [
-        453,
-        468
+        474,
+        489
       ]
     },
     {
@@ -43133,8 +43106,8 @@
       "complexity": "moderate",
       "summary": "Downsample the GIF canvas into terminal portrait pixels.",
       "lineRange": [
-        213,
-        241
+        219,
+        247
       ]
     },
     {
@@ -43143,8 +43116,8 @@
       "filePath": "apps/cli-rust/src/main.rs",
       "type": "function",
       "lineRange": [
-        54,
-        91
+        57,
+        94
       ],
       "tags": [
         "cs311",
@@ -43170,14 +43143,133 @@
       "complexity": "moderate"
     },
     {
+      "id": "file:market_os/tests/test_conversation.py",
+      "type": "file",
+      "filePath": "market_os/tests/test_conversation.py",
+      "name": "test_conversation.py",
+      "tags": [
+        "cs311",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Checks chat routing, configurable B3 horizons, B2 replay restrictions and paper previews."
+    },
+    {
+      "id": "file:apps/cli-rust/src/binance.rs",
+      "type": "file",
+      "name": "binance.rs",
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Serves read-only BTCUSDT candles and ticker quotes through MCP with strict limits and timestamp checks."
+    },
+    {
+      "id": "function:apps/cli-rust/src/binance.rs:limit",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "name": "limit",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        16,
+        30
+      ],
+      "summary": "Validate the supported Binance candle count."
+    },
+    {
+      "id": "function:apps/cli-rust/src/binance.rs:get",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "name": "get",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        34,
+        61
+      ],
+      "summary": "Read a fixed public Binance HTTPS endpoint through a bounded curl subprocess."
+    },
+    {
+      "id": "function:apps/cli-rust/src/binance.rs:parse",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "name": "parse",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        70,
+        104
+      ],
+      "summary": "Validate contiguous closed OHLCV bars and ticker integrity."
+    },
+    {
+      "id": "function:apps/cli-rust/src/binance.rs:fetch",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "name": "fetch",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        106,
+        116
+      ],
+      "summary": "Request a read-only public snapshot with bounded retries."
+    },
+    {
+      "id": "function:apps/cli-rust/src/binance.rs:call",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "name": "call",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        118,
+        129
+      ],
+      "summary": "Dispatch a Binance MCP request and return structured data or a tool error."
+    },
+    {
       "id": "document:README.md",
       "type": "document",
       "name": "README.md",
       "filePath": "README.md",
-      "summary": "Introduces classic, replay and live BTC modes, the B2 forecast, paper trading and retrieval evaluation.",
+      "summary": "Introduces Vietnamese chat, live B3 forecasts, B2 replay and paper trading with source inspection.",
       "tags": [
         "documentation",
         "cs311"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:pyproject.toml",
+      "type": "config",
+      "name": "pyproject.toml",
+      "filePath": "pyproject.toml",
+      "summary": "Defines Python packaging, the optional NumPy B3 feature and pytest discovery for engine and model tests.",
+      "tags": [
+        "configuration",
+        "python-packaging",
+        "dependencies",
+        "test-runner",
+        "cli-entrypoint"
       ],
       "complexity": "simple"
     },
@@ -43186,7 +43278,7 @@
       "type": "document",
       "name": "CS311-AI-ENGINEERING-DEMO.md",
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "summary": "Guides the CS311 live demonstration, including fallback to the offline evidence pack.",
+      "summary": "Guides the BTC demo through Rust MCP, paper monitoring, replay and cited research.",
       "tags": [
         "documentation",
         "cs311"
@@ -43198,7 +43290,7 @@
       "type": "document",
       "name": "NEXT-WORK-HANDOFF.md",
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "summary": "Tracks upcoming forecast calibration work and the evidence needed for the CLI rehearsal.",
+      "summary": "Records the current implementation checkpoint, verification results and remaining gates for contributors.",
       "tags": [
         "documentation",
         "cs311"
@@ -43210,7 +43302,7 @@
       "type": "document",
       "name": "UNDERSTANDING-LOG.md",
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "summary": "Records implementation choices for separating price estimation, retrieval and local language generation.",
+      "summary": "Tracks dated implementation decisions, evidence and follow-up tasks including the B3 release.",
       "tags": [
         "documentation",
         "cs311"
@@ -43222,7 +43314,7 @@
       "type": "document",
       "name": "README.md",
       "filePath": "apps/cli-rust/README.md",
-      "summary": "Documents Rust commands, Windows Qwen and MiniRAG setup, optional Jev routing and paper data modes.",
+      "summary": "Documents local Rust installation, chat configuration, MCP tools, B3 forecasting and B2 replay.",
       "tags": [
         "documentation",
         "cs311"
@@ -43239,7 +43331,7 @@
         "paper-only"
       ],
       "complexity": "moderate",
-      "summary": "Hosts the Windows Qwen conversation and routes Vietnamese questions to research tools, replay or public BTC data."
+      "summary": "Routes Vietnamese chat and commands to replay, research, live candles, B3 projections and simulated positions."
     },
     {
       "id": "function:apps/cli-rust/src/conversation.py:classify",
@@ -43306,13 +43398,29 @@
       "complexity": "moderate"
     },
     {
+      "id": "function:apps/cli-rust/src/conversation.py:forecast_minutes",
+      "type": "function",
+      "filePath": "apps/cli-rust/src/conversation.py",
+      "name": "forecast_minutes",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        253,
+        258
+      ],
+      "summary": "Parse natural-language forecast intervals into whole minutes."
+    },
+    {
       "id": "function:apps/cli-rust/src/conversation.py:live_action",
       "name": "live_action",
       "filePath": "apps/cli-rust/src/conversation.py",
       "type": "function",
       "lineRange": [
-        253,
-        297
+        261,
+        298
       ],
       "tags": [
         "cs311",
@@ -43327,8 +43435,8 @@
       "filePath": "apps/cli-rust/src/conversation.py",
       "type": "function",
       "lineRange": [
-        300,
-        344
+        301,
+        345
       ],
       "tags": [
         "cs311",
@@ -43343,14 +43451,14 @@
       "filePath": "apps/cli-rust/src/conversation.py",
       "type": "function",
       "lineRange": [
-        347,
-        713
+        348,
+        796
       ],
       "tags": [
         "cs311",
         "paper-only"
       ],
-      "summary": "Handle slash commands, local chat history, replay and live questions.",
+      "summary": "Route chat commands and persist local context, tool traces and paper previews.",
       "complexity": "moderate"
     },
     {
@@ -43359,8 +43467,8 @@
       "filePath": "apps/cli-rust/src/conversation.py",
       "type": "function",
       "lineRange": [
-        716,
-        804
+        799,
+        887
       ],
       "tags": [
         "cs311",
@@ -43368,6 +43476,424 @@
       ],
       "summary": "Start the isolated model process and wait for loopback readiness.",
       "complexity": "moderate"
+    },
+    {
+      "id": "file:lab/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "filePath": "lab/__init__.py",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Makes the B3 analysis modules importable from a trusted checkout."
+    },
+    {
+      "id": "file:lab/b3.py",
+      "type": "file",
+      "name": "b3.py",
+      "filePath": "lab/b3.py",
+      "tags": [
+        "b3",
+        "paper-only",
+        "tested"
+      ],
+      "complexity": "moderate",
+      "summary": "Fits separate ridge models for up probability and expected return on chronological BTCUSDT candles, estimating paper PnL after costs."
+    },
+    {
+      "id": "function:lab/b3.py:check",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "check",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        21,
+        37
+      ],
+      "summary": "Reject invalid bars, non-minute spacing and incomplete indicator history."
+    },
+    {
+      "id": "function:lab/b3.py:features",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "features",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        44,
+        75
+      ],
+      "summary": "Compute trailing momentum, trend, volatility, RSI, relative volume and interactions."
+    },
+    {
+      "id": "function:lab/b3.py:net",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "net",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        78,
+        82
+      ],
+      "summary": "Estimate profit on a simulated 100 USDT position after fees and adverse fills."
+    },
+    {
+      "id": "function:lab/b3.py:decision",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "decision",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        85,
+        88
+      ],
+      "summary": "Apply the directional threshold and abstain when expected paper profit cannot cover costs."
+    },
+    {
+      "id": "function:lab/b3.py:history",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "history",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        92,
+        99
+      ],
+      "summary": "Restrict training input to candles closed before the evaluation session."
+    },
+    {
+      "id": "function:lab/b3.py:fit",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "fit",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        103,
+        123
+      ],
+      "summary": "Fit two horizon-specific ridge models and score chronological validation windows."
+    },
+    {
+      "id": "function:lab/b3.py:forecast",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "forecast",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        126,
+        155
+      ],
+      "summary": "Estimate probability, return and an empirical residual band for a chosen horizon."
+    },
+    {
+      "id": "file:lab/backtest.py",
+      "type": "file",
+      "name": "backtest.py",
+      "filePath": "lab/backtest.py",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Pairs B2 and B3 on the same session windows, separating recorded quotes from replay and forced trades from cost-filtered decisions."
+    },
+    {
+      "id": "function:lab/backtest.py:evaluate",
+      "type": "function",
+      "filePath": "lab/backtest.py",
+      "name": "evaluate",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        23,
+        27
+      ],
+      "summary": "Compare paired B2 and B3 forecasts at recorded session timestamps."
+    },
+    {
+      "id": "function:lab/backtest.py:summarize",
+      "type": "function",
+      "filePath": "lab/backtest.py",
+      "name": "summarize",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        101,
+        123
+      ],
+      "summary": "Aggregate direction, Brier score and net results by model, rule and data source."
+    },
+    {
+      "id": "file:lab/chart.py",
+      "type": "file",
+      "name": "chart.py",
+      "filePath": "lab/chart.py",
+      "tags": [
+        "b3",
+        "paper-only",
+        "tested"
+      ],
+      "complexity": "moderate",
+      "summary": "Draws colored terminal candles, forecast ranges and optional paper position updates."
+    },
+    {
+      "id": "function:lab/chart.py:_draw",
+      "type": "function",
+      "filePath": "lab/chart.py",
+      "name": "_draw",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        36,
+        160
+      ],
+      "summary": "Map candle bodies, wicks and projection markers to a common price scale."
+    },
+    {
+      "id": "function:lab/chart.py:render",
+      "type": "function",
+      "filePath": "lab/chart.py",
+      "name": "render",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        163,
+        164
+      ],
+      "summary": "Render OHLC rows as a width-constrained terminal chart."
+    },
+    {
+      "id": "function:lab/chart.py:forecast",
+      "type": "function",
+      "filePath": "lab/chart.py",
+      "name": "forecast",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        167,
+        169
+      ],
+      "summary": "Draw the price target and residual range beside closed candles."
+    },
+    {
+      "id": "function:lab/chart.py:live",
+      "type": "function",
+      "filePath": "lab/chart.py",
+      "name": "live",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        186,
+        228
+      ],
+      "summary": "Refresh the terminal on a timer and restore display state on exit."
+    },
+    {
+      "id": "file:lab/desk.py",
+      "type": "file",
+      "name": "desk.py",
+      "filePath": "lab/desk.py",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Bridges Binance MCP snapshots to B3 projections, cited explanations and the paper ledger."
+    },
+    {
+      "id": "function:lab/desk.py:fetch",
+      "type": "function",
+      "filePath": "lab/desk.py",
+      "name": "fetch",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        14,
+        21
+      ],
+      "summary": "Request a read-only public snapshot with bounded retries."
+    },
+    {
+      "id": "function:lab/desk.py:predict",
+      "type": "function",
+      "filePath": "lab/desk.py",
+      "name": "predict",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        44,
+        79
+      ],
+      "summary": "Load live MCP candles and format a B3 prediction with its provenance."
+    },
+    {
+      "id": "function:lab/desk.py:explain",
+      "type": "function",
+      "filePath": "lab/desk.py",
+      "name": "explain",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        82,
+        132
+      ],
+      "summary": "Use local research evidence and optional language generation to explain simulated costs."
+    },
+    {
+      "id": "class:lab/desk.py:Quote",
+      "type": "class",
+      "filePath": "lab/desk.py",
+      "name": "Quote",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        135,
+        148
+      ],
+      "summary": "Adapt the MCP ticker to the existing paper accounting interface."
+    },
+    {
+      "id": "function:lab/desk.py:paper_view",
+      "type": "function",
+      "filePath": "lab/desk.py",
+      "name": "paper_view",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        151,
+        178
+      ],
+      "summary": "Build a read-only overlay that values the current chat position at the displayed price."
+    },
+    {
+      "id": "file:lab/download.py",
+      "type": "file",
+      "name": "download.py",
+      "filePath": "lab/download.py",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Obtains and validates public BTCUSDT one-minute bars for local model training."
+    },
+    {
+      "id": "function:lab/download.py:page",
+      "type": "function",
+      "filePath": "lab/download.py",
+      "name": "page",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        20,
+        40
+      ],
+      "summary": "Fetch a bounded public kline page and verify the expected one-minute grid."
+    },
+    {
+      "id": "function:lab/download.py:download",
+      "type": "function",
+      "filePath": "lab/download.py",
+      "name": "download",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "lineRange": [
+        43,
+        63
+      ],
+      "summary": "Validate the frozen series and publish a local dataset without replacing existing input."
+    },
+    {
+      "id": "file:lab/test_b3.py",
+      "type": "file",
+      "name": "test_b3.py",
+      "filePath": "lab/test_b3.py",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Checks forecast boundaries, history integrity, fee-aware decisions and model comparisons."
+    },
+    {
+      "id": "file:lab/test_chart.py",
+      "type": "file",
+      "name": "test_chart.py",
+      "filePath": "lab/test_chart.py",
+      "tags": [
+        "b3",
+        "paper-only"
+      ],
+      "complexity": "moderate",
+      "summary": "Checks terminal chart sizing, candle rendering, live refresh and paper overlays."
     }
   ],
   "edges": [
@@ -62554,22 +63080,8 @@
       "weight": 0.6
     },
     {
-      "source": "document:STRUCTURE.md",
-      "target": "config:pyproject.toml",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:TECH_DOCS.md",
       "target": "document:STACK.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:TECH_DOCS.md",
-      "target": "config:pyproject.toml",
       "type": "documents",
       "direction": "forward",
       "weight": 0.5
@@ -67844,37 +68356,45 @@
       "weight": 1
     },
     {
-      "source": "document:README.md",
-      "target": "config:docs/evidence/b5-realtime-paper-2026-12-09.json",
-      "type": "documents",
+      "source": "file:market_os/cli_live.py",
+      "target": "file:market_os/tests/test_cli_live.py",
+      "type": "tested_by",
       "direction": "forward",
-      "weight": 0.5
+      "weight": 0.5,
+      "description": "Path-based pairing (deterministic)"
     },
     {
-      "source": "document:README.md",
-      "target": "file:scripts/run_b5_realtime_paper_observer.py",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:README.md",
-      "target": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
-      "type": "related",
+      "source": "file:apps/cli-rust/src/binance.rs",
+      "target": "function:apps/cli-rust/src/binance.rs:limit",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
     {
-      "source": "document:README.md",
-      "target": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
-      "type": "related",
+      "source": "file:apps/cli-rust/src/binance.rs",
+      "target": "function:apps/cli-rust/src/binance.rs:get",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
     {
-      "source": "document:docs/CS311-AI-ENGINEERING-DEMO.md",
-      "target": "document:docs/CS311-AI-ENGINEERING-REPORT.md",
-      "type": "related",
+      "source": "file:apps/cli-rust/src/binance.rs",
+      "target": "function:apps/cli-rust/src/binance.rs:parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/binance.rs",
+      "target": "function:apps/cli-rust/src/binance.rs:fetch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/binance.rs",
+      "target": "function:apps/cli-rust/src/binance.rs:call",
+      "type": "contains",
       "direction": "forward",
       "weight": 1
     },
@@ -67908,6 +68428,13 @@
     },
     {
       "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "function:apps/cli-rust/src/conversation.py:forecast_minutes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:apps/cli-rust/src/conversation.py",
       "target": "function:apps/cli-rust/src/conversation.py:live_action",
       "type": "contains",
       "direction": "forward",
@@ -67935,8 +68462,198 @@
       "weight": 1
     },
     {
-      "source": "file:market_os/cli_live.py",
-      "target": "file:market_os/tests/test_cli_live.py",
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "file:lab/desk.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:apps/cli-rust/src/conversation.py",
+      "target": "file:market_os/cli_live.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:check",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:features",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:net",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:decision",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:history",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:fit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:forecast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/backtest.py",
+      "target": "function:lab/backtest.py:evaluate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/backtest.py",
+      "target": "function:lab/backtest.py:summarize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/backtest.py",
+      "target": "file:lab/b3.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:lab/chart.py",
+      "target": "function:lab/chart.py:_draw",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/chart.py",
+      "target": "function:lab/chart.py:render",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/chart.py",
+      "target": "function:lab/chart.py:forecast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/chart.py",
+      "target": "function:lab/chart.py:live",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "function:lab/desk.py:fetch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "function:lab/desk.py:predict",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "function:lab/desk.py:explain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "class:lab/desk.py:Quote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "function:lab/desk.py:paper_view",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "file:lab/chart.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "file:lab/b3.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "file:market_os/cli_live.py",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:lab/download.py",
+      "target": "function:lab/download.py:page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/download.py",
+      "target": "function:lab/download.py:download",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/b3.py",
+      "target": "file:lab/test_b3.py",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Path-based pairing (deterministic)"
+    },
+    {
+      "source": "file:lab/chart.py",
+      "target": "file:lab/test_chart.py",
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5,
@@ -67945,6 +68662,14 @@
     {
       "source": "file:apps/cli-rust/src/main.rs",
       "target": "file:apps/cli-rust/src/ai.rs",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:apps/cli-rust/src/main.rs",
+      "target": "file:apps/cli-rust/src/binance.rs",
       "type": "imports",
       "direction": "forward",
       "weight": 0.7,
@@ -68689,6 +69414,22 @@
     {
       "source": "file:apps/web/next-operator/src/lib/market-api.ts",
       "target": "file:apps/web/next-operator/src/lib/connected-access.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:lab/desk.py",
+      "target": "file:lab/chart.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:lab/download.py",
+      "target": "file:lab/b3.py",
       "type": "imports",
       "direction": "forward",
       "weight": 0.7,
@@ -71800,8 +72541,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-20T15:59:24.166Z",
-    "gitCommitHash": "e5a835334319addfe11bb706d94ef3fa3b0001ca"
+    "analyzedAt": "2026-12-21T16:10:10.484Z",
+    "gitCommitHash": "d439f2e2bf5c5d44e5863d601063cdcda82c34ec"
   },
   "layers": [
     {
@@ -71904,13 +72645,17 @@
         "file:market_os/evidence_pack.py",
         "file:market_os/orchestration/__init__.py",
         "file:market_os/derivatives_paper_venue.py",
-        "file:market_os/cli_live.py"
+        "file:market_os/cli_live.py",
+        "file:lab/__init__.py",
+        "file:lab/b3.py",
+        "file:lab/backtest.py",
+        "file:lab/download.py"
       ]
     },
     {
       "id": "layer:operator-apps",
       "name": "Operator and Desktop Applications",
-      "description": "The Rust CLI handles offline chat, MCP and evaluation, with opt-in Jev routing and local MiniRAG. Web and desktop clients are separate operator surfaces.",
+      "description": "Chat and operator interfaces, live read-only Binance market data, terminal charts and MCP tools.",
       "nodeIds": [
         "file:apps/desktop/electron/scripts/archive-artifact.cjs",
         "file:apps/desktop/electron/scripts/audit-release-drift.cjs",
@@ -71983,7 +72728,10 @@
         "file:apps/cli-rust/src/assistant.py",
         "file:apps/cli-rust/src/evaluation.rs",
         "resource:apps/cli-rust/src/holdout.csv",
-        "file:apps/cli-rust/src/conversation.py"
+        "file:apps/cli-rust/src/conversation.py",
+        "file:apps/cli-rust/src/binance.rs",
+        "file:lab/chart.py",
+        "file:lab/desk.py"
       ]
     },
     {
@@ -72117,7 +72865,9 @@
         "file:market_os/tests/test_derivatives_paper_venue.py",
         "file:scripts/smoke_market_cli.py",
         "file:market_os/tests/test_conversation.py",
-        "file:market_os/tests/test_cli_live.py"
+        "file:market_os/tests/test_cli_live.py",
+        "file:lab/test_b3.py",
+        "file:lab/test_chart.py"
       ]
     },
     {
@@ -72901,6 +73651,17 @@
         "resource:apps/cli-rust/src/holdout.csv",
         "document:docs/CS311-AI-ENGINEERING-REPORT.md",
         "document:docs/research/cs311-ai-theory-primary-sources.md"
+      ]
+    },
+    {
+      "order": 16,
+      "title": "Inspect B3 forecasts and paper trading",
+      "description": "Follow closed BTCUSDT candles from the read-only Rust MCP tool to Python features, the forecast and the cost filter. Compare forced and filtered positions in separate live and replay groups.",
+      "nodeIds": [
+        "file:apps/cli-rust/src/binance.rs",
+        "file:lab/b3.py",
+        "file:lab/desk.py",
+        "file:lab/backtest.py"
       ]
     }
   ]

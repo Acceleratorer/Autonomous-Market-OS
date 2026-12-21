@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "e5a835334319addfe11bb706d94ef3fa3b0001ca",
-  "generatedAt": "2026-12-20T15:59:25.230Z",
+  "gitCommitHash": "d439f2e2bf5c5d44e5863d601063cdcda82c34ec",
+  "generatedAt": "2026-12-21T16:10:11.425Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "a483c0e7692bc54965e59c82cf314dd31991e17fc222ce3bf1237735f147cd25",
+      "contentHash": "483df20e6c97b0faf9994122cf1d7478ccaac65d6be977f8871d12f3d609cac9",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 355,
+      "totalLines": 365,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "9b3c09fe2294ad93659659f88173c8bd3d1db47a141862d24050f26855d2e6f2",
+      "contentHash": "7d53c6ad5fd380ca9126d12ae88ecdcce2f347fce8dc057cb0e42d7c8af10117",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2219,
+      "totalLines": 2223,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "28aeaad577fd72be39f21b60f10a9f745a13755052639598a1169319738d8ed3",
+      "contentHash": "4adb968571c0804d145813ca0cb87d3d8adea82beaac89c6983b99e9ff0930ef",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3594,
+      "totalLines": 3598,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -41524,12 +41524,12 @@
     },
     "pyproject.toml": {
       "filePath": "pyproject.toml",
-      "contentHash": "009e15d0033e41febbf173a04d0a83cc1fcb854d02ab3188ff2ee7864fd1ce24",
+      "contentHash": "d1c1fa100b0296139836d3ea4539e2cbc7ccdac0968ba969d213011aad912669",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 24,
+      "totalLines": 27,
       "hasStructuralAnalysis": false
     },
     "scripts/bootstrap_btc_local_assessor.py": {
@@ -44254,12 +44254,12 @@
     },
     "apps/cli-rust/README.md": {
       "filePath": "apps/cli-rust/README.md",
-      "contentHash": "65bafe914c50095b888671183fb7cf435fcb94035af6fc7e2de9dfc9d5d443a7",
+      "contentHash": "fa28d23830d828e6a5efe10a798d33a03df15f2fcdf826bb42d399a311bbd09c",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 203,
+      "totalLines": 202,
       "hasStructuralAnalysis": false
     },
     "apps/cli-rust/src/chat.rs": {
@@ -44436,7 +44436,7 @@
     },
     "apps/cli-rust/src/main.rs": {
       "filePath": "apps/cli-rust/src/main.rs",
-      "contentHash": "61504f52d4af44a27dab08577a6201878fcbaf1c2290c9944e9f87c1f257bdda",
+      "contentHash": "4135f76f7ea2fc72d9ef0f2458a90625f934d03e9e712d642c09c397baf2519c",
       "functions": [
         {
           "name": "conversation",
@@ -44461,7 +44461,7 @@
           "owner": "",
           "params": [],
           "exported": false,
-          "lineCount": 15
+          "lineCount": 18
         },
         {
           "name": "ansi_enabled",
@@ -44543,7 +44543,7 @@
           ],
           "returnType": "AppResult<()>",
           "exported": false,
-          "lineCount": 79
+          "lineCount": 86
         },
         {
           "name": "mcp_tools_json",
@@ -44551,7 +44551,7 @@
           "params": [],
           "returnType": "String",
           "exported": false,
-          "lineCount": 64
+          "lineCount": 72
         },
         {
           "name": "json_string_field",
@@ -44650,7 +44650,7 @@
           ],
           "returnType": "AppResult<PathBuf>",
           "exported": false,
-          "lineCount": 21
+          "lineCount": 28
         },
         {
           "name": "call",
@@ -44896,7 +44896,7 @@
         }
       ],
       "exports": [],
-      "totalLines": 1083,
+      "totalLines": 1111,
       "hasStructuralAnalysis": true
     },
     "apps/cli-rust/src/market.rs": {
@@ -44911,7 +44911,7 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "1973d4b55e17103af82a1589c29203f7531be012e8276337064b8845d05f4d2c",
+      "contentHash": "90f517ebf7cb7ffccf35e99599ec216e7919893aec921408dc3b7b7ac1a34d46",
       "functions": [],
       "classes": [],
       "imports": [],
@@ -45578,7 +45578,7 @@
     },
     "apps/cli-rust/src/conversation.py": {
       "filePath": "apps/cli-rust/src/conversation.py",
-      "contentHash": "242bf12988d5fedda08fa040f068135af7cf0e2515ddf3e9bfa9fad716a537c5",
+      "contentHash": "35b0223b4ee52185a0caa21de2eb8195d0c6ade999b84fe529284807da549c30",
       "functions": [
         {
           "name": "fold",
@@ -45636,6 +45636,14 @@
           "lineCount": 6
         },
         {
+          "name": "forecast_minutes",
+          "params": [
+            "text"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
           "name": "live_action",
           "params": [
             "q",
@@ -45643,7 +45651,7 @@
             "side"
           ],
           "exported": true,
-          "lineCount": 45
+          "lineCount": 38
         },
         {
           "name": "explain_live",
@@ -45663,7 +45671,7 @@
             "home"
           ],
           "exported": true,
-          "lineCount": 367
+          "lineCount": 449
         },
         {
           "name": "main",
@@ -45774,17 +45782,18 @@
         "replay_text",
         "answer",
         "save",
+        "forecast_minutes",
         "live_action",
         "explain_live",
         "talk",
         "main"
       ],
-      "totalLines": 812,
+      "totalLines": 895,
       "hasStructuralAnalysis": true
     },
     "market_os/cli_live.py": {
       "filePath": "market_os/cli_live.py",
-      "contentHash": "e3d1fe488d441450814ba756b784e7c4381d9c0fa3e787041adc7a0be2b43589",
+      "contentHash": "08005ac4902bbea93bbd93ec0207f5e160ccd79778539566d9eaf00e1a54c6d4",
       "functions": [
         {
           "name": "now",
@@ -45804,7 +45813,7 @@
             "adapter"
           ],
           "exported": true,
-          "lineCount": 12
+          "lineCount": 13
         },
         {
           "name": "forecast",
@@ -45861,7 +45870,7 @@
             "adapter"
           ],
           "exported": true,
-          "lineCount": 72
+          "lineCount": 80
         }
       ],
       "classes": [],
@@ -45935,7 +45944,7 @@
         "write",
         "run"
       ],
-      "totalLines": 239,
+      "totalLines": 248,
       "hasStructuralAnalysis": true
     },
     "market_os/tests/test_cli_live.py": {
@@ -46017,7 +46026,7 @@
     },
     "market_os/tests/test_conversation.py": {
       "filePath": "market_os/tests/test_conversation.py",
-      "contentHash": "0fff2f95f259a43bb62b15c6a854d5ef2c762ce6607ef7d3786af248e63cc558",
+      "contentHash": "e587049f65ed1af471a2fb64e2b8d202c547e997e12299d931d79cef5b6c176e",
       "functions": [
         {
           "name": "samples",
@@ -46070,7 +46079,17 @@
             "capsys"
           ],
           "exported": true,
-          "lineCount": 20
+          "lineCount": 48
+        },
+        {
+          "name": "test_replay_without_live_backend",
+          "params": [
+            "tmp_path",
+            "monkeypatch",
+            "capsys"
+          ],
+          "exported": true,
+          "lineCount": 10
         }
       ],
       "classes": [],
@@ -46113,9 +46132,10 @@
         "test_replay_does_not_prompt_with_future_prices",
         "test_live_route",
         "test_live_jev_abstention_preserves_trace",
-        "test_live_preview_follow_up"
+        "test_live_preview_follow_up",
+        "test_replay_without_live_backend"
       ],
-      "totalLines": 150,
+      "totalLines": 190,
       "hasStructuralAnalysis": true
     },
     "scripts/fit_live_btc.py": {
@@ -46256,6 +46276,765 @@
         "prepare"
       ],
       "totalLines": 108,
+      "hasStructuralAnalysis": true
+    },
+    "apps/cli-rust/src/binance.rs": {
+      "filePath": "apps/cli-rust/src/binance.rs",
+      "contentHash": "c2aff8f91d886d0db6c1b55ff68a108e20a84d41d2d6f318980eaa846351ebd3",
+      "functions": [
+        {
+          "name": "now",
+          "owner": "",
+          "params": [],
+          "returnType": "Result<u64>",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "limit",
+          "owner": "",
+          "params": [
+            "args"
+          ],
+          "returnType": "Result<usize>",
+          "exported": false,
+          "lineCount": 15
+        },
+        {
+          "name": "get",
+          "owner": "",
+          "params": [
+            "host",
+            "path"
+          ],
+          "returnType": "Result<Value>",
+          "exported": false,
+          "lineCount": 28
+        },
+        {
+          "name": "number",
+          "owner": "",
+          "params": [
+            "v"
+          ],
+          "returnType": "Result<f64>",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "parse",
+          "owner": "",
+          "params": [
+            "rows",
+            "ticker",
+            "count",
+            "received"
+          ],
+          "returnType": "Result<Value>",
+          "exported": false,
+          "lineCount": 35
+        },
+        {
+          "name": "fetch",
+          "owner": "",
+          "params": [
+            "host",
+            "count"
+          ],
+          "returnType": "Result<Value>",
+          "exported": false,
+          "lineCount": 11
+        },
+        {
+          "name": "call",
+          "owner": "",
+          "params": [
+            "request"
+          ],
+          "returnType": "Value",
+          "exported": true,
+          "lineCount": 12
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "serde_json",
+          "specifiers": [
+            "json",
+            "Value"
+          ]
+        },
+        {
+          "source": "std::process",
+          "specifiers": [
+            "Command"
+          ]
+        },
+        {
+          "source": "std::time",
+          "specifiers": [
+            "SystemTime",
+            "UNIX_EPOCH"
+          ]
+        }
+      ],
+      "exports": [
+        "call"
+      ],
+      "totalLines": 164,
+      "hasStructuralAnalysis": true
+    },
+    "lab/__init__.py": {
+      "filePath": "lab/__init__.py",
+      "contentHash": "b45605c0b72da778ee95710c53b388a6092e8ca9aa7ffb055bd87beb1b724bcf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": true
+    },
+    "lab/b3.py": {
+      "filePath": "lab/b3.py",
+      "contentHash": "5a8ccf35247c58c55d6fb3c2fd57ff6a85f943e1be11c1cdd911bee4ce4a12bb",
+      "functions": [
+        {
+          "name": "check",
+          "params": [
+            "bars"
+          ],
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "mean",
+          "params": [
+            "a",
+            "n"
+          ],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "features",
+          "params": [
+            "bars"
+          ],
+          "exported": true,
+          "lineCount": 32
+        },
+        {
+          "name": "net",
+          "params": [
+            "entry",
+            "exit_price",
+            "side"
+          ],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "decision",
+          "params": [
+            "up_pct",
+            "target",
+            "price"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "history",
+          "params": [],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "fit",
+          "params": [
+            "h"
+          ],
+          "exported": true,
+          "lineCount": 21
+        },
+        {
+          "name": "forecast",
+          "params": [
+            "candles",
+            "minutes",
+            "price"
+          ],
+          "exported": true,
+          "lineCount": 30
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime"
+          ]
+        },
+        {
+          "source": "functools",
+          "specifiers": [
+            "lru_cache"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "numpy",
+          "specifiers": [
+            "np"
+          ]
+        }
+      ],
+      "exports": [
+        "check",
+        "mean",
+        "features",
+        "net",
+        "decision",
+        "history",
+        "fit",
+        "forecast"
+      ],
+      "totalLines": 156,
+      "hasStructuralAnalysis": true
+    },
+    "lab/backtest.py": {
+      "filePath": "lab/backtest.py",
+      "contentHash": "0779559b9ad2aabf3968f6111ad3d84ad04ec2f6c952cfbcfb49af38421d064c",
+      "functions": [
+        {
+          "name": "timestamp",
+          "params": [
+            "s"
+          ],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "evaluate",
+          "params": [],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "pair",
+          "params": [
+            "bars",
+            "session"
+          ],
+          "exported": true,
+          "lineCount": 69
+        },
+        {
+          "name": "summarize",
+          "params": [
+            "rows"
+          ],
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "write",
+          "params": [
+            "file",
+            "rows"
+          ],
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "csv",
+          "specifiers": [
+            "csv"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime"
+          ]
+        },
+        {
+          "source": "statistics",
+          "specifiers": [
+            "mean"
+          ]
+        },
+        {
+          "source": "numpy",
+          "specifiers": [
+            "np"
+          ]
+        }
+      ],
+      "exports": [
+        "timestamp",
+        "evaluate",
+        "pair",
+        "summarize",
+        "write"
+      ],
+      "totalLines": 143,
+      "hasStructuralAnalysis": true
+    },
+    "lab/chart.py": {
+      "filePath": "lab/chart.py",
+      "contentHash": "134e6aed316f45092c3c7a05de80fd3efe8e320dfb5040086e25d2543e467827",
+      "functions": [
+        {
+          "name": "_clock",
+          "params": [
+            "ms",
+            "seconds"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "_vt",
+          "params": [],
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "_draw",
+          "params": [
+            "data",
+            "width",
+            "color",
+            "height",
+            "projection"
+          ],
+          "exported": true,
+          "lineCount": 125
+        },
+        {
+          "name": "render",
+          "params": [
+            "data",
+            "width",
+            "color",
+            "height"
+          ],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "forecast",
+          "params": [
+            "data",
+            "minutes",
+            "target",
+            "low",
+            "high",
+            "width",
+            "color"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "_wait",
+          "params": [
+            "seconds"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "live",
+          "params": [
+            "fetch",
+            "interval",
+            "overlay"
+          ],
+          "exported": true,
+          "lineCount": 43
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "math",
+          "specifiers": [
+            "math"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "shutil",
+          "specifiers": [
+            "shutil"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime",
+            "timedelta",
+            "timezone"
+          ]
+        }
+      ],
+      "exports": [
+        "_clock",
+        "_vt",
+        "_draw",
+        "render",
+        "forecast",
+        "_wait",
+        "live"
+      ],
+      "totalLines": 229,
+      "hasStructuralAnalysis": true
+    },
+    "lab/desk.py": {
+      "filePath": "lab/desk.py",
+      "contentHash": "c7aa4d8e8d2a7b051c08d6b9d8a30ea39bd2f605de69352a27227c3b197ec654",
+      "functions": [
+        {
+          "name": "fetch",
+          "params": [
+            "tools",
+            "limit"
+          ],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "_read",
+          "params": [
+            "tools",
+            "limit"
+          ],
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "predict",
+          "params": [
+            "tools",
+            "minutes"
+          ],
+          "exported": true,
+          "lineCount": 36
+        },
+        {
+          "name": "explain",
+          "params": [
+            "request",
+            "tools",
+            "trace",
+            "answer"
+          ],
+          "exported": true,
+          "lineCount": 51
+        },
+        {
+          "name": "paper_view",
+          "params": [
+            "home",
+            "chat"
+          ],
+          "exported": true,
+          "lineCount": 28
+        }
+      ],
+      "classes": [
+        {
+          "name": "Quote",
+          "methods": [
+            "__init__",
+            "ticker"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "imports": [
+        {
+          "source": "http.client",
+          "specifiers": [
+            "http.client"
+          ]
+        },
+        {
+          "source": "math",
+          "specifiers": [
+            "math"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "UTC",
+            "datetime",
+            "timedelta",
+            "timezone"
+          ]
+        },
+        {
+          "source": ".",
+          "specifiers": [
+            "chart"
+          ]
+        }
+      ],
+      "exports": [
+        "fetch",
+        "_read",
+        "predict",
+        "explain",
+        "Quote",
+        "paper_view"
+      ],
+      "totalLines": 179,
+      "hasStructuralAnalysis": true
+    },
+    "lab/download.py": {
+      "filePath": "lab/download.py",
+      "contentHash": "288b5af9505a5e1f8f623db0d93cf29bd010c54662c54f55240604023d57f42c",
+      "functions": [
+        {
+          "name": "page",
+          "params": [
+            "start"
+          ],
+          "exported": true,
+          "lineCount": 21
+        },
+        {
+          "name": "download",
+          "params": [
+            "path"
+          ],
+          "exported": true,
+          "lineCount": 21
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "csv",
+          "specifiers": [
+            "csv"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "tempfile",
+          "specifiers": [
+            "NamedTemporaryFile"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "sleep"
+          ]
+        },
+        {
+          "source": "urllib.request",
+          "specifiers": [
+            "urlopen"
+          ]
+        },
+        {
+          "source": "numpy",
+          "specifiers": [
+            "np"
+          ]
+        },
+        {
+          "source": ".b3",
+          "specifiers": [
+            "HERE",
+            "MIN",
+            "START",
+            "check"
+          ]
+        }
+      ],
+      "exports": [
+        "page",
+        "download"
+      ],
+      "totalLines": 68,
+      "hasStructuralAnalysis": true
+    },
+    "lab/test_b3.py": {
+      "filePath": "lab/test_b3.py",
+      "contentHash": "b43f9b6af4ff07026bc87e1bb52f2296729de412669270e654cc5ecd59c5f997",
+      "functions": [],
+      "classes": [
+        {
+          "name": "TestB3",
+          "methods": [
+            "setUpClass",
+            "test_features_and_time",
+            "test_minutes",
+            "test_filter",
+            "test_pairing",
+            "test_download_preserves_files"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 102
+        }
+      ],
+      "imports": [
+        {
+          "source": "unittest",
+          "specifiers": [
+            "unittest"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "UTC",
+            "datetime"
+          ]
+        },
+        {
+          "source": "unittest.mock",
+          "specifiers": [
+            "patch"
+          ]
+        }
+      ],
+      "exports": [
+        "TestB3"
+      ],
+      "totalLines": 119,
+      "hasStructuralAnalysis": true
+    },
+    "lab/test_chart.py": {
+      "filePath": "lab/test_chart.py",
+      "contentHash": "69240f69cad059c6b737fb785daa4bda2183c953e4baf92966472ae6ac1e90c2",
+      "functions": [
+        {
+          "name": "sample",
+          "params": [],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "TestChart",
+          "methods": [
+            "test_color_and_ohlc",
+            "test_widths",
+            "test_forecast",
+            "test_redirect",
+            "test_refresh_and_cleanup",
+            "test_paper_overlay",
+            "test_snapshot_is_read_only_and_rejects_stale_data"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 103
+        }
+      ],
+      "imports": [
+        {
+          "source": "io",
+          "specifiers": [
+            "io"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "unittest",
+          "specifiers": [
+            "unittest"
+          ]
+        },
+        {
+          "source": "unittest.mock",
+          "specifiers": [
+            "patch"
+          ]
+        }
+      ],
+      "exports": [
+        "sample",
+        "TestChart"
+      ],
+      "totalLines": 125,
       "hasStructuralAnalysis": true
     }
   }

@@ -104,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 354,
+      "sizeLines": 364,
       "fileCategory": "docs"
     },
     {
@@ -152,7 +152,7 @@
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 202,
+      "sizeLines": 201,
       "fileCategory": "docs"
     },
     {
@@ -168,6 +168,12 @@
       "fileCategory": "code"
     },
     {
+      "path": "apps/cli-rust/src/binance.rs",
+      "language": "rust",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
       "path": "apps/cli-rust/src/chat.rs",
       "language": "rust",
       "sizeLines": 536,
@@ -176,7 +182,7 @@
     {
       "path": "apps/cli-rust/src/conversation.py",
       "language": "python",
-      "sizeLines": 811,
+      "sizeLines": 894,
       "fileCategory": "code"
     },
     {
@@ -194,7 +200,7 @@
     {
       "path": "apps/cli-rust/src/main.rs",
       "language": "rust",
-      "sizeLines": 1082,
+      "sizeLines": 1110,
       "fileCategory": "code"
     },
     {
@@ -1292,7 +1298,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2218,
+      "sizeLines": 2222,
       "fileCategory": "docs"
     },
     {
@@ -1634,7 +1640,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3593,
+      "sizeLines": 3597,
       "fileCategory": "docs"
     },
     {
@@ -3918,6 +3924,54 @@
       "fileCategory": "docs"
     },
     {
+      "path": "lab/__init__.py",
+      "language": "python",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/b3.py",
+      "language": "python",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/backtest.py",
+      "language": "python",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/chart.py",
+      "language": "python",
+      "sizeLines": 228,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/desk.py",
+      "language": "python",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/download.py",
+      "language": "python",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/test_b3.py",
+      "language": "python",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/test_chart.py",
+      "language": "python",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
       "path": "market_os/__init__.py",
       "language": "python",
       "sizeLines": 5,
@@ -4184,7 +4238,7 @@
     {
       "path": "market_os/cli_live.py",
       "language": "python",
-      "sizeLines": 238,
+      "sizeLines": 247,
       "fileCategory": "code"
     },
     {
@@ -4790,7 +4844,7 @@
     {
       "path": "market_os/tests/test_conversation.py",
       "language": "python",
-      "sizeLines": 149,
+      "sizeLines": 189,
       "fileCategory": "code"
     },
     {
@@ -5222,7 +5276,7 @@
     {
       "path": "pyproject.toml",
       "language": "toml",
-      "sizeLines": 23,
+      "sizeLines": 26,
       "fileCategory": "config"
     },
     {
@@ -5328,7 +5382,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 883,
+  "totalFiles": 892,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -5355,12 +5409,14 @@
     "apps/cli-rust/README.md": [],
     "apps/cli-rust/src/ai.rs": [],
     "apps/cli-rust/src/assistant.py": [],
+    "apps/cli-rust/src/binance.rs": [],
     "apps/cli-rust/src/chat.rs": [],
     "apps/cli-rust/src/conversation.py": [],
     "apps/cli-rust/src/evaluation.rs": [],
     "apps/cli-rust/src/holdout.csv": [],
     "apps/cli-rust/src/main.rs": [
       "apps/cli-rust/src/ai.rs",
+      "apps/cli-rust/src/binance.rs",
       "apps/cli-rust/src/chat.rs",
       "apps/cli-rust/src/evaluation.rs",
       "apps/cli-rust/src/ui.rs"
@@ -6125,6 +6181,18 @@
     "docs/research/typesafe-jev-u3-b3.md": [],
     "docs/research/u5-5-connected-web-options-2026-10-29.md": [],
     "docs/runtime-benchmark.md": [],
+    "lab/__init__.py": [],
+    "lab/b3.py": [],
+    "lab/backtest.py": [],
+    "lab/chart.py": [],
+    "lab/desk.py": [
+      "lab/chart.py"
+    ],
+    "lab/download.py": [
+      "lab/b3.py"
+    ],
+    "lab/test_b3.py": [],
+    "lab/test_chart.py": [],
     "market_os/__init__.py": [
       "market_os/workflow.py"
     ],
@@ -6878,6 +6946,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "132aeb0a50c626692c6ada87f299c80b3868cf534cf9100a1ad65888aad7a7e8",
+  "contentDigest": "1eba59c377c43f6f7301baa26ef69299180fe036a399d60ebf70d9535329d029",
   "filesScanned": 740
 }
