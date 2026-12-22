@@ -101,7 +101,11 @@ def history():
 
 @lru_cache(maxsize=60)
 def fit(h):
-    x, c = history()
+    return fit_window(*history(), h)
+
+
+def fit_window(x, c, h):
+    """Fit using one chronological window and score its held-out tail."""
     changes = c[h:] / c[:-h] - 1
     y = np.column_stack([changes > 0, changes])
     n = len(y) - VALID - h

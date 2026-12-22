@@ -54,8 +54,26 @@ class TestChart(unittest.TestCase):
                             self.assertNotIn("\033", s)
                         for line in s.splitlines():
                             self.assertLessEqual(
-                                len(re.sub(r"\033\[\d+m", "", line)), width, line
+                                len(re.sub(r"\033\[[0-9;]+m", "", line)), width, line
                             )
+
+    def test_projected_candles(self):
+        path = [(1, 45004, 45000, 45006), (2, 45001, 44997, 45005)]
+        for width in (35, 80, 120):
+            s = chart.forecast(
+                sample(),
+                2,
+                45001,
+                low=44997,
+                high=45005,
+                estimates=path,
+                width=width,
+                color=True,
+            )
+            for line in s.splitlines():
+                self.assertLessEqual(len(re.sub(r"\033\[[0-9;]+m", "", line)), width)
+        self.assertIn("38;5;208", s)
+        self.assertIn("Q25", s)
 
     def test_forecast(self):
         s = chart.forecast(sample(), 5, 45100, low=45060, high=45140, width=80)

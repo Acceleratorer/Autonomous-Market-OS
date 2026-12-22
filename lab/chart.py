@@ -54,7 +54,7 @@ def _draw(data, width, color, height, projection=None):
     bars = data["candles"]
     if not bars or not math.isfinite(price) or price <= 0:
         raise ValueError("Missing BTCUSDT quote or candles")
-    extra = 9 if projection else 0
+    extra = 0
     axis = (
         len(
             f"{max(price, max(x[2] for x in bars), projection[3] if projection else 0):,.2f}"
@@ -62,6 +62,28 @@ def _draw(data, width, color, height, projection=None):
         + 3
     )
     step = 3 if width >= 75 else 2
+    future = []
+    spacing = step
+    if projection:
+        minutes, target, lower, upper, estimates = projection
+        previous = bars[-1][4]
+        if not estimates:
+            estimates = [(minutes, target, lower, upper)]
+        if estimates[-1] != (minutes, target, lower, upper):
+            raise ValueError("Forecast endpoint mismatch")
+        prev_min = 0
+        for m, value, lo, hi in estimates:
+            if not (
+                prev_min < m <= minutes
+                and 0 < lo <= hi
+                and value > 0
+                and all(map(math.isfinite, (lo, hi, value)))
+            ):
+                raise ValueError("Invalid forecast path")
+            future.append((m, previous, value, lo, hi))
+            previous, prev_min = value, m
+        spacing = max(2, min(5, round((width - axis) / (2 * len(future)))))
+        extra = 1 + max(8, len(future) * spacing)
     count = max(1, (width - axis - extra) // step)
     bars = bars[-count:]
     last = bars[-1]
@@ -77,16 +99,9 @@ def _draw(data, width, color, height, projection=None):
     top = max(b[2] for b in bars)
     bottom = min(b[3] for b in bars)
     if projection:
-        minutes, target, lower, upper = projection
-        if (
-            not 0 < lower <= upper
-            or not math.isfinite(upper)
-            or not math.isfinite(target)
-            or target <= 0
-        ):
-            raise ValueError("Invalid forecast price or interval")
-        top = max(top, upper, target)
-        bottom = min(bottom, lower, target)
+        for _, o, c, lo, hi in future:
+            top = max(top, hi, c, o)
+            bottom = min(bottom, lo, c, o)
     if top == bottom:
         top += 0.01
         bottom -= 0.01
@@ -111,24 +126,41 @@ def _draw(data, width, color, height, projection=None):
             )
             line = ink(label + " " + wick, 90) + "".join(cells)
             if projection:
-                glyph = (
-                    point
-                    if j == row(target)
-                    else wick
-                    if row(upper) <= j <= row(lower)
-                    else " "
-                )
-                line += ink(wick, 90) + ink(glyph.center(extra - 1), 96)
+                line += ink(wick, 90)
+                line += " " * ((extra - 1 - len(future) * spacing) // 2)
+                for _, o, c, lo, hi in future:
+                    glyph = " "
+                    if row(max(o, c)) <= j <= row(min(o, c)):
+                        glyph = up if c > o else down if c < o else flat
+                    elif row(hi) <= j <= row(lo):
+                        glyph = wick
+                    tint = "38;5;39" if c > o else "38;5;208" if c < o else 37
+                    line += ink(glyph.center(spacing), tint)
             lines.append(line.rstrip())
         gap = len(bars) * step
         times = _clock(anchor)
         if gap >= 12:
             times = _clock(bars[0][0] + 60_000) + times.rjust(gap - 5)
-        lines.append(
-            " " * axis
-            + times.rjust(gap)[-gap:]
-            + ((" " + f"+{minutes}m".center(extra - 1)).rstrip() if projection else "")
-        )
+        labels = ""
+        if projection:
+            end = f"+{minutes}m"
+            start = f"+{future[0][0]}m"
+            labels = " " + (
+                start + end.rjust(extra - 1 - len(start))
+                if len(future) > 1 and extra >= len(start) + len(end) + 2
+                else end.center(extra - 1)
+            )
+        lines.append((" " * axis + times.rjust(gap)[-gap:] + labels).rstrip())
+        if projection and wick == "│":
+            label = (
+                "B3  "
+                + ink("█ tăng", "38;5;39")
+                + "  "
+                + ink("░ giảm", "38;5;208")
+                + "  ·  râu Q25–Q75"
+            )
+            if width >= 40:
+                lines.append(label)
     if width >= 42 and wick == "│":
         lines.append(
             ink(up + " tăng", 92)
@@ -164,9 +196,19 @@ def render(data, *, width=None, color=None, height=12):
     return _draw(data, width, color, height)
 
 
-def forecast(data, minutes, target, *, low=None, high=None, width=None, color=None):
+def forecast(
+    data,
+    minutes,
+    target,
+    *,
+    estimates=None,
+    low=None,
+    high=None,
+    width=None,
+    color=None,
+):
     bounds = (target if low is None else low, target if high is None else high)
-    return _draw(data, width, color, 10, (minutes, target, *bounds))
+    return _draw(data, width, color, 10, (minutes, target, *bounds, estimates))
 
 
 def _wait(seconds):

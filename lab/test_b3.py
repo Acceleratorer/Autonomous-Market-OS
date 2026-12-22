@@ -41,6 +41,16 @@ class TestB3(unittest.TestCase):
         with self.assertRaises(ValueError):
             b3.forecast(np.delete(self.bars[-122:], 12, 0))
 
+    def test_rolling_window(self):
+        from lab import walk_forward as wf
+
+        row = wf.evaluate_window(self.bars[: wf.WINDOW], 1)
+        self.assertEqual((row["train"], row["validation"]), (149659, 10000))
+        self.assertEqual(row["last"], wf.local(b3.START - 6 * b3.MIN))
+        self.assertAlmostEqual(row["brier"], b3.fit(5)[-1])
+        with self.assertRaises(ValueError):
+            wf.evaluate_window(self.bars[1 : wf.WINDOW + 1], 1)
+
     def test_minutes(self):
         for h in [1, 5, 15, 60, 90, 120, 1440]:
             d = b3.forecast(self.bars[-121:].tolist(), h)

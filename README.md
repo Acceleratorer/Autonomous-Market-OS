@@ -59,6 +59,29 @@ Start with the [Windows chat setup](apps/cli-rust/README.md#local-qwen-conversat
 
 ## B2 vs B3
 
+### Five-minute direction on 150,000 historical forecasts
+
+For each of 15 rolling windows we trained on 149,659 examples, skipped five forecast origins, then scored the next 10,000 minutes. The test blocks span 8 September to 21 December 2026 (UTC+7). Both models were refit on the same history. The target is whether BTCUSDT closes higher five minutes later.
+
+| Model | Correct | Accuracy | Brier score (lower is better) |
+| --- | ---: | ---: | ---: |
+| B2, refit | 76,281 | 50.85% | 0.249918 |
+| B3 | 77,752 | 51.83% | 0.249444 |
+
+B3 led in 13 of 15 blocks, gaining 0.98 percentage points overall. Five-minute outcomes overlap. This comparison measures direction and probability error. It does not establish a trading profit.
+
+To reproduce with the B3 dependencies installed, run these commands from the repository root. Skip a download if its file is already present.
+
+```sh
+python -m lab.download            # bars.csv, final 160,000 candles
+python -m lab.download --earlier  # earlier.csv, preceding 140,000
+python -m lab.walk_forward        # per-block counts, times and Brier scores
+```
+
+In `/forecast 5`, the divider separates closed candles from projected prices. Blue indicates an increase from the previous estimate and orange a decrease. The first estimate starts at the last close. Wicks show the middle half of training residuals around each estimate, not predicted highs or lows.
+
+### Afternoon paper comparison with the original B2
+
 [B2](docs/B2-BTC-FEATURES-BASELINES-REPORT.md) counts historical increases by the sign of the previous minute’s return. [B3](lab/b3.py) fits two ridge regressions on momentum, moving averages, volatility, RSI and volume. One estimates the probability of an increase and the other estimates the return.
 
 The five-minute fit used **149,659 training windows** and 10,000 later validation windows. The retrospective comparison used the same entry and exit prices for both models on 21 December 2026, 13:30–17:00 in Vietnam. Each row assumes a 100 USDT paper position every five minutes, long at 50% or above and short otherwise.

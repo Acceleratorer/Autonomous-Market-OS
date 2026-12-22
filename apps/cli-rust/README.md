@@ -199,3 +199,7 @@ The Rust tool `btc_candles` uses system curl for public HTTPS GET requests. It a
 Run `python -m pytest -q lab` from the project root with pytest and the B3 extra. The tests synthesize candles and quotes locally. The benchmark itself uses a private observation log. With the original `lab/session.json` and public bars available, `python -m lab.backtest` writes `lab/comparison.csv` and `lab/summary.csv`. Exact LIVE results require the recorded ticker prices.
 
 The session contains 42 consecutive five-minute rows beginning 2026-12-21 13:30 UTC+7. Each row records offset-aware start and target times, mode, anchor and target closes, entry and exit prices, B2 up_pct and three price quartiles. LIVE rows include quote, forecast and exit timestamps. REPLAY rows use the candle closes. The filter compares the B2 median or B3 expected price with entry after costs. The two training histories differ and consecutive training windows overlap.
+
+### Reading the forecast
+
+After the divider, blue and orange bodies connect successive B3 estimates (up and down). Wicks show training residual quartiles. Each horizon uses the same closed history. The [rolling evaluation](../../README.md#b2-vs-b3) scores five-minute forecasts separately from the afternoon paper session.

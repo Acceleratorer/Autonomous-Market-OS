@@ -3595,3 +3595,7 @@ The configured Windows chat uses public Binance data on demand. Python estimates
 ## 2026-12-21 — B3 paper trading and public quotes
 
 The Rust MCP server adds btc_candles. The chat routes live projections through lab/b3.py and displays the current paper position in /livetrade. The README separates 34 recorded quote windows from eight replay windows. Both cost filters waited throughout the retrospective comparison. The synthetic Python tests exercise causal features, accounting and time boundaries without the private capture. Rust tests check tool arguments and closed candles. Next, evaluate a frozen model on multiple prospective sessions. No private account or order API is involved.
+
+## 2026-12-22 · Five-minute validation and projection display
+
+Run `python -m lab.walk_forward` with both CSVs from the README. B3 led refit B2 in 13 of 15 blocks. Keep the original afternoon comparison separate. Projection bodies connect direct estimates and wicks show residual quartiles. Paper execution is unchanged.

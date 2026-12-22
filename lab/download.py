@@ -1,5 +1,6 @@
 """Explicitly fetch the fixed public BTCUSDT training window. No credentials."""
 
+import argparse
 import csv
 import json
 import os
@@ -40,7 +41,9 @@ def page(start):
             sleep(2**attempt)
 
 
-def download(path):
+def download(path, *, earlier=False):
+    count = 140_000 if earlier else COUNT
+    end = END - COUNT * MIN if earlier else END
     if path.exists():
         raise FileExistsError(f"{path} exists. Move it aside before downloading again.")
     with NamedTemporaryFile(
@@ -51,17 +54,26 @@ def download(path):
         with temp.open("w", newline="", encoding="utf8") as f:
             out = csv.writer(f)
             out.writerow(["time", "open", "high", "low", "close", "volume"])
-            for start in range(END - COUNT * MIN, END, 1000 * MIN):
+            for start in range(end - count * MIN, end, 1000 * MIN):
                 out.writerows(page(start))
         bars = np.loadtxt(temp, delimiter=",", skiprows=1)
         check(bars)
-        if len(bars) != COUNT or bars[-1, 0] + MIN != END:
+        if len(bars) != count or bars[-1, 0] + MIN != end:
             raise ValueError("Wrong training interval")
         os.link(temp, path)
-        print(f"Saved {COUNT:,} BTCUSDT candles in {path}")
+        print(f"Saved {count:,} BTCUSDT candles in {path}")
     finally:
         temp.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":
-    download(HERE / "bars.csv")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--earlier",
+        action="store_true",
+        help="Fetch the preceding 140,000 candles for walk-forward validation",
+    )
+    args = parser.parse_args()
+    download(
+        HERE / ("earlier.csv" if args.earlier else "bars.csv"), earlier=args.earlier
+    )

@@ -1,5 +1,9 @@
 ## 2026-12-21 — B3 and Binance MCP
 
+## 2026-12-22 · Five-minute validation and projection display
+
+Run `python -m lab.walk_forward` with both CSVs from the README. B3 led refit B2 in 13 of 15 blocks. Keep the original afternoon comparison separate. Projection bodies connect direct estimates and wicks show residual quartiles. Paper execution is unchanged.
+
 See the [B3 walkthrough](../README.md#live-demo) and [setup](../apps/cli-rust/README.md#on-demand-binance-spot-and-paper-positions). The new tool reads public quotes and closed candles. B2 remains the historical replay. Keep observation logs, downloaded bars, chats and ledgers local. Next, freeze the model and collect forecasts prospectively across multiple sessions before revisiting any threshold.
 
 ## 2026-12-20 — BTCUSDT chat and paper demo

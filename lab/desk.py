@@ -3,6 +3,7 @@
 import http.client
 import math
 import re
+import shutil
 import time
 from datetime import UTC, datetime, timedelta, timezone
 
@@ -54,8 +55,25 @@ def predict(tools, minutes):
     end = start + timedelta(minutes=minutes)
     s.update(close=bars[-1][4], as_of=start.isoformat(), target=end.isoformat())
     side = "LONG" if s["up_pct"] >= 50 else "SHORT"
+    # Each point is a direct forecast from the same closed history.
+    width = shutil.get_terminal_size().columns - 1
+    count = min(minutes, 15, max(1, (width - 14) // 4))
+    estimates = []
+    for i in range(1, count + 1):
+        h = (minutes * i + count - 1) // count
+        point = s if h == minutes else b3.forecast(bars, h, data["price"])
+        estimates.append((h, point["expected_price"], point["q25"], point["q75"]))
+    trace_path = [
+        {"minutes": h, "close": c, "q25": lo, "q75": hi} for h, c, lo, hi in estimates
+    ]
     display = chart.forecast(
-        data, minutes, s["expected_price"], low=s["q25"], high=s["q75"]
+        data,
+        minutes,
+        s["expected_price"],
+        estimates=estimates,
+        low=s["q25"],
+        high=s["q75"],
+        width=width,
     )
     summary = (
         f"B3  ·  {start:%d/%m %H:%M} → {end:%d/%m %H:%M} VN  ·  +{minutes} phút\n"
@@ -66,6 +84,7 @@ def predict(tools, minutes):
     )
     trace = {
         "stats": s,
+        "projections": trace_path,
         "ticker": data["price"],
         "received_ms": data["received_ms"],
         "paper_only": True,

@@ -136,3 +136,7 @@ MCP demonstration in PowerShell, run the following after installation.
 State lives in `.market_os/ai-demo` with MARKET_OS_ROOT set. Otherwise the CLI uses XDG_STATE_HOME or ~/.local/state on Unix and
 `%LOCALAPPDATA%/market-os/ai-demo` for a standalone Windows installation.
 Use synthetic questions. Avoid displaying personal paths during the talk.
+
+### Reading the forecast
+
+After the divider, blue and orange bodies connect successive B3 estimates (up and down). Wicks show training residual quartiles. Each horizon uses the same closed history. The [rolling evaluation](../README.md#b2-vs-b3) scores five-minute forecasts separately from the afternoon paper session.
