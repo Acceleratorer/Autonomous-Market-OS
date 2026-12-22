@@ -43594,9 +43594,9 @@
       "complexity": "moderate",
       "lineRange": [
         103,
-        123
+        104
       ],
-      "summary": "Fit two horizon-specific ridge models and score chronological validation windows."
+      "summary": "Cache the horizon-specific fit from the fixed pre-session history."
     },
     {
       "id": "function:lab/b3.py:forecast",
@@ -43609,8 +43609,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        126,
-        155
+        130,
+        159
       ],
       "summary": "Estimate probability, return and an empirical residual band for a chosen horizon."
     },
@@ -43669,7 +43669,7 @@
         "tested"
       ],
       "complexity": "moderate",
-      "summary": "Draws colored terminal candles, forecast ranges and optional paper position updates."
+      "summary": "Render closed Binance candles and distinguish projected prices and residual quartiles after the divider."
     },
     {
       "id": "function:lab/chart.py:_draw",
@@ -43683,9 +43683,9 @@
       "complexity": "moderate",
       "lineRange": [
         36,
-        160
+        192
       ],
-      "summary": "Map candle bodies, wicks and projection markers to a common price scale."
+      "summary": "Draw real and projected candles on one price scale with a divider and residual interval wicks."
     },
     {
       "id": "function:lab/chart.py:render",
@@ -43698,8 +43698,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        163,
-        164
+        195,
+        196
       ],
       "summary": "Render OHLC rows as a width-constrained terminal chart."
     },
@@ -43714,10 +43714,10 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        167,
-        169
+        199,
+        211
       ],
-      "summary": "Draw the price target and residual range beside closed candles."
+      "summary": "Render direct price estimates with blue and orange bodies connecting consecutive horizons."
     },
     {
       "id": "function:lab/chart.py:live",
@@ -43730,8 +43730,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        186,
-        228
+        228,
+        270
       ],
       "summary": "Refresh the terminal on a timer and restore display state on exit."
     },
@@ -43758,8 +43758,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        14,
-        21
+        15,
+        22
       ],
       "summary": "Request a read-only public snapshot with bounded retries."
     },
@@ -43774,10 +43774,10 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        44,
-        79
+        45,
+        98
       ],
-      "summary": "Load live MCP candles and format a B3 prediction with its provenance."
+      "summary": "Compute up to fifteen B3 horizons from one snapshot and return the chart, final forecast and projection trace."
     },
     {
       "id": "function:lab/desk.py:explain",
@@ -43790,8 +43790,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        82,
-        132
+        101,
+        151
       ],
       "summary": "Use local research evidence and optional language generation to explain simulated costs."
     },
@@ -43806,8 +43806,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        135,
-        148
+        154,
+        167
       ],
       "summary": "Adapt the MCP ticker to the existing paper accounting interface."
     },
@@ -43822,8 +43822,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        151,
-        178
+        170,
+        197
       ],
       "summary": "Build a read-only overlay that values the current chat position at the displayed price."
     },
@@ -43837,7 +43837,7 @@
         "paper-only"
       ],
       "complexity": "moderate",
-      "summary": "Obtains and validates public BTCUSDT one-minute bars for local model training."
+      "summary": "Download either contiguous public BTCUSDT history segment for offline evaluation."
     },
     {
       "id": "function:lab/download.py:page",
@@ -43850,8 +43850,8 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        20,
-        40
+        21,
+        41
       ],
       "summary": "Fetch a bounded public kline page and verify the expected one-minute grid."
     },
@@ -43866,10 +43866,10 @@
       ],
       "complexity": "moderate",
       "lineRange": [
-        43,
-        63
+        44,
+        66
       ],
-      "summary": "Validate the frozen series and publish a local dataset without replacing existing input."
+      "summary": "Save either the final 160,000 BTCUSDT candles or the previous 140,000, refusing to overwrite files."
     },
     {
       "id": "file:lab/test_b3.py",
@@ -43881,7 +43881,7 @@
         "paper-only"
       ],
       "complexity": "moderate",
-      "summary": "Checks forecast boundaries, history integrity, fee-aware decisions and model comparisons."
+      "summary": "Check causal features, fit boundaries, rolling validation and paper trading behavior."
     },
     {
       "id": "file:lab/test_chart.py",
@@ -43893,7 +43893,55 @@
         "paper-only"
       ],
       "complexity": "moderate",
-      "summary": "Checks terminal chart sizing, candle rendering, live refresh and paper overlays."
+      "summary": "Test terminal widths, color handling, projected candles and forecast bounds."
+    },
+    {
+      "id": "file:lab/walk_forward.py",
+      "type": "file",
+      "filePath": "lab/walk_forward.py",
+      "name": "walk_forward.py",
+      "tags": [
+        "b3",
+        "validation"
+      ],
+      "complexity": "moderate",
+      "summary": "Compare B3 and refitted B2 across 15 consecutive five-minute direction test blocks."
+    },
+    {
+      "id": "function:lab/b3.py:fit_window",
+      "type": "function",
+      "filePath": "lab/b3.py",
+      "name": "fit_window",
+      "tags": [
+        "b3",
+        "validation"
+      ],
+      "complexity": "moderate",
+      "summary": "Fit probability and return ridge models on a single chronological window with a purged validation tail."
+    },
+    {
+      "id": "function:lab/walk_forward.py:evaluate_window",
+      "type": "function",
+      "filePath": "lab/walk_forward.py",
+      "name": "evaluate_window",
+      "tags": [
+        "b3",
+        "validation"
+      ],
+      "complexity": "moderate",
+      "summary": "Score both models on the same held-out origins after a five-minute purge."
+    },
+    {
+      "id": "function:lab/walk_forward.py:evaluate",
+      "type": "function",
+      "filePath": "lab/walk_forward.py",
+      "name": "evaluate",
+      "tags": [
+        "b3",
+        "validation"
+      ],
+      "complexity": "moderate",
+      "summary": "Check the full historical interval and roll the training window by 10,000 minutes per fold."
     }
   ],
   "edges": [
@@ -68660,6 +68708,27 @@
       "description": "Path-based pairing (deterministic)"
     },
     {
+      "source": "file:lab/b3.py",
+      "target": "function:lab/b3.py:fit_window",
+      "direction": "forward",
+      "type": "contains",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/walk_forward.py",
+      "target": "function:lab/walk_forward.py:evaluate_window",
+      "direction": "forward",
+      "type": "contains",
+      "weight": 1
+    },
+    {
+      "source": "file:lab/walk_forward.py",
+      "target": "function:lab/walk_forward.py:evaluate",
+      "direction": "forward",
+      "type": "contains",
+      "weight": 1
+    },
+    {
       "source": "file:apps/cli-rust/src/main.rs",
       "target": "file:apps/cli-rust/src/ai.rs",
       "type": "imports",
@@ -69429,6 +69498,14 @@
     },
     {
       "source": "file:lab/download.py",
+      "target": "file:lab/b3.py",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7,
+      "recoveredFromImportMap": true
+    },
+    {
+      "source": "file:lab/walk_forward.py",
       "target": "file:lab/b3.py",
       "type": "imports",
       "direction": "forward",
@@ -72541,8 +72618,8 @@
       "Terraform"
     ],
     "description": "Autonomous Market OS foundation slice: synthetic, paper-only market research and portfolio inspection workspace with read-only defaults. Live trading, provider credentials, Binance transport, a public Python gateway, and HTTP/CLI mutation routes are disabled. This repository contains 704 files; scanning a smaller subdirectory can reduce analysis time.",
-    "analyzedAt": "2026-12-21T16:10:10.484Z",
-    "gitCommitHash": "d439f2e2bf5c5d44e5863d601063cdcda82c34ec"
+    "analyzedAt": "2026-12-22T03:33:40.934Z",
+    "gitCommitHash": "204dc1bf7aa62b9ff6bed92ade95807920818100"
   },
   "layers": [
     {
@@ -72649,7 +72726,8 @@
         "file:lab/__init__.py",
         "file:lab/b3.py",
         "file:lab/backtest.py",
-        "file:lab/download.py"
+        "file:lab/download.py",
+        "file:lab/walk_forward.py"
       ]
     },
     {
@@ -73656,12 +73734,13 @@
     {
       "order": 16,
       "title": "Inspect B3 forecasts and paper trading",
-      "description": "Follow closed BTCUSDT candles from the read-only Rust MCP tool to Python features, the forecast and the cost filter. Compare forced and filtered positions in separate live and replay groups.",
+      "description": "Follow closed candles through B3 and its projected price chart. Compare separate LIVE and REPLAY paper outcomes with the cost filter, then examine the independent rolling evaluation workflow.",
       "nodeIds": [
         "file:apps/cli-rust/src/binance.rs",
         "file:lab/b3.py",
         "file:lab/desk.py",
-        "file:lab/backtest.py"
+        "file:lab/backtest.py",
+        "file:lab/walk_forward.py"
       ]
     }
   ]

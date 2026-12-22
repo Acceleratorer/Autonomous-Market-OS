@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "d439f2e2bf5c5d44e5863d601063cdcda82c34ec",
-  "generatedAt": "2026-12-21T16:10:11.425Z",
+  "gitCommitHash": "204dc1bf7aa62b9ff6bed92ade95807920818100",
+  "generatedAt": "2026-12-22T03:33:42.586Z",
   "files": {
     ".dockerignore": {
       "filePath": ".dockerignore",
@@ -105,12 +105,12 @@
     },
     "README.md": {
       "filePath": "README.md",
-      "contentHash": "483df20e6c97b0faf9994122cf1d7478ccaac65d6be977f8871d12f3d609cac9",
+      "contentHash": "2d61523b981cf3b1a8e744ab895c5f8416ccd773653641514dd67d692bed9d02",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 365,
+      "totalLines": 388,
       "hasStructuralAnalysis": false
     },
     "SECURITY.md": {
@@ -5820,12 +5820,12 @@
     },
     "docs/NEXT-WORK-HANDOFF.md": {
       "filePath": "docs/NEXT-WORK-HANDOFF.md",
-      "contentHash": "7d53c6ad5fd380ca9126d12ae88ecdcce2f347fce8dc057cb0e42d7c8af10117",
+      "contentHash": "71e504c9d523d3404beec567f01bcd856e544cb051f4e55e9581733ad6d5b070",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 2223,
+      "totalLines": 2227,
       "hasStructuralAnalysis": false
     },
     "docs/PHASES.md": {
@@ -6380,12 +6380,12 @@
     },
     "docs/UNDERSTANDING-LOG.md": {
       "filePath": "docs/UNDERSTANDING-LOG.md",
-      "contentHash": "4adb968571c0804d145813ca0cb87d3d8adea82beaac89c6983b99e9ff0930ef",
+      "contentHash": "311aea21cb8cb5e3d53d0e8d7de9080796893b90124698a671b71e213c54193a",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 3598,
+      "totalLines": 3602,
       "hasStructuralAnalysis": false
     },
     "docs/WEB-STACK-OPTIONS.md": {
@@ -44254,12 +44254,12 @@
     },
     "apps/cli-rust/README.md": {
       "filePath": "apps/cli-rust/README.md",
-      "contentHash": "fa28d23830d828e6a5efe10a798d33a03df15f2fcdf826bb42d399a311bbd09c",
+      "contentHash": "93775da4494d5bca066836779b49f8a986408e93681b0d43dda159913756e9d3",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 202,
+      "totalLines": 206,
       "hasStructuralAnalysis": false
     },
     "apps/cli-rust/src/chat.rs": {
@@ -44911,12 +44911,12 @@
     },
     "docs/CS311-AI-ENGINEERING-DEMO.md": {
       "filePath": "docs/CS311-AI-ENGINEERING-DEMO.md",
-      "contentHash": "90f517ebf7cb7ffccf35e99599ec216e7919893aec921408dc3b7b7ac1a34d46",
+      "contentHash": "5817078c9a0ba8600381e71b21db24a59d2498a5a40efd950532f3224e617aa1",
       "functions": [],
       "classes": [],
       "imports": [],
       "exports": [],
-      "totalLines": 139,
+      "totalLines": 143,
       "hasStructuralAnalysis": false
     },
     "docs/RELEASING-MARKET-OS.md": {
@@ -46397,7 +46397,7 @@
     },
     "lab/b3.py": {
       "filePath": "lab/b3.py",
-      "contentHash": "5a8ccf35247c58c55d6fb3c2fd57ff6a85f943e1be11c1cdd911bee4ce4a12bb",
+      "contentHash": "d72da7ff45bb3d4d774d8db76c4f8b495cdca17dc892e0ec886157ba00ffdeff",
       "functions": [
         {
           "name": "check",
@@ -46456,6 +46456,16 @@
             "h"
           ],
           "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "fit_window",
+          "params": [
+            "x",
+            "c",
+            "h"
+          ],
+          "exported": true,
           "lineCount": 21
         },
         {
@@ -46504,9 +46514,10 @@
         "decision",
         "history",
         "fit",
+        "fit_window",
         "forecast"
       ],
-      "totalLines": 156,
+      "totalLines": 160,
       "hasStructuralAnalysis": true
     },
     "lab/backtest.py": {
@@ -46599,7 +46610,7 @@
     },
     "lab/chart.py": {
       "filePath": "lab/chart.py",
-      "contentHash": "134e6aed316f45092c3c7a05de80fd3efe8e320dfb5040086e25d2543e467827",
+      "contentHash": "5c906c42bf904c19f25ded008f38a40e05050a93188e876e928fd3441141ebf4",
       "functions": [
         {
           "name": "_clock",
@@ -46626,7 +46637,7 @@
             "projection"
           ],
           "exported": true,
-          "lineCount": 125
+          "lineCount": 157
         },
         {
           "name": "render",
@@ -46645,13 +46656,14 @@
             "data",
             "minutes",
             "target",
+            "estimates",
             "low",
             "high",
             "width",
             "color"
           ],
           "exported": true,
-          "lineCount": 3
+          "lineCount": 13
         },
         {
           "name": "_wait",
@@ -46722,12 +46734,12 @@
         "_wait",
         "live"
       ],
-      "totalLines": 229,
+      "totalLines": 271,
       "hasStructuralAnalysis": true
     },
     "lab/desk.py": {
       "filePath": "lab/desk.py",
-      "contentHash": "c7aa4d8e8d2a7b051c08d6b9d8a30ea39bd2f605de69352a27227c3b197ec654",
+      "contentHash": "7829ab9ec743a4426372c8e7e347d9e5f46d742f6e33f943696820a6f757d81c",
       "functions": [
         {
           "name": "fetch",
@@ -46754,7 +46766,7 @@
             "minutes"
           ],
           "exported": true,
-          "lineCount": 36
+          "lineCount": 54
         },
         {
           "name": "explain",
@@ -46809,6 +46821,12 @@
           ]
         },
         {
+          "source": "shutil",
+          "specifiers": [
+            "shutil"
+          ]
+        },
+        {
           "source": "time",
           "specifiers": [
             "time"
@@ -46838,12 +46856,12 @@
         "Quote",
         "paper_view"
       ],
-      "totalLines": 179,
+      "totalLines": 198,
       "hasStructuralAnalysis": true
     },
     "lab/download.py": {
       "filePath": "lab/download.py",
-      "contentHash": "288b5af9505a5e1f8f623db0d93cf29bd010c54662c54f55240604023d57f42c",
+      "contentHash": "4914bc268557d0072cea9cea5f118bdd2cff521eed0aa39422ff27b6eba61ffa",
       "functions": [
         {
           "name": "page",
@@ -46856,14 +46874,21 @@
         {
           "name": "download",
           "params": [
-            "path"
+            "path",
+            "earlier"
           ],
           "exported": true,
-          "lineCount": 21
+          "lineCount": 23
         }
       ],
       "classes": [],
       "imports": [
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        },
         {
           "source": "csv",
           "specifiers": [
@@ -46926,12 +46951,12 @@
         "page",
         "download"
       ],
-      "totalLines": 68,
+      "totalLines": 80,
       "hasStructuralAnalysis": true
     },
     "lab/test_b3.py": {
       "filePath": "lab/test_b3.py",
-      "contentHash": "b43f9b6af4ff07026bc87e1bb52f2296729de412669270e654cc5ecd59c5f997",
+      "contentHash": "4efda47340a3e4f77cbaa17f9a6cae8069264e392e26863d072649fc9a7ca41e",
       "functions": [],
       "classes": [
         {
@@ -46939,6 +46964,7 @@
           "methods": [
             "setUpClass",
             "test_features_and_time",
+            "test_rolling_window",
             "test_minutes",
             "test_filter",
             "test_pairing",
@@ -46946,7 +46972,7 @@
           ],
           "properties": [],
           "exported": true,
-          "lineCount": 102
+          "lineCount": 112
         }
       ],
       "imports": [
@@ -46973,12 +46999,12 @@
       "exports": [
         "TestB3"
       ],
-      "totalLines": 119,
+      "totalLines": 129,
       "hasStructuralAnalysis": true
     },
     "lab/test_chart.py": {
       "filePath": "lab/test_chart.py",
-      "contentHash": "69240f69cad059c6b737fb785daa4bda2183c953e4baf92966472ae6ac1e90c2",
+      "contentHash": "d98a77223ef284b373670680221e2a36be3131a1da13d64dfce7764b14074b82",
       "functions": [
         {
           "name": "sample",
@@ -46993,6 +47019,7 @@
           "methods": [
             "test_color_and_ohlc",
             "test_widths",
+            "test_projected_candles",
             "test_forecast",
             "test_redirect",
             "test_refresh_and_cleanup",
@@ -47001,7 +47028,7 @@
           ],
           "properties": [],
           "exported": true,
-          "lineCount": 103
+          "lineCount": 121
         }
       ],
       "imports": [
@@ -47034,7 +47061,74 @@
         "sample",
         "TestChart"
       ],
-      "totalLines": 125,
+      "totalLines": 143,
+      "hasStructuralAnalysis": true
+    },
+    "lab/walk_forward.py": {
+      "filePath": "lab/walk_forward.py",
+      "contentHash": "d370f4b5ba3de2aa526f8c8796d365070b82a22ea5782643e212fb8139730844",
+      "functions": [
+        {
+          "name": "local",
+          "params": [
+            "ms"
+          ],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "evaluate_window",
+          "params": [
+            "bars",
+            "fold"
+          ],
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "evaluate",
+          "params": [
+            "data"
+          ],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime",
+            "timedelta",
+            "timezone"
+          ]
+        },
+        {
+          "source": "numpy",
+          "specifiers": [
+            "np"
+          ]
+        },
+        {
+          "source": ".",
+          "specifiers": [
+            "b3"
+          ]
+        }
+      ],
+      "exports": [
+        "local",
+        "evaluate_window",
+        "evaluate"
+      ],
+      "totalLines": 70,
       "hasStructuralAnalysis": true
     }
   }

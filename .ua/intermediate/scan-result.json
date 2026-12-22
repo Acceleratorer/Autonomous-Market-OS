@@ -104,7 +104,7 @@
     {
       "path": "README.md",
       "language": "markdown",
-      "sizeLines": 364,
+      "sizeLines": 387,
       "fileCategory": "docs"
     },
     {
@@ -152,7 +152,7 @@
     {
       "path": "apps/cli-rust/README.md",
       "language": "markdown",
-      "sizeLines": 201,
+      "sizeLines": 205,
       "fileCategory": "docs"
     },
     {
@@ -1088,7 +1088,7 @@
     {
       "path": "docs/CS311-AI-ENGINEERING-DEMO.md",
       "language": "markdown",
-      "sizeLines": 138,
+      "sizeLines": 142,
       "fileCategory": "docs"
     },
     {
@@ -1298,7 +1298,7 @@
     {
       "path": "docs/NEXT-WORK-HANDOFF.md",
       "language": "markdown",
-      "sizeLines": 2222,
+      "sizeLines": 2226,
       "fileCategory": "docs"
     },
     {
@@ -1640,7 +1640,7 @@
     {
       "path": "docs/UNDERSTANDING-LOG.md",
       "language": "markdown",
-      "sizeLines": 3597,
+      "sizeLines": 3601,
       "fileCategory": "docs"
     },
     {
@@ -3932,7 +3932,7 @@
     {
       "path": "lab/b3.py",
       "language": "python",
-      "sizeLines": 155,
+      "sizeLines": 159,
       "fileCategory": "code"
     },
     {
@@ -3944,31 +3944,37 @@
     {
       "path": "lab/chart.py",
       "language": "python",
-      "sizeLines": 228,
+      "sizeLines": 270,
       "fileCategory": "code"
     },
     {
       "path": "lab/desk.py",
       "language": "python",
-      "sizeLines": 178,
+      "sizeLines": 197,
       "fileCategory": "code"
     },
     {
       "path": "lab/download.py",
       "language": "python",
-      "sizeLines": 67,
+      "sizeLines": 79,
       "fileCategory": "code"
     },
     {
       "path": "lab/test_b3.py",
       "language": "python",
-      "sizeLines": 118,
+      "sizeLines": 128,
       "fileCategory": "code"
     },
     {
       "path": "lab/test_chart.py",
       "language": "python",
-      "sizeLines": 124,
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "lab/walk_forward.py",
+      "language": "python",
+      "sizeLines": 69,
       "fileCategory": "code"
     },
     {
@@ -5382,7 +5388,7 @@
       "fileCategory": "code"
     }
   ],
-  "totalFiles": 892,
+  "totalFiles": 893,
   "filteredByIgnore": 0,
   "estimatedComplexity": "very-large",
   "importMap": {
@@ -6193,6 +6199,9 @@
     ],
     "lab/test_b3.py": [],
     "lab/test_chart.py": [],
+    "lab/walk_forward.py": [
+      "lab/b3.py"
+    ],
     "market_os/__init__.py": [
       "market_os/workflow.py"
     ],
@@ -6946,6 +6955,6 @@
     "tests/market-os-u6-electron-shell.test.ts": [],
     "tests/market-os-u6-native-platform-selection.test.ts": []
   },
-  "contentDigest": "1eba59c377c43f6f7301baa26ef69299180fe036a399d60ebf70d9535329d029",
+  "contentDigest": "ab8bbe2ec4c93674f3bc52c808d93e37cc621f6390ad61dfe038baf282abe667",
   "filesScanned": 740
 }
