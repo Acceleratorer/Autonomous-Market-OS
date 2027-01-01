@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T5,T1]{fontenc}
+  \usepackage{lmodern}
+  \newcommand{\vn}[1]{{\fontencoding{T5}\selectfont #1}}
+\else
+  \usepackage{fontspec}
+  \newcommand{\vn}[1]{#1}
+\fi
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{pgfplots,xcolor,cite,xurl}
+\usepackage[hidelinks]{hyperref}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,fit,backgrounds}
+\definecolor{cA}{HTML}{257DE0}
+\definecolor{cB}{HTML}{F47230}
+\definecolor{cC}{HTML}{00B894}
+\definecolor{ink}{HTML}{191919}
+\definecolor{mute}{HTML}{666666}
+\definecolor{rulec}{HTML}{D9D9D9}
+\pgfplotsset{every axis/.append style={font=\footnotesize,axis lines=left,axis line style={-,rulec},tick style={rulec},
+  ymajorgrids,grid style={rulec!60,line width=0.3pt},
+  legend style={draw=none,fill=none,font=\footnotesize,legend columns=-1,/tikz/every even column/.append style={column sep=3mm}},
+  legend cell align=left}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\hypersetup{pdftitle={Accuracy Is Not Edge: Auditing Short-Horizon Bitcoin Forecasts in a Tool-Grounded Assistant}}
+\title{\textbf{Accuracy Is Not Edge: A Walk-Forward Audit of Short-Horizon Bitcoin Forecasts inside a Tool-Grounded LLM Assistant}}
+\author{\vn{Lê Minh Nhựt Tân} \and \vn{Lê Võ Hải Đăng} \and \vn{Đoàn Minh Khôi}\\[1ex]
+\normalsize University of Information Technology, Vietnam National University Ho Chi Minh City}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent Conversational finance assistants readily turn a price forecast into a confident sentence. We audit one such system, Autonomous Market OS, a Vietnamese command-line assistant in which a fixed ridge model produces every number, retrieval supplies the evidence and a local language model only paraphrases. On 150{,}000 rolling walk-forward minutes of BTCUSDT, the five-minute model is correct 51.83\% of the time, 0.91 percentage points above always predicting ``not up'' (95\% block-bootstrap interval [0.44, 1.40]). That accuracy does not translate into returns. Its mean gross return is 0.144 basis points per forecast, no better than the 0.167 earned by always selling short over the same period, against an assumed round-trip cost of about 22 basis points. Retraining at horizons from 1 to 240 minutes produces no horizon whose gross return exceeds the always-short benchmark with statistical support or comes close to costs. The model's static interquartile band covers only 41.6\% of outcomes; scaling residual quantiles by trailing volatility, a filtered-historical-simulation step, restores 49.7\% coverage (80.2\% for the 80\% band) and lowers pinball loss. We conclude that directional accuracy is a poor proxy for usefulness, and that the defensible output of such an assistant is a calibrated range and a decision to abstain.
+\end{abstract}
+\input{sections/body}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

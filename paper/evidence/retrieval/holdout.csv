@@ -1,0 +1,41 @@
+question,expected,category
+Nếu hai bộ dự báo đều chọn cùng một nhãn suốt đợt kiểm tra thì tỷ lệ đúng nói lên điều gì?,BASELINE,paraphrase
+Vi tien gia lap con bao nhieu sau khi ket thuc buoi chay mau?,SESSION,unaccented
+Mình có thể dùng toàn bộ số dư ví chung làm tài sản bảo đảm cho nhiều vị thế trong B5 không?,MARGIN,paraphrase
+Tối qua cái đó đã xong chưa?,NONE,ambiguous
+Trong bài thực hành BTC thì bên nào có lợi khi giá đi xuống?,POSITION,paraphrase
+Chốt sổ buổi chạy thử hồi mùng 9 tháng 12 thì vốn hao hụt bao nhiêu?,SESSION,paraphrase
+Neu chi chon nhan khong tang thi co du de ket luan du bao BTC tot khong?,BASELINE,unaccented
+Phí quản lý quỹ ETF Bitcoin của Mỹ tháng này là bao nhiêu?,NONE,distractor
+Thay vì hỏi giá tôi muốn biết giới hạn khuếch đại vốn trong mô phỏng BTC.,MARGIN,distractor
+Số lượng hợp đồng mang dấu âm biểu thị vị thế nào trong mô phỏng?,POSITION,paraphrase
+Cho mình xem kết quả đi.,NONE,ambiguous
+Tiền giao dịch bị trừ trong phiên mẫu có lớn hơn phần lỗ do biến động giá không?,SESSION,paraphrase
+Toi co the chon muc don bay gap muoi trong ban thu nghiem BTC chu?,MARGIN,unaccented
+Tỷ lệ đoán đúng của bộ dự báo BTC có đủ để suy ra giao dịch sẽ sinh lời không?,BASELINE,paraphrase
+Mo vi the mua trong mo phong co lam thay doi tai khoan that khong?,POSITION,unaccented
+Mô hình dự báo giá vàng trong tuần vừa rồi đạt độ chính xác bao nhiêu?,NONE,distractor
+Trong phiên giấy đã lưu thì con số vốn cuối kỳ đã trừ chi phí giao dịch chưa?,SESSION,paraphrase
+Lúc nào hệ thống thử nghiệm phải cưỡng chế đóng vị thế vì thiếu tiền bảo đảm?,MARGIN,paraphrase
+Phan tram do co dang tin khong?,NONE,ambiguous
+Tôi quan tâm đến dự báo hướng BTC chứ không hỏi phí. Hai mô hình tần suất đúng bao nhiêu phần trăm?,BASELINE,distractor
+Nắm giữ vị thế bán giả lập có nghĩa là kỳ vọng BTC tăng hay giảm?,POSITION,paraphrase
+Cho tôi số dư ví Binance cá nhân sau giao dịch sáng nay.,NONE,distractor
+Sau buoi thu BTC voi mot nghin USDT thi tai khoan con du von ban dau khong?,SESSION,unaccented
+Tại sao tăng hệ số đòn bẩy lại làm giảm khoản ký quỹ cần có lúc mở vị thế?,MARGIN,paraphrase
+Bộ dự báo có phân biệt được từng lần giá BTC đi lên với từng lần giá đi xuống không?,BASELINE,paraphrase
+Trong cùng một tài khoản giả lập B5 có thể giữ đồng thời hai chiều mua và bán không?,POSITION,paraphrase
+Ngay bay gio BTCUSDT dang giao dich o muc nao?,NONE,distractor
+Mức đó có vượt giới hạn không?,NONE,ambiguous
+Tôi không cần dự đoán cho ngày mai. Buổi mô phỏng BTC đã ghi nhận tổng phí bao nhiêu?,SESSION,distractor
+Ky quy cua moi vi the BTC co duoc tach rieng khoi phan con lai cua vi khong?,MARGIN,unaccented
+Do chinh xac tren tap kiem tra BTC co phai la xac suat thang moi lenh khong?,BASELINE,unaccented
+Ngay lúc này hãy chuyển tiền thật từ ví giao ngay sang ví hợp đồng của tôi.,NONE,distractor
+Neu mo long gia lap thi bien dong gia theo huong nao se co loi?,POSITION,unaccented
+Trong đợt chạy BTC đã lưu thì khoản lỗ trước khi trừ phí là bao nhiêu?,SESSION,paraphrase
+Tính giúp tôi mức ký quỹ tối thiểu khi bán khống cổ phiếu trên sàn Mỹ.,NONE,distractor
+Bản thử nghiệm có cho phép lấy thêm tiền ngoài phần đã ký quỹ để cứu vị thế sắp bị thanh lý không?,MARGIN,paraphrase
+Giải thích giúp mình hai loại đó khác nhau ở đâu.,NONE,ambiguous
+Vì sao độ chính xác của hai cách ước lượng tần suất cho BTC lại trùng nhau?,BASELINE,paraphrase
+Không cần báo cáo lãi lỗ. Tôi chỉ muốn biết thao tác mô phỏng bán khống có gửi lệnh tới sàn không?,POSITION,distractor
+Cho toi biet ty le thang cua cac lenh ETH trong phien thu nghiem moi nhat.,NONE,distractor
